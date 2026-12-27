@@ -6453,3 +6453,9 @@ DC27D = {'person-cynddelw.html': 'Cynddelw Brydydd Mawr, pencerdd Madog ap Mared
   'person-gwrthefyr.html': 'Gwrthefyr, Vortipor, brenin Dyfed yn y chweched ganrif: ei garreg goffa o Gastell Dwyran, MEMORIA VOTEPORIGIS PROTICTORIS, mewn Lladin ac ogam.'}
 assert all(len(v) <= 65 for v in list(T27D.values()) + list(TC27D.values()))
 T.update(T27D); TC.update(TC27D); D.update(D27D); DC.update(DC27D)
+T27E = {'person-hedd-wyn.html': 'Hedd Wyn: The Shepherd Poet of the Black Chair, 1887–1917'}
+TC27E = {'person-hedd-wyn.html': 'Hedd Wyn: Bardd y Gadair Ddu a Bugail yr Ysgwrn, 1887–1917'}
+D27E = {'person-hedd-wyn.html': 'Hedd Wyn, Ellis Humphrey Evans, the shepherd poet of Trawsfynydd who won the 1917 National Eisteddfod Chair six weeks after he fell at Passchendaele.'}
+DC27E = {'person-hedd-wyn.html': 'Hedd Wyn, Ellis Humphrey Evans, bardd a bugail o Drawsfynydd a enillodd Gadair Eisteddfod Genedlaethol 1917 chwe wythnos wedi iddo syrthio yn Passchendaele.'}
+assert all(len(v) <= 65 for v in list(T27E.values()) + list(TC27E.values()))
+T.update(T27E); TC.update(TC27E); D.update(D27E); DC.update(DC27E)

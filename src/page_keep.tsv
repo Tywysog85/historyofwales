@@ -19,7 +19,6 @@ cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
 cy/athrawon/industrial	2871	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
 cy/athrawon/medieval	3003	27	1	0	0	0	11	1	0	0
-cy/athrawon/medieval	3018	27	1	0	0	0	11	1	0	0
 cy/athrawon/modern	2686	27	1	0	0	0	11	1	0	0
 cy/athrawon/revival	2991	27	1	0	0	0	11	1	0	0
 cy/athrawon/roman	3329	27	1	0	0	0	11	1	0	0
@@ -2983,8 +2982,8 @@ cy/pobl/gwyddfarch	5197	37	0	0	1	181	14	1	42	10
 cy/pobl/gwyddno-garanhir	7977	38	0	0	5	241	81	1	26	32
 cy/pobl/gwyddyn	2637	18	0	0	1	93	10	1	22	5
 cy/pobl/gwydion	5052	40	1	0	5	81	82	1	21	3
-cy/pobl/gwydre	4614	25	1	0	13	114	72	1	16	12
-cy/pobl/gwyn-alf-williams	2739	21	1	0	1	72	16	1	20	2
+cy/pobl/gwydre	6506	30	1	0	13	200	74	1	29	22
+cy/pobl/gwyn-alf-williams	4990	22	1	0	1	200	19	1	47	11
 cy/pobl/gwyn-ap-nudd	6761	33	0	0	4	190	71	1	24	22
 cy/pobl/gwyn-nicholls	7317	40	0	0	3	526	17	1	87	51
 cy/pobl/gwyn-sant	5452	28	1	0	1	179	15	1	27	18
@@ -2992,7 +2991,7 @@ cy/pobl/gwyn-thomas	5312	35	0	0	1	252	18	1	36	28
 cy/pobl/gwyndaf-hen	7516	22	0	0	1	314	6	1	39	38
 cy/pobl/gwynen	5041	25	0	0	1	223	9	1	32	24
 cy/pobl/gwyneth-jones	6035	27	2	0	7	415	18	1	58	50
-cy/pobl/gwyneth-lewis	4092	24	0	0	1	321	18	1	33	44
+cy/pobl/gwyneth-lewis	7640	25	0	0	1	722	20	1	65	109
 cy/pobl/gwynfor-evans	8500	50	4	0	1	441	42	1	54	56
 cy/pobl/gwynhoedl	3783	17	0	0	1	170	14	1	19	22
 cy/pobl/gwynin	3743	15	1	0	1	159	14	1	18	20
@@ -3002,8 +3001,8 @@ cy/pobl/gwynog	7428	33	0	0	1	314	13	1	51	28
 cy/pobl/gwytherin	3446	17	2	0	1	133	5	1	24	11
 cy/pobl/gwythyr-ap-greidiol	8125	38	0	0	9	289	75	1	31	39
 cy/pobl/harri-tudur	8611	40	0	0	4	465	37	1	52	62
-cy/pobl/harry-secombe	3648	22	1	0	1	255	16	1	24	39
-cy/pobl/hedd-wyn	3815	25	1	0	1	219	28	1	16	37
+cy/pobl/harry-secombe	6982	22	1	0	1	597	18	1	50	96
+cy/pobl/hedd-wyn	5759	29	1	0	1	345	30	1	41	46
 cy/pobl/heilin	3169	16	1	0	1	139	10	1	18	16
 cy/pobl/heledd	5917	34	3	0	1	251	10	1	35	28
 cy/pobl/helena	6390	40	0	0	8	207	20	1	27	24
@@ -6159,9 +6158,8 @@ en/long-reads/welsh-christmas-customs	4602	24	1	0	0	210	8	1	38	17
 en/long-reads/welsh-copper-chile	4989	24	1	0	0	243	11	1	54	15
 en/long-reads/welsh-costume	4714	24	0	0	0	168	9	1	30	14
 en/long-reads/welsh-dictionaries	7919	28	0	0	0	276	14	1	30	34
-en/long-reads/welsh-in-flanders-1297	6476	26	0	0	0	156	7	1	24	14
-en/long-reads/welsh-language-music-day	5014	20	0	0	0	504	6	1	77	51
 en/long-reads/welsh-in-flanders-1297	6671	26	0	0	0	165	7	1	25	15
+en/long-reads/welsh-language-music-day	5014	20	0	0	0	504	6	1	77	51
 en/long-reads/welsh-longhouse	6959	25	0	0	0	357	11	1	47	41
 en/long-reads/welsh-manors-hay-pencelli	7207	26	0	0	0	222	7	1	33	23
 en/long-reads/welsh-medieval-towns	6291	24	0	0	0	168	8	1	24	16
@@ -6614,8 +6612,8 @@ en/people/gwyddfarch	5720	37	0	0	1	181	14	1	42	10
 en/people/gwyddno-garanhir	8520	38	0	0	5	241	81	1	26	32
 en/people/gwyddyn	2860	18	0	0	1	93	10	1	22	5
 en/people/gwydion	5695	40	1	0	5	81	82	1	21	3
-en/people/gwydre	5010	25	1	0	13	114	72	1	16	12
-en/people/gwyn-alf-williams	2857	21	1	0	1	72	16	1	20	2
+en/people/gwydre	7012	30	1	0	13	200	74	1	29	22
+en/people/gwyn-alf-williams	5240	22	1	0	1	200	19	1	47	11
 en/people/gwyn-ap-nudd	7269	33	0	0	4	190	71	1	24	22
 en/people/gwyn-nicholls	7530	40	0	0	3	526	17	1	87	51
 en/people/gwyn-sant	5828	28	1	0	1	179	15	1	27	18
@@ -6623,7 +6621,7 @@ en/people/gwyn-thomas	5474	35	0	0	1	252	18	1	36	28
 en/people/gwyndaf-hen	7914	22	0	0	1	314	6	1	39	38
 en/people/gwynen	5722	25	0	0	1	223	9	1	32	24
 en/people/gwyneth-jones	6150	27	2	0	7	415	18	1	58	50
-en/people/gwyneth-lewis	4269	24	0	0	1	321	18	1	33	44
+en/people/gwyneth-lewis	7941	25	0	0	1	722	20	1	65	109
 en/people/gwynfor-evans	8852	50	4	0	1	441	42	1	54	56
 en/people/gwynhoedl	4005	17	0	0	1	170	14	1	19	22
 en/people/gwynin	3928	15	1	0	1	159	14	1	18	20
@@ -6633,8 +6631,8 @@ en/people/gwynog	7778	33	0	0	1	314	13	1	51	28
 en/people/gwytherin	3702	17	2	0	1	133	5	1	24	11
 en/people/gwythyr-ap-greidiol	9106	38	0	0	9	289	75	1	31	39
 en/people/harri-tudur	9229	40	0	0	4	465	37	1	52	62
-en/people/harry-secombe	3742	22	1	0	1	255	16	1	24	39
-en/people/hedd-wyn	4106	25	1	0	1	219	28	1	16	37
+en/people/harry-secombe	7149	22	1	0	1	597	18	1	50	96
+en/people/hedd-wyn	6204	29	1	0	1	354	30	1	41	48
 en/people/heilin	3352	16	1	0	1	139	10	1	18	16
 en/people/heledd	6351	34	3	0	1	244	10	1	35	28
 en/people/helena	6823	40	0	0	8	207	20	1	27	24
@@ -7872,7 +7870,6 @@ en/teachers/britons	3567	27	1	0	0	31	11	1	2	5
 en/teachers/glyndwr	2584	27	1	0	0	0	11	1	0	0
 en/teachers/industrial	2871	27	1	0	0	9	11	1	1	1
 en/teachers/kings	2824	27	1	0	0	0	11	1	0	0
-en/teachers/medieval	3116	27	1	0	0	0	11	1	0	0
 en/teachers/medieval	3099	27	1	0	0	0	11	1	0	0
 en/teachers/modern	2679	27	1	0	0	0	11	1	0	0
 en/teachers/revival	2991	27	1	0	0	0	11	1	0	0

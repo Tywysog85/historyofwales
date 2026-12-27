@@ -2462,8 +2462,8 @@ cy/pobl/gwyddfarch	p4380928f pb925d8d0 s4adb1a7a s4ff93e84 s72285dbb s891112fd s
 cy/pobl/gwyddno-garanhir	p01be2f46 p09d0b4e1 p4238728a p8a3f85a7 s0a37757a s106b0fc4 s10aa5344 s124cc8b8 s1e4056bd s22b7782d s2e3eb07c s3b05cf44 s91b056eb s95de1d00 s9a0bdf39 sb3d73d6c sc427ae8e sc7e9800f sf2fdd7f0
 cy/pobl/gwyddyn	s33f84517 se9d94840 sf21b35a1
 cy/pobl/gwydion	p0716d723 p3a48de9c p66055dc6 s22003a83 s6f9560c8 se4fec5eb
-cy/pobl/gwydre	p5efb4a5e s0ce78eb5 s246dc3b3 s398ff959 s67512727 sa4353d5b sb677de2f sddc503ec sdf7f4fcd
-cy/pobl/gwyn-alf-williams	p99373ddb s3b2cfc79 se8c6c355
+cy/pobl/gwydre	p3a721da6 p5efb4a5e p65e00119 s0ce78eb5 s246dc3b3 s38502cc8 s398ff959 s67512727 s9dead1fb sa4353d5b sb677de2f sddc503ec sdf7f4fcd
+cy/pobl/gwyn-alf-williams	p0f99a6f0 p10220155 p56c12dbc p99373ddb s3b2cfc79 s49c3441d s9808b1ad sa2aac47b se8c6c355
 cy/pobl/gwyn-ap-nudd	pa71f4ea6 s246dc3b3 s5eb23185 s6e1f66aa s941330d7 s95de1d00 s97853b77 saa9afb7a sb0dfdd6d sb32bac87 sbcf8aafe sc3627bdd se5103ca5
 cy/pobl/gwyn-nicholls	p3c1ae9f2 p558a1da8 p6cfd604f s032b20ff s0c15e740 s11fd451c s20785af4 s22746c56 s4331f567 s533701cf s541e91a8 s67262d22 s6750998b s73ff91fc s7e37943c s8067fab9 s88f466c6 s9c972938 s9d66550d sa0ae4df5 sa262238b sb62ed3df scd0dd6c8 sd48d9c36 sdde959e5
 cy/pobl/gwyn-sant	p063349df p1dea6b45 s0600d74e s2063eaf1 s39023ea8 s3f383250 s4f752f03 s709ab9d8 sbfdb80c6 sc096d40f scd1783b7 sd708267c seba0d7fb sf597bef0
@@ -2471,7 +2471,7 @@ cy/pobl/gwyn-thomas	p584780a5 p6c1deb66 s0c7bbf69 s1306b33c s1c90ece0 s3fd4745f 
 cy/pobl/gwyndaf-hen	s19d89373 s227dde85 s2e21d9e2 s50ad4038 s5211cc6f s65475a04 s7deb4016 s94336c5f saa7744e8 saf9cb42a sb36b1bc9 sbe459dd1 sbffd4355 sceee64ef sd2679f34 sdda9d85c sf1d03555 sf899102a
 cy/pobl/gwynen	s14b49550 s4af82ba8 s5139aee7 s52998751 s59769685 s6c8b3d04 s7499715c s7627118b sad9563e3 sc0881c51 sc9901e73 sd7011031 sf171a39a
 cy/pobl/gwyneth-jones	p697a2a58 p8e51bce1 p9eaf4fa9 pc56fce52 pca2ccd84 pf068ea86 s0e7bd631 s0e9f1acd s15fad1ea s3aeece20 s67e82a5f sa3ce18a3 se60ec2a4 sff8df95c
-cy/pobl/gwyneth-lewis	p6ba307c2 s0494fc00 s1c40d891 s22a90d57 s2ab03765 s4293e4a8 s445cf5bc s465af787 s5287134a s5d687bab s83eb068a s8492aebe s8505f3da s86067e52 s9d4a9ace s9f4d05ed safb29de1 sc840b330 sdd9f139f sdf17f056 se5adbf55 sf5293600 sf8e187f7
+cy/pobl/gwyneth-lewis	p2d1f481b p6ba307c2 pd5d39d1b s011743f3 s028afb7a s0494fc00 s1c40d891 s1e348d70 s22a90d57 s23c85072 s2ab03765 s4293e4a8 s445cf5bc s465af787 s5287134a s57a72c80 s5d687bab s7d1e69fa s83eb068a s8492aebe s8505f3da s86067e52 s9d4a9ace s9d7490a6 s9f4d05ed sa75820f2 sabd5a5a9 safb29de1 sc840b330 sc98dd188 sdd9f139f sdf17f056 se59ec82d se5adbf55 sf5293600 sf625a47b sf8e187f7 sf91730d0
 cy/pobl/gwynfor-evans	p715c4719 p8b7117d9 pb9407d32 pd477561a s0293b276 s0e3cc1d8 s12814725 s13307e66 s29488fc1 s326f53c2 s40c00150 s684b3fb4 s6f4e8574 s8a9a724f sab9602b9 sc6bebe25 sd4496164 sd895eec7 sf29eb67e sf3ec38ca sf5fc8dba sf7de5ee6 sf9b214c1 sfa128e72 sfdc7474b
 cy/pobl/gwynhoedl	s11ee1f33 s4aa4e659 s7ac81a13 s93edfa9c s9bf6f15f sc3a60e2e sca201759 se1deb9ac sfe43c489
 cy/pobl/gwynin	s0db7c3b0 s389d1707 s5387ec28 s56673f2e s6dcb79e3 s9fb9e3be sb4a6949b sdd422bae seb9c6e99 sfe18b286
@@ -2481,8 +2481,8 @@ cy/pobl/gwynog	s011be31e s0256c629 s04ceb0d0 s05070832 s137b39ac s1bf72158 s2a78
 cy/pobl/gwytherin	s061b7b4b s2f55f2f4 s38697fe5 s44103b62 s7b812591 s98bfbe52 sac3b3f96 sd592cb64
 cy/pobl/gwythyr-ap-greidiol	p79c098a0 p79fbc85e pef0775d7 pf8d6be90 s197a54ca s1d0991e0 s3554229a s4cbf1503 s56c9fbbb s5e3ad0d6 s6b2c4a52 saa9b7097 saf5160aa sc74a7ba5 scc4a0bb0 scff07508 sf1dc8806 sfb4a7a46 sfe0dbd56
 cy/pobl/harri-tudur	p0f385bc2 p1bd9389d s104c18a0 s10d617bc s156328a4 s2813e93e s37e579be s44fd682e s4a3fe249 s6a2dd4f1 s72b94826 s7824887a s7881ee3e s78c6e42c s809c15d7 s86a5d813 s9f13e864 sa1cf8191 sa9949bb3 sb140825b sbe3ba9ea sc18d0a09 sd503148d sdd5424e4 se1a888cc sea0393ed sf438b2ce
-cy/pobl/harry-secombe	pa7292187 s098449ba s4e27502f s641dbff9 s645f1ae7 sa640340d sb03f235e sba7d6ca4 sbcf67e24 scb994719 seb545d7b see670b9a
-cy/pobl/hedd-wyn	p304f29d8 s0c252e51 s41fa893c s8e4fb2e4 sbba4e760 sd2ac50a5 sd784e50a sf0bf1f2e
+cy/pobl/harry-secombe	p9cda4a4b pa7292187 pcc7630c2 s098449ba s1d04a354 s27b6cd3f s4e27502f s533c97f1 s641dbff9 s645f1ae7 sa640340d sa97e4fa4 sb03f235e sb7b5f908 sba7d6ca4 sbcf67e24 sbf1f2ca6 sc3f7ed88 sc4178a3e scb994719 seb545d7b see670b9a sf22c3066
+cy/pobl/hedd-wyn	p304f29d8 p30937827 s0c252e51 s41fa893c s6862ce89 s8e4fb2e4 sbba4e760 sd2ac50a5 sd784e50a sf0bf1f2e
 cy/pobl/heilin	s1f76da93 s264389cb s563bfa7c s5a4b18ce s8ca4ad0b sb4b38f9e sfe2dbd66
 cy/pobl/heledd	s0bbf537e s319bc4bd s37ff9153 s6763952e s72810fac s891112fd s9397e791 sa3fd2653 sac6fbfe6 sf1efb1d1
 cy/pobl/helena	p986ef743 s2b3824f5 s30d63b9b s3bd5c566 s3de195fc s4bd3285c s5bf38a35 s702a0d6b s77c1d15e s82409196 s888e88e1 s909ca82f s9d94d72d sa0cf7df1 sd230e28d sf6e7c279
@@ -5120,9 +5120,8 @@ en/long-reads/welsh-christmas-customs	p13bbe1d5 pd496b874 pe1e195d1 s07c95f9c s1
 en/long-reads/welsh-copper-chile	p132a0cb9 p676ab6c9 p7b416213 pe31781ce ped293db8 s05a3e22e s1f538adf s37b8565d s3d358035 s5385af27 s7c94b169 s8b0e80ab sf4cb2471
 en/long-reads/welsh-costume	p353a6c0f p5e84882e pee799f6d s48682949 s52559ac2 s5ce66f56 s68f2e388 s6a2dadf5 s8abb3862 sb18a666d sbc55139d sd0844857 sea564f3f
 en/long-reads/welsh-dictionaries	p6cb53150 p81c3c00d p98919417 pab8f3419 pc594cd2d pdbbb76d2 pe1e195d1 pe2fbe96f peee7d37a s03b0163c s0b71359a s117e7811 s18be818d s25e84765 s2776874e s4bd13282 s4ca26f04 s4f69a24a s567ed74e s56851fa2 s58b0fdb6 s8208ea13 s91acd5f9 s95f4a997 sa53ae4ec sad8b3431 sada52bb0 sb04aef2b sbe35c204 sc196a187 sd451c6c2 sd55ee171 sded2e2b8 sebf09646 sf02b07c1 sf101b3ee
-en/long-reads/welsh-in-flanders-1297	p019b6155 pb725ce84 s01ae4919 s068eeabf s10ff7ec2 s228e1394 s28ffb3b4 s3da95ae5 s7c52b28e s899adb5f s983a8896 sa30ac52f saae57ac8 sce2380d0 sf6ecf8f8 sfd59cf6e
-en/long-reads/welsh-language-music-day	p1e26107d p2b90ff08 p2f2db12d s2973d030 s2b517b62 s2d1d2daa s2f24c1b8 s3bbc4a92 s597af973 s5d1961f0 s6c236d34 s70b0c1e3 s71754970 s735af1ff s7672af04 s789ef0a0 s90c568d6 s9119d211 s9e3e8801 sa258061b sa8022dd8 sabd05755 sadb9308c saee37650 sbe1d72fa scdc8d376 sce3fda6c sd030c35d sd12fca13 sdda51ce0 se0969ccb sea9cebde sfb5a5b12 sfe4e920e
 en/long-reads/welsh-in-flanders-1297	p019b6155 pb725ce84 s01ae4919 s068eeabf s10ff7ec2 s228e1394 s28ffb3b4 s3da95ae5 s450219c6 s7c52b28e s899adb5f s983a8896 sa30ac52f saae57ac8 sce2380d0 sf6ecf8f8 sfd59cf6e
+en/long-reads/welsh-language-music-day	p1e26107d p2b90ff08 p2f2db12d s2973d030 s2b517b62 s2d1d2daa s2f24c1b8 s3bbc4a92 s597af973 s5d1961f0 s6c236d34 s70b0c1e3 s71754970 s735af1ff s7672af04 s789ef0a0 s90c568d6 s9119d211 s9e3e8801 sa258061b sa8022dd8 sabd05755 sadb9308c saee37650 sbe1d72fa scdc8d376 sce3fda6c sd030c35d sd12fca13 sdda51ce0 se0969ccb sea9cebde sfb5a5b12 sfe4e920e
 en/long-reads/welsh-longhouse	p435821ef p5c9fde69 p94202604 pb72faee7 pd6e36f34 pf7add063 s00674a95 s165a823a s1ee77fc6 s3517c902 s5b79c9f6 s5baeef93 s5d05ef66 s5facfaae s69b008af s81632d12 s98c7e38a sb995b8b2 sbddb7707 sc05ed03d sc0ea1f9c sce173b7e seb0356e8 seb080599 sf43b9795 sf79ad34c
 en/long-reads/welsh-manors-hay-pencelli	p9699753e pcf3c714e s05c54ae7 s0c54ac8f s4cb95f39 s6462aa13 s6b0b7bdf s794a76c6 s99263c8d sbb64e382 sc79e6343 sd3d7ceeb sedd5a510
 en/long-reads/welsh-medieval-towns	p44ebc9e8 p9cda4a4b s0911755a s09c4b143 s2368aa55 s2e5c1c08 s5c6dcfbd s7a24ede5 s819792a8 s95c8224c sa6e089fd saf7c072b scb05d8c2 sd00c404d sd35312ff se5d73082 sf27c75ac sfeff1628
@@ -5575,8 +5574,8 @@ en/people/gwyddfarch	p4380928f pb925d8d0 s4adb1a7a s4ff93e84 s72285dbb s891112fd
 en/people/gwyddno-garanhir	p01be2f46 p09d0b4e1 p4238728a p8a3f85a7 s0a37757a s106b0fc4 s10aa5344 s124cc8b8 s1e4056bd s22b7782d s2e3eb07c s3b05cf44 s91b056eb s95de1d00 s9a0bdf39 sb3d73d6c sc427ae8e sc7e9800f sf2fdd7f0
 en/people/gwyddyn	s33f84517 se9d94840 sf21b35a1
 en/people/gwydion	p0716d723 p3a48de9c p66055dc6 s22003a83 s6f9560c8 se4fec5eb
-en/people/gwydre	p5efb4a5e s0ce78eb5 s246dc3b3 s398ff959 s67512727 sa4353d5b sb677de2f sddc503ec sdf7f4fcd
-en/people/gwyn-alf-williams	p99373ddb s3b2cfc79 se8c6c355
+en/people/gwydre	p3a721da6 p5efb4a5e p65e00119 s0ce78eb5 s246dc3b3 s38502cc8 s398ff959 s67512727 s9dead1fb sa4353d5b sb677de2f sddc503ec sdf7f4fcd
+en/people/gwyn-alf-williams	p0f99a6f0 p10220155 p56c12dbc p99373ddb s3b2cfc79 s49c3441d s9808b1ad sa2aac47b se8c6c355
 en/people/gwyn-ap-nudd	pa71f4ea6 s246dc3b3 s5eb23185 s6e1f66aa s941330d7 s95de1d00 s97853b77 saa9afb7a sb0dfdd6d sb32bac87 sbcf8aafe sc3627bdd se5103ca5
 en/people/gwyn-nicholls	p3c1ae9f2 p558a1da8 p6cfd604f s032b20ff s0c15e740 s11fd451c s20785af4 s22746c56 s4331f567 s533701cf s541e91a8 s67262d22 s6750998b s73ff91fc s7e37943c s8067fab9 s88f466c6 s9c972938 s9d66550d sa0ae4df5 sa262238b sb62ed3df scd0dd6c8 sd48d9c36 sdde959e5
 en/people/gwyn-sant	p063349df p1dea6b45 s0600d74e s2063eaf1 s39023ea8 s3f383250 s4f752f03 s709ab9d8 sbfdb80c6 sc096d40f scd1783b7 sd708267c seba0d7fb sf597bef0
@@ -5584,7 +5583,7 @@ en/people/gwyn-thomas	p584780a5 p6c1deb66 s0c7bbf69 s1306b33c s1c90ece0 s3fd4745
 en/people/gwyndaf-hen	s19d89373 s227dde85 s2e21d9e2 s50ad4038 s5211cc6f s65475a04 s7deb4016 s94336c5f saa7744e8 saf9cb42a sb36b1bc9 sbe459dd1 sbffd4355 sceee64ef sd2679f34 sdda9d85c sf1d03555 sf899102a
 en/people/gwynen	s14b49550 s4af82ba8 s5139aee7 s52998751 s59769685 s6c8b3d04 s7499715c s7627118b sad9563e3 sc0881c51 sc9901e73 sd7011031 sf171a39a
 en/people/gwyneth-jones	p697a2a58 p8e51bce1 p9eaf4fa9 pc56fce52 pca2ccd84 pf068ea86 s0e7bd631 s0e9f1acd s15fad1ea s3aeece20 s67e82a5f sa3ce18a3 se60ec2a4 sff8df95c
-en/people/gwyneth-lewis	p6ba307c2 s0494fc00 s1c40d891 s22a90d57 s2ab03765 s4293e4a8 s445cf5bc s465af787 s5287134a s5d687bab s83eb068a s8492aebe s8505f3da s86067e52 s9d4a9ace s9f4d05ed safb29de1 sc840b330 sdd9f139f sdf17f056 se5adbf55 sf5293600 sf8e187f7
+en/people/gwyneth-lewis	p2d1f481b p6ba307c2 pd5d39d1b s011743f3 s028afb7a s0494fc00 s1c40d891 s1e348d70 s22a90d57 s23c85072 s2ab03765 s4293e4a8 s445cf5bc s465af787 s5287134a s57a72c80 s5d687bab s7d1e69fa s83eb068a s8492aebe s8505f3da s86067e52 s9d4a9ace s9d7490a6 s9f4d05ed sa75820f2 sabd5a5a9 safb29de1 sc840b330 sc98dd188 sdd9f139f sdf17f056 se59ec82d se5adbf55 sf5293600 sf625a47b sf8e187f7 sf91730d0
 en/people/gwynfor-evans	p715c4719 p8b7117d9 pb9407d32 pd477561a s0293b276 s0e3cc1d8 s12814725 s13307e66 s29488fc1 s326f53c2 s40c00150 s684b3fb4 s6f4e8574 s8a9a724f sab9602b9 sc6bebe25 sd4496164 sd895eec7 sf29eb67e sf3ec38ca sf5fc8dba sf7de5ee6 sf9b214c1 sfa128e72 sfdc7474b
 en/people/gwynhoedl	s11ee1f33 s4aa4e659 s7ac81a13 s93edfa9c s9bf6f15f sc3a60e2e sca201759 se1deb9ac sfe43c489
 en/people/gwynin	s0db7c3b0 s389d1707 s5387ec28 s56673f2e s6dcb79e3 s9fb9e3be sb4a6949b sdd422bae seb9c6e99 sfe18b286
@@ -5594,8 +5593,8 @@ en/people/gwynog	s011be31e s0256c629 s04ceb0d0 s05070832 s137b39ac s1bf72158 s2a
 en/people/gwytherin	s061b7b4b s2f55f2f4 s38697fe5 s44103b62 s7b812591 s98bfbe52 sac3b3f96 sd592cb64
 en/people/gwythyr-ap-greidiol	p79c098a0 p79fbc85e pef0775d7 pf8d6be90 s197a54ca s1d0991e0 s3554229a s4cbf1503 s56c9fbbb s5e3ad0d6 s6b2c4a52 saa9b7097 saf5160aa sc74a7ba5 scc4a0bb0 scff07508 sf1dc8806 sfb4a7a46 sfe0dbd56
 en/people/harri-tudur	p0f385bc2 p1bd9389d s104c18a0 s10d617bc s156328a4 s2813e93e s37e579be s44fd682e s4a3fe249 s6a2dd4f1 s72b94826 s7824887a s7881ee3e s78c6e42c s809c15d7 s86a5d813 s9f13e864 sa1cf8191 sa9949bb3 sb140825b sbe3ba9ea sc18d0a09 sd503148d sdd5424e4 se1a888cc sea0393ed sf438b2ce
-en/people/harry-secombe	pa7292187 s098449ba s4e27502f s641dbff9 s645f1ae7 sa640340d sb03f235e sba7d6ca4 sbcf67e24 scb994719 seb545d7b see670b9a
-en/people/hedd-wyn	p304f29d8 s0c252e51 s41fa893c s8e4fb2e4 sbba4e760 sd2ac50a5 sd784e50a sf0bf1f2e
+en/people/harry-secombe	p9cda4a4b pa7292187 pcc7630c2 s098449ba s1d04a354 s27b6cd3f s4e27502f s533c97f1 s641dbff9 s645f1ae7 sa640340d sa97e4fa4 sb03f235e sb7b5f908 sba7d6ca4 sbcf67e24 sbf1f2ca6 sc3f7ed88 sc4178a3e scb994719 seb545d7b see670b9a sf22c3066
+en/people/hedd-wyn	p304f29d8 p30937827 s0c252e51 s41fa893c s6862ce89 s8e4fb2e4 sbba4e760 sd2ac50a5 sd784e50a sf0bf1f2e
 en/people/heilin	s1f76da93 s264389cb s563bfa7c s5a4b18ce s8ca4ad0b sb4b38f9e sfe2dbd66
 en/people/heledd	s0bbf537e s319bc4bd s37ff9153 s6763952e s72810fac s891112fd s9397e791 sa3fd2653 sac6fbfe6 sf1efb1d1
 en/people/helena	p986ef743 s2b3824f5 s30d63b9b s3bd5c566 s3de195fc s4bd3285c s5bf38a35 s702a0d6b s77c1d15e s82409196 s888e88e1 s909ca82f s9d94d72d sa0cf7df1 sd230e28d sf6e7c279
