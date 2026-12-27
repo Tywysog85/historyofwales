@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-27", 'Moel Famau and the Jubilee Tower', 'Moel Famau a Thŵr y Jiwbilî',
+     'New long read: Moel Famau and the Jubilee Tower, the Egyptian-style monument begun in 1810 on the highest summit of the Clwydian Range, blown down in 1862 and saved by volunteers in 1970.',
+     'Erthygl hir newydd: Moel Famau a Thŵr y Jiwbilî, y gofeb Eifftaidd a ddechreuwyd yn 1810 ar gopa uchaf Bryniau Clwyd, a chwythwyd i lawr yn 1862 ac a achubwyd gan wirfoddolwyr yn 1970.',
+     "story-moel-famau-jubilee-tower.html"),
     ("2026-12-27", 'Porth Wen Brickworks', 'Gwaith Brics Porth Wen',
      'Porth Wen Brickworks: on the north coast of Ynys Môn, quartzite from the hill was fired in three beehive kilns into silica firebricks for the steel furnaces of Britain, and shipped from the works’ own little harbour.',
      'Gwaith Brics Porth Wen: ar arfordir gogleddol Ynys Môn, câi cwartsit o’r bryn ei danio mewn tair odyn gwch gwenyn yn frics tân silica i ffwrneisi dur Prydain, a’i gludo o harbwr bach y gwaith ei hun.',
