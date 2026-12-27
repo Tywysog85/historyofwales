@@ -1,0 +1,13 @@
+# -*- coding: utf-8 -*-
+"""Adam Jones (the Wales tighthead prop, born 1981), the person entry for the sport pages (27 December 2026). Format as in src/people2d.py."""
+from people2a import P
+
+PEOPLE = [
+ P("adam-jones-rugby", "today", "born 1981", "Adam Jones", "Adam Jones", "The tighthead prop from Abercrave who won three Grand Slams with Wales and a Lions series in Australia", "Y prop pen tynn o Aber-craf a enillodd dair Camp Lawn gyda Chymru a chyfres gyda’r Llewod yn Awstralia", "Adam_Jones", "sport",
+   "Tighthead prop from Abercrave, known as “Bomb”, who played for Neath, the Ospreys, Cardiff Blues and Harlequins, won 95 caps for Wales between 2003 and 2014, three Grand Slams and four Six Nations titles, and five Lions Tests on the tours of 2009 and 2013.",
+   "Prop pen tynn o Aber-craf, a elwir yn “Bomb”, a chwaraeodd i Gastell-nedd, y Gweilch, Gleision Caerdydd a Harlequins, ac a enillodd 95 o gapiau i Gymru rhwng 2003 a 2014, tair Camp Lawn a phedair pencampwriaeth y Chwe Gwlad, a phum gêm brawf i’r Llewod ar deithiau 2009 a 2013.",
+   ["Adam Jones was born in Abercrave in the upper Swansea Valley on 8 March 1981 and learned his rugby at the village club and at school in Ystradgynlais, where he became a tighthead prop. He began his senior career with Neath in 1998, played in the first Ospreys team in 2003 and stayed eleven years, playing 195 games and winning the Celtic League four times. He won his first cap for Wales against England in 2003.",
+    "He packed down at tighthead in the Grand Slam deciders of 2005 and 2012, was part of the 2008 Grand Slam, and anchored the scrum in the 30–3 win over England in 2013. With the Lions he played two Tests in South Africa in 2009 and started all three in Australia in 2013, when the Lions won the series. He won 95 caps for Wales, later played for Cardiff Blues and Harlequins, and became a scrum coach."],
+   ["Ganed Adam Jones yn Aber-craf yng Nghwm Tawe uchaf ar 8 Mawrth 1981 a dysgodd ei rygbi yng nghlwb y pentref ac yn yr ysgol yn Ystradgynlais, lle daeth yn brop pen tynn. Dechreuodd ei yrfa hŷn gyda Chastell-nedd yn 1998, chwaraeodd yn nhîm cyntaf y Gweilch yn 2003 ac arhosodd am un mlynedd ar ddeg, gan chwarae 195 o gemau ac ennill y Celtic League bedair gwaith. Enillodd ei gap cyntaf i Gymru yn erbyn Lloegr yn 2003.",
+    "Bu’n brop pen tynn yng ngemau olaf Campau Llawn 2005 a 2012, roedd yn rhan o Gamp Lawn 2008, ac ef oedd angor y sgrym yn y fuddugoliaeth o 30–3 dros Loegr yn 2013. Gyda’r Llewod chwaraeodd ddwy gêm brawf yn Ne Affrica yn 2009 a dechreuodd y tair yn Awstralia yn 2013, pan enillodd y Llewod y gyfres. Enillodd 95 o gapiau i Gymru, chwaraeodd wedyn i Gleision Caerdydd a Harlequins, a daeth yn hyfforddwr sgrym."]),
+]
