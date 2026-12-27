@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Resume a short writer instead of a new one** (27 Dec): when a writer stops under its word targets, SendMessage the same agent with the gaps and the sources it already listed; it tops up in ~20 minutes without re-reading everything.
 - **Home page Google summary** (Ifan, 27 Dec 2026): every word on the EN and CY home pages sits inside a `data-nosnippet` block (only on div/span/section, which Google honours), so Google can only show the meta description. `src/home_snippet_rule.py` stops the build on any loose text; run `python3 src/home_snippet_rule.py <folder>` on a saved copy to list it.
 - **Camelot in the old books** (27 Dec 2026): Caxton’s 1485 preface to Malory (Gutenberg 1251) puts “the town of Camelot” in Wales, so never write that it was never found. The old French poems in English are free to quote: Comfort’s Chrétien (Gutenberg 831), Mason’s Wace (10472) and Marie de France (11417). Long-read `era` ids have no "princes": 1100–1485 is `medieval` or `glyndwr`. A full build can pass 10 minutes: run it in the background.
 - **27 Dec** (full text archive lines 3985–3998): true facts that read as negative go to Ifan first; Cymraeg "3.5 metr wrth 3.5 metr", never "3.5 metr sgwâr" for a square; a namesake needs `STORY` (`src/mentions.py`) and `_NOT_THIS_PERSON` (`build.py`); place names with "Welsh" go in `KEEP_TITLES`; never pad a page that blocked sources leave short.

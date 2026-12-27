@@ -65,7 +65,7 @@ cy/brwydrau/carno	s033caa45 s25409f6a s306ca424 s435b19f5 s5280cb63 s7e469f30 s8
 cy/brwydrau/castell-y-bere	s4e6a780a s5ea15527 s63bcfb7b s6aa99c38 s6bf59c86 s71a00de2 s73ebee69 s753fc6b9 sbdb6e322 sd0918170 sd3f82a8b sdd84eb12 se13d74bc sef85fa91 sf2de0576 sf8c74f14 sfe6c7732
 cy/brwydrau/castellum-guinnion	pb7ad37a7 s51877ee3 s9c9cfa8e s9fc8b9a0 sb99c24d5 sc3b7ead2 scaa340ea scb10967d se04bc63b sfeb50d2a
 cy/brwydrau/cat-coit-celidon-coed-celyddon	p7bd9f617 pf8d6be90 s0a81523a s19b8038e s1bf48308 s22203acd s3ea1e4ac s5282091a s571481ee sbd461e4a sd7e468a2 se5658cf9 sed47b356 sfc48ff70
-cy/brwydrau/catraeth	s008c1225 s03ffbceb s2788665f s29da77d7 s30695458 s4540f0bd s4562f820 s46e590dd s4d97930a s8d5695af sc1aa777b sd137f9b0 sf0d60372 sf42cc148 sf8ef7a9b
+cy/brwydrau/catraeth	p071ec94d pd5d39d1b s008c1225 s03ffbceb s07a00fff s2788665f s29b54070 s29da77d7 s30695458 s422c7985 s4540f0bd s4562f820 s46e590dd s4ab12111 s4d97930a s584371f8 s5ad4c5ee s6179b624 s624f7dad s75f0ae73 s8d5695af s95821505 sa0ea4f58 sa1ca96e7 sb51020e9 sc1aa777b sd137f9b0 sd92f4b10 se19427c3 se70fa10a sebc3fe4a sf09de4c1 sf0d60372 sf42cc148 sf8ef7a9b sfa611da3
 cy/brwydrau/cefn-digoll	p09d0b4e1 p1075a92f p1ee61c3c s162ff282 s1dee0c8f s1faa754a s221e1e06 s2a342587 s3a4f8992 s3dd50c14 s4445aa9e s58f7a3e5 s591d2679 s5eb42704 s62e23087 s76de4f0a s822b7fb9 s9454bf4f s9c9092f8 sa41b6869 sa5a8ea77 sc37ea52b sc9990b57 se13a6532 sef9063cd seff05b56 sf42dcced sf87520ff sfb738f7a
 cy/brwydrau/cefn-rhestr-the-earls-turn-back	s05175c48 s348899b1 s3dbfa8e3 s45061a4d saac1febb se1d715d8 se5a5d294
 cy/brwydrau/cefnllys-taken	s16c9185f s2b3fb756 s3b03cf48 s5e914438 s80250647 s92063e01 sc2fc71c1 sd8c1ade0 sdc1874c8 se22462e9 see4abfbd
@@ -130,7 +130,7 @@ cy/brwydrau/gwaed-erw	s50f901d0 s6f587d27 s726f434b s7b78b366 s922c2547 sabf8a57
 cy/brwydrau/gwaith-dydd-sul-the-sunday-battle	s153f55da s234dc1d4 s32061719 s36c04569 s42f5bdb6 s8a577306 s8d1f0aa1 sd5204692 sdc3ef895 se162da5a seee3a1ed sfdabf501
 cy/brwydrau/gwen-ystrad	s047a85d7 s0531a497 s2f0f55ac s584371f8 s6179b624 sc1aa777b seb46ca90
 cy/brwydrau/gwerthrynion-castle-taken	p187c343d p1e3d6b93 s0e101d78 s2199d322 s4500bcac s45890125 s4cb94314 s4d50274c s5f63f114 s6c2f5caa s6d9e69ed s781538a3 s7cbe2b3b s80250647 s83b12d2b s9234bbee s93a02270 s998f0c4c s9e115757 saac67c56 sadbae30f sb34c7689 sbda35a98 sbdb021a3 sc34d76fa sc83f6704 scc00694e sed92decc sf3483109 sfc4c45df
-cy/brwydrau/gweunytwl	s1a55b8e4 s44e697bd s4793dc61 s5c960e79 s842e70c9 s937960a0 sb7df962c sb82bbcba scb8bc481 sdaa379b7 sdb55c400 sef38e86e
+cy/brwydrau/gweunytwl	p20a4c376 pe14fe28f s0503e25a s1a55b8e4 s1b33e792 s44e697bd s4793dc61 s52d50165 s5c960e79 s69276c4c s7deb4016 s842e70c9 s92745dd0 s937960a0 sb7df962c sb82bbcba sc8cdf9ba scb8bc481 sceee64ef sdaa379b7 sdb55c400 sef38e86e
 cy/brwydrau/gwrgystu-and-llanrwst	p478ddf37 s01ed1868 s022e2588 s05fbc3d7 s0c80abff s435b19f5 s45e7e3d5 s5280cb63 s6f5eaecf s8d647658 s9cf64fd4 s9da3ace3 s9dc7f007
 cy/brwydrau/gwynedd-takes-meirionnydd	s18a67d84 s1f82e25e s1fc3a86d s348899b1 s446b73e2 s485a1616 s793cd757 sac4dc58b sacfacd39 sc6552067 sdcc09771
 cy/brwydrau/harlech-the-last-castle	s057ca2a1 s1f73fc8a s2e5139b7 s3b2093c7 s4d198017 s502b9ac5 s5b938abe s76a176ac s794a7161 s7cb91165 s814e7d93 s9588b6ae s9734a001 sa444e958 sb49e4659 sdce8980d sf2ef271e sf492982a sf722acf2 sf850148d
@@ -2214,7 +2214,7 @@ cy/pobl/cynan	p1ce69efe p4e2f9097 p59b781af p9d07cd85 s074b3b54 s13c4f3cc s26bb7
 cy/pobl/cynan-garwyn	p17ba7fc1 pb0b8b59e pd5d39d1b pf33b9c5e s0363a7fa s073d0735 s1e15fa93 s2eb5b541 s370f8c7c s422c7985 s5287134a s5d687bab s6546149c s82c80444 s878b4e80 s8890083e s8e4c329e sb1fa635a sc1343a87 scd319099 sd7928922 seda06af3 sf7044161
 cy/pobl/cynan-meiriadog	p25e35255 p942d5b60 pd5d39d1b s082693ea s097684b3 s11b285cf s1709c59d s297c2833 s3a45ef36 s50077082 s53d7a76d s611b7749 s6efb50a0 s8a2bc59e s989f5e6f sbaef1be2 sc60359ca sdc646fc2
 cy/pobl/cynbryd	s233e1da8 s2d287cfe s444efcc2 s4ccba4d5 sd865fa27 sde8be47c sed5d8716
-cy/pobl/cynddelw	p9b2f0230 s05fbf203 s175bc9c4 s3f3c67f1 s4037c6b3 s7843b9d8 s9070b2c4 sba12d146 sf43d68f9
+cy/pobl/cynddelw	p09d0b4e1 p8c8b1e7c p9a8acf85 p9b2f0230 s049bc75f s05fbf203 s15e0fe47 s175bc9c4 s3b1b7233 s3f3c67f1 s4037c6b3 s47bc4127 s4ff93e84 s60bf7681 s624f7dad s68989a4d s7843b9d8 s7b56fbc9 s7c9f0e9e s9044a0c9 s9070b2c4 sba12d146 sbab05db0 sc665a913 sd0e944c1 sd4768146 sf43d68f9 sf7759518
 cy/pobl/cynddylig	s19de3263 s1b1e4bc7 s1ed14397 s3b662be6 s45b28d8f s45fa7138 s49df3017 s609235bd sab7d0552
 cy/pobl/cyndeyrn	pcf5fc81a s1a02d163 s3719cfda s41cc8d57 s67fa4c64 s73c0f23d s82a68b73 s97b2d6a3 sa5b01e66 sa7da7349 sb7712d41 sd535ea84 sefb37abe sfa1df8ba
 cy/pobl/cyndeyrn-ab-cyngar	s2ef33427 s413f225d s624145cb s80e24de4 s8e4b65f7 s9d69b12b sb4f2ba64 sdf24338b se34f8276 sf0d63ebd
@@ -2439,16 +2439,16 @@ cy/pobl/gwenllian-ferch-rhys	p093565c7 p50d4ab35 p5a289cfd p901a95ba s04580cad s
 cy/pobl/gwenole	p4e6d1a9a p942d5b60 s6126e3ae s79f49a99 s8aee0880 s9f19720b sc08048e9 se24495c1 seeb8a3f3 sef66e7c6
 cy/pobl/gwenwynwyn	p9a8acf85 pde8a49db pf5819f64 s0b192e52 s250fa893 s30ab30a4 s360353e7 s3f76b532 s4415a059 s48bf459e s4b18ea69 s6083f557 s64b38a5f s6a5bfe62 s779993de s86574588 s91856e05 sa3bb65a8 sc1a9b2e8 sdf5034f3 sfc52738c
 cy/pobl/gwerful-mechain	pa0b69bdb pe4b3c6df pf81ee598 s654e2df5 s6e30a6d5 s71f50c7d s723c6b40 s763dda6f s7cbc18a1 sc165dc2f se0f7252b sef3137a7 sfdbda3a1 sff22fb59
-cy/pobl/gwerthefyr-fendigaid	p7a169eda s25062cd7 s46e7d917 s66ea3ac4 s7d417681 s8474b9cb s9ebdf72a
+cy/pobl/gwerthefyr-fendigaid	p47ee6935 p66055dc6 p7a169eda s0e204e89 s237e52ac s25062cd7 s3555c84a s406a2b69 s46e7d917 s66ea3ac4 s709f0565 s7d417681 s8474b9cb s87759f41 s9ebdf72a sa089e6b5 sa89df0b9 sd0e944c1 sd914f3f5 sef81303e sf68a5982 sf768015d
 cy/pobl/gwilym-davies	p260504ca pe9049aa7 pece12aec s19badef6 s1d56b314 s405b054f s6f520bf3 s7506cbdd s7e0b797a s87f59eac saa97bd74 sde7408e9
-cy/pobl/gwilym-hiraethog	p9f01f7c8 s11359c86 s11b18b45 s1966734a s23c6f134 s3a5d706a s3aa08c0c s4dae0875 s54be7204 s5514e08e s69e27508 sb3dbebfa sc29ee12b sebf09646
+cy/pobl/gwilym-hiraethog	p9f01f7c8 pc8528a38 pd6fe93e8 s11359c86 s11b18b45 s1966734a s23c6f134 s3387c813 s3a5d706a s3aa08c0c s4dae0875 s54be7204 s5514e08e s69e27508 sab7a6735 sb3dbebfa sc29ee12b sdc7e98f0 sebf09646
 cy/pobl/gwladus-ddu	p1e7e0e53 p37110343 p46bf4342 p8587c70d s0e7ee48a s22c079a6 s344b98dd s39895d2f s3ceb093a s64742f7b s680eb2c4 s8749bca9 s998f0c4c sd18c6ca1 sf73341f8
-cy/pobl/gwladys	p5b08620a s0de55a11 s1f062428 s243b7b90 s3337d809 s5e246222 s92346cce s9344b94d se242eff0
+cy/pobl/gwladys	p5b08620a p7c01806d peee916f5 s0de55a11 s1f062428 s243b7b90 s2cefc0e3 s3337d809 s5e246222 s92346cce s9344b94d se242eff0
 cy/pobl/gwrddelw	s04b45e4a s0a9bd4cf s161ee5b5 s5ba33383 s6947aad3 s8a1eb22a s8cfc81b7 s90ce0437 s94997351 sa3918d63 sb47d9bba
 cy/pobl/gwrfoddw-hen	p79c098a0 p845fd462 pa3b9d82f pc042701b s305f60a7 s407b229e s44f0d2a5 s614b3d96 s85c53880 s92bcbabc s976b08e0 sb5b3ba1b sdde30435
-cy/pobl/gwrhyr	p9235e7d2 s0ce78eb5 s18abb0e5 s1d139afa s246dc3b3 s3d9c04a8 s41d14d64 s676ffec3 s68d377b9 s8782c699 saba7aa6e sc9651c7b se2295a3d sf020cf86
+cy/pobl/gwrhyr	p66055dc6 p8d47caf7 p9235e7d2 s0ce78eb5 s18abb0e5 s1d139afa s246dc3b3 s3d9c04a8 s41d14d64 s676ffec3 s68d377b9 s8782c699 saba7aa6e sc9651c7b se2295a3d sf020cf86 sf8abc388
 cy/pobl/gwrnerth	s027f66a5 s24f784a9 s3fa79081 s89aca5f4 s927835f1 sa37a0455 sc7bc6568 sd329754c sd3e367ee sd76a4d43
-cy/pobl/gwrthefyr	p53d5bbd7 s2eec66da s37792d8d s40ecd10d s5c3e08fc s6825d724 s6e7b3b71 s87759f41 s9f7947f3 sce72d18e sd30aa36f seb91ed81 sf2ed95e7
+cy/pobl/gwrthefyr	p3f62b1ec p53d5bbd7 p8b800478 s2eec66da s37792d8d s40ecd10d s4893d9bf s5c3e08fc s6825d724 s6e7b3b71 s87759f41 s98a7b27e s9f7947f3 sce72d18e sd30aa36f seb91ed81 sf2ed95e7
 cy/pobl/gwrtheyrn	p965d5d52 pa83196e8 s05e297c9 s0b6b42b0 s1ab04edb s1b7124cd s1c794d1a s1efbf0d1 s23212488 s237e52ac s301d8d0f s33d510f9 s406a2b69 s410f9139 s4509a445 s5bb66781 s7af38de6 s7d417681 s8e2c813e sa495edd1 sb05bdcc5 se2b0182e
 cy/pobl/gwyar	p79c098a0 pbf4933ef pd50c27c8 pf481ab40 s135acee0 s27aa4077 s2cfb8afc s3a3ac243 s58db1d03 s7d890d7b s834390a3 s904c26c4 s98a788e5 sb4a3a9c5 sb7dc6155 sc216bfd5 scc9eeaef sccc951ad
 cy/pobl/gwyddalus	s16b0c013 s322deceb s4ce0c33e sccdbbc88 sf4cf4bf5 sf8b9bd04
@@ -2456,7 +2456,7 @@ cy/pobl/gwyddelan	p21ac2352 s03473c61 s0bdf0df7 s1084ca63 s186fd5a9 s3662b0d8 s5
 cy/pobl/gwyddfarch	p4380928f pb925d8d0 s4adb1a7a s4ff93e84 s72285dbb s891112fd sc65e8835 sd8bc6ae6 sdf6d746c
 cy/pobl/gwyddno-garanhir	p01be2f46 p09d0b4e1 p4238728a p8a3f85a7 s0a37757a s106b0fc4 s10aa5344 s124cc8b8 s1e4056bd s22b7782d s2e3eb07c s3b05cf44 s91b056eb s95de1d00 s9a0bdf39 sb3d73d6c sc427ae8e sc7e9800f sf2fdd7f0
 cy/pobl/gwyddyn	s33f84517 se9d94840 sf21b35a1
-cy/pobl/gwydion	p0716d723 s22003a83 s6f9560c8
+cy/pobl/gwydion	p0716d723 p3a48de9c p66055dc6 s22003a83 s6f9560c8 se4fec5eb
 cy/pobl/gwydre	p5efb4a5e s0ce78eb5 s246dc3b3 s398ff959 s67512727 sa4353d5b sb677de2f sddc503ec sdf7f4fcd
 cy/pobl/gwyn-alf-williams	p99373ddb s3b2cfc79 se8c6c355
 cy/pobl/gwyn-ap-nudd	pa71f4ea6 s246dc3b3 s5eb23185 s6e1f66aa s941330d7 s95de1d00 s97853b77 saa9afb7a sb0dfdd6d sb32bac87 sbcf8aafe sc3627bdd se5103ca5
@@ -2878,7 +2878,7 @@ cy/pobl/samuel-griffith	p4eb129a2 s301e75e9 s497a7ec1 sa1cc7ba5 sb537fced sc03ab
 cy/pobl/samuel-roberts-sr	pe0294437 s186e6ec8 s32a29f85 s5d05ef66 s68738ab7 s6dce99d1 s7b29607e s86bb02f8 sc153a8df scb8865be sd2cc8dca se382ab4f sf3e6d3fa
 cy/pobl/sant-ab-ceredig	s39165de4 s4678cbf0 s4b5a66c8 s517d8dbe s656f76d4 s90d68068 s94dd0f50 s99228e40 sa9e99b56 sf0b2dc14
 cy/pobl/sarah-siddons	p1d97737e s10dd1cdb s1303e028 s95eacce1 sb5a9161e sbb859e9a sc5089224 se126bc7b se5cccd85 se7c3a7cd sec62c6ef sfdc73f2d
-cy/pobl/saunders-lewis	p4b5d2885 s2166c9f5 s25b1f637 s75fc87b8 s889be101 sba4aca8f se7e11005
+cy/pobl/saunders-lewis	p04752e98 p4b5d2885 p7cba8be0 s2166c9f5 s25b1f637 s75fc87b8 s889be101 sba4aca8f sbad8bf86 se7e11005 sf6f01500
 cy/pobl/sawyl	s00b13851 s14d1f809 s51504336 s75c2b3fb s81d3c9e4 s95022bea s96558a4f sa854e9df se7d05c84
 cy/pobl/scott-gibbs	p075d993b p8f260f9d pa15d2dc0 s020081ff s0667b226 s1ff9ab41 s3f07ca04 s4e34d13b s6cd1f7aa s7f081b3c s86543288 sa5631cc1 sadbf6734 sb6052a2c scce66c17 scf5bec9a sdccc7640 sea85ad6b sf4cfb083 sfc599060
 cy/pobl/seiriol	pfbda58bc s19ee6615 s246913e6 s7473f47e s86ba3a4d s8ccbc4a4 s8cebb560 sd771a21b sdf9253b9 sfea9943e
@@ -3844,7 +3844,7 @@ en/battles/carno	s033caa45 s25409f6a s306ca424 s435b19f5 s5280cb63 s7e469f30 s86
 en/battles/castell-y-bere	s4e6a780a s5ea15527 s63bcfb7b s6aa99c38 s6bf59c86 s71a00de2 s73ebee69 s753fc6b9 sbdb6e322 sd0918170 sd3f82a8b sdd84eb12 se13d74bc sef85fa91 sf2de0576 sf8c74f14 sfe6c7732
 en/battles/castellum-guinnion	pb7ad37a7 s51877ee3 s9c9cfa8e s9fc8b9a0 sb99c24d5 sc3b7ead2 scaa340ea scb10967d se04bc63b sfeb50d2a
 en/battles/cat-coit-celidon-coed-celyddon	p7bd9f617 pf8d6be90 s0a81523a s19b8038e s1bf48308 s22203acd s3ea1e4ac s5282091a s571481ee sbd461e4a sd7e468a2 se5658cf9 sed47b356 sfc48ff70
-en/battles/catraeth	s008c1225 s03ffbceb s2788665f s29da77d7 s30695458 s4540f0bd s4562f820 s46e590dd s4d97930a s8d5695af sc1aa777b sd137f9b0 sf0d60372 sf42cc148 sf8ef7a9b
+en/battles/catraeth	p071ec94d pd5d39d1b s008c1225 s03ffbceb s07a00fff s2788665f s29b54070 s29da77d7 s30695458 s422c7985 s4540f0bd s4562f820 s46e590dd s4ab12111 s4d97930a s584371f8 s5ad4c5ee s6179b624 s624f7dad s75f0ae73 s8d5695af s95821505 sa0ea4f58 sa1ca96e7 sb51020e9 sc1aa777b sd137f9b0 sd92f4b10 se19427c3 se70fa10a sebc3fe4a sf09de4c1 sf0d60372 sf42cc148 sf8ef7a9b sfa611da3
 en/battles/cefn-digoll	p09d0b4e1 p1075a92f p1ee61c3c s162ff282 s1dee0c8f s1faa754a s221e1e06 s2a342587 s3a4f8992 s3dd50c14 s4445aa9e s58f7a3e5 s591d2679 s5eb42704 s62e23087 s76de4f0a s822b7fb9 s9454bf4f s9c9092f8 sa41b6869 sa5a8ea77 sc37ea52b sc9990b57 se13a6532 sef9063cd seff05b56 sf42dcced sf87520ff sfb738f7a
 en/battles/cefn-rhestr-the-earls-turn-back	s05175c48 s348899b1 s3dbfa8e3 s45061a4d saac1febb se1d715d8 se5a5d294
 en/battles/cefnllys-taken	s16c9185f s2b3fb756 s3b03cf48 s5e914438 s80250647 s92063e01 sc2fc71c1 sd8c1ade0 sdc1874c8 se22462e9 see4abfbd
@@ -3909,7 +3909,7 @@ en/battles/gwaed-erw	s50f901d0 s6f587d27 s726f434b s7b78b366 s922c2547 sabf8a57d
 en/battles/gwaith-dydd-sul-the-sunday-battle	s153f55da s234dc1d4 s32061719 s36c04569 s42f5bdb6 s8a577306 s8d1f0aa1 sd5204692 sdc3ef895 se162da5a seee3a1ed sfdabf501
 en/battles/gwen-ystrad	s047a85d7 s0531a497 s2f0f55ac s584371f8 s6179b624 sc1aa777b seb46ca90
 en/battles/gwerthrynion-castle-taken	p187c343d p1e3d6b93 s0e101d78 s2199d322 s4500bcac s45890125 s4cb94314 s4d50274c s5f63f114 s6c2f5caa s6d9e69ed s781538a3 s7cbe2b3b s80250647 s83b12d2b s9234bbee s93a02270 s998f0c4c s9e115757 saac67c56 sadbae30f sb34c7689 sbda35a98 sbdb021a3 sc34d76fa sc83f6704 scc00694e sed92decc sf3483109 sfc4c45df
-en/battles/gweunytwl	s1a55b8e4 s44e697bd s4793dc61 s5c960e79 s842e70c9 s937960a0 sb7df962c sb82bbcba scb8bc481 sdaa379b7 sdb55c400 sef38e86e
+en/battles/gweunytwl	p20a4c376 pe14fe28f s0503e25a s1a55b8e4 s1b33e792 s44e697bd s4793dc61 s52d50165 s5c960e79 s69276c4c s7deb4016 s842e70c9 s92745dd0 s937960a0 sb7df962c sb82bbcba sc8cdf9ba scb8bc481 sceee64ef sdaa379b7 sdb55c400 sef38e86e
 en/battles/gwrgystu-and-llanrwst	p478ddf37 s01ed1868 s022e2588 s05fbc3d7 s0c80abff s435b19f5 s45e7e3d5 s5280cb63 s6f5eaecf s8d647658 s9cf64fd4 s9da3ace3 s9dc7f007
 en/battles/gwynedd-takes-meirionnydd	s18a67d84 s1f82e25e s1fc3a86d s348899b1 s446b73e2 s485a1616 s793cd757 sac4dc58b sacfacd39 sc6552067 sdcc09771
 en/battles/harlech-the-last-castle	s057ca2a1 s1f73fc8a s2e5139b7 s3b2093c7 s4d198017 s502b9ac5 s5b938abe s76a176ac s794a7161 s7cb91165 s814e7d93 s9588b6ae s9734a001 sa444e958 sb49e4659 sdce8980d sf2ef271e sf492982a sf722acf2 sf850148d
@@ -5319,7 +5319,7 @@ en/people/cynan	p1ce69efe p4e2f9097 p59b781af p9d07cd85 s074b3b54 s13c4f3cc s26b
 en/people/cynan-garwyn	p17ba7fc1 pb0b8b59e pd5d39d1b pf33b9c5e s0363a7fa s073d0735 s1e15fa93 s2eb5b541 s370f8c7c s422c7985 s5287134a s5d687bab s6546149c s82c80444 s878b4e80 s8890083e s8e4c329e sb1fa635a sc1343a87 scd319099 sd7928922 seda06af3 sf7044161
 en/people/cynan-meiriadog	p25e35255 p942d5b60 pd5d39d1b s082693ea s097684b3 s11b285cf s1709c59d s297c2833 s3a45ef36 s50077082 s53d7a76d s611b7749 s6efb50a0 s8a2bc59e s989f5e6f sbaef1be2 sc60359ca sdc646fc2
 en/people/cynbryd	s233e1da8 s2d287cfe s444efcc2 s4ccba4d5 sd865fa27 sde8be47c sed5d8716
-en/people/cynddelw	p9b2f0230 s05fbf203 s175bc9c4 s3f3c67f1 s4037c6b3 s7843b9d8 s9070b2c4 sba12d146 sf43d68f9
+en/people/cynddelw	p09d0b4e1 p8c8b1e7c p9a8acf85 p9b2f0230 s049bc75f s05fbf203 s15e0fe47 s175bc9c4 s3b1b7233 s3f3c67f1 s4037c6b3 s47bc4127 s4ff93e84 s60bf7681 s624f7dad s68989a4d s7843b9d8 s7b56fbc9 s7c9f0e9e s9044a0c9 s9070b2c4 sba12d146 sbab05db0 sc665a913 sd0e944c1 sd4768146 sf43d68f9 sf7759518
 en/people/cynddylig	s19de3263 s1b1e4bc7 s1ed14397 s3b662be6 s45b28d8f s45fa7138 s49df3017 s609235bd sab7d0552
 en/people/cyndeyrn	pcf5fc81a s1a02d163 s3719cfda s41cc8d57 s67fa4c64 s73c0f23d s82a68b73 s97b2d6a3 sa5b01e66 sa7da7349 sb7712d41 sd535ea84 sefb37abe sfa1df8ba
 en/people/cyndeyrn-ab-cyngar	s2ef33427 s413f225d s624145cb s80e24de4 s8e4b65f7 s9d69b12b sb4f2ba64 sdf24338b se34f8276 sf0d63ebd
@@ -5544,16 +5544,16 @@ en/people/gwenllian-ferch-rhys	p093565c7 p50d4ab35 p5a289cfd p901a95ba s04580cad
 en/people/gwenole	p4e6d1a9a p942d5b60 s6126e3ae s79f49a99 s8aee0880 s9f19720b sc08048e9 se24495c1 seeb8a3f3 sef66e7c6
 en/people/gwenwynwyn	p9a8acf85 pde8a49db pf5819f64 s0b192e52 s250fa893 s30ab30a4 s360353e7 s3f76b532 s4415a059 s48bf459e s4b18ea69 s6083f557 s64b38a5f s6a5bfe62 s779993de s86574588 s91856e05 sa3bb65a8 sc1a9b2e8 sdf5034f3 sfc52738c
 en/people/gwerful-mechain	pa0b69bdb pe4b3c6df pf81ee598 s654e2df5 s6e30a6d5 s71f50c7d s723c6b40 s763dda6f s7cbc18a1 sc165dc2f se0f7252b sef3137a7 sfdbda3a1 sff22fb59
-en/people/gwerthefyr-fendigaid	p7a169eda s25062cd7 s46e7d917 s66ea3ac4 s7d417681 s8474b9cb s9ebdf72a
+en/people/gwerthefyr-fendigaid	p47ee6935 p66055dc6 p7a169eda s0e204e89 s237e52ac s25062cd7 s3555c84a s406a2b69 s46e7d917 s66ea3ac4 s709f0565 s7d417681 s8474b9cb s87759f41 s9ebdf72a sa089e6b5 sa89df0b9 sd0e944c1 sd914f3f5 sef81303e sf68a5982 sf768015d
 en/people/gwilym-davies	p260504ca pe9049aa7 pece12aec s19badef6 s1d56b314 s405b054f s6f520bf3 s7506cbdd s7e0b797a s87f59eac saa97bd74 sde7408e9
-en/people/gwilym-hiraethog	p9f01f7c8 s11359c86 s11b18b45 s1966734a s23c6f134 s3a5d706a s3aa08c0c s4dae0875 s54be7204 s5514e08e s69e27508 sb3dbebfa sc29ee12b sebf09646
+en/people/gwilym-hiraethog	p9f01f7c8 pc8528a38 pd6fe93e8 s11359c86 s11b18b45 s1966734a s23c6f134 s3387c813 s3a5d706a s3aa08c0c s4dae0875 s54be7204 s5514e08e s69e27508 sab7a6735 sb3dbebfa sc29ee12b sdc7e98f0 sebf09646
 en/people/gwladus-ddu	p1e7e0e53 p37110343 p46bf4342 p8587c70d s0e7ee48a s22c079a6 s344b98dd s39895d2f s3ceb093a s64742f7b s680eb2c4 s8749bca9 s998f0c4c sd18c6ca1 sf73341f8
-en/people/gwladys	p5b08620a s0de55a11 s1f062428 s243b7b90 s3337d809 s5e246222 s92346cce s9344b94d se242eff0
+en/people/gwladys	p5b08620a p7c01806d peee916f5 s0de55a11 s1f062428 s243b7b90 s2cefc0e3 s3337d809 s5e246222 s92346cce s9344b94d se242eff0
 en/people/gwrddelw	s04b45e4a s0a9bd4cf s161ee5b5 s5ba33383 s6947aad3 s8a1eb22a s8cfc81b7 s90ce0437 s94997351 sa3918d63 sb47d9bba
 en/people/gwrfoddw-hen	p79c098a0 p845fd462 pa3b9d82f pc042701b s305f60a7 s407b229e s44f0d2a5 s614b3d96 s85c53880 s92bcbabc s976b08e0 sb5b3ba1b sdde30435
-en/people/gwrhyr	p9235e7d2 s0ce78eb5 s18abb0e5 s1d139afa s246dc3b3 s3d9c04a8 s41d14d64 s676ffec3 s68d377b9 s8782c699 saba7aa6e sc9651c7b se2295a3d sf020cf86
+en/people/gwrhyr	p66055dc6 p8d47caf7 p9235e7d2 s0ce78eb5 s18abb0e5 s1d139afa s246dc3b3 s3d9c04a8 s41d14d64 s676ffec3 s68d377b9 s8782c699 saba7aa6e sc9651c7b se2295a3d sf020cf86 sf8abc388
 en/people/gwrnerth	s027f66a5 s24f784a9 s3fa79081 s89aca5f4 s927835f1 sa37a0455 sc7bc6568 sd329754c sd3e367ee sd76a4d43
-en/people/gwrthefyr	p53d5bbd7 s2eec66da s37792d8d s40ecd10d s5c3e08fc s6825d724 s6e7b3b71 s87759f41 s9f7947f3 sce72d18e sd30aa36f seb91ed81 sf2ed95e7
+en/people/gwrthefyr	p3f62b1ec p53d5bbd7 p8b800478 s2eec66da s37792d8d s40ecd10d s4893d9bf s5c3e08fc s6825d724 s6e7b3b71 s87759f41 s98a7b27e s9f7947f3 sce72d18e sd30aa36f seb91ed81 sf2ed95e7
 en/people/gwrtheyrn	p965d5d52 pa83196e8 s05e297c9 s0b6b42b0 s1ab04edb s1b7124cd s1c794d1a s1efbf0d1 s23212488 s237e52ac s301d8d0f s33d510f9 s406a2b69 s410f9139 s4509a445 s5bb66781 s7af38de6 s7d417681 s8e2c813e sa495edd1 sb05bdcc5 se2b0182e
 en/people/gwyar	p79c098a0 pbf4933ef pd50c27c8 pf481ab40 s135acee0 s27aa4077 s2cfb8afc s3a3ac243 s58db1d03 s7d890d7b s834390a3 s904c26c4 s98a788e5 sb4a3a9c5 sb7dc6155 sc216bfd5 scc9eeaef sccc951ad
 en/people/gwyddalus	s16b0c013 s322deceb s4ce0c33e sccdbbc88 sf4cf4bf5 sf8b9bd04
@@ -5561,7 +5561,7 @@ en/people/gwyddelan	p21ac2352 s03473c61 s0bdf0df7 s1084ca63 s186fd5a9 s3662b0d8 
 en/people/gwyddfarch	p4380928f pb925d8d0 s4adb1a7a s4ff93e84 s72285dbb s891112fd sc65e8835 sd8bc6ae6 sdf6d746c
 en/people/gwyddno-garanhir	p01be2f46 p09d0b4e1 p4238728a p8a3f85a7 s0a37757a s106b0fc4 s10aa5344 s124cc8b8 s1e4056bd s22b7782d s2e3eb07c s3b05cf44 s91b056eb s95de1d00 s9a0bdf39 sb3d73d6c sc427ae8e sc7e9800f sf2fdd7f0
 en/people/gwyddyn	s33f84517 se9d94840 sf21b35a1
-en/people/gwydion	p0716d723 s22003a83 s6f9560c8
+en/people/gwydion	p0716d723 p3a48de9c p66055dc6 s22003a83 s6f9560c8 se4fec5eb
 en/people/gwydre	p5efb4a5e s0ce78eb5 s246dc3b3 s398ff959 s67512727 sa4353d5b sb677de2f sddc503ec sdf7f4fcd
 en/people/gwyn-alf-williams	p99373ddb s3b2cfc79 se8c6c355
 en/people/gwyn-ap-nudd	pa71f4ea6 s246dc3b3 s5eb23185 s6e1f66aa s941330d7 s95de1d00 s97853b77 saa9afb7a sb0dfdd6d sb32bac87 sbcf8aafe sc3627bdd se5103ca5
@@ -5983,7 +5983,7 @@ en/people/samuel-griffith	p4eb129a2 s301e75e9 s497a7ec1 sa1cc7ba5 sb537fced sc03
 en/people/samuel-roberts-sr	pe0294437 s186e6ec8 s32a29f85 s5d05ef66 s68738ab7 s6dce99d1 s7b29607e s86bb02f8 sc153a8df scb8865be sd2cc8dca se382ab4f sf3e6d3fa
 en/people/sant-ab-ceredig	s39165de4 s4678cbf0 s4b5a66c8 s517d8dbe s656f76d4 s90d68068 s94dd0f50 s99228e40 sa9e99b56 sf0b2dc14
 en/people/sarah-siddons	p1d97737e s10dd1cdb s1303e028 s95eacce1 sb5a9161e sbb859e9a sc5089224 se126bc7b se5cccd85 se7c3a7cd sec62c6ef sfdc73f2d
-en/people/saunders-lewis	p4b5d2885 s2166c9f5 s25b1f637 s75fc87b8 s889be101 sba4aca8f se7e11005
+en/people/saunders-lewis	p04752e98 p4b5d2885 p7cba8be0 s2166c9f5 s25b1f637 s75fc87b8 s889be101 sba4aca8f sbad8bf86 se7e11005 sf6f01500
 en/people/sawyl	s00b13851 s14d1f809 s51504336 s75c2b3fb s81d3c9e4 s95022bea s96558a4f sa854e9df se7d05c84
 en/people/scott-gibbs	p075d993b p8f260f9d pa15d2dc0 s020081ff s0667b226 s1ff9ab41 s3f07ca04 s4e34d13b s6cd1f7aa s7f081b3c s86543288 sa5631cc1 sadbf6734 sb6052a2c scce66c17 scf5bec9a sdccc7640 sea85ad6b sf4cfb083 sfc599060
 en/people/seiriol	pfbda58bc s19ee6615 s246913e6 s7473f47e s86ba3a4d s8ccbc4a4 s8cebb560 sd771a21b sdf9253b9 sfea9943e
