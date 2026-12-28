@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-28", "Llanthony Priory Has Grown", "Mae Priordy Llanddewi Nant Hodni wedi Tyfu",
+     "The page on Llanthony Priory has grown into a full story: William the hermit in the Vale of Ewyas, the first Augustinian canons in Wales, Gerald of Wales's cloister of mountains, the church that still stands and the surrender of 1538.",
+     "Mae’r dudalen am Briordy Llanddewi Nant Hodni wedi tyfu’n stori lawn: Wiliam y meudwy yn Nyffryn Ewias, y canoniaid Awstinaidd cyntaf yng Nghymru, cloestr mynyddoedd Gerallt Gymro, yr eglwys sy’n sefyll o hyd a’r ildio yn 1538.",
+     "place-llanthony.html"),
+    ("2026-12-28", "St Mary's Priory, Abergavenny", "Priordy’r Santes Fair, y Fenni",
+     "A new page on St Mary's Priory, Abergavenny: Hamelin's Benedictine priory, the wooden Jesse, and the tombs of Sir William ap Thomas, Gwladys ferch Dafydd Gam and the Herberts.",
+     "Tudalen newydd am Briordy’r Santes Fair, y Fenni: priordy Benedictaidd Hamelin, y Jesse pren, a beddau Syr Wiliam ap Thomas, Gwladys ferch Dafydd Gam a’r Herbertiaid.",
+     "place-abergavenny-priory.html"),
     ("2026-12-28", "New Long Read: Wales Ends Physical Punishment of Children", "Erthygl Newydd: Cymru’n Rhoi Terfyn ar Gosbi Plant yn Gorfforol",
      "The Children (Abolition of Defence of Reasonable Punishment) (Wales) Act 2020: the Assembly’s calls from 2004, the vote of 28 January 2020, Royal Assent on 20 March 2020 and the law in force from 21 March 2022.",
      "Deddf Plant (Diddymu Amddiffyniad Cosb Resymol) (Cymru) 2020: galwadau’r Cynulliad o 2004, pleidlais 28 Ionawr 2020, Cydsyniad Brenhinol ar 20 Mawrth 2020 a’r gyfraith mewn grym o 21 Mawrth 2022.",
