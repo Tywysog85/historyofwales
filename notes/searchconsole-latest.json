@@ -1,29 +1,29 @@
 {
  "site": "https://historyofwales.cymru/",
- "newest_day": "2026-12-01",
+ "newest_day": "2026-12-27",
  "this_week": {
-  "impressions": 102,
-  "clicks": 5,
-  "ctr_percent": 4.9,
-  "avg_position": 18.4,
-  "start": "2026-11-25",
-  "end": "2026-12-01"
+  "impressions": 193,
+  "clicks": 3,
+  "ctr_percent": 1.55,
+  "avg_position": 18.3,
+  "start": "2026-12-21",
+  "end": "2026-12-27"
  },
  "last_week": {
-  "impressions": 1599,
-  "clicks": 25,
-  "ctr_percent": 1.56,
-  "avg_position": 19.7,
-  "start": "2026-11-18",
-  "end": "2026-11-24"
+  "impressions": 185,
+  "clicks": 5,
+  "ctr_percent": 2.7,
+  "avg_position": 22.7,
+  "start": "2026-12-14",
+  "end": "2026-12-20"
  },
  "since_start": {
-  "impressions": 2379,
-  "clicks": 38,
-  "ctr_percent": 1.6,
-  "avg_position": 19.7,
+  "impressions": 2908,
+  "clicks": 53,
+  "ctr_percent": 1.82,
+  "avg_position": 20.5,
   "start": "2026-11-09",
-  "end": "2026-12-01"
+  "end": "2026-12-27"
  },
  "days": [
   {
@@ -160,562 +160,862 @@
   },
   {
    "day": "2026-12-01",
-   "impressions": 1,
+   "impressions": 9,
    "clicks": 0,
-   "position": 9
+   "position": 20.4
+  },
+  {
+   "day": "2026-12-02",
+   "impressions": 21,
+   "clicks": 0,
+   "position": 23.7
+  },
+  {
+   "day": "2026-12-03",
+   "impressions": 9,
+   "clicks": 0,
+   "position": 15.3
+  },
+  {
+   "day": "2026-12-04",
+   "impressions": 17,
+   "clicks": 1,
+   "position": 44.9
+  },
+  {
+   "day": "2026-12-05",
+   "impressions": 10,
+   "clicks": 0,
+   "position": 33.9
+  },
+  {
+   "day": "2026-12-06",
+   "impressions": 16,
+   "clicks": 0,
+   "position": 15.1
+  },
+  {
+   "day": "2026-12-07",
+   "impressions": 6,
+   "clicks": 0,
+   "position": 17.3
+  },
+  {
+   "day": "2026-12-08",
+   "impressions": 14,
+   "clicks": 3,
+   "position": 45.6
+  },
+  {
+   "day": "2026-12-09",
+   "impressions": 16,
+   "clicks": 0,
+   "position": 46.9
+  },
+  {
+   "day": "2026-12-10",
+   "impressions": 14,
+   "clicks": 2,
+   "position": 37.1
+  },
+  {
+   "day": "2026-12-11",
+   "impressions": 11,
+   "clicks": 0,
+   "position": 38.2
+  },
+  {
+   "day": "2026-12-12",
+   "impressions": 5,
+   "clicks": 0,
+   "position": 30.2
+  },
+  {
+   "day": "2026-12-13",
+   "impressions": 4,
+   "clicks": 1,
+   "position": 25.2
+  },
+  {
+   "day": "2026-12-14",
+   "impressions": 9,
+   "clicks": 2,
+   "position": 20.8
+  },
+  {
+   "day": "2026-12-15",
+   "impressions": 12,
+   "clicks": 0,
+   "position": 44.2
+  },
+  {
+   "day": "2026-12-16",
+   "impressions": 6,
+   "clicks": 1,
+   "position": 5
+  },
+  {
+   "day": "2026-12-17",
+   "impressions": 10,
+   "clicks": 0,
+   "position": 67.6
+  },
+  {
+   "day": "2026-12-18",
+   "impressions": 21,
+   "clicks": 1,
+   "position": 32.1
+  },
+  {
+   "day": "2026-12-19",
+   "impressions": 56,
+   "clicks": 0,
+   "position": 22.8
+  },
+  {
+   "day": "2026-12-20",
+   "impressions": 71,
+   "clicks": 1,
+   "position": 11.5
+  },
+  {
+   "day": "2026-12-21",
+   "impressions": 29,
+   "clicks": 0,
+   "position": 12.1
+  },
+  {
+   "day": "2026-12-22",
+   "impressions": 39,
+   "clicks": 0,
+   "position": 20
+  },
+  {
+   "day": "2026-12-23",
+   "impressions": 42,
+   "clicks": 2,
+   "position": 11.7
+  },
+  {
+   "day": "2026-12-24",
+   "impressions": 14,
+   "clicks": 1,
+   "position": 19.9
+  },
+  {
+   "day": "2026-12-25",
+   "impressions": 22,
+   "clicks": 0,
+   "position": 27.9
+  },
+  {
+   "day": "2026-12-26",
+   "impressions": 21,
+   "clicks": 0,
+   "position": 22.6
+  },
+  {
+   "day": "2026-12-27",
+   "impressions": 26,
+   "clicks": 0,
+   "position": 20.5
   }
  ],
  "searches": [
   {
-   "search": "history of wales",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 73.8
-  },
-  {
    "search": "wales history",
    "clicks": 0,
-   "impressions": 2,
-   "position": 84
+   "impressions": 6,
+   "position": 80
+  },
+  {
+   "search": "wales country history",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 86
   },
   {
    "search": "history about wales",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 75.5
+  },
+  {
+   "search": "history of wales",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 71.5
+  },
+  {
+   "search": "history of wales uk",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 75
+  },
+  {
+   "search": "early welsh history",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 86
+  },
+  {
+   "search": "history of wales country",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 70
+  },
+  {
+   "search": "how long has wales been a country",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 80
+  },
+  {
+   "search": "people of wales",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 74
+  },
+  {
+   "search": "short history of wales",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 71
+  },
+  {
+   "search": "the people of wales",
    "clicks": 0,
    "impressions": 1,
    "position": 83
   },
   {
-   "search": "history of the welsh",
+   "search": "wales and the welsh",
    "clicks": 0,
    "impressions": 1,
-   "position": 84
+   "position": 82
   },
   {
-   "search": "welsh timeline",
+   "search": "welsh history timeline",
    "clicks": 0,
    "impressions": 1,
-   "position": 85
+   "position": 82
   },
   {
-   "search": "woodbury hill battle",
+   "search": "welsh nation",
    "clicks": 0,
    "impressions": 1,
-   "position": 11
+   "position": 68
   }
  ],
  "pages": [
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 50,
-   "position": 19.7
-  },
-  {
-   "page": "/en/books/annales",
-   "clicks": 0,
-   "impressions": 38,
-   "position": 5.3
-  },
-  {
-   "page": "/en/legends/dwynwen",
-   "clicks": 0,
-   "impressions": 38,
-   "position": 7.2
-  },
-  {
-   "page": "/en/places/rhuddlan",
-   "clicks": 0,
-   "impressions": 38,
-   "position": 6.4
-  },
-  {
-   "page": "/en/texts/drudwas",
-   "clicks": 0,
-   "impressions": 38,
-   "position": 2.9
-  },
-  {
-   "page": "/en/battles/kidwelly",
-   "clicks": 0,
-   "impressions": 34,
-   "position": 8.6
-  },
-  {
-   "page": "/cy/brwydrau/dettingen",
-   "clicks": 0,
-   "impressions": 31,
-   "position": 3.9
-  },
-  {
-   "page": "/cy/trefi/porthcawl",
-   "clicks": 0,
-   "impressions": 28,
-   "position": 2
-  },
-  {
-   "page": "/cy/trefi/whitland",
-   "clicks": 0,
-   "impressions": 20,
-   "position": 5.2
-  },
-  {
-   "page": "/cy/pynciau/sport",
-   "clicks": 0,
-   "impressions": 17,
-   "position": 9.2
-  },
-  {
-   "page": "/en/towns/talley",
-   "clicks": 0,
-   "impressions": 16,
-   "position": 8.5
-  },
-  {
-   "page": "/en/places/parclebreos",
-   "clicks": 0,
-   "impressions": 11,
-   "position": 7.3
-  },
-  {
-   "page": "/cy/pobl/ciwa",
-   "clicks": 0,
-   "impressions": 10,
-   "position": 9.7
-  },
-  {
-   "page": "/en/texts/buarth-beirdd",
-   "clicks": 0,
-   "impressions": 9,
-   "position": 9.3
-  },
-  {
-   "page": "/en/long-reads/protest",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 10
-  },
-  {
-   "page": "/cy/brwydrau/namur",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 5
-  },
-  {
-   "page": "/cy/llyfrau/computus",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 8
-  },
-  {
-   "page": "/en/books-and-authors",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 9
-  },
-  {
-   "page": "/en/texts/cynddelw-marwnad-owain",
-   "clicks": 1,
-   "impressions": 3,
-   "position": 1
+   "impressions": 55,
+   "position": 46.9
   },
   {
    "page": "/en/battles/abergavenny",
    "clicks": 0,
-   "impressions": 3,
-   "position": 1
+   "impressions": 8,
+   "position": 2.6
   },
   {
-   "page": "/en/battles/woodbury-hill",
-   "clicks": 1,
-   "impressions": 2,
+   "page": "/en/battles/builth-taken",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 3.6
+  },
+  {
+   "page": "/en/battles/kidwelly",
+   "clicks": 0,
+   "impressions": 7,
    "position": 6
   },
   {
-   "page": "/en/towns/llanfair-caereinion",
+   "page": "/en/books/annales",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 3
+  },
+  {
+   "page": "/en/legends/dwynwen",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 5
+  },
+  {
+   "page": "/en/long-reads/protest",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 9
+  },
+  {
+   "page": "/en/places/parclebreos",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 7
+  },
+  {
+   "page": "/en/places/rhuddlan",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 4
+  },
+  {
+   "page": "/en/texts/buarth-beirdd",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 8
+  },
+  {
+   "page": "/en/texts/drudwas",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 2
+  },
+  {
+   "page": "/en/texts/gofyn-march",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 10
+  },
+  {
+   "page": "/en/events/henry-ii-turned-back",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 3.6
+  },
+  {
+   "page": "/cy/llyfrgell/enwogion-cymru-part-6",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 5.5
+  },
+  {
+   "page": "/en/events/the-act-of-uniformity",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 6
+  },
+  {
+   "page": "/en/places/dryslwyn",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 1
+  },
+  {
+   "page": "/en/battles/the-fall-of-degannwy",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 4.3
+  },
+  {
+   "page": "/en/castles",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 6.7
+  },
+  {
+   "page": "/en/people/david-edward-hughes",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 4.7
+  },
+  {
+   "page": "/en/people/william-herbert",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 8
+  },
+  {
+   "page": "/en/about",
+   "clicks": 1,
+   "impressions": 2,
+   "position": 2.5
+  },
+  {
+   "page": "/en/people/helena",
    "clicks": 1,
    "impressions": 2,
    "position": 5
   },
   {
-   "page": "/cy/brwydrau/caernarfon-taken",
+   "page": "/en/battles/crogen",
    "clicks": 0,
    "impressions": 2,
-   "position": 48
+   "position": 7
   },
   {
-   "page": "/cy/llyfrgell/lives-of-the-saints-padarn",
+   "page": "/en/battles/maes-moydog",
    "clicks": 0,
    "impressions": 2,
-   "position": 75
+   "position": 2
   },
   {
-   "page": "/en/events/british-bishops-at-arles",
+   "page": "/en/battles/radnor",
    "clicks": 0,
    "impressions": 2,
-   "position": 14
+   "position": 6
   },
   {
-   "page": "/en/events/copper-from-the-great-orme",
+   "page": "/en/laws",
    "clicks": 0,
    "impressions": 2,
-   "position": 39
+   "position": 9
   },
   {
-   "page": "/en/events/nest-and-the-night-at-cenarth-bychan",
+   "page": "/en/library/four-ancient-books-6",
    "clicks": 0,
    "impressions": 2,
-   "position": 41.5
+   "position": 2
   },
   {
-   "page": "/en/events/the-act-of-uniformity",
+   "page": "/en/long-reads/industry",
    "clicks": 0,
    "impressions": 2,
-   "position": 9.5
+   "position": 4.5
   },
   {
-   "page": "/en/events/the-merthyr-rising",
+   "page": "/en/people/andrew-vicari",
    "clicks": 0,
    "impressions": 2,
-   "position": 11
+   "position": 4
   },
   {
-   "page": "/en/people/thomas-button",
+   "page": "/en/people/cynddelw",
    "clicks": 0,
    "impressions": 2,
-   "position": 17
+   "position": 7.5
   },
   {
-   "page": "/en/towns/st-asaph",
+   "page": "/en/people/gwenllian",
    "clicks": 0,
    "impressions": 2,
-   "position": 8.5
+   "position": 4.5
   },
   {
-   "page": "/en/battles/bryn-onnen",
-   "clicks": 1,
-   "impressions": 1,
+   "page": "/en/people/gwyneth-lewis",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 10
+  },
+  {
+   "page": "/en/people/keir-hardie",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 7.5
+  },
+  {
+   "page": "/en/people/mary-dillwyn",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 7.5
+  },
+  {
+   "page": "/en/people/thomas-charles",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 7
+  },
+  {
+   "page": "/en/places/dinlligwy",
+   "clicks": 0,
+   "impressions": 2,
    "position": 1
   },
   {
-   "page": "/en/battles/maes-osfeilion",
+   "page": "/en/texts/gwyn?utm_source=chatgpt.com",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 1
+  },
+  {
+   "page": "/en/towns/st-donats",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 9
+  },
+  {
+   "page": "/en/events/the-first-gorsedd",
    "clicks": 1,
    "impressions": 1,
-   "position": 2
+   "position": 23
   },
   {
-   "page": "/cy/brwydrau/dinweiler-and-carmarthen-won-back",
+   "page": "/cy/llyfrgell/enwogion-cymru-part-26",
    "clicks": 0,
    "impressions": 1,
-   "position": 55
+   "position": 8
   },
   {
-   "page": "/cy/digwyddiadau/keep-the-home-fires-burning",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/cy/digwyddiadau/the-aberfan-tribunal-reports",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 51
-  },
-  {
-   "page": "/cy/lleoedd/dyfi-furnace",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 17
-  },
-  {
-   "page": "/cy/lleoedd/llanfairpwll",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 12
-  },
-  {
-   "page": "/cy/llyfrgell/lives-of-the-saints-epitome",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 56
-  },
-  {
-   "page": "/cy/llyfrgell/red-book-histories-saesson",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 52
-  },
-  {
-   "page": "/cy/oesoedd/ancient",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 55
-  },
-  {
-   "page": "/cy/pobl/clive-sullivan",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 18
-  },
-  {
-   "page": "/cy/pobl/gwenllian",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 40
-  },
-  {
-   "page": "/cy/pobl/gwrtheyrn",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 93
-  },
-  {
-   "page": "/cy/pobl/lynette-roberts",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 16
-  },
-  {
-   "page": "/cy/pobl/owain-lawgoch",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 20
-  },
-  {
-   "page": "/cy/testunau/caledfwlch",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 11
-  },
-  {
-   "page": "/cy/testunau/cynddelw-arwyrain-rhys",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 66
-  },
-  {
-   "page": "/cy/testunau/kyd-karhwine-morva",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 90
-  },
-  {
-   "page": "/cy/testunau/vita-davidis",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 15
-  },
-  {
-   "page": "/en/battles/builth-taken",
+   "page": "/en/ages/modern",
    "clicks": 0,
    "impressions": 1,
    "position": 3
   },
   {
-   "page": "/en/battles/ceri",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/battles/dinas-newydd",
+   "page": "/en/ages/revival",
    "clicks": 0,
    "impressions": 1,
    "position": 2
   },
   {
-   "page": "/en/battles/dyfed-raided",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 47
-  },
-  {
-   "page": "/en/battles/glywysing-laid-waste",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 20
-  },
-  {
-   "page": "/en/battles/korea",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/battles/penweddig-won-for-deheubarth",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 24
-  },
-  {
-   "page": "/en/battles/radnor",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "page": "/en/battles/the-lord-rhys-takes-the-castles",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/en/battles/the-siege-of-ynys-metcaut-lindisfarne",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/battles/the-tithe-war-mochdre",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/events/iron-at-merthyr",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 18
-  },
-  {
-   "page": "/en/events/richard-gwyn-executed",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 14
-  },
-  {
-   "page": "/en/events/the-family-at-trefeca",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 21
-  },
-  {
-   "page": "/en/events/urien-besieges-lindisfarne",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "page": "/en/journey",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 39
-  },
-  {
-   "page": "/en/library/brut-tywysogion-1039-1099",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 23
-  },
-  {
-   "page": "/en/library/cyfraith-hywel-g1",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 16
-  },
-  {
-   "page": "/en/library/liber-landavensis-appendix",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/en/library/lives-of-the-saints-catrin",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "page": "/en/library/mabinogion-peredur",
+   "page": "/en/battles/cadwallons-last-battle",
    "clicks": 0,
    "impressions": 1,
    "position": 9
   },
   {
-   "page": "/en/library/meddygon-myddfai-remedies-101-200",
+   "page": "/en/battles/cilcennin-the-night-attack",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "page": "/en/battles/gwerthrynion-castle-taken",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "/en/battles/gweunytwl",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "page": "/en/battles/helmand",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "page": "/en/battles/hywel-and-cynan-at-cardigan",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "/en/battles/mametz-wood",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "page": "/en/battles/narberth-and-wiston",
    "clicks": 0,
    "impressions": 1,
    "position": 2
   },
   {
-   "page": "/en/long-reads/lost-letters",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 14
-  },
-  {
-   "page": "/en/long-reads/welsh-longhouse",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/people/evan-roberts",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 12
-  },
-  {
-   "page": "/en/people/john-jones-seryddwr",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/people/robert-jones-surgeon",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 15
-  },
-  {
-   "page": "/en/people/tom-parry-jones",
+   "page": "/en/battles/painscastle",
    "clicks": 0,
    "impressions": 1,
    "position": 2
   },
   {
-   "page": "/en/places/dinlligwy",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "page": "/en/places/enlli",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 86
-  },
-  {
-   "page": "/en/places/kidwelly",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/places/llywernog",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/places/pantycelyn",
+   "page": "/en/battles/the-fall-of-rhodri-mawr",
    "clicks": 0,
    "impressions": 1,
    "position": 4
   },
   {
-   "page": "/en/texts/gofyn-march",
+   "page": "/en/battles/the-lord-rhys-takes-the-castles",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "page": "/en/battles/the-siege-of-raglan",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "page": "/en/books/brut-tywysogion",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "page": "/en/books/gwyn-hergest",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "/en/books/llanbeblig",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "page": "/en/books/llandeilo",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "page": "/en/events/a-bishop-of-the-britons-in-gaul",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "page": "/en/events/glyndwrs-rising",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "page": "/en/events/grand-slam-2008",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 66
+  },
+  {
+   "page": "/en/events/hen-wlad-fy-nhadau",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "/en/events/john-jenkins-sentenced",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "page": "/en/events/pontcysyllte-world-heritage",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "page": "/en/events/the-ffestiniog-railway-opens",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "page": "/en/events/the-first-old-age-pensions",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 86
+  },
+  {
+   "page": "/en/events/the-nhs",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "page": "/en/events/the-red-lady-is-found",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "page": "/en/events/the-red-lady-of-paviland",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "page": "/en/events/the-swansea-blitz",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 73
+  },
+  {
+   "page": "/en/kings/ergyng",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "page": "/en/library/mabinogion-peredur",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "/en/long-reads/blue-books",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "page": "/en/long-reads/hen-ogledd",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "page": "/en/long-reads/war-in-the-valleys",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "page": "/en/long-reads/welsh-not",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "/en/people/amy-dillwyn",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "page": "/en/people/bill-frost",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "/en/people/edward-bowen",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "page": "/en/people/humphrey-llwyd",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "page": "/en/people/james-dean-bradfield",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "page": "/en/people/john-henry-vivian",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "page": "/en/people/john-williams-archbishop",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "/en/people/nest",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "page": "/en/people/patrick-jones",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "page": "/en/people/sir-john-williams",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "page": "/en/people/tom-ellis",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "page": "/en/places/moridunum",
    "clicks": 0,
    "impressions": 1,
    "position": 11
   },
   {
-   "page": "/en/texts/gorwyn-blaen-onn",
+   "page": "/en/places/pantycelyn",
    "clicks": 0,
    "impressions": 1,
-   "position": 19
+   "position": 12
+  },
+  {
+   "page": "/en/places/tintern",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "page": "/en/texts/achau-owain",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "page": "/en/texts/coronog",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "page": "/en/texts/du-dy-farch",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "page": "/en/texts/geni-crist",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "page": "/en/texts/llyfr-colan",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "page": "/en/texts/llyfr-cyfnerth",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 26
   },
   {
    "page": "/en/texts/sycharth",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "/en/topics/music",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "page": "/en/towns/connahs-quay",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "page": "/en/towns/gresford",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "page": "/en/towns/harlech",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "page": "/en/towns/mountain-ash",
    "clicks": 0,
    "impressions": 1,
    "position": 1
@@ -725,300 +1025,468 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 3,
-   "position": 47.7
+   "impressions": 14,
+   "position": 58.4
   },
   {
-   "page": "/en/events/the-act-of-uniformity",
+   "page": "/cy/llyfrgell/enwogion-cymru-part-6",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 5.7
+  },
+  {
+   "page": "/en/people/andrew-vicari",
    "clicks": 0,
    "impressions": 2,
-   "position": 9.5
+   "position": 4
   },
   {
-   "page": "/en/battles/bryn-onnen",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/battles/dinas-newydd",
+   "page": "/en/people/cynddelw",
    "clicks": 0,
-   "impressions": 1,
-   "position": 2
+   "impressions": 2,
+   "position": 7.5
   },
   {
-   "page": "/en/battles/kidwelly",
+   "page": "/en/people/gwyneth-lewis",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "position": 10
   },
   {
-   "page": "/en/books/annales",
+   "page": "/en/people/william-herbert",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "position": 8
   },
   {
-   "page": "/en/events/british-bishops-at-arles",
+   "page": "/en/texts/gwyn?utm_source=chatgpt.com",
    "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "page": "/en/events/the-merthyr-rising",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "page": "/en/legends/dwynwen",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/en/library/lives-of-the-saints-catrin",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "page": "/en/long-reads/welsh-longhouse",
-   "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "position": 1
   },
   {
-   "page": "/en/people/thomas-button",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 26
-  },
-  {
-   "page": "/en/places/enlli",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 86
-  },
-  {
-   "page": "/en/places/parclebreos",
+   "page": "/en/about",
    "clicks": 0,
    "impressions": 1,
    "position": 3
   },
   {
-   "page": "/en/places/rhuddlan",
+   "page": "/en/battles/cadwallons-last-battle",
    "clicks": 0,
    "impressions": 1,
    "position": 9
   },
   {
-   "page": "/en/texts/drudwas",
+   "page": "/en/battles/gweunytwl",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "page": "/en/battles/kidwelly",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "page": "/en/battles/narberth-and-wiston",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "page": "/en/books/annales",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "page": "/en/books/gwyn-hergest",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "/en/books/llanbeblig",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "page": "/en/events/glyndwrs-rising",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "page": "/en/events/henry-ii-turned-back",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "page": "/en/events/the-nhs",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "page": "/en/events/the-red-lady-is-found",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "page": "/en/kings/ergyng",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "page": "/en/legends/dwynwen",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "page": "/en/library/mabinogion-peredur",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "/en/long-reads/hen-ogledd",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "page": "/en/long-reads/protest",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "page": "/en/people/david-edward-hughes",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "page": "/en/people/helena",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "page": "/en/people/keir-hardie",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "page": "/en/people/mary-dillwyn",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "page": "/en/people/patrick-jones",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "page": "/en/places/parclebreos",
    "clicks": 0,
    "impressions": 1,
    "position": 7
   },
   {
-   "page": "/en/texts/sycharth",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/towns/llanfair-caereinion",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/towns/st-asaph",
+   "page": "/en/places/rhuddlan",
    "clicks": 0,
    "impressions": 1,
    "position": 4
+  },
+  {
+   "page": "/en/texts/buarth-beirdd",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "page": "/en/texts/coronog",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "page": "/en/texts/drudwas",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "page": "/en/texts/du-dy-farch",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "page": "/en/texts/gofyn-march",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "page": "/en/towns/mountain-ash",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   }
  ],
  "cy_searches": [],
  "cy_share_by_day": {
-  "2026-11-18": {
-   "en": 449,
-   "cy": 118
-  },
-  "2026-11-19": {
-   "en": 298,
-   "cy": 165
-  },
-  "2026-11-20": {
-   "en": 248,
-   "cy": 168
-  },
-  "2026-11-21": {
-   "en": 66,
-   "cy": 84
-  },
-  "2026-11-22": {
-   "en": 7,
-   "cy": 38
-  },
-  "2026-11-23": {
-   "en": 7,
-   "cy": 14
-  },
-  "2026-11-24": {
+  "2026-12-14": {
    "en": 9,
-   "cy": 8
-  },
-  "2026-11-25": {
-   "en": 11,
-   "cy": 5
-  },
-  "2026-11-26": {
-   "en": 24,
-   "cy": 38
-  },
-  "2026-11-27": {
-   "en": 122,
-   "cy": 71
-  },
-  "2026-11-28": {
-   "en": 111,
-   "cy": 21
-  },
-  "2026-11-29": {
-   "en": 54,
    "cy": 0
   },
-  "2026-11-30": {
+  "2026-12-15": {
+   "en": 39,
+   "cy": 0
+  },
+  "2026-12-16": {
+   "en": 7,
+   "cy": 0
+  },
+  "2026-12-17": {
+   "en": 11,
+   "cy": 0
+  },
+  "2026-12-18": {
    "en": 21,
    "cy": 0
   },
-  "2026-12-01": {
-   "en": 1,
+  "2026-12-19": {
+   "en": 60,
+   "cy": 0
+  },
+  "2026-12-20": {
+   "en": 175,
+   "cy": 5
+  },
+  "2026-12-21": {
+   "en": 65,
+   "cy": 0
+  },
+  "2026-12-22": {
+   "en": 39,
+   "cy": 1
+  },
+  "2026-12-23": {
+   "en": 61,
+   "cy": 1
+  },
+  "2026-12-24": {
+   "en": 16,
+   "cy": 0
+  },
+  "2026-12-25": {
+   "en": 22,
+   "cy": 0
+  },
+  "2026-12-26": {
+   "en": 19,
+   "cy": 3
+  },
+  "2026-12-27": {
+   "en": 35,
    "cy": 0
   }
  },
  "english_twins_in_google": [],
  "countries": [
   {
-   "country": "gbr",
-   "clicks": 3,
-   "impressions": 59,
-   "position": 2.8
-  },
-  {
    "country": "usa",
-   "clicks": 1,
-   "impressions": 16,
-   "position": 18.3
-  },
-  {
-   "country": "can",
    "clicks": 0,
-   "impressions": 5,
-   "position": 61.8
+   "impressions": 95,
+   "position": 14.6
   },
   {
-   "country": "rus",
-   "clicks": 1,
-   "impressions": 3,
-   "position": 1
+   "country": "gbr",
+   "clicks": 0,
+   "impressions": 32,
+   "position": 28.1
   },
   {
    "country": "bra",
    "clicks": 0,
-   "impressions": 3,
-   "position": 75
+   "impressions": 11,
+   "position": 6.3
   },
   {
-   "country": "vnm",
+   "country": "can",
+   "clicks": 0,
+   "impressions": 10,
+   "position": 44.2
+  },
+  {
+   "country": "arg",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 7.6
+  },
+  {
+   "country": "mex",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 3.5
+  },
+  {
+   "country": "deu",
    "clicks": 0,
    "impressions": 3,
-   "position": 57.3
+   "position": 76
   },
   {
-   "country": "aus",
+   "country": "cze",
+   "clicks": 2,
+   "impressions": 2,
+   "position": 1
+  },
+  {
+   "country": "ago",
    "clicks": 0,
    "impressions": 2,
-   "position": 77.5
+   "position": 83.5
+  },
+  {
+   "country": "col",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 7.5
   },
   {
    "country": "idn",
    "clicks": 0,
    "impressions": 2,
-   "position": 48
+   "position": 1
+  },
+  {
+   "country": "ita",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 1
+  },
+  {
+   "country": "mys",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6.5
+  },
+  {
+   "country": "swe",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 74
+  },
+  {
+   "country": "tha",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6
+  },
+  {
+   "country": "ukr",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 1
+  },
+  {
+   "country": "ven",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 2
+  },
+  {
+   "country": "vnm",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 5.5
+  },
+  {
+   "country": "che",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 23
+  },
+  {
+   "country": "chl",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
   },
   {
    "country": "chn",
    "clicks": 0,
    "impressions": 1,
-   "position": 8
-  },
-  {
-   "country": "col",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 92
-  },
-  {
-   "country": "fra",
-   "clicks": 0,
-   "impressions": 1,
    "position": 1
   },
   {
-   "country": "hkg",
+   "country": "dom",
    "clicks": 0,
    "impressions": 1,
-   "position": 1
+   "position": 3
   },
   {
-   "country": "ind",
+   "country": "ecu",
    "clicks": 0,
    "impressions": 1,
-   "position": 47
+   "position": 4
   },
   {
-   "country": "mwi",
+   "country": "jpn",
    "clicks": 0,
    "impressions": 1,
-   "position": 96
+   "position": 5
   },
   {
-   "country": "nzl",
+   "country": "pan",
    "clicks": 0,
    "impressions": 1,
-   "position": 74
+   "position": 4
   },
   {
-   "country": "tun",
+   "country": "phl",
    "clicks": 0,
    "impressions": 1,
-   "position": 68
+   "position": 4
   },
   {
-   "country": "ven",
+   "country": "ury",
    "clicks": 0,
    "impressions": 1,
-   "position": 66
+   "position": 5
   }
  ],
  "devices": [
   {
-   "device": "MOBILE",
-   "clicks": 3,
-   "impressions": 59,
-   "position": 11.9
-  },
-  {
    "device": "DESKTOP",
    "clicks": 2,
-   "impressions": 42,
-   "position": 27.9
+   "impressions": 111,
+   "position": 28.1
+  },
+  {
+   "device": "MOBILE",
+   "clicks": 1,
+   "impressions": 81,
+   "position": 4.9
   },
   {
    "device": "TABLET",
    "clicks": 0,
    "impressions": 1,
-   "position": 1
+   "position": 6
   }
  ]
 }
