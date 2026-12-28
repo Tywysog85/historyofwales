@@ -429,6 +429,7 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Limestone cliffs, Loggerheads - geograph.org.uk - 35455.jpg": ("David Medcalf", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "Limestone cliffs above the gorge of the river Alyn in Loggerheads Country Park, near Mold, where the Leete was cut for the Mold Mines in 1824", "Clogwyni calchfaen uwchben ceunant afon Alun ym Mharc Gwledig Loggerheads, ger yr Wyddgrug, lle torrwyd y Leete i Fwynfeydd yr Wyddgrug yn 1824"),
     "Mabinogion_-_Peredur_and_the_bloody_spear.jpg": ("S. Williams", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
         "Peredur sees the bleeding spear, from an old edition of the Mabinogion",
         "Peredur yn gweld y waywffon waedlyd, o hen argraffiad o’r Mabinogion"),
@@ -593,6 +594,8 @@ EXTRA = {
            "The ruins of Usk Castle", "Adfeilion Castell Brynbuga"),
     "Brynmawr market square - geograph.org.uk - 688053.jpg": ("andy dolman", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "The market square, Brynmawr", "Sgwâr y farchnad, Bryn-mawr"),
+    "Margam Sands and Port Talbot Steelworks - geograph.org.uk - 2313915.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Margam Sands, Port Talbot", "Traeth Margam, Port Talbot"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -1976,6 +1979,12 @@ PAGE["person-lewis-jones-rugby.html"] = "c:A4240 Alexandra Road, Gorseinon - geo
 EXTRA["Rodney Parade Newport 2020.jpg"] = ("COYB01", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
     "Rodney Parade, Newport, where Jamie Roberts watched rugby from the terraces as a boy and where he played for the Dragons from 2020", "Rodney Parade, Casnewydd, lle gwyliodd Jamie Roberts rygbi o’r terasau’n fachgen a lle chwaraeodd i’r Dreigiau o 2020")
 PAGE["person-jamie-roberts.html"] = "c:Rodney Parade Newport 2020.jpg@50% 50%"
+EXTRA["Wales v France rugby at the Principality Stadium - geograph.org.uk - 7726760.jpg"] = ("Peter Evans", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Wales at home in the national stadium in Cardiff, where Gethin Jenkins scored the try that began the 2005 Grand Slam and captained Wales to a 30–3 win over England in 2013", "Cymru gartref yn y stadiwm cenedlaethol yng Nghaerdydd, lle sgoriodd Gethin Jenkins y cais a ddechreuodd Gamp Lawn 2005 ac y bu’n gapten ar Gymru yn y fuddugoliaeth o 30–3 dros Loegr yn 2013")
+PAGE["person-gethin-jenkins.html"] = "c:Wales v France rugby at the Principality Stadium - geograph.org.uk - 7726760.jpg@50% 40%"
+EXTRA["Pen-clawdd - geograph.org.uk - 1417180.jpg"] = ("Colin Smith", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Penclawdd on Gower, the cockling village where Haydn Tanner was born in 1917", "Pen-clawdd ar Benrhyn Gŵyr, y pentref cocos lle ganed Haydn Tanner yn 1917")
+PAGE["person-haydn-tanner.html"] = "c:Pen-clawdd - geograph.org.uk - 1417180.jpg@50% 40%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

@@ -34,7 +34,7 @@ FAQ = {
          "Beth a ddigwyddodd yn synod Diospolis?",
          "Ym mis Rhagfyr 415 OC cyfarfu synod o bedwar esgob ar ddeg yn Diospolis, yr hen Lydda, yn y Wlad Sanctaidd, i wrando ar ei achos. Daeth Pelagius yn brydlon pan alwyd ef, ond ni ddaeth ei gyhuddwyr. Darllenodd i’r esgobion lythyrau gan esgobion blaenllaw, Awstin yn eu plith, a chliriodd y synod ef a’i ddatgan yn deilwng o gymundeb â’r Eglwys."),
         ("Why is Pelagius called Morgan in Wales?",
-         "When the Thirty-nine Articles of the Church were put into Cymraeg, the Cymraeg version named him Morgan, and the name has traditionally been read as a Greek form of Morgan, ‘born of the sea’. So his name lived on in the speech of his own people, and in Wales the memory of the argument he began is linked with Garmon, Dewi and Brefi.",
+         "When the Thirty-nine Articles of the Church were put into Cymraeg, the Cymraeg version named him Morgan, and the name Pelagius has traditionally been read as a Greek form of Morgan, ‘born of the sea’. So his name lived on in the speech of his own people, and in Wales the memory of the argument he began is linked with Garmon, Dewi and Brefi.",
          "Pam y gelwir Pelagius yn Morgan yng Nghymru?",
          "Pan gyfieithwyd Deugain Erthygl Namyn Un yr Eglwys i’r Gymraeg, enwodd y fersiwn Cymraeg ef yn Morgan, ac yn draddodiadol darllenwyd yr enw Pelagius fel ffurf Roeg ar Morgan, ‘a aned o’r môr’. Felly bu ei enw fyw yn iaith ei bobl ei hun, ac yng Nghymru cysylltir y ddadl a ddechreuodd â Garmon, Dewi a Brefi."),
     ],
