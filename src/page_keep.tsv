@@ -2565,11 +2565,11 @@ cy/oesoedd/glyndwr	16919	104	0	0	9	565	113	1	46	79
 cy/oesoedd/industrial	14893	220	0	0	6	132	260	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
 cy/oesoedd/medieval	10236	115	0	0	10	9	296	1	1	1
-cy/oesoedd/modern	14399	254	0	0	7	9	288	1	1	1
+cy/oesoedd/modern	14504	255	0	0	7	9	289	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	27386	392	0	0	7	0	426	1	0	0
-cy/oesoedd/today	8072	135	0	0	5	28	126	1	3	3
+cy/oesoedd/today	8183	136	0	0	5	28	127	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
 cy/pobl/abraham-matthews	6538	23	0	0	3	383	15	1	74	30
@@ -2636,7 +2636,7 @@ cy/pobl/billy-meredith	5931	23	1	0	1	410	24	1	56	49
 cy/pobl/blanche-parry	5548	24	4	0	4	243	17	1	47	20
 cy/pobl/bleddyn-ap-cynfyn	8891	35	0	0	4	292	63	1	26	41
 cy/pobl/bleddyn-fardd	4841	26	0	0	4	247	16	1	41	23
-cy/pobl/bleddyn-williams	7082	32	3	0	1	506	18	1	44	81
+cy/pobl/bleddyn-williams	7103	32	3	0	1	506	19	1	44	81
 cy/pobl/bleiddian	3635	16	2	0	1	180	10	1	16	26
 cy/pobl/blodeuwedd	7142	39	1	0	5	259	71	1	33	30
 cy/pobl/boda-and-bodfan	3414	16	1	0	1	165	12	1	25	18
@@ -2912,6 +2912,7 @@ cy/pobl/geraint-h-jenkins	5517	24	3	0	5	336	16	1	47	38
 cy/pobl/geraint-thomas	6326	27	0	0	1	434	28	1	53	56
 cy/pobl/gerald-davies	6179	32	1	0	1	489	16	1	50	73
 cy/pobl/gerallt-gymro	6604	62	3	0	10	39	88	1	7	3
+cy/pobl/gethin-jenkins	8358	30	9	0	5	785	18	1	94	104
 cy/pobl/gildas	7417	62	0	0	6	129	119	1	15	16
 cy/pobl/gilfaethwy	5171	36	0	0	5	133	72	1	30	8
 cy/pobl/gillian-clarke	6549	36	0	0	1	406	25	1	44	56
@@ -3002,6 +3003,7 @@ cy/pobl/gwytherin	3446	17	2	0	1	133	5	1	24	11
 cy/pobl/gwythyr-ap-greidiol	8125	38	0	0	9	289	75	1	31	39
 cy/pobl/harri-tudur	8611	40	0	0	4	465	37	1	52	62
 cy/pobl/harry-secombe	6982	22	1	0	1	597	18	1	50	96
+cy/pobl/haydn-tanner	7485	30	6	0	7	610	19	1	103	61
 cy/pobl/hedd-wyn	5759	29	1	0	1	345	30	1	41	46
 cy/pobl/heilin	3169	16	1	0	1	139	10	1	18	16
 cy/pobl/heledd	5917	34	3	0	1	251	10	1	35	28
@@ -4251,7 +4253,7 @@ cy/trefi/pembroke	6770	43	0	0	4	393	20	1	57	42
 cy/trefi/pembroke-dock	6350	27	0	0	4	316	15	1	40	37
 cy/trefi/penarth	6645	28	0	0	4	359	15	1	48	40
 cy/trefi/pencader	6000	40	0	0	4	272	14	1	40	28
-cy/trefi/penclawdd	6293	27	1	0	4	274	18	1	40	27
+cy/trefi/penclawdd	6395	28	1	0	4	274	19	1	40	27
 cy/trefi/penmachno	5812	27	0	0	4	305	17	1	39	35
 cy/trefi/penmaenmawr	5856	31	0	0	4	241	20	1	36	24
 cy/trefi/penmynydd	6307	33	0	0	4	362	21	1	39	48
@@ -4357,11 +4359,11 @@ en/ages/glyndwr	18174	104	0	0	9	574	113	1	47	80
 en/ages/industrial	15125	220	0	0	6	132	260	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
 en/ages/medieval	10741	115	0	0	10	9	296	1	1	1
-en/ages/modern	14327	254	0	0	7	9	288	1	1	1
+en/ages/modern	14420	255	0	0	7	9	289	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29605	392	0	0	7	0	426	1	0	0
-en/ages/today	7757	135	0	0	5	28	126	1	3	3
+en/ages/today	7855	136	0	0	5	28	127	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
 en/battles/aberafan-castle-stormed	3960	24	2	0	3	129	8	1	23	10
@@ -6266,7 +6268,7 @@ en/people/billy-meredith	6197	23	1	0	1	410	24	1	56	49
 en/people/blanche-parry	5849	24	4	0	4	243	17	1	47	20
 en/people/bleddyn-ap-cynfyn	9880	35	0	0	4	292	63	1	26	41
 en/people/bleddyn-fardd	5450	26	0	0	4	247	16	1	41	23
-en/people/bleddyn-williams	7030	32	3	0	1	506	18	1	44	81
+en/people/bleddyn-williams	7054	32	3	0	1	506	19	1	44	81
 en/people/bleiddian	3860	16	2	0	1	180	10	1	16	26
 en/people/blodeuwedd	7835	39	1	0	5	259	71	1	33	30
 en/people/boda-and-bodfan	3591	16	1	0	1	165	12	1	25	18
@@ -6542,6 +6544,7 @@ en/people/geraint-h-jenkins	5853	24	3	0	5	336	16	1	47	38
 en/people/geraint-thomas	6264	27	0	0	1	434	28	1	53	56
 en/people/gerald-davies	6323	32	1	0	1	489	16	1	50	73
 en/people/gerallt-gymro	7175	62	3	0	10	39	88	1	7	3
+en/people/gethin-jenkins	7940	30	9	0	5	785	18	1	94	104
 en/people/gildas	7965	62	0	0	6	129	119	1	15	16
 en/people/gilfaethwy	5562	36	0	0	5	133	72	1	30	8
 en/people/gillian-clarke	6675	36	0	0	1	406	25	1	44	56
@@ -6632,6 +6635,7 @@ en/people/gwytherin	3702	17	2	0	1	133	5	1	24	11
 en/people/gwythyr-ap-greidiol	9106	38	0	0	9	289	75	1	31	39
 en/people/harri-tudur	9229	40	0	0	4	465	37	1	52	62
 en/people/harry-secombe	7149	22	1	0	1	597	18	1	50	96
+en/people/haydn-tanner	7677	30	6	0	7	610	19	1	103	61
 en/people/hedd-wyn	6204	29	1	0	1	354	30	1	41	48
 en/people/heilin	3352	16	1	0	1	139	10	1	18	16
 en/people/heledd	6351	34	3	0	1	244	10	1	35	28
@@ -8570,7 +8574,7 @@ en/towns/pembroke	6990	43	0	0	4	393	20	1	57	42
 en/towns/pembroke-dock	6399	27	0	0	4	316	15	1	40	37
 en/towns/penarth	6938	28	0	0	4	359	15	1	48	40
 en/towns/pencader	6351	40	0	0	4	272	14	1	40	28
-en/towns/penclawdd	6541	27	1	0	4	274	18	1	40	27
+en/towns/penclawdd	6625	28	1	0	4	274	19	1	40	27
 en/towns/penmachno	6517	27	0	0	4	305	17	1	39	35
 en/towns/penmaenmawr	6163	31	0	0	4	241	20	1	36	24
 en/towns/penmynydd	7223	33	0	0	4	362	21	1	39	48
