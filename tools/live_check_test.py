@@ -121,5 +121,11 @@ lc.PHOTOS.clear(); lc.PHOTOS.update({"gone.webp", "good.webp"}); lc.SHARE.clear(
 LIVE[lc.PHOTO_SITE + "gone.webp"] = http(404); LIVE[lc.PHOTO_SITE + "good.webp"] = ("image/webp", b"x")
 expect([(a.split("/")[-1], k) for a, k, _ in lc.sample_pictures("2026-12-28")] == [("gone.webp", "picture does not open")], "a photo that is not there")
 
+# The totals: pages and pictures counted apart, and the pages add up (audit 28 Dec 2026)
+t = lc.counts(10, [0] * 6, [("/a", "missing", ""), ("/b", "error", "")], [0] * 2, [("/c", "different links", "")],
+              [("p1", "picture does not open", "404"), ("p2", "error", ""), ("p3", "error", "")])
+expect("10 built; 6 the same" in t[0] and "; 2 not the same (1 of them" in t[0] and "; 2 that change" in t[0], f"page totals: {t[0]}")
+expect(t[1].endswith(": 1") and "Pictures: 3 problem(s) (2 of them" in t[2], f"part and picture totals: {t[1:]}")
+
 print("live_check tests: " + ("all passed" if not fails else "FAILED\n  " + "\n  ".join(fails)))
 sys.exit(1 if fails else 0)
