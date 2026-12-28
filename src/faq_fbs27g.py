@@ -8,7 +8,7 @@ FAQ = {
         ("Who started Welsh Language Music Day?",
          "The broadcaster Huw Stephens launched it in 2013. The Welsh Government took it up, and Business Wales marked the tenth anniversary in 2025.",
          "Pwy a ddechreuodd Dydd Miwsig Cymru?",
-         "Y darlledwr Huw Stephens a’i lansiodd yn 2013. Cydiodd Llywodraeth Cymru ynddo, ac nododd Busnes Cymru y dengmlwyddiant yn 2025."),
+         "Y darlledwr Huw Stephens a’i lansiodd yn 2013. Cydiodd Llywodraeth Cymru ynddo, a nododd Busnes Cymru y dengmlwyddiant yn 2025."),
         ("What was the first record in Cymraeg?",
          "The first known one is Hen Wlad Fy Nhadau, sung by Madge Breese for the Gramophone Company in London on 11 March 1899. It lasts one minute and seventeen seconds.",
          "Beth oedd y record Gymraeg gyntaf?",

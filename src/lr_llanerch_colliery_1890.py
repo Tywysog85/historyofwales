@@ -65,7 +65,7 @@ CITES = dict([
     _src("morfa", "Hansard, 13 March 1890", "Hansard, 13 Mawrth 1890", "The Mining Accidents in Wales", "House of Commons, vol 342 cc711-2", "Tŷ’r Cyffredin, cyf. 342 cc711-2",
          "Morfa, and the 87 men lost there.", "Morfa, a’r 87 a gollwyd yno.", _M13),
     _src("july", "Hansard, 29 July 1890", "Hansard, 29 Gorffennaf 1890", "The Llanerch Colliery Explosion", "House of Commons, vol 347 cc1172-3", "Tŷ’r Cyffredin, cyf. 347 cc1172-3",
-         "The 176, and why nobody was prosecuted.", "Y 176, a pham na erlyniwyd neb.", _J29),
+         "The 176, and why nobody was prosecuted.", "Y 176, a pham na erlynwyd neb.", _J29),
     _src("august", "Hansard, 12 August 1890", "Hansard, 12 Awst 1890", "Class II: Home Office vote", "House of Commons, debate on the inspection of mines", "Tŷ’r Cyffredin, dadl ar arolygu’r glofeydd",
          "Burt, Pickard and the Home Secretary on Llanerch and its lamps.", "Burt, Pickard a’r Ysgrifennydd Cartref ar Lanerch a’i lampau.", _A12),
     _src("notes", "Hansard, 17 February 1891", "Hansard, 17 Chwefror 1891", "The Llanerch Colliery Explosion", "House of Commons, vol 350 cc840-1", "Tŷ’r Cyffredin, cyf. 350 cc840-1",

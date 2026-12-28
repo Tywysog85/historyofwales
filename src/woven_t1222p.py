@@ -228,7 +228,7 @@ CITES = dict([
         "Capel y Methodistiaid Calfinaidd o 1898, gwaith William Griffiths o Lanelli yn ôl pob tebyg; costiodd £1,700; gosodwyd "
         "y cerrig sylfaen, dyddiedig 12 Medi 1898, gan Samuel Thomas, perchennog Glofa Broadoak, a William Clement, a’r "
         "gweinidog cyntaf oedd y Parch. Daniel Jones; daeth yn lle’r capel drws nesaf, a godwyd yn 1842 ac a wnaed yn ysgoldy "
-        "yn 1903; yn yr ysgoldy yr annerchodd Evan Roberts gyfarfod y bobl ifainc ar 31 Hydref 1904 sy’n nodi un o ddechreuadau "
+        "yn 1903; yn yr ysgoldy yr anerchodd Evan Roberts gyfarfod y bobl ifainc ar 31 Hydref 1904 sy’n nodi un o ddechreuadau "
         "Diwygiad 1904–5, a chynhaliwyd cyfarfodydd yr wythnos wedyn yn y capel newydd; daw pobl o lawer gwlad i weld y capel "
         "a’r ysgoldy; claddwyd Roberts ym Moriah, ac mae ei gofeb o flaen y capel; y tu mewn, oriel ar dair ochr ar saith colofn "
         "haearn bwrw rhychog a phulpud mawr addurnedig; wedi’i restru’n bennaf am ei gysylltiad ag Evan Roberts a’r diwygiad."),
@@ -238,7 +238,7 @@ CITES = dict([
        ("Calvinistic Methodist chapel of 1842, replacing the thatched ‘Capel y To Gwellt’ of 1828; its gallery added in 1849; "
         "made a schoolroom in 1903 at a cost of £500; here Evan Roberts addressed the youth meeting of 31 October 1904.",
         "Capel y Methodistiaid Calfinaidd o 1842, yn lle ‘Capel y To Gwellt’ to gwellt 1828; ychwanegwyd ei oriel yn 1849; "
-        "fe’i gwnaed yn ysgoldy yn 1903 am £500; yma yr annerchodd Evan Roberts gyfarfod y bobl ifainc ar 31 Hydref 1904."),
+        "fe’i gwnaed yn ysgoldy yn 1903 am £500; yma yr anerchodd Evan Roberts gyfarfod y bobl ifainc ar 31 Hydref 1904."),
        _CADW + "26848"),
     _c("t1222p7-cadw-townhall", ("Cadw: Old Town Hall, Loughor", "Cadw: Hen Neuadd y Dref, Casllwchwr"),
        "The Old Town Hall, 70 Castle Street, Llwchwr (listed building 11196, Grade II)", _CADW_BY,

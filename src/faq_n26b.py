@@ -11,7 +11,7 @@ FAQ = {
         ("What kind of tomb is it?",
          "It is a chambered tomb of the New Stone Age, built by the first farmers on a natural outcrop of rock and once buried in a round cairn, now marked by a ring of bollards. Christopher Smith and Frances Lynch counted it an early passage grave.",
          "Pa fath o feddrod ydyw?",
-         "Beddrod siambr o Oes Newydd y Cerrig ydyw, a godwyd gan y ffermwyr cyntaf ar frigiad naturiol o graig ac a gladdwyd unwaith mewn carnedd gron, a nodir bellach gan gylch o bolardiau. Cyfrifodd Christopher Smith a Frances Lynch ef yn feddrod cyntedd cynnar."),
+         "Beddrod siambr o Oes Newydd y Cerrig ydyw, a godwyd gan y ffermwyr cyntaf ar frigiad naturiol o graig ac a gladdwyd unwaith mewn carnedd gron, a nodir bellach gan gylch o folardiau. Cyfrifodd Christopher Smith a Frances Lynch ef yn feddrod cyntedd cynnar."),
         ("What was found when it was dug?",
          "C. W. Phillips dug the tomb in 1936 and published his report that year in Archaeologia Cambrensis. The chamber, about 2.8 metres long and 1.2 metres wide, had a spread of charcoal on its floor and a hearth at its eastern end, and the finds included an arrowhead and pottery of the Beaker people and the Bronze Age.",
          "Beth a gafwyd pan gloddiwyd ef?",
