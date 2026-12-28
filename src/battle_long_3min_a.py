@@ -397,7 +397,7 @@ LONG["cunedda"] = dict(
     people=["cunedda", "maelgwn-gwynedd", "cadwallon-lawhir"],
     refs=REFS,
     en=[
-        "Gwynedd, Ceredigion and Meirionnydd owe their names, Welsh tradition holds, to a war fought in the fifth century. The Historia Brittonum tells how Cunedda came south from Manaw Gododdin with his sons and ‘expelled the Scots with much slaughter from those countries, and they never returned again to inhabit them’. The Scots were the Irish, and from that victory the line of the kings of Gwynedd began.[[cite:b3a-hb-cunedda]]",
+        "Ceredigion, Meirionnydd and many old lands of Gwynedd owe their names, Welsh tradition holds, to a war fought in the fifth century. The Historia Brittonum tells how Cunedda came south from Manaw Gododdin with his sons and ‘expelled the Scots with much slaughter from those countries, and they never returned again to inhabit them’. The Scots were the Irish, and from that victory the line of the kings of Gwynedd began.[[cite:b3a-hb-cunedda]]",
         "## From the Firth of Forth",
         "Manaw Gododdin lay at the head of the Firth of Forth, in the north of the land of the Votadini, where the name Slamannan in Stirlingshire still keeps it. Cunedda came of a family that had long lived under Rome. His father, grandfather and great-grandfather bore Roman names: Edern, Aeternus; Padarn Beisrudd, Paternus of the Red Robe; and Tegid, Tacitus. J. E. Lloyd thought the red robe may have been the robe of state of a high Roman official. Cunedda himself bore a British name, and he was almost certainly a Christian.[[cite:b3a-lloyd-cunedda,b3a-wcd-cunedda]]",
         "## The Irish in the west",
@@ -414,7 +414,7 @@ LONG["cunedda"] = dict(
         "Cunedda’s line ruled Gwynedd for centuries. His name is on Allt Cunedda, a hill near Kidwelly; a poem in the Book of Taliesin names him five times; and because so many saints came from his family, the Triads count his offspring among the Three Saintly Lineages of the Island of Britain.[[cite:b3a-wcd-cunedda]]",
     ],
     cy=[
-        "Mae Gwynedd, Ceredigion a Meirionnydd yn ddyledus am eu henwau, yn ôl traddodiad Cymru, i ryfel a ymladdwyd yn y bumed ganrif. Mae’r Historia Brittonum yn adrodd sut y daeth Cunedda tua’r de o Fanaw Gododdin gyda’i feibion a gyrru’r Gwyddelod allan o’r gwledydd hynny â lladdfa fawr, ac na ddychwelasant byth i fyw ynddynt. O’r fuddugoliaeth honno y dechreuodd llinach brenhinoedd Gwynedd.[[cite:b3a-hb-cunedda]]",
+        "Mae Ceredigion, Meirionnydd a llawer o hen diroedd Gwynedd yn ddyledus am eu henwau, yn ôl traddodiad Cymru, i ryfel a ymladdwyd yn y bumed ganrif. Mae’r Historia Brittonum yn adrodd sut y daeth Cunedda tua’r de o Fanaw Gododdin gyda’i feibion a gyrru’r Gwyddelod allan o’r gwledydd hynny â lladdfa fawr, ac na ddychwelasant byth i fyw ynddynt. O’r fuddugoliaeth honno y dechreuodd llinach brenhinoedd Gwynedd.[[cite:b3a-hb-cunedda]]",
         "## O Foryd Forth",
         "Gorweddai Manaw Gododdin ym mhen Moryd Forth, yng ngogledd gwlad y Votadini, lle mae’r enw Slamannan yn Swydd Stirling yn ei gadw o hyd. Deuai Cunedda o deulu a fu’n byw dan Rufain ers tro. Roedd enwau Rhufeinig ar ei dad, ei daid a’i hendaid: Edern, Aeternus; Padarn Beisrudd, Paternus y Fantell Goch; a Thegid, Tacitus. Tybiai J. E. Lloyd mai gwisg swydd swyddog Rhufeinig uchel oedd y bais rudd efallai. Enw Brythonig oedd ar Gunedda ei hun, ac mae bron yn sicr mai Cristion ydoedd.[[cite:b3a-lloyd-cunedda,b3a-wcd-cunedda]]",
         "## Y Gwyddelod yn y gorllewin",

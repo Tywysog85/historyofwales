@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **"the Welsh" meaning a text** (28 Dec 2026): on English pages write "the Cymraeg text", never "the Welsh adds/gives": `src/cymraeg_rule.py` turns a bare "the Welsh" into "the Cymry". Test a paragraph with `cymraeg_rule.fix_text()` before the build.
 
 - **Brut years vs Lloyd, and a picture when Commons is down** (28 Dec 2026): the 1860 Rolls Brut y Tywysogion often files events a year early (1136 for 1137, 1150 for 1151, 1207 for 1208); follow Lloyd/Cadw and check by a datable event in the same entry. When the Commons search API returns nothing (blocked all night), use a fitting picture already in `src/photo_files.json` (grep its keys by place name) and copy the credit from the src file that already uses it.
 - **Short site-name titles are not weak (27 Dec 2026).** `src/seo.py` `tidy_title` adds " · History of Wales" and drops it only past 60 characters, so a short sharp title keeps the ending by design. When auditing titles, count only bare names as weak; a list of visited pages with real gaps is in `/mnt/project-files/searched-pages/visited-gaps.txt`.

@@ -549,7 +549,7 @@ LONG["abergwili"] = dict(
         "## Rhain",
         "Yn y de cododd cystadleuydd. Geilw’r Brut ef yn Rein Yscot, Rhain y Gwyddel. Dywedai ei fod yn fab i’r Brenin Maredudd, a fuasai farw yn 999, a chymerodd yr enw brenin, a derbyniodd gwŷr y de ef yn arglwydd.[[cite:b3d-brut-1016]] Geilw Lloyd ef yn ‘hawliwr Gwyddelig, Rhain, a honnai ei fod yn fab i Faredudd’.[[cite:b3d-lloyd1-princes]] Rhyfelodd Llywelyn, a oedd yn briod â merch Maredudd, yn ei erbyn.[[cite:b3d-brut-1016,pk-llseisyll-dwb]]",
         "## Y frwydr",
-        "Mae’r Brut yn adrodd hanes brwydr Abergwili yn llawn. Arweiniodd Rhain ei lu yn hy ac addo’r fuddugoliaeth i’w wŷr. Arhosodd byddin Llywelyn amdano yn dawel a diofn. Bu’r ymladd yn hir, â lladdfa o bob tu, nes i ‘drwy lewder y Gwyndyd’ orchfygu Rhain a’i lu.[[cite:b3d-brut-1016]]",
+        "Mae’r Brut yn adrodd hanes brwydr Abergwili yn llawn. Arweiniodd Rhain ei lu yn hy ac addo’r fuddugoliaeth i’w wŷr. Arhosodd byddin Llywelyn amdano yn dawel a diofn. Bu’r ymladd yn hir, â lladdfa o bob tu, nes gorchfygu Rhain a’i lu ‘drwy lewder y Gwyndyd’.[[cite:b3d-brut-1016]]",
         "Ychwanega’r croniclydd ddihareb, ‘Annoc dy gi ac nac erlit’: roedd Rhain wedi ymosod yn ddewr, ac yna llithro ymaith fel llwynog. Ymlidiodd gwŷr Gwynedd ef yn ddig, gan ladd ei wŷr ac anrheithio’r wlad ‘hyt y Mars’, hyd at y Mers.[[cite:b3d-brut-1016]]",
         "> Ar vrwydyr honno a vu yn Aber Gwyli. | Brut y Tywysogion, y flwyddyn 1020",
         "‘Ac nyt ymdangosses ynteu byth o hynny allan’, medd y Brut am Rain. 1022 yw blwyddyn 1020 y Brut yn ôl cyfrif Lloyd.[[cite:b3d-brut-1016,b3d-lloyd1-princes]]",
