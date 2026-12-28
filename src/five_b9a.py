@@ -381,7 +381,7 @@ ADD["battle:gwrgystu"] = dict(
         "come the lines of the old kings of Powys, Strathclyde, Morgannwg, Ceredigion and Meirionnydd, but not one of "
         "them is brought down to Owain’s own day, and there is no word of Idwal and his sons. Lloyd thought that Owain "
         "wished to show himself the one rightful heir of the ancient royal lines, north and south alike.[[cite:f9a-lloyd-954]]",
-        "## Owain and Einion Turn South",
+        "## Owain and Einion Turn East",
         "Yet Owain never again marched on Gwynedd. Lloyd notes that he took no steps after the battle of Llanrwst to "
         "press his claim there. He and his son Einion turned their strength towards Morgannwg instead. In 960 Owain "
         "crossed the Tawe into the border cantref of Gorfynydd, and in 970 and again in 977 Einion carried war into "
@@ -417,7 +417,7 @@ ADD["battle:gwrgystu"] = dict(
         "Powys, Ystrad Clud, Morgannwg, Ceredigion a Meirionnydd, ond ni ddygir yr un ohonynt i lawr i ddyddiau Owain ei "
         "hun, ac nid oes sôn am Idwal a’i feibion. Credai Lloyd fod Owain am ddangos mai ef oedd unig etifedd cyfiawn yr "
         "hen linachau brenhinol, yn y gogledd a’r de fel ei gilydd.[[cite:f9a-lloyd-954]]",
-        "## Owain ac Einion yn troi tua’r de",
+        "## Owain ac Einion yn troi tua’r dwyrain",
         "Eto ni orymdeithiodd Owain ar Wynedd byth wedyn. Noda Lloyd na wnaeth ddim wedi brwydr Llanrwst i bwyso ei hawl "
         "yno. Trodd ef a’i fab Einion eu nerth tuag at Forgannwg yn hytrach. Yn 960 croesodd Owain afon Tawe i gantref "
         "Gorfynydd ar y ffin, ac yn 970 ac eto yn 977 dug Einion ryfel i Ŵyr.[[cite:f9a-lloyd-954]]",

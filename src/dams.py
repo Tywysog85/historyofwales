@@ -44,6 +44,8 @@ PLACES = [
  ("grwyne-fawr", "Grwyne Fawr Reservoir", "Cronfa Grwyne Fawr", "modern", 51.9686, -3.1224, "1928", "arches", "", "A masonry dam built 1912–1928 for the Abertillery and District Water Board, 1,790 feet up in the Black Mountains, with a navvy village and railway in the valley below.", "Argae maen a godwyd 1912–1928 i Fwrdd Dŵr Abertyleri a’r Cylch, 1,790 troedfedd i fyny yn y Mynyddoedd Duon, gyda phentref llafurwyr a rheilffordd yn y cwm islaw."),
  ("lliw-reservoirs", "Upper and Lower Lliw Reservoirs", "Cronfeydd Lliw Uchaf a Lliw Isaf", "industrial", 51.7130, -3.9550, "1867", "arches", "", "Two Victorian reservoirs above Felindre, built by Swansea to bring clean water to Copperopolis, with the domed valve tower of 1886–94 at the Upper Lliw.", "Dwy gronfa Fictoraidd uwchben Felindre, a godwyd gan Abertawe i ddod â dŵr glân i Gopropolis, gyda thŵr falfiau cromennog 1886–94 yn Lliw Uchaf."),
  ("llyn-fawr", "Llyn Fawr, Rhigos", "Llyn Fawr, y Rhigos", "modern", 51.7305, -3.5585, "1909", "arches", "", "A natural glacial lake under Craig y Llyn, made a reservoir for the Rhondda from 1909, whose peat gave up the hoard that names the Llyn Fawr phase of the Iron Age.", "Llyn rhewlifol naturiol dan Graig y Llyn, a wnaed yn gronfa ddŵr i’r Rhondda o 1909, ac y rhoddodd ei fawn y celc sy’n enwi cyfnod Llyn Fawr yn Oes yr Haearn."),
+ ("ystradfellte-reservoir", "Ystradfellte Reservoir", "Cronfa Ystradfellte", "modern", 51.8434, -3.5330, "1914", "arches", "", "An earth dam built 1907–1914 by the Neath Rural District Council at the head of the Afon Dringarth in Fforest Fawr, sending mountain water down to the Vale of Neath.", "Argae pridd a godwyd 1907–1914 gan Gyngor Dosbarth Gwledig Castell-nedd ym mhen afon Dringarth yn Fforest Fawr, yn anfon dŵr y mynydd i lawr i Gwm Nedd."),
+ ("lluest-wen", "Lluest-wen Reservoir", "Cronfa Lluest-wen", "industrial", 51.7035, -3.5210, "1890s", "arches", "", "An earth dam of the 1890s at the head of the Rhondda Fach above Maerdy, whose near failure in 1969–1970 led to emergency works across the valley and the checking of every old dam in Wales.", "Argae pridd o’r 1890au ym mhen y Rhondda Fach uwchben Maerdy, y bu bron iddo dorri yn 1969–1970, gan arwain at waith brys ar draws y cwm ac archwilio pob hen argae yng Nghymru."),
 ]
 
 _DRV = ("story-drowned-valleys.html", "Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn",
@@ -93,6 +95,10 @@ LINKS = {
                      ("place-crai-reservoir.html", "Crai Reservoir", "Cronfa Crai"), ("place-usk-reservoir.html", "Usk Reservoir", "Cronfa Wysg")],
  "llyn-fawr": [_HUB, ("town-treherbert.html", "Treherbert", "Treherbert"), ("town-hirwaun.html", "Hirwaun", "Hirwaun"),
                ("story-first-britons.html", "Where the first Britons came from", "O ble daeth y Brythoniaid cyntaf"), ("place-taf-fechan.html", "Taf Fechan reservoirs", "Cronfeydd Taf Fechan")],
+ "ystradfellte-reservoir": [_HUB, ("town-neath.html", "Neath", "Castell-nedd"), ("place-crai-reservoir.html", "Crai Reservoir", "Cronfa Crai"),
+                            ("place-maen-llia-standing-stone.html", "Maen Llia", "Maen Llia"), ("story-great-forest-of-brecknock.html", "The Great Forest of Brecknock", "Fforest Fawr Brycheiniog")],
+ "lluest-wen": [_HUB, ("town-ferndale.html", "Ferndale", "Glynrhedynog"), ("town-porth.html", "Porth", "Y Porth"), ("story-aberfan.html", "Aberfan", "Aberfan"),
+                ("place-eigiau.html", "Llyn Eigiau and the Dolgarrog Dam Disaster", "Llyn Eigiau a Thrychineb Argae Dolgarrog"), ("place-llyn-fawr.html", "Llyn Fawr, Rhigos", "Llyn Fawr, y Rhigos")],
 }
 PEOPLE = {"brianne": ["twm-sion-cati", "henry-richard"]}
 
@@ -131,6 +137,12 @@ FIGS = {
  "grwyne-fawr": ("Grwyne Fawr reservoir dam (geograph 3590130).jpg", "Gareth James", *_SA2,
                  "The Grwyne Fawr dam high in the Black Mountains",
                  "Argae Grwyne Fawr yn uchel yn y Mynyddoedd Duon", 3382, 2534),
+ "ystradfellte-reservoir": ("Ystradfellte Reservoir (geograph 6808760).jpg", "Alan Hughes", *_SA2,
+                            "The Ystradfellte Reservoir on the moor of Fforest Fawr",
+                            "Cronfa Ystradfellte ar rostir Fforest Fawr", 3767, 2825),
+ "lluest-wen": ("Lluest-wen Reservoir - geograph.org.uk - 1017776.jpg", "Graham Horn", *_SA2,
+                "Lluest-wen Reservoir at the head of the Rhondda Fach above Maerdy",
+                "Cronfa Lluest-wen ym mhen y Rhondda Fach uwchben Maerdy", 640, 427),
  "lliw-reservoirs": ("The embankment of Lower Lliw reservoir (geograph 3005144).jpg", "john bristow", *_SA2,
                      "The embankment of the Lower Lliw reservoir above Felindre",
                      "Arglawdd cronfa Lliw Isaf uwchben Felindre", 1785, 1151),

@@ -431,6 +431,7 @@ LONG["town-neath"] = dict(rich=True, en=[
     "In the industrial age some of the abbey buildings became a copper smelting works, with an ironworks beside them. Just up the valley, at the falls of Aberdulais, copper was smelted in the days of Elizabeth I by the method of the German engineer Ulrich Frosse, and today the waterwheel there makes green energy.[[cite:g08-cadw-neathabbey,k6-aberdulais-nt]]",
     "## Wallace and the rugby",
     "The young Alfred Russel Wallace came to Neath with his brother in 1841 as a surveyor, and lectured at the Mechanics’ Institute. On 12 March 1881 the Welsh Rugby Union held its first meeting in the Castle Hotel, and the National Eisteddfod came to the town in 1918, 1934 and 1994.[[cite:pi-arw-dwb,g08-castlehotel-wru,g08-eisteddfod-locations]]",
+    "-> story-leslie-hardman-belsen.html | Leslie Hardman of Glynneath, the first Jewish chaplain at Belsen",
 ], cy=[
     "Bu Castell-nedd, ar afon Nedd, yn gaer Rufeinig, yn dref gastell ac yn gartref i’r abaty a alwyd unwaith y tecaf yng Nghymru gyfan. Sefydlwyd Undeb Rygbi Cymru yma yn 1881.[[cite:g08-bbc-nidum,g08-cadw-neathabbey,g08-castlehotel-wru]]",
     "|| Caer Rufeinig | Nidum, y ganrif 1af[[cite:g08-bbc-nidum]]",
@@ -446,6 +447,7 @@ LONG["town-neath"] = dict(rich=True, en=[
     "Yn yr oes ddiwydiannol aeth rhai o adeiladau’r abaty’n waith toddi copr, gyda gwaith haearn wrth eu hymyl. Ychydig i fyny’r cwm, wrth raeadrau Aberdulais, toddid copr yn nyddiau Elisabeth I yn ôl dull y peiriannydd o’r Almaen Ulrich Frosse, a heddiw mae’r olwyn ddŵr yno’n cynhyrchu ynni gwyrdd.[[cite:g08-cadw-neathabbey,k6-aberdulais-nt]]",
     "## Wallace a’r rygbi",
     "Daeth yr Alfred Russel Wallace ifanc i Gastell-nedd gyda’i frawd yn 1841 yn dirfesurydd, a darlithiodd yn Sefydliad y Mecanyddion. Ar 12 Mawrth 1881 cynhaliodd Undeb Rygbi Cymru ei gyfarfod cyntaf yng Ngwesty’r Castell, a daeth yr Eisteddfod Genedlaethol i’r dref yn 1918, 1934 a 1994.[[cite:pi-arw-dwb,g08-castlehotel-wru,g08-eisteddfod-locations]]",
+    "-> story-leslie-hardman-belsen.html | Leslie Hardman o Lyn-nedd, y caplan Iddewig cyntaf yn Belsen",
 ])
 
 LONG["town-port-talbot"] = dict(rich=True, en=[
@@ -497,6 +499,7 @@ LONG["town-port-talbot"] = dict(rich=True, en=[
     "## A town on stage",
     "At Easter 2011 Sheen came home to co-direct The Passion and play its lead as it was performed across the town for 72 hours; he had been inspired by watching Passion plays in Port Talbot as a child.[[cite:g08-nation-passion,g08-yp-sheen]] Written by Owen Sheers for National Theatre Wales and Wildworks, it began on Aberafan beach on Good Friday and ended on the seafront on Easter Sunday. More than a thousand people of the town took part as cast and crew, more than 25,000 came to watch, Sheen played the Teacher, and the Last Supper was held in the Seaside Social Club.[[cite:t3c-nation-passion]]",
     "It was a fitting picture of the town. The portreeve who hid the charter in a block of oak, the burgesses who shared their ninety-nine acres, the dockers, the furnacemen and the crowds who followed Dic Penderyn home: Port Talbot has always been a place where people stand together, and for three days in 2011 the whole town became the stage.",
+    "-> story-morfa-colliery-explosion-1870.html | The Morfa Colliery explosions, Port Talbot",
 ], cy=[
     "Tyfodd Port Talbot o gwmpas Aberafan wrth aber yr Afan. Mae’n cymryd ei henw oddi wrth Gwmni Port Talbot 1836, yr agorodd ei ddoc yn 1837 gyda Christopher Rice Mansel Talbot o Fargam yn brif noddwr. Yma y magwyd Richard Burton, a ganed Anthony Hopkins ym Margam gerllaw.[[cite:g08-tna-ptco,g08-coflein-ptsteel,pm-rbur-dwb,g08-bbc-hopkins]]",
     "|| Cwmni Port Talbot | 1836[[cite:g08-tna-ptco]]",
@@ -546,6 +549,7 @@ LONG["town-port-talbot"] = dict(rich=True, en=[
     "## Tref ar lwyfan",
     "Adeg y Pasg 2011 daeth Sheen adref i gyd-gyfarwyddo The Passion a chwarae’r brif ran wrth iddi gael ei pherfformio ar draws y dref am 72 awr; roedd wedi cael ei ysbrydoli wrth wylio dramâu’r Dioddefaint ym Mhort Talbot yn blentyn.[[cite:g08-nation-passion,g08-yp-sheen]] Wedi’i hysgrifennu gan Owen Sheers i National Theatre Wales a Wildworks, dechreuodd ar draeth Aberafan ar Ddydd Gwener y Groglith a gorffen ar lan y môr ar Sul y Pasg. Cymerodd mwy na mil o bobl y dref ran fel cast a chriw, daeth mwy na 25,000 i wylio, chwaraeodd Sheen yr Athro, a chynhaliwyd y Swper Olaf yng Nghlwb Cymdeithasol Glan y Môr.[[cite:t3c-nation-passion]]",
     "Roedd yn ddarlun addas o’r dref. Y porthfaer a guddiodd y siarter mewn boncyff derw, y bwrdeisiaid a rannodd eu naw deg naw erw, y docwyr, y ffwrneiswyr a’r tyrfaoedd a ddilynodd Dic Penderyn adref: bu Port Talbot erioed yn lle mae pobl yn sefyll gyda’i gilydd, ac am dri diwrnod yn 2011 daeth y dref gyfan yn llwyfan.",
+    "-> story-morfa-colliery-explosion-1870.html | Tanchwaoedd Glofa Morfa, Port Talbot",
 ])
 
 LONG["town-pontardawe"] = dict(rich=True, en=[
@@ -1391,6 +1395,7 @@ LONG["town-aberdare"] = dict(rich=True, en=[
     "-> story-nick-evans-painter.html | Nick Evans, the engine driver who painted the pit",
     "-> story-cardiff-last-trolleybus-1970.html | Cardiff’s last trolleybus, 1970",
     "-> story-maria-leijerstam-south-pole.html | Maria Leijerstam, first to cycle to the South Pole",
+    "-> story-leslie-hardman-belsen.html | Leslie Hardman of Glynneath, the first Jewish chaplain at Belsen",
 ], cy=[
     "Tyfodd Aberdâr, lle mae’r Dâr yn cwrdd â’r Cynon, ar haearn a glo yn dref o gorau, capeli a phapurau newydd Cymraeg. Cyfarfu’r Eisteddfod Genedlaethol gyntaf yn y gyfres fodern yma yn 1861.[[cite:g08-cvhs-chron,in-1819-museum]]",
     "|| Enw wedi’i gofnodi | Aberdar 1203, Aberdaar 1349, Aberdayer 1536–39, Aberdare 1578[[cite:pn-morgan-aberdar]]",
@@ -1443,6 +1448,7 @@ LONG["town-aberdare"] = dict(rich=True, en=[
     "-> story-nick-evans-painter.html | Nick Evans, y gyrrwr trên a beintiodd y pwll glo",
     "-> story-cardiff-last-trolleybus-1970.html | Bws troli olaf Caerdydd, 1970",
     "-> story-maria-leijerstam-south-pole.html | Maria Leijerstam, y gyntaf i seiclo i Begwn y De",
+    "-> story-leslie-hardman-belsen.html | Leslie Hardman o Lyn-nedd, y caplan Iddewig cyntaf yn Belsen",
 ])
 
 LONG["town-tonypandy"] = dict(rich=True, en=[

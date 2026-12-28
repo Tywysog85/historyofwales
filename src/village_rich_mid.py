@@ -269,6 +269,7 @@ LONG["town-llanddewi-brefi"] = dict(rich=True, en=[
     "About 1180 the poet Gwynfardd Brycheiniog sang Canu y Dewi in praise of the saint, and it keeps traditions of Dewi not found in Rhygyfarch’s Life.[[cite:g06-dwb-gwynfardd,sa-dewi-dwb]]",
     "## Bremia",
     "The Roman auxiliary fort at Llanio, possibly the Bremia named in the Ravenna Cosmography, was built about AD 75, and aerial photographs still show its ditches and streets. Two pieces of the Idnert stone of the 800s are built into the west wall of the church.[[cite:g06-heneb-bremia,st-idnert]]",
+    "-> story-operation-julie.html | Operation Julie, the police watch of 1976–77",
 ], cy=[
     "Daw enw Llanddewi Brefi, llan Dewi ym Mrefi, o’i heglwys i Ddewi Sant, a lefarodd yma yn y synod a alwyd yn erbyn dysgeidiaeth Pelagius.[[cite:g06-lewis-brefi,sa-dewi-dwb]]",
     "|| Caer Rufeinig Bremia | tua 75 OC[[cite:g06-heneb-bremia]]",
@@ -282,6 +283,7 @@ LONG["town-llanddewi-brefi"] = dict(rich=True, en=[
     "Tua 1180 canodd y bardd Gwynfardd Brycheiniog Canu y Dewi i foli’r sant, ac mae’n cadw traddodiadau am Ddewi nas ceir ym Muchedd Rhygyfarch.[[cite:g06-dwb-gwynfardd,sa-dewi-dwb]]",
     "## Bremia",
     "Codwyd y gaer ategol Rufeinig yn Llanio, efallai’r Bremia a enwir yng Nghosmograffeg Ravenna, tua 75 OC, ac mae lluniau o’r awyr yn dal i ddangos ei ffosydd a’i strydoedd. Mae dau ddarn o garreg Idnert o’r 800au wedi’u hadeiladu i fur gorllewinol yr eglwys.[[cite:g06-heneb-bremia,st-idnert]]",
+    "-> story-operation-julie.html | Operation Julie, gwylio cudd 1976–77",
 ])
 
 LONG["town-pontrhydfendigaid"] = dict(rich=True, en=[

@@ -145,3 +145,5 @@ cy/lleoedd/llanthony.html /cy/pobl/david-jones-artist
 en/places/abergavenny-priory.html /en/people/william-herbert
 en/places/abergavenny-priory.html /en/people/william-herbert-earl-of-pembroke
 en/places/llanthony.html /en/people/david-jones-artist
+cy/lleoedd/ystradfellte-reservoir.html /cy/lleoedd/castell-coch-ystradfellte
+en/places/ystradfellte-reservoir.html /en/places/castell-coch-ystradfellte
