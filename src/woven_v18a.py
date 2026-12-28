@@ -416,6 +416,8 @@ WOVEN['person:ednyfed-fychan'] = _w([
      'Yng Nghytundeb Trefaldwyn yn 1267 roedd meibion Ednyfed yn dal i gael ymddiried materion y tywysog iddynt. Pe barnid darpariaeth Llywelyn i’w frawd Dafydd yn rhy fach, roedd unrhyw rodd fwy i’w chymeradwyo gan bum gŵr o Gymru: dau Ruffudd Powys, Hywel ap Madog, Owain ap Bleddyn a Thudur ab Ednyfed. Parhaodd Tudur yn ddistain hyd ei farw yn 1278.[[cite:v18a7-lloyd2-ednyfed,v18a7-dwb-tudurs]]'),
     ('Both Goronwy and Tudur, Lloyd wrote, worthily upheld the traditions of their office, which made them guardians of the dignity of the court when their lord was away.[[cite:f20c-lloyd2-ednyfed]]',
      'Cynhaliodd Goronwy a Thudur ill dau, ysgrifennodd Lloyd, draddodiadau eu swydd yn deilwng, swydd a’u gwnâi’n warcheidwaid urddas y llys pan fyddai eu harglwydd i ffwrdd.[[cite:f20c-lloyd2-ednyfed]]'),
+    ('-> person-goronwy-ab-ednyfed.html | Goronwy ab Ednyfed, his son, steward to Llywelyn ap Gruffudd',
+     '-> person-goronwy-ab-ednyfed.html | Goronwy ab Ednyfed, ei fab, distain Llywelyn ap Gruffudd'),
     ('## From Penmynydd to the Throne',
      '## O Benmynydd i’r orsedd'),
     ('Llywelyn rewarded Ednyfed’s kin with a rare privilege: the descendants of his grandfather, the Wyrion Eden, held their lands anywhere in Wales free of every due except service in war. From Goronwy came the Tudors of Penmynydd in Anglesey, members of the Welsh official class of the fourteenth century and strong supporters of Owain Glyndŵr. Owain Tudur was of that house, and his grandson Henry VII took the throne of England in 1485, so the line of Llywelyn’s steward came to wear the crown.[[cite:pm-ednyfed-dwb,g19-dwb-ednyfed,g50-lloyd2-ednyfed]]',
