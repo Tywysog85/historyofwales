@@ -430,7 +430,7 @@ CITES["g67-sky-jcal-ibhof"] = dict(short=("Sky Sports, 2013", "Sky Sports, 2013"
     by=("Sky Sports, 6 December 2013", "Sky Sports, 6 Rhagfyr 2013"),
     note=("The former two-weight world champion Joe Calzaghe was elected to the International Boxing Hall of Fame.",
           "Etholwyd y cyn-bencampwr byd ar ddau bwysau Joe Calzaghe i Oriel Anfarwolion Ryngwladol Bocsio."),
-    url="https://www.skysports.com/boxing/news/12183/9060361/joe-calzaghe-inducted-into-the-international-boxing-hall-of-fame", lang="en")
+    url="https://www.skysports.com/boxing/news/9060361/joe-calzaghe-inducted-into-the-international-boxing-hall-of-fame", lang="en")
 
 # ---------------------------------------------------------------- Ioan Gruffudd
 CITES["g67-bbcw-igru"] = dict(short=("BBC Wales Arts", "BBC Cymru Celfyddydau"), t="Ioan Gruffudd biography",
