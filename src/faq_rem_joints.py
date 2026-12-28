@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Joints, Gout and Cramp: Cures of the Physicians of Myddfai (28 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-remedies-joints-gout-and-cramp.html": [
+        ("What did the Physicians of Myddfai call the gout?",
+         "The later book of Howel the Physician calls it y gwst mawr. One cure says ‘This disease is mostly confined to the feet and hands’ (in Cymraeg ‘Dolur yw hwn a fydd gan fwyaf yn y traed a’r dwylo’). Another heading traces it to the humours drying ‘into a calcareous earth’ and says ‘This complaint is called Arthritis in Latin’ (§ 520). A third calls it ‘mwyth y gewynod’, the fever of the sinews (§ 559).",
+         "Beth oedd enw Meddygon Myddfai ar y gowt?",
+         "Mae llyfr diweddarach Hywel Feddyg yn ei alw’n wst mawr. Medd un feddyginiaeth: ‘Dolur yw hwn a fydd gan fwyaf yn y traed a’r dwylo.’ Mae pennawd arall yn ei olrhain i’r llynnor yn sychu ‘yn bridd calchaidd’, ‘a’r dolur hwn a elwir yn y Lladin Arthritis’ (§ 520). Mae trydydd yn ei alw’n ‘mwyth y gewynod’ (§ 559)."),
+        ("Which gout cure did the book say a witness had seen work?",
+         "Juice of tansy and clarified honey, fried if the complaint was hot and kept cold if it was cold, spread on fine flannel. The book says: ‘It is a good and proven remedy, as I can witness, for a woman lay bed ridden for four years of this disease, and she was restored in a month by the use of this remedy’; the Cymraeg is ‘o herwydd a welais’ (§ 520).",
+         "Pa feddyginiaeth at y gowt a welodd tyst yn gweithio, yn ôl y llyfr?",
+         "Sudd y tanclys a mêl puredig, wedi’u ffrio os twym fyddai’r clwyf ac yn oer os oer, ar wlanen fain. Medd y llyfr: ‘y mae hynn yn dda, ag yn brofedig; o herwydd a welais: oblegid gwraig a fu’n gorwedd bedair blynedd yn y clefyd hynn, a hi a aeth yn iach mewn un mis o ymarfer a’r feddyginiaeth yma’ (§ 520)."),
+        ("What was y clwm gwythi?",
+         "Y clwm gwythi, the knot of the veins, is the Cymraeg name for the cramp in the book of Howel the Physician: ‘Rhag y gwayw mewn glin neu fan arall a elwir y clwm gwythi’. Pughe’s English gives ‘For spasm in the leg or other member’. The cure was an ointment of black soap, quicksilver, oil of olives, frankincense, blessed distillation and boar’s lard, rubbed on ‘morn and eve. It is proven’ (§ 329).",
+         "Beth oedd y clwm gwythi?",
+         "Y clwm gwythi yw’r enw Cymraeg ar y cramp yn llyfr Hywel Feddyg: ‘Rhag y gwayw mewn glin neu fan arall a elwir y clwm gwythi’. Y feddyginiaeth oedd eli o sebon du, arian byw, olew olewydd, thus, y distyll bendigaid a bloneg baedd, wedi’i rwbio ar y dolur fore a hwyr: ‘profedig yw’ (§ 329)."),
+        ("How did the Physicians treat rheumatism?",
+         "For ‘rheumatism, or stiffness in the shoulder and limbs’ (in Cymraeg ‘yr yrwest’) they made an ointment of butter, rue, frankincense and blessed water, rubbed on three times a week for a summer month, ‘or if it be winter, remain in a warm room, and beware of cold’ (§ 244). For articular rheumatism they rubbed on an ointment of black soap, quicksilver and boar’s lard by the fire (§ 331), and for pain in the joints from cold they used seaweed boiled in sea water (§ 568).",
+         "Sut y triniai’r Meddygon yr yrwest?",
+         "‘Rhag yr yrwest, sef trymder yn yr ysgyff a’r aelodau, a sythder ynddynt’ gwnaent eli o ymenyn, rhuw, thus a’r distyll bendigaid, i ymelio deirgwaith yr wythnos dros fis o haf, ‘ag os yn y gauaf aros mewn ystafell gled, a gochel rhag cael gwaith anwyd’ (§ 244). Rhag cryd a mwyth y cymalau rhwbient eli o sebon du, arian byw a bloneg baedd wrth y tân (§ 331), a rhag dolur cymalau o oerfel defnyddient wymon wedi’i ferwi yn nŵr y môr (§ 568)."),
+        ("What did the Red Book give for the palsy?",
+         "Southernwood pounded in a mortar, the juice strained to a small cupful and given to the patient ‘on the dawn of God’s day of Christmas’. The Cymraeg reads ‘Rac y parlis, kymer y brytvn a mortera’ and ‘yggwavr dyd duv nadolic’ (§ 104).",
+         "Beth a roddai’r Llyfr Coch at y parlys?",
+         "Y brytwn wedi’i bwyo mewn morter, a’r sudd wedi’i hidlo i ffiolaid fechan a’i roi i’r claf ar wawr dydd Duw Nadolig: ‘Rac y parlis, kymer y brytvn a mortera. a hidyl y sud ar amkan ffioleit uechan, a dyro yr claf oe yuet yggwavr dyd duv nadolic’ (§ 104)."),
+        ("What were the gout and rheumatism cures of the Welsh countryside?",
+         "Marie Trevelyan records that people named many kinds of gout, flying, running, staying, riding and more; the flying gout was treated by swathing the patient in hay or flax and a sheepskin to sweat, and gout was charmed in a bed or bag of barley under a sheepskin. For rheumatism people carried a raw potato, a lump of sulphur or a weasel’s tooth, and wore red flannel; Elias Owen gives the same potato charm. A cramp ring made from a coffin handle was worn on the finger all night.",
+         "Beth oedd meddyginiaethau cefn gwlad Cymru at y gowt a chryd cymalau?",
+         "Mae Marie Trevelyan yn cofnodi i bobl enwi llawer math o gowt, yr ehedog, y rhedegog, yr arhosol, y marchogol a mwy; trinid y gowt ehedog drwy lapio’r claf mewn gwair neu lin a chroen dafad i chwysu, a swynid y gowt mewn gwely neu sach o haidd dan groen dafad. At gryd cymalau cariai pobl daten amrwd, lwmp o frwmstan neu ddant gwenci, a gwisgo gwlanen goch; mae Elias Owen yn rhoi’r un swyn y daten. Gwisgid modrwy o ddolen arch ar y bys drwy’r nos rhag y cwlwm gwythi."),
+    ],
+}
