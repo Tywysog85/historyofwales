@@ -177,6 +177,17 @@ PICS = {
              'The round shell of the dovecote at Oxwich Castle, photographed 2012',
              'Cragen gron y colomendy yng Nghastell Oxwich, tynnwyd 2012', 3456, 2304)),
     ],
+    # Night 5 (28 Dec 2026): the last page of the DO FIRST list
+    "event-the-silures-defeat-a-legion.html": [
+        ("The hillfort of Llanmelin, a mile north of Caerwent", "Roedd pobl yn byw ym mryngaer Llanmelin",
+         fig('Inside Llanmelin hillfort - geograph.org.uk - 3311300.jpg', 'Jeremy Bolwell', SA2,
+             'Inside Llanmelin hillfort, above Caerwent, in the land of the Silures',
+             'Y tu mewn i fryngaer Llanmelin, uwchben Caer-went, yng ngwlad y Silwriaid', 640, 480)),
+        ("The stone stands today in the church of St Stephen and St Tathan", "Mae’r garreg heddiw yn eglwys Sant Steffan a Sant Tathan",
+         fig('The "Civitas Silurum Stone" - geograph.org.uk - 1160178.jpg', 'Nick Smith', SA2,
+             'The stone of the council of the Silures, honouring Tiberius Claudius Paulinus, in the church at Caerwent',
+             'Carreg cyngor y Silwriaid, sy’n anrhydeddu Tiberius Claudius Paulinus, yn yr eglwys yng Nghaer-went', 480, 640)),
+    ],
 }
 
 

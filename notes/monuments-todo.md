@@ -638,8 +638,8 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Undy Churchyard Cross (Magor with Undy; Cross; SAM MM126; 51.57824,-2.80959) [B]
 
 ### Neath Port Talbot
-- [ ] Court Herbert Cross & Grave Slab (Dyffryn Clydach; Cross; SAM GM207; 51.66335,-3.82187) [A]
-- [ ] Sculptured Cross Llanmihangel Farm (Margam; Cross; SAM GM345; 51.53219,-3.70867) [A]
+- [x] Court Herbert Cross & Grave Slab (Dyffryn Clydach; Cross; SAM GM207; 51.66335,-3.82187) [A]
+- [x] Sculptured Cross Llanmihangel Farm (Margam; Cross; SAM GM345; 51.53219,-3.70867) [A]
 
 ### Newport
 - [x] St. Mary Magdalene's Churchyard Cross, Goldcliff (Goldcliff; Cross; SAM MM313; 51.54362,-2.91666) [B]
@@ -691,7 +691,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] The Scottish Pedlar Wayside Cross (Llanigon; Cross; SAM BR200; 52.04027,-3.12502) [A]
 
 ### Rhondda Cynon Taff
-- [ ] Tarren Deusant Sculptured Rock & Spring (Llantrisant; Decorated stone; SAM GM406; 51.57580,-3.36938) [A]
+- [x] Tarren Deusant Sculptured Rock & Spring (Llantrisant; Decorated stone; SAM GM406; 51.57580,-3.36938) [A]
 
 ### Swansea
 - [x] Cross-Slab from Woodlands, Stout Hall (now in St George's Church, Reynoldston) (Reynoldston; Cross-marked stone; SAM GM089; 51.58848,-4.19621) [B]
@@ -708,8 +708,8 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Cross in St Mary's Churchyard (Llangan; Cross; SAM GM224; 51.50303,-3.50282) [B]
 - [x] Llangan Celtic Cross (Llangan; Cross; SAM GM211; 51.48975,-3.50305) [A]
 - [x] Medieval Cross in Churchyard (Llangan; Cross; SAM GM210; 51.48962,-3.50289) [B]
-- [ ] Penarth Churchyard Cross (Now in St Augustine's Church) (Penarth; Cross; SAM GM227; 51.44154,-3.16936) [B]
-- [ ] Pillar-Cross in Llandough Churchyard (Llandough; Cross; SAM GM209; 51.45218,-3.19879) [B]
+- [x] Penarth Churchyard Cross (Now in St Augustine's Church) (Penarth; Cross; SAM GM227; 51.44154,-3.16936) [B]
+- [x] Pillar-Cross in Llandough Churchyard (Llandough; Cross; SAM GM209; 51.45218,-3.19879) [B]
 - [x] St Bride's Major Churchyard Cross (St. Bride's Major; Cross; SAM GM174; 51.46326,-3.59304) [B]
 
 ### Wrexham
@@ -718,8 +718,8 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 ## Holy wells (14)
 
 ### Ceredigion
-- [ ] Glasffrwd Holy Well (Ystrad Fflur; Holy Well; SAM CD183; 52.26007,-3.81837) [A]
-- [ ] St Ffraed's Well, Cynhawdre (Ystrad Meurig; Holy Well; SAM CD157; 52.28563,-3.94484) [A]
+- [x] Glasffrwd Holy Well (Ystrad Fflur; Holy Well; SAM CD183; 52.26007,-3.81837) [A]
+- [x] St Ffraed's Well, Cynhawdre (Ystrad Meurig; Holy Well; SAM CD157; 52.28563,-3.94484) [A]
 
 ### Conwy
 - [ ] St George's Well, Abergele (Abergele; Holy Well; SAM DE186; 53.26804,-3.53626) [A]
