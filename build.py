@@ -3110,6 +3110,8 @@ _NOT_THIS_PERSON = {
     "red-kites": ("william-jones",), "ynys-hir": ("mary-jones", "jonathan-davies"), "blue-books": ("henry-vaughan",), "wool-and-the-looms": ("thomas-williams-llanidan",),
     "old-churches": ("william-salesbury",), "newport-ship": ("dewi-sant",),
     "welsh-copper-chile": ("robert-owen",), "amlwch-riots-1817": ("david-jones-artist",),
+    "william-jones-monmouth-almshouses": ("william-jones-chartist", "william-jones"), "william-davies-evans-gambit": ("john-evans-waunfawr",),
+    "cwmorthin-lost-quarry-village": ("gwyn-thomas",),
 }
 
 
@@ -3184,7 +3186,8 @@ SITE_HOST = "https://historyofwales.cymru"
 
 def share_row(name):
     """Share buttons for the end of a page (Ifan, 4 Dec 2026): Facebook first, where most readers come from, then the site's own Share button (phone share sheet,
-    WhatsApp, email, copy). The href shares the English address; site.js swaps in the page's own address (Cymraeg pages share the Cymraeg one)."""
+    WhatsApp, email, copy). The href shares the English address; src/welshpages.py gives each
+    Cymraeg page its own address in the finished page, so it is right with no script too (outside audit, 27 Dec 2026, J20)."""
     u = _q(SITE_HOST + ROUTES.url_for(name), safe="")
     return (f'<p class="end-share no-print"><a class="btn fb-share" href="https://www.facebook.com/sharer/sharer.php?u={u}" target="_blank" rel="noopener">'
             f'<span class="fb-f" aria-hidden="true">f</span>{bi("Share on Facebook", "Rhannu ar Facebook")}</a>'
@@ -8267,6 +8270,7 @@ def main():
     pages = {name: HN.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}
     print(HN.report())
     pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # again for the notes in the sources beside the claims
+    pages = WP.cite_en(pages)   # "Cite this page" names the page as its heading now does (src/welshpages.py)
     pages = {name: AB.fix_report_links(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # "Spotted a mistake?" names its own page and language (site check, 26 Nov 2026)
     _cyr_bad = CYR.check(pages)   # never "Cymry (the Cymry (the Welsh))", never the Cymry for the language (site check, 26 Nov 2026)
     if _cyr_bad:

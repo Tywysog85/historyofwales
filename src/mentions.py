@@ -67,6 +67,7 @@ STORY = {
     "story-old-churches.html": {"person-william-salesbury.html": None},
     "story-shoni-and-dai.html": {"person-david-davies-llandinam.html": None, "person-tegid.html": None},
     "story-rebecca-riots.html": {"person-david-davies-llandinam.html": None, "person-tegid.html": None, "person-john-hughes-yuzovka.html": None},
+    "story-william-davies-evans-gambit.html": {"person-john-evans-waunfawr.html": None},   # the captain's father, of St Dogwells
     "story-pontypool-folly.html": {"person-john-evans-waunfawr.html": None},   # the topographical writer
     "story-first-welsh-town-charters.html": {"person-cynfelyn.html": None},
     "story-gilwern-llanelly-hill.html": {"person-lewis-jones-patagonia.html": None},   # the blacksmith

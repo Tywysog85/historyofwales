@@ -93,7 +93,7 @@ TITLE = "William Fuller VC: The Laugharne Man Who Carried His Captain"
 TITLE_CY = "William Fuller VC: Dyn Talacharn a Gariodd Ei Gapten"
 
 P_EN = _own([
-    "On a September morning in 1914, on a hillside above the river Aisne in France, a soldier from Swansea walked out into German machine-gun fire to bring back his wounded captain. He carried him a hundred yards to cover, went back for the captain’s rifle, and stayed with him in a shell-torn barn. For it he became the first Welsh soldier of the First World War to win the Victoria Cross.[[gaz,pcw,spa]]",
+    "On a September morning in 1914, on a hillside above the river Aisne in France, a soldier from Swansea walked out into German machine-gun fire to bring back his wounded captain. He went about a hundred yards to reach him, carried him back to cover, went back for the captain’s rifle, and stayed with him in a shell-torn barn. For it he became the first Welsh soldier of the First World War to win the Victoria Cross.[[gaz,pcw,spa]]",
     "His name was William Charles Fuller. He was born in Laugharne, grew up in the streets of Swansea, and sold fish from a horse and cart for most of his long life. He died at his home in Swansea on 29 December 1974, aged ninety.[[vco,mtv]]",
     "|| Who | William Charles Fuller VC, soldier of the 2nd Battalion, the Welsh Regiment",
     "|| Born | Newbridge, Laugharne, Carmarthenshire, March 1884",
@@ -160,7 +160,7 @@ P_EN = _own([
 ])
 
 P_CY = _own([
-    "Ar fore o Fedi yn 1914, ar lethr uwchlaw afon Aisne yn Ffrainc, cerddodd milwr o Abertawe allan i dân gynnau peiriant yr Almaenwyr i ddod â’i gapten clwyfedig yn ôl. Fe’i cariodd ganllath i gysgod, aeth yn ôl i nôl reiffl y capten, ac arhosodd gydag ef mewn ysgubor a rwygwyd gan y sielau. Am hynny ef oedd y milwr cyntaf o Gymru yn y Rhyfel Byd Cyntaf i ennill Croes Victoria.[[gaz,pcw,spa]]",
+    "Ar fore o Fedi yn 1914, ar lethr uwchlaw afon Aisne yn Ffrainc, cerddodd milwr o Abertawe allan i dân gynnau peiriant yr Almaenwyr i ddod â’i gapten clwyfedig yn ôl. Aeth tua chanllath i’w gyrraedd, fe’i cariodd yn ôl i gysgod, aeth yn ôl i nôl reiffl y capten, ac arhosodd gydag ef mewn ysgubor a rwygwyd gan y sielau. Am hynny ef oedd y milwr cyntaf o Gymru yn y Rhyfel Byd Cyntaf i ennill Croes Victoria.[[gaz,pcw,spa]]",
     "William Charles Fuller oedd ei enw. Fe’i ganed yn Nhalacharn, fe’i magwyd yn strydoedd Abertawe, a bu’n gwerthu pysgod o drol a cheffyl am y rhan fwyaf o’i oes hir. Bu farw yn ei gartref yn Abertawe ar 29 Rhagfyr 1974, yn naw deg oed.[[vco,mtv]]",
     "|| Pwy | William Charles Fuller VC, milwr yn 2il Fataliwn Catrawd Cymru (the Welsh Regiment)",
     "|| Ganed | Newbridge, Talacharn, Sir Gaerfyrddin, Mawrth 1884",
@@ -212,7 +212,7 @@ P_CY = _own([
     "Yn ôl yn Abertawe, enillodd William Fuller ei fywoliaeth â throl bysgod a dynnid gan geffyl, a daeth yn wyneb cyfarwydd yn y dref.[[spa,vco]] Daliodd ati â’i ganeris, a bu’n magu ac yn rasio milgwn hefyd. Bu’r teulu’n byw yn Evans Terrace, yna yn West Cross yn y Mwmbwls, ac yn ddiweddarach yn 55 Westbury Street, Abertawe.[[vco]]",
     "-> town-mumbles.html | Y Mwmbwls",
     "Roedd yn achubwr o hyd. Ar 7 Mehefin 1938 cafodd dau fachgen eu dal ar fanc tywod gan y llanw a syrthio i’r môr. Aeth William Fuller, yn bedair ar ddeg a deugain oed erbyn hynny, i’r dŵr a’u hachub ill dau.[[mtv,vco,spa]]",
-    "Pan ddaeth rhyfel eto yn 1939 gwasanaethodd ei dref unwaith yn rhagor, yn warden cyrchoedd awyr yn Abertawe.[[vco,spa]] Gwisgai, yn ogystal â’i Groes Victoria, Seren 1914 gyda’i chlasb am yr ymladd rhwng 5 Awst a 22 Tachwedd 1914, Medal Rhyfel Prydain a Medal y Fuddugoliaeth gyda deilen dderw cael ei enwi mewn adroddiadau, a medalau coroni’r Brenin Siôr VI yn 1937 a’r Frenhines Elizabeth II yn 1953.[[vco,vcuk]]",
+    "Pan ddaeth rhyfel eto yn 1939 gwasanaethodd ei dref unwaith yn rhagor, yn warden cyrchoedd awyr yn Abertawe.[[vco,spa]] Gwisgai, yn ogystal â’i Groes Victoria, Seren 1914 gyda’i chlasb am yr ymladd rhwng 5 Awst a 22 Tachwedd 1914, Medal Rhyfel Prydain a Medal y Fuddugoliaeth gyda deilen dderw am gael ei enwi mewn adroddiadau swyddogol o’r maes, a medalau coroni’r Brenin Siôr VI yn 1937 a’r Frenhines Elizabeth II yn 1953.[[vco,vcuk]]",
     "## 29 Rhagfyr 1974",
     "Bu farw William Charles Fuller yn ei gartref, 55 Westbury Street, Abertawe, ar 29 Rhagfyr 1974. Roedd yn naw deg oed.[[vco,mtv]] Ar 2 Ionawr 1975 fe’i rhoddwyd i orwedd ym Mynwent Ystumllwynarth, ar Newton Road yn y Mwmbwls, yn Adran R, bedd 373. Mae ei wraig, mab a merch, a fuasai i gyd farw o’i flaen, yn gorwedd yn yr un bedd.[[mtv,ccc]]",
     "Am ddeng mlynedd ar hugain ni safai carreg fedd drosto. Dim ond fâs fach ddu heb enw arni, a roddwyd yno gan ei gymdogion, a nodai’r bedd.[[vcuk]] Yna daeth hanesydd lleol ar ei draws wrth astudio Croes Victoria, ac adroddodd papur newydd lleol yr hanes. Daeth aelodau o deulu Fuller ymlaen, ac yn 2005 codwyd carreg fedd dros fedd Croes Victoria Gymreig gyntaf y Rhyfel Byd Cyntaf.[[vcuk,vco]]",

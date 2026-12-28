@@ -35,6 +35,9 @@ CITES = dict([
          "Cofnodion yr Haberdashers, yr ewyllys, y breintlythyrau, y rheolau, a hanes yr ysgol a’r elusendai hyd 1898.", _WAR),
     _src("hab", "The Haberdashers’ Company", "Cwmni’r Haberdashers", "Our Original Benefactors: William Jones", "The Haberdashers’ Company, London", "Cwmni’r Haberdashers, Llundain",
          "Born in Newland in 1545; wool and linen at Hamburg and Stade; the richest merchant there.", "Ganed yn Newland yn 1545; gwlân a lliain yn Hamburg a Stade; y marsiandïwr cyfoethocaf yno.", _HAB),
+    _src("est", "Estyn, 2026", "Estyn, 2026", "Inspection Report: Haberdashers’ Monmouth School, 2026", "Estyn", "Estyn",
+         "The boys’, girls’ and preparatory schools were merged in September 2024.", "Unwyd ysgolion y bechgyn a’r merched a’r ysgol baratoi ym mis Medi 2024.",
+         "https://www.estyn.llyw.cymru/app/uploads/2026/03/Inspection-report-Haberdashers-Monmouth-School-2026-1.pdf"),
     _src("vch", "Victoria County History, Gloucestershire", "Victoria County History, Swydd Gaerloyw", "Newland, in A History of the County of Gloucester, volume 5", "Victoria County History, British History Online", "Victoria County History, British History Online",
          "The almshouses and the lecturer at Newland, from 1615 to 1992.", "Yr elusendai a’r darlithydd yn Newland, o 1615 hyd 1992.", _VCH),
     _src("cadw", "Cadw, listed building 2245", "Cadw, adeilad rhestredig 2245", "Jones Almshouses, Monmouth", "Cadw", "Cadw",
@@ -106,7 +109,7 @@ P_EN = _own([
     "-> town-pontypool.html | Pontypool, the town of iron and japanware",
     "In 1961 the old people of Monmouth moved to new almshouses near by, in Whitecross Street, and the school took the red houses for itself.[[cadw]] At Newland the row beside the churchyard was still lived in. There were eleven almspeople there in 1992.[[vch]]",
     "## Still Paying",
-    "The foundation in his name still helps to pay for the schools at Monmouth. The Master of the Haberdashers has a seat on the committees that govern them, and members of the Company come down to visit, as Mr Davies and Mr Nicoll did.[[hms]] The Company reckons that sixty-five thousand boys and girls have been through them.[[hab]]",
+    "The foundation in his name still helps to pay for education at Monmouth. In September 2024 the boys’ and girls’ schools were joined as one school for both, Haberdashers’ Monmouth School.[[est]] The Master of the Haberdashers has a seat on its governing committees, and members of the Company come down to visit, as Mr Davies and Mr Nicoll did.[[hms]] The Company reckons that sixty-five thousand boys and girls have been through its schools at Monmouth.[[hab]]",
     "He never saw any of it. He did not see the houses or the school, nor any of the twenty in their gowns. He arranged it by letter, from a lodging in a German port, for a small town between the Monnow and the Wye where he had once been a poor lad. Monmouth had let him go for ten groats, and he sent it nine thousand pounds.",
 ])
 
@@ -148,7 +151,7 @@ P_CY = _own([
     "Codwyd yr elusendai yn Newland yn 1616 a 1617, yn rhes hir, isel wrth ochr y fynwent. Roedd un ar bymtheg o hen bobl yn byw ynddynt, a darlithydd i ofalu amdanynt ac i bregethu.[[vch,war]]",
     "## Gŵn Adeg y Nadolig",
     "Gwnaed rheolau Trefynwy ym Mawrth 1616, a dyna’r flwyddyn sydd ar y garreg.[[war,cadw]] Hen bobl oedd yr ugain i fod, yn ddynion a merched, yn sengl ac yn onest eu buchedd, o’r dref os ceid digon yno, ac os na cheid, o’r sir. Câi pob un dŷ iddo’i hun, neu iddi’i hun, a gardd y tu ôl iddo. Câi pob un hanner coron yr wythnos, sef cymaint ag a gâi labrwr am bum niwrnod o waith. Bob Nadolig roedd gŵn brethyn newydd, a bathodyn arian ar ei lawes. Pan fyddai un ohonynt farw âi’r gŵn a’r bathodyn i’r nesaf.[[war]]",
-    "Nid oeddent i feddwi na mynychu’r tafarnau, na chweryla, ac roedd yn rhaid iddynt fynd i’r eglwys gyda’i gilydd. Costiai’r trosedd cyntaf arian wythnos a’r ail arian mis, a rhennid ef rhwng y lleill.[[war]]",
+    "Nid oeddent i feddwi na mynychu’r tafarnau, na chweryla, ac roedd yn rhaid iddynt fynd i’r eglwys gyda’i gilydd. Costiai’r drosedd gyntaf arian wythnos a’r ail arian mis, a rhennid ef rhwng y lleill.[[war]]",
     "Bu rhai ohonynt fyw’n hir iawn. Bu Sarah Price farw yno yn 1791 yn gant a thair oed. Yn hanner cant ni allai weld heb sbectol, ond daeth ei golwg yn ôl wrth iddi heneiddio. Yn ei dyddiau olaf gallai roi edau yn y nodwydd feinaf a wneid.[[war]]",
     "## Saith o’r Gloch y Bore",
     "Agorodd yr ysgol yn 1615. John Owen oedd enw’r prifathro cyntaf, a’i gynorthwyydd oedd Richard Owen, myfyriwr o Goleg Iesu, Rhydychen, y gofynnodd maer a phobl Trefynwy amdano. Y pregethwr oedd Richard Sedgwick, a fuasai’n pregethu i’r marsiandïwyr yn Hamburg ac a ddaeth am mai dyna oedd dymuniad William Jones. Ddwywaith y flwyddyn roedd i fynd i’r ysgol a holi’r bechgyn.[[war]] Roedd yn rhad ac am ddim. Deuai’r bechgyn am saith y bore, yn lân, a phan fyddai’n dywyll deuent â’u canhwyllau eu hunain. Gweithient hyd un ar ddeg, ac eto ar ôl cinio hyd bump. Cyn mynd i ginio roedd yn rhaid iddynt gyfieithu darn o’r Testament Newydd o’r Roeg neu’r Lladin.[[war]]",
@@ -164,7 +167,7 @@ P_CY = _own([
     "-> town-pontypool.html | Pont-y-pŵl, tref yr haearn a’r gwaith japan",
     "Yn 1961 symudodd hen bobl Trefynwy i elusendai newydd gerllaw, yn Whitecross Street, a chymerodd yr ysgol y tai cochion iddi ei hun.[[cadw]] Yn Newland roedd pobl yn byw o hyd yn y rhes wrth y fynwent. Roedd un ar ddeg yno yn 1992.[[vch]]",
     "## Yn Dal i Dalu",
-    "Mae’r sefydliad yn ei enw yn dal i helpu i dalu am yr ysgolion yn Nhrefynwy. Mae gan Feistr yr Haberdashers sedd ar y pwyllgorau sy’n eu llywodraethu, a daw aelodau’r Cwmni i lawr i ymweld, fel y gwnaeth Mr Davies a Mr Nicoll.[[hms]] Yn ôl amcangyfrif y Cwmni bu pum mil a thrigain o fechgyn a merched drwyddynt.[[hab]]",
+    "Mae’r sefydliad yn ei enw yn dal i helpu i dalu am addysg yn Nhrefynwy. Ym mis Medi 2024 unwyd ysgolion y bechgyn a’r merched yn un ysgol i’r ddau, Haberdashers’ Monmouth School.[[est]] Mae gan Feistr yr Haberdashers sedd ar ei phwyllgorau llywodraethu, a daw aelodau’r Cwmni i lawr i ymweld, fel y gwnaeth Mr Davies a Mr Nicoll.[[hms]] Yn ôl amcangyfrif y Cwmni bu pum mil a thrigain o fechgyn a merched drwy ei ysgolion yn Nhrefynwy.[[hab]]",
     "Ni welodd ef ddim o hyn. Ni welodd na’r tai na’r ysgol, na’r un o’r ugain yn eu gynau. Trefnodd y cwbl drwy lythyr, o lety mewn porthladd yn yr Almaen, i dref fechan rhwng Mynwy a Gwy lle buasai unwaith yn llanc tlawd. Roedd Trefynwy wedi gadael iddo fynd am ddeg grôt, ac anfonodd yntau naw mil o bunnoedd iddi.",
 ])
 

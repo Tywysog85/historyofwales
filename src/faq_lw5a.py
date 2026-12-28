@@ -29,8 +29,8 @@ FAQ = {
          "Beth yw Tribiwnlys y Gymraeg?",
          "Wedi’i sefydlu gan y Mesur, mae’n gwrando apeliadau yn erbyn penderfyniadau’r Comisiynydd ar y safonau. Ei Lywydd cyntaf oedd Keith Bush CF, a benodwyd ym mis Awst 2014; daeth ei ran o’r Mesur i rym yn llawn ar 1 Ebrill 2015 a’i reolau ar 30 Ebrill 2015."),
         ("How did the Measure build on the Acts of 1967 and 1993?",
-         "The Welsh Language Act 1967 allowed Cymraeg in the courts of Wales, and the Act of 1993 set up the Welsh Language Board and the principle that Welsh and English be treated on a basis of equality. Neither said that Cymraeg was official; the Measure of 2011, the first of the three made in Wales, said it in law.",
+         "The Welsh Language Act 1967 widened the right to speak Cymraeg in the courts of Wales, and the Act of 1993 set up the Welsh Language Board and the principle that Welsh and English be treated on a basis of equality. Neither said that Cymraeg was official; the Measure of 2011, the first of the three made in Wales, said it in law.",
          "Sut yr adeiladodd y Mesur ar Ddeddfau 1967 a 1993?",
-         "Caniataodd Deddf yr Iaith Gymraeg 1967 y Gymraeg yn llysoedd Cymru, a sefydlodd Deddf 1993 Fwrdd yr Iaith Gymraeg a’r egwyddor y dylid trin y Gymraeg a’r Saesneg ar sail cydraddoldeb. Ni ddywedodd yr un o’r ddwy fod y Gymraeg yn swyddogol; Mesur 2011, y cyntaf o’r tri a wnaed yng Nghymru, a’i dywedodd yn y gyfraith."),
+         "Estynnodd Deddf yr Iaith Gymraeg 1967 yr hawl i siarad Cymraeg yn llysoedd Cymru, a sefydlodd Deddf 1993 Fwrdd yr Iaith Gymraeg a’r egwyddor y dylid trin y Gymraeg a’r Saesneg ar sail cydraddoldeb. Ni ddywedodd yr un o’r ddwy fod y Gymraeg yn swyddogol; Mesur 2011, y cyntaf o’r tri a wnaed yng Nghymru, a’i dywedodd yn y gyfraith."),
     ],
 }

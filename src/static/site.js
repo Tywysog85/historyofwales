@@ -770,7 +770,8 @@ window.HCfoldOnPhones = function (els, query) {
   var day = now.getDate() + " " + M[now.getMonth()] + " " + now.getFullYear();
   Array.prototype.forEach.call(box.querySelectorAll(".ct-txt > span"), function (s) {
     var w = s.classList.contains("l-cy");
-    if (t && s.querySelector(".ct-t")) s.querySelector(".ct-t").textContent = t;
+    var ct = s.querySelector(".ct-t");
+    if (t && ct && !ct.hasAttribute("data-keep")) ct.textContent = t;   /* data-keep: the build has set the page's own heading */
     s.querySelector(".ct-u").textContent = url;
     s.querySelector(".ct-a").textContent = w ? " (gwelwyd " + day + ")" : " (accessed " + day + ")";
   });

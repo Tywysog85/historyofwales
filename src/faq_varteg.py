@@ -17,7 +17,7 @@ FAQ = {
         ("What is left of the British Ironworks today?",
          "Three protected buildings: the air furnace for re-melting cast iron (scheduled monument MM221), the only one known in Wales; the Cornish pumping engine house of 1845 (MM216); and the office and foundry quadrangle, listed grade II*, the most complete of its kind in Wales. All three have been damaged since they were protected.",
          "Beth sydd ar ôl o Waith Haearn y British heddiw?",
-         "Tri adeilad gwarchodedig: y ffwrnais aer i ailoddi haearn bwrw (heneb gofrestredig MM221), yr unig un y gwyddys amdani yng Nghymru; tŷ injan bwmpio Cernywaidd 1845 (MM216); a chwadrangl y swyddfeydd a’r ffowndri, rhestredig gradd II*, y mwyaf cyflawn o’i fath yng Nghymru. Mae’r tri wedi’u difrodi ers eu gwarchod."),
+         "Tri adeilad gwarchodedig: y ffwrnais aer i aildoddi haearn bwrw (heneb gofrestredig MM221), yr unig un y gwyddys amdani yng Nghymru; tŷ injan bwmpio Cernywaidd 1845 (MM216); a chwadrangl y swyddfeydd a’r ffowndri, rhestredig gradd II*, y mwyaf cyflawn o’i fath yng Nghymru. Mae’r tri wedi’u difrodi ers eu gwarchod."),
         ("When did coal mining end at Varteg Hill?",
          "John Vipond opened the Varteg Hill workings in 1860. The National Coal Board joined them to Deakins Slope, the Lower Varteg Colliery, in 1947; closure was authorised in June 1956 and coal stopped on 26 January 1957. Opencast working after the Second World War dug away much of the mountain.",
          "Pryd daeth cloddio glo i ben ar Fryn y Farteg?",
