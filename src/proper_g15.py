@@ -294,7 +294,7 @@ CITES["g15-walesonline-teilo"] = dict(short=("WalesOnline, 2018", "WalesOnline, 
 CITES["g15-bbc-johnes-bombing"] = dict(short=("BBC Wales History", "BBC Cymru, Hanes"), t="Bombing raids in Wales",
     by=("Dr Martin Johnes, University of Wales Swansea, for BBC Wales History", "Dr Martin Johnes, Prifysgol Cymru Abertawe, i BBC Cymru, Hanes"),
     note=("In wartime Wales those with gardens often built Anderson shelters, while others had to use crowded public shelters, and from late 1940 Morrison shelters, little more than a steel table, were brought in; Swansea suffered the most intense attack in Wales when a three-night raid in February 1941 destroyed half the town’s centre.",
-          "Yng Nghymru adeg y rhyfel byddai’r rhai a chanddynt erddi yn aml yn codi lloches Anderson, tra bu’n rhaid i eraill ddefnyddio lochesi cyhoeddus llawn dop, ac o ddiwedd 1940 daeth lochesi Morrison, fawr mwy na bwrdd dur; Abertawe a ddioddefodd yr ymosodiad ffyrnicaf yng Nghymru pan ddinistriodd cyrch tair noson ym mis Chwefror 1941 hanner canol y dref."),
+          "Yng Nghymru adeg y rhyfel byddai’r rhai a chanddynt erddi yn aml yn codi lloches Anderson, tra bu’n rhaid i eraill ddefnyddio llochesi cyhoeddus llawn dop, ac o ddiwedd 1940 daeth llochesi Morrison, fawr mwy na bwrdd dur; Abertawe a ddioddefodd yr ymosodiad ffyrnicaf yng Nghymru pan ddinistriodd cyrch tair noson ym mis Chwefror 1941 hanner canol y dref."),
     url="https://www.bbc.co.uk/wales/history/sites/themes/periods/ww2_bombing.shtml", lang="en")
 CITES["g15-dt-returnjourney"] = dict(short=("DylanThomas.com", "DylanThomas.com"), t="‘Return Journey’ and the Three Nights Blitz",
     by=("Chris Williams, DylanThomas.com, 24 January 2022", "Chris Williams, DylanThomas.com, 24 Ionawr 2022"),
