@@ -9,7 +9,7 @@
 #   "E. L. B." (Rev. E. L. Barnwell), "Cochwillan, Caernarvonshire. No. II", same volume, pp. 303-305
 #     (/tmp/ac/1866.txt ~19166-19290).
 #   Harold Hughes, "Cochwillan, Caernarvonshire", Archaeologia Cambrensis, fifth series, vol. 13 (1896), pp. 20-28
-#     (archaeologiacamb1896unse; /tmp/ac/1896.txt ~1228-1790). Pre-1900 too.
+#     (sim_archaeologia-cambrensis_1896-01_13_49; /tmp/ac/1896.txt ~1228-1790). Pre-1900 too.
 #   Cadw listed building 3653, Cochwillan, Grade I, listed 22 February 1952 (britishlistedbuildings.co.uk mirror).
 #   Dictionary of Welsh Biography: Glyn Roberts, WILLIAMS family of Cochwillan (s1-WILL-COC-1389) and GRIFFITH of
 #     Penrhyn (s1-GRIF-PEN-1300); Barbara Dew Roberts, WILLIAMS, JOHN (1582-1650) (s-WILL-JOH-1582); Ellis Davies,
@@ -33,7 +33,7 @@ _B, _W = "b", "w"  # same as refs.B, W
 _SA2 = ("CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0")
 _PD = ("Public domain", "https://creativecommons.org/publicdomain/mark/1.0/")
 _AC66 = "https://archive.org/details/archaeologiacamb1866unse"
-_AC96 = "https://archive.org/details/archaeologiacamb1896unse"
+_AC96 = "https://archive.org/details/sim_archaeologia-cambrensis_1896-01_13_49"
 _CADW = "https://britishlistedbuildings.co.uk/300003653-cochwillan-llanllechid"
 _DWB_COC = "https://biography.wales/article/s1-WILL-COC-1389"
 _DWB_PEN = "https://biography.wales/article/s1-GRIF-PEN-1300"
