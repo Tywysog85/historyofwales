@@ -246,8 +246,8 @@ add("Q2630723", "welsh", "Sir William ap Thomas and his son William Herbert, Ear
 add("Q24660542", "welsh", "The lords of Afan", "Arglwyddi Afan", "12th–13th century",
     "The stone court of the heirs of Iestyn ap Gwrgant above Cwm Baglan.", "Llys carreg etifeddion Iestyn ap Gwrgant uwchben Cwm Baglan.",
     ["place-plas-baglan.html", "story-lords-of-afan.html"])
-add("Q13126930", "norman", "Gilbert de Clare", "Gilbert de Clare", "about 1110",
-    "A castle on the Castle Hill above the Meurig, taken and retaken by the princes of Deheubarth and Gwynedd.", "Castell ar Fryn y Castell uwchben y Meurig, a enillwyd ac a ail-enillwyd gan dywysogion Deheubarth a Gwynedd.",
+add("Q13126930", "norman", "Gilbert fitz Richard of Clare", "Gilbert fitz Richard o Clare", "about 1110",
+    "A castle on the Castle Hill at Ystrad Meurig, fought over for almost a century by the princes of Gwynedd and Deheubarth.", "Castell ar Fryn y Castell yn Ystrad Meurig, yr ymladdodd tywysogion Gwynedd a Deheubarth drosto am bron i ganrif.",
     ["place-ystrad-meurig-castle.html", "place-ystrad-meurig.html"])
 add("Q13126926", "welsh", "Maelgwn ap Rhys and Maelgwn Fychan", "Maelgwn ap Rhys a Maelgwn Fychan", "1233",
     "A motte by the Aeron, begun by Maelgwn ap Rhys, son of the Lord Rhys, and finished by his son Maelgwn Fychan in 1233.", "Mwnt ger Aeron, a ddechreuwyd gan Faelgwn ap Rhys, mab yr Arglwydd Rhys, ac a orffennwyd gan ei fab Maelgwn Fychan yn 1233.",

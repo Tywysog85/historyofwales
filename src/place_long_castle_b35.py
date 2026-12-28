@@ -804,6 +804,8 @@ PLACES = [
 ]
 
 PHOTOS = {
+    "tredustan-motte": ("Trefeca 1 (Cartrefi Cymru OME).jpg", "Trefeca, near Tredustan in the parish of Talgarth, from Owen M. Edwards’s Cartrefi Cymru, 1896",
+                        "Trefeca, ger Tredwstan ym mhlwyf Talgarth, o Cartrefi Cymru Owen M. Edwards, 1896", "Owen Morgan Edwards, public domain"),
     "ystrad-meurig-castle": ("Church of St John, Ystrad Meurig - geograph.org.uk - 2730421.jpg",
                                  "St John’s church, Ystrad Meurig, in the village beside the Castle Hill",
                                  "Eglwys Sant Ioan, Ystrad Meurig, yn y pentref wrth ymyl Bryn y Castell",
