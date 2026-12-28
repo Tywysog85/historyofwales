@@ -195,6 +195,9 @@ PLACE_PHOTOS.update({
     # day 15 (25 December 2026): the houses (src/place_long_revival_d.py), pictures from _research/day15/pictures.json
     "gregynog": ("Gregynog Hall, Tregynon, near Newtown, Powys, Wales, UK.jpg", "Gregynog Hall at Tregynon, near Newtown, the home of Gwendoline and Margaret Davies from 1920", "Neuadd Gregynog yn Nhregynon, ger y Drenewydd, cartref Gwendoline a Margaret Davies o 1920", "Broneirion, CC BY-SA 3.0"),
     "plas-yn-rhiw": ("Plas yn Rhiw, National Trust.jpg", "Plas yn Rhiw on the hillside of Llŷn, with its veranda of 1820", "Plas yn Rhiw ar lethr Llŷn, â’i feranda o 1820", "AndyScott, CC BY-SA 4.0"),
+    # day 16 (28 December 2026): the gardens (src/place_long_revival_e.py), pictures from _research/day16/pictures.json
+    "portmeirion": ("Central Piazza, Portmeirion - geograph.org.uk - 7102401.jpg", "The Central Piazza at Portmeirion, the public garden at the heart of Clough Williams-Ellis’s village", "Y Piazza Canolog ym Mhortmeirion, yr ardd gyhoeddus yng nghanol pentref Clough Williams-Ellis", "David Dixon, CC BY-SA 2.0"),
+    "bodnant": ("At Bodnant Garden 2020 019.jpg", "Bodnant Garden in the Conwy valley", "Gardd Bodnant yn nyffryn Conwy", "Mike Peel (www.mikepeel.net), CC BY-SA 4.0"),
 })
 
 # Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}
