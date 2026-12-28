@@ -67,7 +67,7 @@ CITES = dict([
     _c("t1223s7-genuki-tudfil", ("GENUKI", "GENUKI"), "Coedpoeth, St Tudfil",
        ("GENUKI: UK and Ireland Genealogy, Denbighshire pages", "GENUKI: Achyddiaeth y DU ac Iwerddon, tudalennau Sir Ddinbych"),
        ("An ‘iron church’ was opened in Coedpoeth on 16 June 1875; the new stone-built church, dedicated to St Tudfyl, was consecrated on 11 August 1895 as a chapel of ease within the ecclesiastical parish of Minera.",
-        "Agorwyd ‘eglwys haearn’ yng Nghoedpoeth ar 16 Mehefin 1875; cysegrwyd yr eglwys garreg newydd, i Sant Tudful, ar 11 Awst 1895 yn gapel anwes o fewn plwyf eglwysig Mwynglawdd."),
+        "Agorwyd ‘eglwys haearn’ yng Nghoedpoeth ar 16 Mehefin 1875; cysegrwyd yr eglwys garreg newydd, i Santes Tudful, ar 11 Awst 1895 yn gapel anwes o fewn plwyf eglwysig Mwynglawdd."),
        "https://www.genuki.org.uk/big/wal/DEN/Wrexham/CoedpoethStTudfil"),
     _c("t1223s7-itb-tudfil", ("Imaging the Bible in Wales", "Darlunio’r Beibl yng Nghymru"), "Church of St Tudfil, Coedpoeth, Wrexham",
        ("Imaging the Bible in Wales, National Library of Wales (Martin Crampin)", "Darlunio’r Beibl yng Nghymru, Llyfrgell Genedlaethol Cymru (Martin Crampin)"),

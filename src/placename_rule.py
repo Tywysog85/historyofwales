@@ -155,7 +155,7 @@ def fix_html(html, page="", skip_ranges=()):
         nonlocal quote
         s = html[a:b]
         skipped = any(x <= a < y for x, y in skip_ranges) or any(sk for _, sk in stack)
-        if skipped:
+        if skipped or re.search(r"\bin full <a [^<>]*>$", html[max(0, a - 200):a]):   # "in full <a>Y Gelli Gandryll</a>": the full Cymraeg name itself (audit 28 Dec 2026, J203)
             parts.append(s)
             return
         pieces, quote = CYR._split_quotes(s, quote)

@@ -720,3 +720,8 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills as of 27 December 2026, evening (word for word)**
 
 - Checkers fix wrong cites, Substack page ideas, true negative facts to Ifan first, "3.5 m square" in Cymraeg, namesakes in long reads, writers and time limits, sport lead pictures, place names with "Welsh", long-read top picture captions, pages that can't reach 10 minutes, monument standing brief, finishing a stopped batch, Cymraeg buttons on the PC models and Cwmhir: lines 3985–3998
+
+**New skills as of 28 December 2026, evening (word for word)**
+
+- Auto-links and the PC photos build, weekly link check, two-hop .html names, applying long audits, namesake cards and links, live check, private registers, royal rolls, gallery pictures, London Gazette, Commons-only scans, busy machine writers, ancientmonuments.uk, "the Welsh" meaning a text, Brut years vs Lloyd, short titles, woven page sources, fan sites, resuming writers, Peniarth 20 and Welsh Journals, home page Google summary, Camelot, Commons 429, battle page links, death-year audit: lines 4002–4026
+- SKILLS.md short forms of 27 Dec: lines 4030–4032

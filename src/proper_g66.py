@@ -90,7 +90,7 @@ CITES["g66-bbc-bafta-2025"] = dict(short=("BBC News, 2025", "BBC News, 2025"), t
 CITES["g66-bbc-rjones-stdavid"] = dict(short=("BBC News, 2025", "BBC News, 2025"), t="Gavin & Stacey: Ruth Jones to receive special St David Award",
     by=("BBC News, 2025", "BBC News, 2025"),
     note=("Ruth Jones, from Bridgend, received the First Minister’s Special Award at the St David Awards; she went to Porthcawl Comprehensive, where she became friends with Rob Brydon, studied drama at Warwick and worked in BBC Wales comedy; with James Corden, whom she met on Fat Friends, she created Gavin and Stacey on BBC Three in 2007, and she went on to star in Stella and has published four novels.",
-          "Derbyniodd Ruth Jones, o Ben-y-bont ar Ogwr, Wobr Arbennig y Prif Weinidog yng Ngwobrau Dewi Sant; aeth i Ysgol Gyfun Porthcawl, lle daeth yn ffrindiau â Rob Brydon, astudiodd ddrama yn Warwick a gweithiodd ar gomedi BBC Cymru; gyda James Corden, a gyfarfu ar Fat Friends, creodd Gavin and Stacey ar BBC Three yn 2007, ac aeth ymlaen i serennu yn Stella a chyhoeddi pedair nofel."),
+          "Derbyniodd Ruth Jones, o Ben-y-bont ar Ogwr, Wobr Arbennig y Prif Weinidog yng Ngwobrau Dewi Sant; aeth i Ysgol Gyfun Porthcawl, lle daeth yn ffrindiau â Rob Brydon, astudiodd ddrama yn Warwick a gweithiodd ar gomedi BBC Cymru; gyda James Corden, y cyfarfu ag ef ar Fat Friends, creodd Gavin and Stacey ar BBC Three yn 2007, ac aeth ymlaen i serennu yn Stella a chyhoeddi pedair nofel."),
     url="https://www.bbc.co.uk/news/articles/c5y01z81nqxo", lang="en")
 
 # ---- Rob Brydon

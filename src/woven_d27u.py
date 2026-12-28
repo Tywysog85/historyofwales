@@ -98,8 +98,8 @@ WOVEN["person:owain-tudur"] = dict(
  'church at Llanfaes after the dissolution.[[cite:g23-cadw-penmynydd-church]]',
  'Lewis described the knight in armour and his lady, with angels at their heads and lions at their feet, and noted '
  'that Queen Victoria gave £50 for the Tudor chapel.[[cite:f14b-lewis-penm]] Gronw was the uncle of Owain Tudur, and '
- 'so a great-great-uncle of Henry VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] The chapel window, of the early '
- 'fifteenth century, shows a Tudor rose with a motto that plays on the family name: ‘Undeb fel rhosyn yw ar lan '
+ 'so a great-great-uncle of Henry VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] The chapel window opening dates from the '
+ 'early fifteenth century. Its later stained glass, remade around 2007, shows a Tudor rose with a motto that plays on the family name: ‘Undeb fel rhosyn yw ar lan '
  'afonydd ac fel tŷ dur ar ben y mynydd’, union is like a rose on a river bank and like a house of steel on a '
  'mountain top.[[cite:g23-cadw-penmynydd-church]]',
  'The Tudors of Penmynydd were patrons of the greatest poets of Wales. Iolo Goch sang an elegy on Tudur Fychan, who '
@@ -240,8 +240,8 @@ WOVEN["person:owain-tudur"] = dict(
  'brodyr yn Llan-faes ar ôl y diddymu.[[cite:g23-cadw-penmynydd-church]]',
  'Disgrifiodd Lewis y marchog mewn arfwisg a’i arglwyddes, gydag angylion wrth eu pennau a llewod wrth eu traed, a '
  'nododd i’r Frenhines Victoria roi £50 i gapel y Tuduriaid.[[cite:f14b-lewis-penm]] Roedd Gronw’n ewythr i Owain '
- 'Tudur, ac felly’n hen hen ewythr i Harri VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] Mae ffenestr y capel, o '
- 'ddechrau’r bymthegfed ganrif, yn dangos rhosyn Tuduraidd gydag arwyddair sy’n chwarae ar enw’r teulu: ‘Undeb fel '
+ 'Tudur, ac felly’n hen hen ewythr i Harri VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] Mae agoriad ffenestr y capel yn '
+ 'dyddio o ddechrau’r bymthegfed ganrif. Mae’r gwydr lliw diweddarach, a ailwnaed tua 2007, yn dangos rhosyn Tuduraidd gydag arwyddair sy’n chwarae ar enw’r teulu: ‘Undeb fel '
  'rhosyn yw ar lan afonydd ac fel tŷ dur ar ben y mynydd’.[[cite:g23-cadw-penmynydd-church]]',
  'Roedd Tuduriaid Penmynydd yn noddwyr i feirdd mwyaf Cymru. Canodd Iolo Goch farwnad i Dudur Fychan, a fu farw yn '
  '1367, ac un arall i feibion Tudur, Ednyfed a Gronwy.[[cite:fin2-dwb-iologoch]]',
@@ -1002,7 +1002,7 @@ WOVEN["person:llywelyn-sion"] = dict(
  'this from the cywyddau that passed between him and his fellow poet Siôn Mawddwy, and tells how the post brought '
  'him into the company of the gentry of the county, who welcomed him into their houses and opened their libraries to '
  'him.[[cite:ls-barddas-memoir]]',
- 'One of them was Sir Edward Mansel of Margam, who wrote an account of the conquest of Glamorgan about 1591 and '
+ 'Sir Edward Mansel of Margam, in his account of the conquest of Glamorgan written about 1591, '
  'spoke of “Lewelyn John” as a careful and respected writer. Siôn Bradford, a Glamorgan bard of the eighteenth century, described him as a man who did well in the world by selling copies of manuscripts, in poetry and prose, and who won the respect of '
  'every class of people by it.[[cite:ls-barddas-memoir]]',
  'Sir Edward Mansel was himself, the memoir adds, a diligent collector of old Welsh manuscripts, and the two men '
