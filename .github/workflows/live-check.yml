@@ -1,8 +1,9 @@
 name: Live site check
 
 # Every day at 09:30 (UTC, which is 09:30 UK in winter and 10:30 in summer), and by hand from the Actions tab.
-# Moved back from Ifan's PC on 14 Dec 2026 (Ifan, 9 Dec: "move just those two back"). Builds main and compares
-# every page with what historyofwales.cymru serves (tools/live_check.py), to show that everything merged is live.
+# Moved back from Ifan's PC on 14 Dec 2026 (Ifan, 9 Dec: "move just those two back"). Builds the published
+# commit (/version.txt; main if that cannot be read) and compares every page with what historyofwales.cymru serves
+# (tools/live_check.py): words, photos, links, sources, titles, share pictures and structured data (28 Dec 2026).
 # It never emails: when a page is missing it pushes alerts/live-check.txt to the pc-alerts branch, exactly as the
 # PC did, and the hourly cloud publish check tells Ifan in chat (tools/pc_alerts.py).
 on:
@@ -29,12 +30,21 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow
-      - name: Build main as the publish does
+      - name: Take the commit the live site was published from
+        run: |
+          cp tools/live_check.py tools/push_to_branch.sh "$RUNNER_TEMP/"   # the newest check, whatever is published
+          live=$(curl -fsS --retry 3 https://historyofwales.cymru/version.txt | head -1 | tr -d '\r')
+          if [[ "$live" =~ ^[0-9a-f]{40}$ ]] && git fetch -q --depth 1 origin "$live" && git checkout -q "$live"; then
+            echo "LIVE_COMMIT=$live" >> "$GITHUB_ENV"
+          else
+            echo "The published commit could not be read or fetched; comparing with main."
+          fi
+      - name: Build it as the publish does
         id: build
         timeout-minutes: 40   # under the job's limit, so the alert below can still be left
         run: python3 build.py > build.log 2>&1 || (tail -40 build.log; exit 1)
         env:
-          CARDS: "0"   # share pictures only change the page head, which is not compared
+          CARDS: "0"   # share pictures are checked by address, not drawn again
           GOATCOUNTER: historyofwales
           SITE_URL: https://historyofwales.cymru/
           EMAIL_FORM: ${{ vars.EMAIL_FORM }}
@@ -45,7 +55,7 @@ jobs:
         id: compare
         timeout-minutes: 25
         shell: bash  # with pipefail, so a missing page still fails this step through tee
-        run: python3 tools/live_check.py _site https://historyofwales.cymru 2>&1 | tee live-check.log
+        run: python3 "$RUNNER_TEMP/live_check.py" _site https://historyofwales.cymru 2>&1 | tee live-check.log
       # The only way a problem reaches Ifan: in chat, through the pc-alerts branch (never an email or issue).
       # Every kind of defect, not only "missing" (audit 21 Dec 2026): tools/live_check.py writes them to live-alerts.txt.
       # A check that could not run (the build stopped, ran out of time, or the set-up failed) is told apart from a check that
@@ -59,12 +69,12 @@ jobs:
         run: |
           now=$(TZ=Europe/London date '+%Y-%m-%d %H:%M'); commit=$(git rev-parse --short HEAD 2>/dev/null || echo unknown)
           { if [ "$COMPARE" = failure ] && [ -s live-alerts.txt ]; then
-              echo "$now GitHub live check: pages missing or broken on historyofwales.cymru (compared with main at $commit)"
+              echo "$now GitHub live check: pages missing or broken on historyofwales.cymru (compared with the published version, $commit)"
               head -60 live-alerts.txt
             else
-              echo "$now GitHub live check COULD NOT RUN (main at $commit): this says nothing about the live site itself"
+              echo "$now GitHub live check COULD NOT RUN ($commit): this says nothing about the live site itself"
               if [ "$BUILD" = failure ]; then echo "The build stopped before the comparison:"; tail -20 build.log 2>/dev/null
               elif [ "$COMPARE" = failure ]; then echo "The comparison stopped before it finished:"; tail -20 live-check.log 2>/dev/null
               else echo "The set-up stopped before the build."; fi
             fi; } > alert.txt
-          tools/push_to_branch.sh pc-alerts alert.txt alerts/live-check.txt "Live check alert"
+          "$RUNNER_TEMP/push_to_branch.sh" pc-alerts alert.txt alerts/live-check.txt "Live check alert"
