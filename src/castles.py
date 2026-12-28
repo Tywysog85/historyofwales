@@ -246,6 +246,15 @@ add("Q2630723", "welsh", "Sir William ap Thomas and his son William Herbert, Ear
 add("Q24660542", "welsh", "The lords of Afan", "Arglwyddi Afan", "12th–13th century",
     "The stone court of the heirs of Iestyn ap Gwrgant above Cwm Baglan.", "Llys carreg etifeddion Iestyn ap Gwrgant uwchben Cwm Baglan.",
     ["place-plas-baglan.html", "story-lords-of-afan.html"])
+add("Q13126930", "norman", "Gilbert fitz Richard of Clare", "Gilbert fitz Richard o Clare", "about 1110",
+    "A castle on the Castle Hill at Ystrad Meurig, fought over for almost a century by the princes of Gwynedd and Deheubarth.", "Castell ar Fryn y Castell yn Ystrad Meurig, yr ymladdodd tywysogion Gwynedd a Deheubarth drosto am bron i ganrif.",
+    ["place-ystrad-meurig-castle.html", "place-ystrad-meurig.html"])
+add("Q13126926", "welsh", "Maelgwn ap Rhys and Maelgwn Fychan", "Maelgwn ap Rhys a Maelgwn Fychan", "1233",
+    "A motte by the Aeron, begun by Maelgwn ap Rhys, son of the Lord Rhys, and finished by his son Maelgwn Fychan in 1233.", "Mwnt ger Aeron, a ddechreuwyd gan Faelgwn ap Rhys, mab yr Arglwydd Rhys, ac a orffennwyd gan ei fab Maelgwn Fychan yn 1233.",
+    ["place-trefilan-castle.html", "person-maelgwn-ap-rhys.html"])
+add("Q13126925", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A castle mound near Trefeca in the old cantref of Talgarth, in the heart of Brycheiniog.", "Tomen castell ger Trefeca yn hen gantref Talgarth, yng nghanol Brycheiniog.",
+    ["place-tredustan-motte.html"])
 add("Q24183410", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
     "A castle mound beside St Illtyd’s church, Llanhilleth, high above the Ebbw.", "Tomen castell wrth eglwys Sant Illtud, Llanhiledd, yn uchel uwchben afon Ebwy.",
     ["place-st-illtyds-motte.html"])
