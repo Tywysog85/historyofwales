@@ -1723,6 +1723,7 @@ cy/lleoedd/llech-y-drybedd-nevern	8452	36	0	0	6	387	9	1	69	36
 cy/lleoedd/llechwedd	6666	31	0	0	6	395	12	1	49	49
 cy/lleoedd/lligwy-burial-chamber	6094	27	0	0	6	310	12	1	55	25
 cy/lleoedd/lliw-reservoirs	7173	32	0	0	6	477	9	1	61	57
+cy/lleoedd/lluest-wen	6653	34	0	0	6	394	9	1	73	32
 cy/lleoedd/llyn-fawr	6757	33	0	0	7	509	8	1	71	58
 cy/lleoedd/llys-gwenllian	6121	29	0	0	10	355	9	1	58	34
 cy/lleoedd/llys-nefyn	5612	32	0	0	10	234	9	1	37	23
@@ -1989,6 +1990,7 @@ cy/lleoedd/ygaer	8113	31	0	0	5	375	13	1	44	47
 cy/lleoedd/ynys-seiriol	7386	36	0	0	10	438	8	1	56	54
 cy/lleoedd/yrysgwrn	8099	27	0	0	7	529	11	1	48	78
 cy/lleoedd/ystrad-meurig	5605	31	1	0	4	274	9	1	36	34
+cy/lleoedd/ystradfellte-reservoir	6949	36	0	0	7	429	8	1	68	44
 cy/lleoedd/ystumgwern	6649	36	0	0	9	265	9	1	48	21
 cy/llwybrau-ysgol/arthur	2682	27	0	0	13	0	11	1	0	0
 cy/llwybrau-ysgol/britons-and-rome	2358	27	0	0	5	0	12	1	0	0
@@ -2562,10 +2564,10 @@ cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8800	42	0	0	6	284	98	1	28	36
 cy/oesoedd/britons	7212	66	0	0	7	19	167	1	1	3
 cy/oesoedd/glyndwr	16919	104	0	0	9	565	113	1	46	79
-cy/oesoedd/industrial	14893	220	0	0	6	132	260	1	13	17
+cy/oesoedd/industrial	14911	220	0	0	6	132	261	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
 cy/oesoedd/medieval	10236	115	0	0	10	9	296	1	1	1
-cy/oesoedd/modern	14399	254	0	0	7	9	288	1	1	1
+cy/oesoedd/modern	14415	254	0	0	7	9	289	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	27386	392	0	0	7	0	426	1	0	0
@@ -4354,10 +4356,10 @@ en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8981	42	0	0	6	292	98	1	29	37
 en/ages/britons	7681	66	0	0	7	19	167	1	1	3
 en/ages/glyndwr	18174	104	0	0	9	574	113	1	47	80
-en/ages/industrial	15125	220	0	0	6	132	260	1	13	17
+en/ages/industrial	15145	220	0	0	6	132	261	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
 en/ages/medieval	10741	115	0	0	10	9	296	1	1	1
-en/ages/modern	14327	254	0	0	7	9	288	1	1	1
+en/ages/modern	14346	254	0	0	7	9	289	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29605	392	0	0	7	0	426	1	0	0
@@ -7575,6 +7577,7 @@ en/places/llech-y-drybedd-nevern	8576	36	0	0	6	387	9	1	69	36
 en/places/llechwedd	6846	31	0	0	6	395	12	1	49	49
 en/places/lligwy-burial-chamber	6334	27	0	0	6	310	12	1	55	25
 en/places/lliw-reservoirs	7507	32	0	0	6	477	9	1	61	57
+en/places/lluest-wen	6709	34	0	0	6	394	9	1	73	32
 en/places/llyn-fawr	6899	33	0	0	7	509	8	1	71	58
 en/places/llys-gwenllian	6622	29	0	0	10	355	9	1	58	34
 en/places/llys-nefyn	6005	32	0	0	10	234	9	1	37	23
@@ -7841,6 +7844,7 @@ en/places/ygaer	8761	31	0	0	5	375	13	1	44	47
 en/places/ynys-seiriol	7694	36	0	0	10	438	8	1	56	54
 en/places/yrysgwrn	8552	27	0	0	7	529	11	1	48	78
 en/places/ystrad-meurig	5853	31	1	0	4	274	9	1	36	34
+en/places/ystradfellte-reservoir	7203	36	0	0	7	429	8	1	68	44
 en/places/ystumgwern	7181	36	0	0	9	265	9	1	48	21
 en/saints/brycheiniog	3562	28	0	0	14	78	16	1	14	6
 en/saints/ceredigion	3782	35	0	0	14	81	22	1	11	8

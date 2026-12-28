@@ -1697,6 +1697,7 @@ cy/lleoedd/llech-y-drybedd-nevern	p0cdd3fab s126d316e s35f69e58 s38e3b476 s3e839
 cy/lleoedd/llechwedd	p55c0ed6f p7f02e415 s057e6947 s09293ada s1c0d873b s39d7fe89 s5265c2c4 s589ce735 s5d053d97 s6d59a971 s6ef513b3 s71f3ca5e s787a2be2 s80a3d73a s94483fd6 s95f8b0b8 s9f4d05ed sa6bcc07b sc421e1f6 scb4db971 sd557e02d sec03ff64
 cy/lleoedd/lligwy-burial-chamber	p19666b6c p228f94d7 p8d31e471 peba13518 s1883cbd9 s29071fe3 s37014ccf s48e4a242 s4953144b s533b90d4 s56591882 s6bdd8e93 s6e551cb1 s803c6966 s8c0c0ab9 s996a196e sa577c2a7 sb10a7cdf sb72ea215 sbd975fe5 sc5c0c2ea
 cy/lleoedd/lliw-reservoirs	s009d63ca s0b54ab76 s1b724e0b s1c31e3d6 s234a3acd s2df4155e s360759e3 s377bf2e2 s43e50072 s688f5ab1 s71a108ce s766fb0dc s809a8ef1 s82d81c45 s84f27b44 s8f48926f s9a22a7f6 s9d6b9b70 sb6399ec6 scb8cd195 scec169b9 sdc85a5de sde4961ba sf4856f8d sf660fdad
+cy/lleoedd/lluest-wen	s02126e22 s114c50ce s1c3ec6c0 s1f7e126d s3d3a70bd s41df6ee9 s63a55cff s6f3e8f37 s71563eac s73f6842a s751f0635 s905ebdcd s9790f814 sa428a3dc scd92170c se54bbf49 se9efed11
 cy/lleoedd/llyn-fawr	s0622c1b2 s1b8b90b9 s36e743b6 s3971d657 s41df6ee9 s43d1f09b s50ebdabd s515cf4c9 s6f5e853e s711a0b38 s71563eac s7c2c2b63 s81d31bb9 sa428a3dc sa637eddf sbdfd8b18 seefe2032
 cy/lleoedd/llys-gwenllian	p8b732eae s002df9bb s06767820 s13510fdf s1b92717a s2c433755 s388b9c26 s39a88326 s5317cf05 s6981e71a s739142a3 s7ffdb931 s859a5f30 s9331ffb6 sa4677d62 saf94a7a9 sb5c77206 sc9a3cfa2 se4727fc4
 cy/lleoedd/llys-nefyn	s37adbd66 s48d0748c s4a42c4b9 s4afd1b63 s505adc87 s5362bd3c s5e809b08 s670bca53 s6e345042 s74b7d6be s88c4fb5a s8c44c325 scaf5e625 sda81fdda
@@ -1963,6 +1964,7 @@ cy/lleoedd/ygaer	p78e3a046 p797b79aa p7a5e124a s03c8115e s0b120015 s0de55a11 s1c
 cy/lleoedd/ynys-seiriol	s069ea407 s0c5582e5 s1072b151 s13799941 s4445aa9e s8474b693 s8bd298b8 s9a10dfe6 sa36da0b7 sab022394 sabfeb6ae sc37ea52b sdac85948 se4c587a2 se993bb58 seff05b56 sfac4a118
 cy/lleoedd/yrysgwrn	p304f29d8 p30937827 pc152b8cf s03dd716f s0c252e51 s1b4e763d s2c17fc3b s403d064c s41b11083 s41fa893c s46ee7db4 s5541cc8a s56795a4a s5ce9dd5a s62839ade s698b791d s6eee3886 s743e9e27 s861d4b74 s8a9de78c s8e4fb2e4 s91e36092 saa2aca4b sad82f26e sb8a1f94b sbba4e760 sc05461b9 sc2c6f8d9 sd2ac50a5 sd784e50a sd9ce0982 sf0bf1f2e sf3b06753 sfed7e6f2
 cy/lleoedd/ystrad-meurig	s09943b37 s5ab20d58 s66c211c4 s83a7be5b sc41fd473 scbc79eab sd65053cd seed5a7bf
+cy/lleoedd/ystradfellte-reservoir	s1139ba60 s2ab93fec s36363348 s4697f4c5 s47d2aace s52d96db8 s53471c3d s58d7c670 s624fb454 s6d922dea s7180d601 s92e5ae75 s94171b3c sa0057baf sc058076c sd43a829c se3187f89 sea992422
 cy/lleoedd/ystumgwern	s11b88572 s129d46ff s12ae1ebd s37adbd66 s48d0748c s55e17102 s5b938abe s5c823e34 s63e0f65a s71f80bf7 s73b51345 sa444e958 sa557718e sce41b5fc sde84f0ec sdf5fa246 sfa54fcb3
 cy/llwybrau/arthur	s5a61eb2d s6190eb6f s746b9381 s7d890d7b sba114841 sbfcfd853 sce8e6716 sd6bba401 sd8864368 se128dd09 sef311562 sf68a5982
 cy/llwybrau/castles	s096b0a6a s11992bdd s186fd5a9 s6a2dd4f1 s6bf59c86 s81de078a s85e6300b s8c6671f9 s8f506a11 s8fedc5e9 s90c169c3 s9734a001 s9b4cce46 s9efccce6 sa557718e sa68b2158 sb83ed6cb sb9a63727 sc895d342 scb26080b sccad5e13 sdcad2206 sddb661c0 se0fbfe41 sefae6532 sf31c6915 sf373ec0b
@@ -6537,6 +6539,7 @@ en/places/llech-y-drybedd-nevern	p0cdd3fab s126d316e s35f69e58 s38e3b476 s3e8391
 en/places/llechwedd	p55c0ed6f p7f02e415 s057e6947 s09293ada s1c0d873b s39d7fe89 s5265c2c4 s589ce735 s5d053d97 s6d59a971 s6ef513b3 s71f3ca5e s787a2be2 s80a3d73a s94483fd6 s95f8b0b8 s9f4d05ed sa6bcc07b sc421e1f6 scb4db971 sd557e02d sec03ff64
 en/places/lligwy-burial-chamber	p19666b6c p228f94d7 p8d31e471 peba13518 s1883cbd9 s29071fe3 s37014ccf s48e4a242 s4953144b s533b90d4 s56591882 s6bdd8e93 s6e551cb1 s803c6966 s8c0c0ab9 s996a196e sa577c2a7 sb10a7cdf sb72ea215 sbd975fe5 sc5c0c2ea
 en/places/lliw-reservoirs	s009d63ca s0b54ab76 s1b724e0b s1c31e3d6 s234a3acd s2df4155e s360759e3 s377bf2e2 s43e50072 s688f5ab1 s71a108ce s766fb0dc s809a8ef1 s82d81c45 s84f27b44 s8f48926f s9a22a7f6 s9d6b9b70 sb6399ec6 scb8cd195 scec169b9 sdc85a5de sde4961ba sf4856f8d sf660fdad
+en/places/lluest-wen	s02126e22 s114c50ce s1c3ec6c0 s1f7e126d s3d3a70bd s41df6ee9 s63a55cff s6f3e8f37 s71563eac s73f6842a s751f0635 s905ebdcd s9790f814 sa428a3dc scd92170c se54bbf49 se9efed11
 en/places/llyn-fawr	s0622c1b2 s1b8b90b9 s36e743b6 s3971d657 s41df6ee9 s43d1f09b s50ebdabd s515cf4c9 s6f5e853e s711a0b38 s71563eac s7c2c2b63 s81d31bb9 sa428a3dc sa637eddf sbdfd8b18 seefe2032
 en/places/llys-gwenllian	p8b732eae s002df9bb s06767820 s13510fdf s1b92717a s2c433755 s388b9c26 s39a88326 s5317cf05 s6981e71a s739142a3 s7ffdb931 s859a5f30 s9331ffb6 sa4677d62 saf94a7a9 sb5c77206 sc9a3cfa2 se4727fc4
 en/places/llys-nefyn	s37adbd66 s48d0748c s4a42c4b9 s4afd1b63 s505adc87 s5362bd3c s5e809b08 s670bca53 s6e345042 s74b7d6be s88c4fb5a s8c44c325 scaf5e625 sda81fdda
@@ -6803,6 +6806,7 @@ en/places/ygaer	p78e3a046 p797b79aa p7a5e124a s03c8115e s0b120015 s0de55a11 s1c6
 en/places/ynys-seiriol	s069ea407 s0c5582e5 s1072b151 s13799941 s4445aa9e s8474b693 s8bd298b8 s9a10dfe6 sa36da0b7 sab022394 sabfeb6ae sc37ea52b sdac85948 se4c587a2 se993bb58 seff05b56 sfac4a118
 en/places/yrysgwrn	p304f29d8 p30937827 pc152b8cf s03dd716f s0c252e51 s1b4e763d s2c17fc3b s403d064c s41b11083 s41fa893c s46ee7db4 s5541cc8a s56795a4a s5ce9dd5a s62839ade s698b791d s6eee3886 s743e9e27 s861d4b74 s8a9de78c s8e4fb2e4 s91e36092 saa2aca4b sad82f26e sb8a1f94b sbba4e760 sc05461b9 sc2c6f8d9 sd2ac50a5 sd784e50a sd9ce0982 sf0bf1f2e sf3b06753 sfed7e6f2
 en/places/ystrad-meurig	s09943b37 s5ab20d58 s66c211c4 s83a7be5b sc41fd473 scbc79eab sd65053cd seed5a7bf
+en/places/ystradfellte-reservoir	s1139ba60 s2ab93fec s36363348 s4697f4c5 s47d2aace s52d96db8 s53471c3d s58d7c670 s624fb454 s6d922dea s7180d601 s92e5ae75 s94171b3c sa0057baf sc058076c sd43a829c se3187f89 sea992422
 en/places/ystumgwern	s11b88572 s129d46ff s12ae1ebd s37adbd66 s48d0748c s55e17102 s5b938abe s5c823e34 s63e0f65a s71f80bf7 s73b51345 sa444e958 sa557718e sce41b5fc sde84f0ec sdf5fa246 sfa54fcb3
 en/saints/brycheiniog	s1e2ea320 s2e7404c3 s66fba50c s6a18a44b s9bdab23a sf77b9f19
 en/saints/ceredigion	s1221d4c4 s29bfc5de s56c4a8ad s70e9fcd4 s91024b3a se7eb67b3 sed26cefc sfbb68cb3

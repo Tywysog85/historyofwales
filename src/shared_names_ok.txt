@@ -141,3 +141,5 @@ en/people/abraham-matthews.html /en/people/lewis-jones-patagonia
 en/people/index.html /en/people/lewis-jones-patagonia
 en/people/index.html /en/people/lewis-jones-rugby
 en/welsh-overseas.html /en/people/lewis-jones-patagonia
+cy/lleoedd/ystradfellte-reservoir.html /cy/lleoedd/castell-coch-ystradfellte
+en/places/ystradfellte-reservoir.html /en/places/castell-coch-ystradfellte
