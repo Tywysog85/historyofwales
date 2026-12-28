@@ -11,6 +11,7 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+("2026-12-28", "Poems of Hedd Wyn, T. Gwynn Jones and John Morris-Jones", "Cerddi Hedd Wyn, T. Gwynn Jones a John Morris-Jones", "Eight new pages of whole poems with my own English: Hedd Wyn’s war poems, englynion, Trawsfynydd lyrics and the chaired awdl Yr Arwr from Cerddi’r Bugail (1918); T. Gwynn Jones’s Vale of Clwyd, Llywelyn and Breton songs from Gwlad y Gân (1902); and John Morris-Jones’s songs of Wales, his Heine and the Quatrains of Omar Khayyâm from Caniadau (1907).", "Wyth tudalen newydd o gerddi cyflawn gyda’m Saesneg fy hun: cerddi rhyfel Hedd Wyn, ei englynion, telynegion Trawsfynydd a’r awdl fuddugol Yr Arwr o Cerddi’r Bugail (1918); Dyffryn Clwyd, Llywelyn a chaneuon Llydaw T. Gwynn Jones o Gwlad y Gân (1902); a chaneuon Cymru John Morris-Jones, ei Heine a Phenillion Omar Khayyâm o Caniadau (1907).", "text-hedd-wyn-war.html"),
     ("2026-12-28", "Leslie Hardman of Glynneath, the Rabbi at the Gates of Belsen", "Leslie Hardman o Lyn-nedd, y Rabi wrth Byrth Belsen",
      "A new long read: born to a Jewish family in the Vale of Neath in 1913, he was the first Jewish chaplain into the camp in April 1945.",
      "Erthygl hir newydd: fe’i ganed i deulu Iddewig yng Nghwm Nedd yn 1913, ac ef oedd y caplan Iddewig cyntaf i mewn i’r gwersyll ym mis Ebrill 1945.",

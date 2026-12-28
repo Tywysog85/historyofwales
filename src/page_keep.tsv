@@ -3022,6 +3022,7 @@ cy/pobl/gwytherin	3446	17	2	0	1	133	5	1	24	11
 cy/pobl/gwythyr-ap-greidiol	8125	38	0	0	9	289	75	1	31	39
 cy/pobl/harri-tudur	8611	40	0	0	4	465	37	1	52	62
 cy/pobl/harry-secombe	6982	22	1	0	1	597	18	1	50	96
+cy/pobl/hedd-wyn	5810	31	1	0	1	345	30	1	41	46
 cy/pobl/haydn-tanner	7485	30	6	0	7	610	19	1	103	61
 cy/pobl/hedd-wyn	5759	29	1	0	1	345	30	1	41	46
 cy/pobl/heilin	3169	16	1	0	1	139	10	1	18	16
@@ -3105,7 +3106,7 @@ cy/pobl/jim-driscoll	6550	22	1	0	3	581	16	1	65	80
 cy/pobl/jim-griffiths	3317	28	1	0	1	103	21	1	23	6
 cy/pobl/jim-sullivan	6916	31	4	0	1	556	17	1	52	85
 cy/pobl/jimmy-wilde	8144	34	1	0	2	553	20	1	64	74
-cy/pobl/jj-williams	7841	32	5	0	1	492	17	1	46	75
+cy/pobl/jj-williams	7885	33	5	0	1	492	17	1	46	75
 cy/pobl/joe-calzaghe	8539	24	0	0	2	631	27	1	66	85
 cy/pobl/joe-cordina	4661	22	3	0	1	279	18	1	47	28
 cy/pobl/john-ap-john	4453	23	0	0	4	148	17	1	19	17
@@ -3126,6 +3127,7 @@ cy/pobl/john-henry-vivian	7177	26	0	0	2	472	25	1	59	57
 cy/pobl/john-hughes-yuzovka	6813	25	0	0	3	488	18	1	43	77
 cy/pobl/john-jones-seryddwr	5528	32	0	0	1	187	16	1	33	15
 cy/pobl/john-meurig-thomas	6432	22	0	0	1	460	15	1	45	71
+cy/pobl/john-morris-jones	3339	28	1	0	1	103	20	1	21	7
 cy/pobl/john-morris-jones	4266	24	1	0	1	148	22	1	34	8
 cy/pobl/john-penry	5252	38	1	0	4	195	20	1	43	11
 cy/pobl/john-poyer	8291	39	2	0	4	452	23	1	74	44
@@ -3459,7 +3461,7 @@ cy/pobl/stuart-burrows	7154	29	0	0	7	461	19	1	71	50
 cy/pobl/sulien	8164	42	0	0	3	411	42	1	39	61
 cy/pobl/sulien-sant	3122	25	0	0	1	88	18	1	17	7
 cy/pobl/t-e-lawrence	3165	21	0	0	1	133	15	1	22	13
-cy/pobl/t-gwynn-jones	3046	21	0	0	1	111	16	1	26	6
+cy/pobl/t-gwynn-jones	3107	23	0	0	1	111	16	1	26	6
 cy/pobl/t-h-parry-williams	6349	32	0	0	1	237	30	1	31	28
 cy/pobl/t-llew-jones	3128	22	0	0	1	116	16	1	19	11
 cy/pobl/t-rowland-hughes	7203	27	0	0	1	386	18	1	41	50
@@ -3842,6 +3844,10 @@ cy/testunau/gwynfardd-rhys	5694	24	0	100	4	234	7	1	36	22
 cy/testunau/gyc-moli-duw	4430	21	0	120	3	154	6	1	19	18
 cy/testunau/gyc-yn-enw-domini	5282	23	0	90	3	211	6	1	30	23
 cy/testunau/harleian	7408	22	0	0	1	291	11	1	30	39
+cy/testunau/hedd-wyn-englynion	4616	31	0	116	3	132	6	1	27	10
+cy/testunau/hedd-wyn-trawsfynydd	5237	27	0	180	3	143	6	1	32	9
+cy/testunau/hedd-wyn-war	5347	29	0	216	3	169	6	1	37	11
+cy/testunau/hedd-wyn-yr-arwr	8725	27	0	746	3	145	6	1	33	9
 cy/testunau/hen-gyfreithiau	5915	21	0	0	3	204	6	1	34	19
 cy/testunau/henry-vaughan-retreat	5733	26	0	165	5	155	7	1	32	11
 cy/testunau/henry-vaughan-usk	6524	26	0	219	5	204	7	1	34	21
@@ -3872,6 +3878,8 @@ cy/testunau/iolo-poems	4565	19	0	255	2	100	7	1	11	13
 cy/testunau/islwyn-hymns	5113	26	0	240	4	102	7	1	30	2
 cy/testunau/islwyn-love-memory	6716	25	0	392	4	123	9	1	32	5
 cy/testunau/islwyn-storm	7685	28	0	544	5	117	7	1	30	5
+cy/testunau/john-morris-jones-cymru-heine	4977	27	0	240	4	112	8	1	27	6
+cy/testunau/john-morris-jones-omar	5858	28	0	270	3	109	9	1	29	4
 cy/testunau/kervit-vrten	7849	23	0	28	3	369	7	1	50	39
 cy/testunau/knights	5781	25	0	0	3	247	14	1	34	25
 cy/testunau/kyd-karhwine-morva	4882	23	0	43	3	200	7	1	29	21
@@ -4054,6 +4062,8 @@ cy/testunau/sion-eos	4374	21	0	160	4	117	9	1	22	9
 cy/testunau/sion-y-glyn	5116	24	0	104	4	183	9	1	25	20
 cy/testunau/six-ages	6613	22	0	0	1	290	9	1	52	25
 cy/testunau/sycharth	6743	31	0	176	4	175	7	1	25	19
+cy/testunau/t-gwynn-jones-gwlad	8463	28	0	536	4	197	9	1	39	15
+cy/testunau/t-gwynn-jones-love-brittany	5998	27	0	316	4	120	8	1	29	6
 cy/testunau/taliesin-ac-ugnach	5373	25	0	66	3	181	9	1	19	24
 cy/testunau/teilo	5646	21	0	0	1	260	7	1	28	36
 cy/testunau/third-triads	25999	30	0	254	3	264	7	1	39	26
@@ -6668,6 +6678,7 @@ en/people/gwytherin	3702	17	2	0	1	133	5	1	24	11
 en/people/gwythyr-ap-greidiol	9106	38	0	0	9	289	75	1	31	39
 en/people/harri-tudur	9229	40	0	0	4	465	37	1	52	62
 en/people/harry-secombe	7149	22	1	0	1	597	18	1	50	96
+en/people/hedd-wyn	6256	31	1	0	1	354	30	1	41	48
 en/people/haydn-tanner	7677	30	6	0	7	610	19	1	103	61
 en/people/hedd-wyn	6204	29	1	0	1	354	30	1	41	48
 en/people/heilin	3352	16	1	0	1	139	10	1	18	16
@@ -6751,7 +6762,7 @@ en/people/jim-driscoll	6672	22	1	0	3	581	16	1	65	80
 en/people/jim-griffiths	3438	28	1	0	1	103	21	1	23	6
 en/people/jim-sullivan	7028	31	4	0	1	556	17	1	52	85
 en/people/jimmy-wilde	8203	34	1	0	2	553	20	1	64	74
-en/people/jj-williams	7791	32	5	0	1	492	17	1	46	75
+en/people/jj-williams	7827	33	5	0	1	492	17	1	46	75
 en/people/joe-calzaghe	8557	24	0	0	2	631	27	1	66	85
 en/people/joe-cordina	4727	22	3	0	1	279	18	1	47	28
 en/people/john-ap-john	4594	23	0	0	4	148	17	1	19	17
@@ -6772,6 +6783,7 @@ en/people/john-henry-vivian	7416	26	0	0	2	472	25	1	59	57
 en/people/john-hughes-yuzovka	7274	25	0	0	3	488	18	1	43	77
 en/people/john-jones-seryddwr	5705	32	0	0	1	187	16	1	33	15
 en/people/john-meurig-thomas	6876	22	0	0	1	460	15	1	45	71
+en/people/john-morris-jones	3551	28	1	0	1	103	20	1	21	7
 en/people/john-morris-jones	4587	24	1	0	1	148	22	1	34	8
 en/people/john-penry	5510	38	1	0	4	195	20	1	43	11
 en/people/john-poyer	8734	39	2	0	4	452	23	1	74	44
@@ -7105,7 +7117,7 @@ en/people/stuart-burrows	7303	29	0	0	7	461	19	1	71	50
 en/people/sulien	8612	42	0	0	3	411	42	1	39	61
 en/people/sulien-sant	3318	25	0	0	1	88	18	1	17	7
 en/people/t-e-lawrence	3210	21	0	0	1	133	15	1	22	13
-en/people/t-gwynn-jones	3213	21	0	0	1	111	16	1	26	6
+en/people/t-gwynn-jones	3277	23	0	0	1	111	16	1	26	6
 en/people/t-h-parry-williams	6695	32	0	0	1	237	30	1	31	28
 en/people/t-llew-jones	3261	22	0	0	1	116	16	1	19	11
 en/people/t-rowland-hughes	7790	27	0	0	1	386	18	1	41	50
@@ -8171,6 +8183,10 @@ en/texts/gwynfardd-rhys	5974	24	0	100	4	234	7	1	36	22
 en/texts/gyc-moli-duw	4823	21	0	120	3	154	6	1	19	18
 en/texts/gyc-yn-enw-domini	5560	23	0	90	3	211	6	1	30	23
 en/texts/harleian	8072	22	0	0	1	291	11	1	30	39
+en/texts/hedd-wyn-englynion	5086	31	0	116	3	132	6	1	27	10
+en/texts/hedd-wyn-trawsfynydd	5690	27	0	180	3	143	6	1	32	9
+en/texts/hedd-wyn-war	5841	29	0	216	3	169	6	1	37	11
+en/texts/hedd-wyn-yr-arwr	9291	27	0	746	3	145	6	1	33	9
 en/texts/hen-gyfreithiau	6468	21	0	0	3	204	6	1	34	19
 en/texts/henry-vaughan-retreat	5595	26	0	165	5	155	7	1	32	11
 en/texts/henry-vaughan-usk	6256	26	0	219	5	204	7	1	34	21
@@ -8201,6 +8217,8 @@ en/texts/iolo-poems	4777	19	0	255	2	100	7	1	11	13
 en/texts/islwyn-hymns	5609	26	0	240	4	102	7	1	30	2
 en/texts/islwyn-love-memory	7164	25	0	392	4	123	9	1	32	5
 en/texts/islwyn-storm	8239	28	0	544	5	117	7	1	30	5
+en/texts/john-morris-jones-cymru-heine	5437	27	0	240	4	112	8	1	27	6
+en/texts/john-morris-jones-omar	6129	28	0	270	3	109	9	1	29	4
 en/texts/kervit-vrten	8306	23	0	28	3	369	7	1	50	39
 en/texts/knights	6292	25	0	0	3	247	14	1	34	25
 en/texts/kyd-karhwine-morva	5171	23	0	43	3	200	7	1	29	21
@@ -8383,6 +8401,8 @@ en/texts/sion-eos	4666	21	0	160	4	117	9	1	22	9
 en/texts/sion-y-glyn	5422	24	0	104	4	183	9	1	25	20
 en/texts/six-ages	6982	22	0	0	1	290	9	1	52	25
 en/texts/sycharth	7088	31	0	176	4	175	7	1	25	19
+en/texts/t-gwynn-jones-gwlad	9158	28	0	536	4	197	9	1	39	15
+en/texts/t-gwynn-jones-love-brittany	6542	27	0	316	4	120	8	1	29	6
 en/texts/taliesin-ac-ugnach	5568	25	0	66	3	181	9	1	19	24
 en/texts/teilo	6267	21	0	0	1	260	7	1	28	36
 en/texts/third-triads	26499	30	0	254	3	264	7	1	39	26
