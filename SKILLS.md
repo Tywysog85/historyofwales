@@ -79,6 +79,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+
+- **Night writers and a busy machine (28 Dec 2026).** With 15 helpers' page_lines runs at once a run takes 8–9 min and writers stop short; give each writer at most 3 living-source pages, or resume the same writer to finish. BBC, Guardian and web.archive.org can be blocked to WebFetch while plain curl reaches BBC.
 - **ancientmonuments.uk blocks the cloud** (28 Dec 2026): Cadw record pages there answer 403 from cloud sessions; use the Cadw API report URL (`cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=<n>`) or leave the check for the PC browser.
 - **"the Welsh" meaning a text** (28 Dec 2026): on English pages write "the Cymraeg text", never "the Welsh adds/gives": `src/cymraeg_rule.py` turns a bare "the Welsh" into "the Cymry". Test a paragraph with `cymraeg_rule.fix_text()` before the build.
 
