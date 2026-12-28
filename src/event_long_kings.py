@@ -267,7 +267,7 @@ LONG["Early written Welsh"] = dict(
         "Mae nodyn Lladin yn yr un llyfr yn dweud sut y prynodd gŵr o’r enw Gelhi ef gan Cingal am ei geffyl gorau, a’i roi i Dduw ar allor Teilo. Mae nodiadau eraill yn enwi tiroedd ger Llandeilo Fawr, lle cedwid y llyfr.[[cite:g10-mj-chad,g11-lichfield-chad]]",
         "!! carpet",
         "## Setlo ffrae",
-        "Mae’r nodyn Cymraeg, y cofnod Surexit, yn cofnodi sut y daethpwyd ag achos cyfreithiol am dir yn Nhyr Telych i ben, a dyma’r ddogfen gynharaf sydd wedi goroesi yn yr iaith Gymraeg. Nid barddoniaeth na gweddi yw peth o’r Gymraeg hynaf sydd gennym, ond busnes bob dydd cyfraith a thir.[[cite:g03-llandeilo-gospels,g10-mj-chad]]",
+        "Mae’r nodyn Cymraeg, y cofnod Surexit, yn cofnodi sut y daethpwyd ag achos cyfreithiol am dir yn Nhyr Telych i ben, a dyma’r ddogfen gynharaf sydd wedi goroesi yn yr iaith Gymraeg. Nid barddoniaeth na gweddi yw peth o’r Gymraeg hynaf sydd wedi goroesi, ond busnes bob dydd cyfraith a thir.[[cite:g03-llandeilo-gospels,g10-mj-chad]]",
         "## Yng Nghaerlwytgoed",
         "Erbyn diwedd y ddegfed ganrif roedd y llyfr wedi gadael Cymru am Gaerlwytgoed, lle mae’n dal i gael ei gadw yn yr eglwys gadeiriol.[[cite:g03-llandeilo-gospels,g11-lichfield-chad]]",
         "!! matthew",
@@ -436,7 +436,7 @@ LONG["The songs of Heledd"] = dict(
         "The poems come down to us in the Red Book of Hergest, written about 1400, but their language shows that they are older, perhaps much older.[[cite:g10-nation-heledd]]",
     ],
     cy=[
-        "Rhoddodd bardd, o’r nawfed ganrif efallai, lais i Heledd, tywysoges o Bowys yn galaru am ei brawd Cynddylan, ei ryfelwyr a’i neuadd wag. Mae ei hennill am neuadd dywyll Cynddylan yn un o’r englynion grymusaf yn y Gymraeg.[[cite:g10-nation-heledd,g10-echard-heledd]]",
+        "Rhoddodd bardd, o’r nawfed ganrif efallai, lais i Heledd, tywysoges o Bowys yn galaru am ei brawd Cynddylan, ei ryfelwyr a’i neuadd wag. Mae ei phennill am neuadd dywyll Cynddylan yn un o’r englynion grymusaf yn y Gymraeg.[[cite:g10-nation-heledd,g10-echard-heledd]]",
         "|| Pryd | Tua 800–900, yn ôl dyddio Jenny Rowland",
         "|| Ble | Powys",
         "|| Yn | Llyfr Coch Hergest",

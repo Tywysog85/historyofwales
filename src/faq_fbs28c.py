@@ -1,0 +1,25 @@
+"""FAQ for Operation Julie (17 February): src/lr_operation_julie.py."""
+FAQ = {
+    "story-operation-julie.html": [
+        ("What was Operation Julie?",
+         "It was a police operation of 1976 and 1977 against two networks that made and sold the drug LSD. It was the first combined drugs operation in Britain, and much of it took place in secret round Tregaron, Llanddewi Brefi and Carno.",
+         "Beth oedd Operation Julie?",
+         "Ymgyrch gan yr heddlu yn 1976 ac 1977 yn erbyn dau rwydwaith a wnâi ac a werthai’r cyffur LSD. Hon oedd yr ymgyrch gyffuriau gyntaf ar y cyd ym Mhrydain, a digwyddodd llawer ohoni yn y dirgel o amgylch Tregaron, Llanddewi Brefi a Charno."),
+        ("When did Operation Julie begin?",
+         "On 17 February 1976, when chief constables and senior officers of the drug squads met at Brecon and agreed to form one force. The first clue had come in 1975, after a road accident near Machynlleth.",
+         "Pryd y dechreuodd Operation Julie?",
+         "Ar 17 Chwefror 1976, pan gyfarfu prif gwnstabliaid ac uwch swyddogion y sgwadiau cyffuriau yn Aberhonddu a chytuno i ffurfio un llu. Yn 1975 y daeth y cliw cyntaf, ar ôl damwain ffordd ger Machynlleth."),
+        ("Why was it called Operation Julie?",
+         "It was named after Sergeant Julie Taylor of Wiltshire, one of the women officers who were brought in to join the men on the watch.",
+         "Pam y’i galwyd yn Operation Julie?",
+         "Fe’i henwyd ar ôl y Rhingyll Julie Taylor o Wiltshire, un o’r merched heddlu a ddaeth i ymuno â’r dynion ar y gwylio."),
+        ("What happened on 26 March 1977?",
+         "About 800 officers raided houses across Wales and England before dawn. By the end of the year 87 addresses had been searched and 120 people had been arrested.",
+         "Beth ddigwyddodd ar 26 Mawrth 1977?",
+         "Aeth tua 800 o heddweision i dai ledled Cymru a Lloegr cyn y wawr. Erbyn diwedd y flwyddyn roedd 87 o gyfeiriadau wedi’u chwilio a 120 o bobl wedi’u harestio."),
+        ("Is there a musical about Operation Julie?",
+         "Yes. Theatr na nÓg and Aberystwyth Arts Centre made a musical play, partly in Cymraeg, which opened at Aberystwyth on 30 July 2022. It came back in April 2024 and went on tour.",
+         "A oes sioe gerdd am Operation Julie?",
+         "Oes. Gwnaeth Theatr na nÓg a Chanolfan y Celfyddydau Aberystwyth ddrama gerdd, yn rhannol yn Gymraeg, a agorodd yn Aberystwyth ar 30 Gorffennaf 2022. Daeth yn ôl ym mis Ebrill 2024 ac aeth ar daith."),
+    ],
+}
