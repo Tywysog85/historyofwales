@@ -1,0 +1,25 @@
+"""FAQ for the 30 December own page (src/lr_nantlais.py)."""
+FAQ = {
+    "story-nantlais.html": [
+        ("Who was Nantlais?",
+         "Nantlais was William Nantlais Williams, a Calvinistic Methodist minister, poet, editor and hymn writer. He was minister of Bethany chapel in Ammanford from 1900 until 1944, and he is remembered above all as one of the most successful writers of hymns for children in Cymraeg.",
+         "Pwy oedd Nantlais?",
+         "Nantlais oedd William Nantlais Williams, gweinidog gyda’r Methodistiaid Calfinaidd, bardd, golygydd ac emynydd. Bu’n weinidog capel Bethany yn Rhydaman o 1900 hyd 1944, ac fe’i cofir yn anad dim fel un o’r emynwyr mwyaf llwyddiannus i blant yn y Gymraeg."),
+        ("When and where was Nantlais born?",
+         "He was born on 30 December 1874 at Llawr-cwrt, Gwyddgrug, near Pencader in Carmarthenshire, the youngest of the ten children of Daniel and Mari Williams. At twelve he was apprenticed to his brothers as a weaver. He died on 18 June 1959 and is buried in front of Bethany chapel.",
+         "Pryd a ble y ganed Nantlais?",
+         "Fe’i ganed ar 30 Rhagfyr 1874 yn Llawr-cwrt, Gwyddgrug, ger Pencader yn Sir Gaerfyrddin, yr ieuengaf o ddeg plentyn Daniel a Mari Williams. Yn ddeuddeg oed fe’i prentisiwyd yn wehydd gyda’i frodyr. Bu farw ar 18 Mehefin 1959 ac mae’n gorwedd o flaen capel Bethany."),
+        ("What happened at Bethany, Ammanford, in the Revival of 1904?",
+         "Joseph Jenkins of New Quay preached at Bethany on the first Sunday of November 1904, after a week of prayer meetings. The chapel overflowed, a deacon led the people into a hymn, and on the following Tuesday night a prayer meeting with no one leading it went on until half past two in the morning. Nantlais told the story himself in Y Drysorfa in 1954.",
+         "Beth ddigwyddodd ym Methany, Rhydaman, yn Niwygiad 1904?",
+         "Pregethodd Joseph Jenkins o Gei Newydd ym Methany ar Sul cyntaf Tachwedd 1904, wedi wythnos o gyfarfodydd gweddi. Roedd y capel yn orlawn, arweiniodd diacon y bobl i ganu emyn, ac ar y nos Fawrth ganlynol parhaodd cyfarfod gweddi heb neb yn ei arwain tan hanner awr wedi dau y bore. Adroddodd Nantlais yr hanes ei hun yn Y Drysorfa yn 1954."),
+        ("What hymn books did Nantlais write for children?",
+         "His children’s hymns were published in Moliant Plentyn, part one (1920) and part two (1927), and in Clychau’r Gorlan (1942). His best hymns for all ages were gathered in Emynau’r Daith (1949), and he edited Clychau Seion about 1952. He also edited the children’s magazine Trysorfa’r Plant from 1934 to 1947.",
+         "Pa lyfrau emynau a ysgrifennodd Nantlais i blant?",
+         "Cyhoeddwyd ei emynau i blant yn Moliant Plentyn, rhan un (1920) a rhan dau (1927), ac yn Clychau’r Gorlan (1942). Casglwyd ei brif emynau i bob oed yn Emynau’r Daith (1949), a golygodd Clychau Seion tua 1952. Golygodd hefyd gylchgrawn y plant Trysorfa’r Plant o 1934 hyd 1947."),
+        ("Did Nantlais win at the eisteddfod?",
+         "Yes. He won a chair at Ammanford in 1899 under Watcyn Wyn, was joint winner for six lyrics at the National Eisteddfod at Bangor in 1902, and won the chairs of the Meirion eisteddfod in 1903 and the Queen’s Hall eisteddfod in London in 1904. After the Revival he stopped competing and gave his poetry to the gospel.",
+         "A enillodd Nantlais yn yr eisteddfod?",
+         "Do. Enillodd gadair yn Rhydaman yn 1899 dan Watcyn Wyn, bu’n gyd-fuddugol ar chwech o delynegion yn Eisteddfod Genedlaethol Bangor yn 1902, ac enillodd gadeiriau eisteddfod Meirion yn 1903 ac eisteddfod y Queen’s Hall yn Llundain yn 1904. Wedi’r Diwygiad rhoddodd y gorau i gystadlu a rhoi ei awen i’r efengyl."),
+    ],
+}

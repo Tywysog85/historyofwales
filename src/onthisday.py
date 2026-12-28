@@ -1502,6 +1502,9 @@ OTD += [
   "The astronomer Isaac Roberts photographs the great nebula in Andromeda and shows, for the first time, its spiral shape.",
   "Mae’r seryddwr Isaac Roberts yn tynnu llun nifwl mawr Andromeda ac yn dangos, am y tro cyntaf, ei siâp troellog.",
   "person-isaac-roberts.html", "tk0112b-smg-m31,g48-bbc-iroberts,g48-jonesbryn-iroberts"),
+ ("12-30", 1874, "born", "Nantlais", "Nantlais",
+  "William Nantlais Williams, Nantlais, is born at Gwyddgrug near Pencader. As minister of Bethany, Ammanford, he saw the Revival of 1904 and wrote hymns for the children of Wales.",
+  "Ganed William Nantlais Williams, Nantlais, yng Ngwyddgrug ger Pencader. Fel gweinidog Bethany, Rhydaman, gwelodd Ddiwygiad 1904 ac ysgrifennodd emynau i blant Cymru.", "story-nantlais.html"),
 ]
 
 CITES.update({

@@ -263,7 +263,7 @@ CITES = {
 WIRE = {
  "valleys-to-the-wells": dict(cy_slug="pan-aeth-y-cymoedd-i-r-ffynhonnau",
    picture="c:A gathering of people at the Rock Park Pump House, Llandrindod (3467154343).jpg",
-   related=["male-voice-choirs", "welsh-revival", "coal"],
+   related=["male-voice-choirs", "welsh-revival", "coal", "nantlais"],
    subjects=["industry", "modern", "faith"], dwb=[],
    refs=[
    (_B, "Constance Davies and others", "Llangammarch Wells Past and Present: A History and Guide", "Llangammarch Wells History Society, 2000",
