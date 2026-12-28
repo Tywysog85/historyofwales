@@ -79,6 +79,9 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Applying a long audit report by script** (28 Dec 2026, J132–J431): `python3 tools/audit_apply.py REPORT.txt J392` finds each CURRENT text in `src/` across cite marks, tags and the Cymraeg rule, `--write` applies it. Read the dry run, have the findings checked against their sources first, and do its "HAND EDIT" and "NOT FOUND" ones by hand.
+- **A Cymraeg name turned English on English pages** (28 Dec 2026): "Y Gelli Gandryll", "Molawd Dyffryn Clwyd" and "Môn a Menai" are kept by `KEEP_BEFORE`/`KEEP_AFTER` in `src/placename_rule.py`; a won "Welsh title" by the language-noun line in `src/cymraeg_rule.py`. Never fix these in the page's own text.
+- **The same card or button twice** (28 Dec 2026): "Read next" leaves out long reads already under "The full story" (`read_next` in `build.py`), and "More to read" gives one button for each page.
 - **New page names auto-link elsewhere** (25–28 Dec 2026): a new person's name gets linked on older pages, and that card has no photo until the PC fetches it, so the PC photos build can stop on keep-info (`pictures 10->9`, job shows "FAILED, nothing"); add the exact `page | pictures N->M | date | why` line in `src/page_keep_ok.txt` before queuing photos.
 - **Weekly link check, what counts as broken** (28 Dec 2026): `tools/check_links.py` calls a website gone only when two look-ups both say "no such name"; the workflow passes last week's report (`--previous`), and a failed issue update now shows in the run's summary. Try workflow shell steps offline with a stub `gh` on the PATH. Tests `python3 tools/check_links_test.py`.
 - **Old .html names with two hops** (28 Dec 2026): add the exact rule to `src/static/_redirects` and the address to `RETIRED_HTML` in `src/routes.py`; the build then proves it takes one hop. Count hops with `curl -sIL`.
