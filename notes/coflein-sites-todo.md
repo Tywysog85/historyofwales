@@ -115,9 +115,9 @@ Done entries (with live addresses) moved word for word to `notes/archive/coflein
 - [ ] St Giles' Church, Wrexham (Wrexham): church, Elihu Yale's grave
 - [ ] Capel Newydd, Nanhoron (Gwynedd): chapel
 - [ ] Peniel, Tremadog (Gwynedd): chapel
-- [ ] Portmeirion (Gwynedd): village by Clough Williams-Ellis
-- [ ] Bodelwyddan Castle and the Marble Church (Denbighshire): house and church
-- [ ] Bodnant (Conwy): garden
+- [x] Portmeirion (Gwynedd): village by Clough Williams-Ellis (/en/places/portmeirion, 28 Dec)
+- [x] Bodelwyddan Castle and the Marble Church (Denbighshire): house and church (/en/places/bodelwyddan-castle, 28 Dec (page already there))
+- [x] Bodnant (Conwy): garden (/en/places/bodnant, 28 Dec)
 - [ ] Dyffryn Gardens (Vale of Glamorgan): gardens
 - [ ] Fonmon Castle (Vale of Glamorgan): castle
 - [ ] St Donat's Castle (Vale of Glamorgan): castle

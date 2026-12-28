@@ -426,6 +426,11 @@ VISIT = {
                   note=("In a large park about a mile south-west of St Cynon’s church in Tregynon, near Newtown. Check the arrangements for visiting the house and grounds before you go.", "Mewn parc mawr tua milltir i’r de-orllewin o eglwys Sant Cynon yn Nhregynon, ger y Drenewydd. Gwiriwch y trefniadau ar gyfer ymweld â’r tŷ a’r tiroedd cyn mynd.")),
     "plas-yn-rhiw": V("nt", "", "", "check",
                       note=("On the hillside some two-thirds of a mile east-north-east of Rhiw, just off the road down to Porth Neigwl, in the community of Aberdaron. The National Trust cares for the house, so check its arrangements for the season before you go.", "Ar y llethr rhyw ddwy ran o dair o filltir i’r dwyrain-ogledd-ddwyrain o’r Rhiw, ychydig oddi ar y ffordd i lawr i Borth Neigwl, yng nghymuned Aberdaron. Mae’r Ymddiriedolaeth Genedlaethol yn gofalu am y tŷ, felly gwiriwch ei threfniadau am y tymor cyn mynd.")),
+    # day 16 (28 December 2026), from the Coflein and Cadw records in _research/day16/ (no visit address in those files)
+    "portmeirion": V(("Portmeirion village", "pentref Portmeirion"), "", "", "check",
+                     note=("On the peninsula south-west of Penrhyndeudraeth, on the north side of the Traeth Bach estuary near Porthmadog in Gwynedd. Check the village’s own arrangements for visiting before you go.", "Ar y penrhyn i’r de-orllewin o Benrhyndeudraeth, ar ochr ogleddol aber y Traeth Bach ger Porthmadog yng Ngwynedd. Gwiriwch drefniadau’r pentref ei hun ar gyfer ymweld cyn mynd.")),
+    "bodnant": V("nt", "", "", "check",
+                 note=("On the east side of the Conwy valley above Tal-y-cafn, in the community of Llansanffraid Glan Conwy; the National Trust car park is on the east side of the Eglwysbach road. Check the arrangements for the season before you go.", "Ar ochr ddwyreiniol dyffryn Conwy uwchben Tal-y-cafn, yng nghymuned Llansanffraid Glan Conwy; mae maes parcio’r Ymddiriedolaeth Genedlaethol ar ochr ddwyreiniol ffordd Eglwys-bach. Gwiriwch y trefniadau am y tymor cyn mynd.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)
