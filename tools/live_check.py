@@ -294,32 +294,43 @@ def sort_results(res):
     return same, bad, daily
 
 
+def counts(pages, same, page_bad, daily, parts, pictures):
+    """The totals in words, page results and picture results apart (audit 28 Dec 2026): the first line always adds up to
+    the pages built. Connection failures are named inside each count."""
+    err = lambda rs: sum(r[1] == "error" for r in rs)
+    return [f"Pages: {pages} built; {len(same)} the same on {LIVE}; {len(page_bad)} not the same "
+            f"({err(page_bad)} of them could not be reached, not an alert); "
+            f"{len(daily)} that change by themselves (daily pages, the quiz leaderboard)",
+            f"Differences in the parts of pages (photos named, links, sources, titles, structured data): {len(parts)}",
+            f"Pictures: {len(pictures)} problem(s) ({err(pictures)} of them could not be reached, not an alert)"]
+
+
 def main():
     pages = sorted(os.path.relpath(os.path.join(d, f), SITE) for d, _, fs in os.walk(SITE) for f in fs
                    if f.endswith(".html") and f != "404.html" and not f.startswith("google"))
     start = published()
     with cf.ThreadPoolExecutor(16) as ex:
         res = list(ex.map(check, pages))
-    same, bad, daily = sort_results(res)
+    same, page_bad, daily = sort_results(res)
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     # A new publish while the check ran, a build of another commit, or a site published on another day (some lines change
     # with the date): the parts that differ are then listed, not alerted.
     want = os.environ.get("LIVE_COMMIT", "")
     exact = bool(want) and start == published() and start[0] == want and start[1] == today
-    bad += together(EXTRA) + shared_pictures() + sample_pictures(today)
-    bad += today_pictures()   # checks the pictures can be decoded, not just that the address answers
+    parts = together(EXTRA)
+    # today_pictures() checks the pictures can be decoded, not just that the address answers
+    pictures = shared_pictures() + sample_pictures(today) + today_pictures()
+    bad = page_bad + parts + pictures
+    totals = counts(len(pages), same, page_bad, daily, parts, pictures)
     print(f"Live site published from {start[0][:8] or 'unknown'} on {start[1] or 'unknown'}; "
           + ("compared with that exact version" if exact else "not the same version or day as this build, so parts that differ are only listed"))
-    print(f"{len(pages)} pages built; {len(same)} the same on {LIVE}; {len(bad)} not the same; "
-          f"{len(daily)} pages that change by themselves (daily pages, the quiz leaderboard)"
-          f"; {sum(r[1] == 'error' for r in bad)} could not be reached (connection failures, not an alert)")
+    print("\n".join(totals))
     for a, kind, note in bad[:200]:
         print(f"  {kind}: {a}" + (f"\n      {note}" if note else ""))
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a") as f:
-            f.write(f"## Live site check\n\n{len(pages)} pages built, **{len(same)} the same on the live site**, "
-                    f"{len(bad)} not the same.\n\n" + "".join(f"- {k}: `{a}`\n" for a, k, _ in bad[:200]))
+            f.write("## Live site check\n\n" + "\n\n".join(totals) + "\n\n" + "".join(f"- {k}: `{a}`\n" for a, k, _ in bad[:200]))
     # Every defect counts as a failure (the workflow then leaves an alert for the chat on pc-alerts): missing pages and
     # pictures, lost scripts, footers, main content or head tags, wrong redirects, "not found" pages with 200, and
     # pages that answered an HTTP error on every try. A page that only differs in words is a note (usually a deploy
@@ -328,12 +339,12 @@ def main():
     alerts = [r for r in bad if r[1] not in ("different", "error") and (exact or not r[1].startswith("different "))]
     errors = [r for r in bad if r[1] == "error"]
     if len(errors) > max(20, len(pages) // 20):
-        alerts.append(("(whole site)", "could not check", f"{len(errors)} of {len(pages)} pages could not be reached"))
+        alerts.append(("(whole site)", "could not check", f"{len(errors)} addresses could not be reached ({sum(r[1] == 'error' for r in page_bad)} of {len(pages)} pages, the rest pictures)"))
     with open("live-alerts.txt", "w", encoding="utf-8") as f:
         f.write("".join(f"{k}: {a}" + (f" ({n.splitlines()[0][:150]})" if n else "") + "\n" for a, k, n in alerts[:60]))
     if summary and errors:
         with open(summary, "a") as f:
-            f.write(f"\n{len(errors)} page(s) could not be reached (connection problems, not counted as defects).\n")
+            f.write(f"\n{len(errors)} page(s) or picture(s) could not be reached (connection problems, not counted as defects).\n")
     sys.exit(1 if alerts else 0)
 
 
