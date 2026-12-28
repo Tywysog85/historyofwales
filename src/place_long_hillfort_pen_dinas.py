@@ -272,10 +272,10 @@ LONG["pen-dinas"] = dict(
         "## Samson’s Flail",
         "It is told in Ceredigion that Saint Samson, a disciple of Padarn at Llanbadarn, was threshing corn one day on "
         "Pendinas when his flail broke. The granite part flew across the valley towards the church, and Samson in his "
-        "anger sent the other part after it. The two pieces are the two old crosses that stand by the porch of "
-        "Llanbadarn church: the tall, thin one of grey granite, about eight feet high and carved with panels of "
+        "anger sent the other part after it. The two pieces are the two old crosses now displayed in the south transept of St Padarn’s Church, "
+        "Llanbadarn Fawr: the tall, thin one of grey granite, about eight feet high and carved with panels of "
         "interlacing, which is called Carreg Samson, and the shorter one, about four feet high, of local stone.[[cite:pdn-bg-samson]] "
-        "So the people of Llanbadarn tied their saint to the great hill across the river, and the crosses in their "
+        "So the people of Llanbadarn tied their saint to the great hill across the river, and the crosses that once stood in their "
         "churchyard to the fort on its summit.",
         "## The Castle Below the Hill",
         "When the Normans came into Ceredigion, the hill again stood over a fortress. In 1110 Gilbert fitz Richard took "
@@ -434,10 +434,10 @@ LONG["pen-dinas"] = dict(
         "## Ffust Samson",
         "Adroddir yng Ngheredigion fod Sant Samson, disgybl i Badarn yn Llanbadarn, yn dyrnu ŷd un diwrnod ar Bendinas pan "
         "dorrodd ei ffust. Hedfanodd y darn gwenithfaen ar draws y cwm tua’r eglwys, ac anfonodd Samson yn ei ddicter y darn "
-        "arall ar ei ôl. Y ddau ddarn yw’r ddwy hen groes sy’n sefyll wrth borth eglwys Llanbadarn: yr un dal, fain o "
+        "arall ar ei ôl. Y ddau ddarn yw’r ddwy hen groes sydd bellach yn nhransept deheuol Eglwys Sant Padarn, Llanbadarn Fawr: yr un dal, fain o "
         "wenithfaen llwyd, tua wyth troedfedd o uchder ac wedi’i cherfio â phaneli o waith plethedig, a elwir Carreg Samson, "
         "a’r un fyrrach, tua phedair troedfedd, o garreg leol.[[cite:pdn-bg-samson]] Felly y clymodd pobl Llanbadarn eu sant "
-        "wrth y bryn mawr ar draws yr afon, a’r croesau yn eu mynwent wrth y gaer ar ei gopa.",
+        "wrth y bryn mawr ar draws yr afon, a’r croesau a safai gynt yn eu mynwent wrth y gaer ar ei gopa.",
         "## Y Castell o Dan y Bryn",
         "Pan ddaeth y Normaniaid i Geredigion, safai’r bryn eto uwchben caer. Yn 1110 cymerodd Gilbert fitz Richard feddiant o’r "
         "wlad a chodi castell, yng ngeiriau croniclwr Llanbadarn, ‘gyferbyn â Llanbadarn, ger aber yr afon a elwir Ystwyth’. "

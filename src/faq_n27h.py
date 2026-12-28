@@ -11,7 +11,7 @@ FAQ = {
         ("How did the Romans work the hill?",
          "They brought water along aqueducts, the longest almost seven miles long, stored it in tanks and used it to scour away the topsoil and wash the crushed ore. Then they followed the veins in great open pits and in tunnels cut with picks and hammers, whose marks can still be seen.",
          "Sut y gweithiodd y Rhufeiniaid y bryn?",
-         "Daethant â dŵr ar hyd traphontydd, y hiraf bron i saith milltir o hyd, a’i storio mewn tanciau a’i ddefnyddio i sgwrio’r uwchbridd ymaith a golchi’r mwyn mâl. Yna dilynwyd y gwythiennau mewn pyllau agored mawr ac mewn twneli a dorrwyd â cheibiau a morthwylion, y mae eu holion i’w gweld o hyd."),
+         "Daethant â dŵr ar hyd dyfrffosydd, y hiraf bron i saith milltir o hyd, a’i storio mewn tanciau a’i ddefnyddio i sgwrio’r uwchbridd ymaith a golchi’r mwyn mâl. Yna dilynwyd y gwythiennau mewn pyllau agored mawr ac mewn twneli a dorrwyd â cheibiau a morthwylion, y mae eu holion i’w gweld o hyd."),
         ("What is Carreg Pumsaint?",
          "It is a block of sandstone by the road below the Ogofau, pitted with hollows that were mortars for crushing quartz. Its name means the stone of the five saints, the brothers Gwyn, Gwyno, Gwynoro, Celynin and Ceitho, who are said to sleep in the caverns of the mine until King Arthur returns.",
          "Beth yw Carreg Pumsaint?",
@@ -111,6 +111,6 @@ FAQ = {
         ("How is Neath Abbey linked with the hill?",
          "In 1130 Richard de Granville gave monks from Savigny land between the Neath and the Tawe for their abbey, which joined the Cistercians in 1147. John Leland called it the fairest abbey in all Wales, and copper works and ironworks later grew up round its ruins.",
          "Sut y mae Abaty Nedd yn gysylltiedig â’r bryn?",
-         "Yn 1130 rhoddodd Richard de Granville dir rhwng Nedd a Thawe i fynachod o Savigny ar gyfer eu habaty, a ymunodd â’r Sistersiaid yn 1147. Galwodd John Leland ef yr abaty tecaf yng Nghymru gyfan, ac yn ddiweddarach tyfodd gweithfeydd copr a haearn o amgylch ei adfeilion."),
+         "Yn 1130 rhoddodd Richard de Granville dir rhwng Nedd a Thawe i fynachod o Savigny ar gyfer eu habaty, a ymunodd â’r Sistersiaid yn 1147. Disgrifiodd John Leland yr abaty fel yr un tecaf yng Nghymru gyfan, ac yn ddiweddarach tyfodd gweithfeydd copr a haearn o amgylch ei adfeilion."),
     ],
 }

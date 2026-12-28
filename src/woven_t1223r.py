@@ -49,7 +49,7 @@ CITES = dict([
        _LB + "10591"),
     _c("t1223r7-cadw-cambrianmill", ("Cadw", "Cadw"), "Main Mill Building at the Museum of the Welsh Woollen Industry, Dre-fach Felindre (listed building 22104)", _CADW,
        ("By the later 19th century the middle Teifi valley had overtaken Newtown (‘the Leeds of Wales’) as the most important area in Wales for woollen textiles; Dre-fach Felindre (‘the Huddersfield of Wales’) became the chief centre, thriving on flannel for the growing industrial areas of south Wales and supplying customers in London, Birmingham and Glasgow; the slump of the 1920s and 1930s devastated the industry.",
-        "Erbyn diwedd y 19eg ganrif roedd canol dyffryn Teifi wedi goddiweddyd y Drenewydd (‘Leeds Cymru’) fel yr ardal bwysicaf yng Nghymru am frethyn gwlân; daeth Dre-fach Felindre (‘Huddersfield Cymru’) yn brif ganolfan, gan ffynnu ar wlanen i ardaloedd diwydiannol de Cymru a gwerthu i Lundain, Birmingham a Glasgow; dinistriwyd y diwydiant gan ddirwasgiad yr 1920au a’r 1930au."),
+        "Erbyn diwedd y 19eg ganrif roedd canol dyffryn Teifi wedi goddiweddyd y Drenewydd (‘Leeds Cymru’) fel yr ardal bwysicaf yng Nghymru am frethyn gwlân; daeth Dre-fach Felindre (‘Huddersfield Cymru’) yn brif ganolfan, gan ffynnu ar wlanen i ardaloedd diwydiannol de Cymru a gwerthu i Lundain, Birmingham a Glasgow; dinistriwyd y diwydiant gan ddirwasgiad y 1920au a’r 1930au."),
        _LB + "22104"),
     # ------------------------------------------------------------ Nelson
     _c("t1223r7-morgan-nelson", ("Morgan, Place-names (1912)", "Morgan, Enwau lleoedd (1912)"), "The Place-names of Wales: Glamorganshire (Nelson, Llanfabon, Quakers Yard)", _MORGAN,

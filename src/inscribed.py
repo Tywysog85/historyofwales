@@ -100,7 +100,7 @@ _NOW_CY = {
     "field NE of Llangan church": "cae i’r gogledd-ddwyrain o eglwys Llan-gan",
     "St Illtud priory church, Caldey": "eglwys priordy Sant Illtud, Ynys Bŷr",
     "Carnhedryn chapel-of-ease porch": "cyntedd capel anwes Carnhedryn",
-    "St Tydfil church, Merthyr Tydfil": "eglwys Sant Tudful, Merthyr Tudful",
+    "St Tydfil church, Merthyr Tydfil": "eglwys Santes Tudful, Merthyr Tudful",
     "St Cadoc church, Llancarfan": "eglwys Sant Cadog, Llancarfan",
     "Llangefni old church porch": "cyntedd hen eglwys Llangefni",
     "Llanddewi Aber-arth church porch": "cyntedd eglwys Llanddewi Aber-arth",

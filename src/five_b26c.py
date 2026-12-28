@@ -1229,7 +1229,7 @@ ADD["saints:ystrad-tywi"] = dict(
 ADD["person:goewin"] = dict(
     en=["## The Footholder in the Laws",
         "Whichever maiden the poets had in mind, the office itself was real, and the Laws of Hywel Dda describe it with care. In the "
-        "Venedotian Code, the law of Gwynedd, the footholder is the second of the officers of the court. He has his land free, his "
+        "Venedotian Code, the law of Gwynedd, the footholder is listed second among the officers who belong to the court by custom and usage. He has his land free, his "
         "linen and his woollen cloth, and a horse kept ready for him, and the office comes to him by right of his land.[[cite:f26c-laws-foot]]",
         "He holds the king’s feet in his lap from the time the king sits down to the feast until he goes to sleep, and all that time he "
         "guards him against every mishap. He eats from the same dish as the king, with his back to the fire, and an insult to him is "
@@ -1257,7 +1257,7 @@ ADD["person:goewin"] = dict(
         "another, and the Fourth Branch turns to the next part of its story.[[cite:f26c-mab-math]]"],
     cy=["## Y troediog yn y cyfreithiau",
         "Pa forwyn bynnag oedd ym meddwl y beirdd, roedd y swydd ei hun yn un go iawn, a disgrifia Cyfraith Hywel Dda hi’n ofalus. Yn "
-        "Llyfr Iorwerth, cyfraith Gwynedd, y troediog yw’r ail o swyddogion y llys. Caiff ei dir yn rhydd, ei liain a’i frethyn, a "
+        "Llyfr Iorwerth, cyfraith Gwynedd, rhestrir y troediog yn ail ymhlith swyddogion y llys a ddaliai eu swydd drwy arferiad. Caiff ei dir yn rhydd, ei liain a’i frethyn, a "
         "march yn barod iddo, a daw’r swydd iddo drwy fraint ei dir.[[cite:f26c-laws-foot]]",
         "Deil draed y brenin yn ei arffed o’r pryd yr eistedd y brenin wrth y wledd hyd onid êl i gysgu, a’r holl amser hwnnw ei warchod "
         "rhag pob anffawd. Bwyty o’r un ddysgl â’r brenin, a’i gefn at y tân, a thelir am ei sarhaed chwe buwch a chwe ugain o "

@@ -17,9 +17,9 @@ FAQ = {
          "Beth a sefydlodd Samson yn Llydaw?",
          "Tua 544 sefydlodd Samson fynachlog Dol, a ddaeth yn 848 yn ben ar eglwys Llydaw. Enillodd ryddid y tywysog Iudual gan Childebert, brenin y Ffranciaid, a chafodd Guernsey, Alderney, Sark a Jersey."),
         ("Where is Samson remembered in Wales?",
-         "The pillar of Samson stands in St Illtud’s Church at Llantwit Major, Carreg Samson stands by the porch at Llanbadarn Fawr near Aberystwyth, and Ffynnon Samson is a holy well in the parish of Llangolman in Pembrokeshire.",
+         "The pillar of Samson stands in St Illtud’s Church at Llantwit Major, Carreg Samson is displayed in the south transept of St Padarn’s Church at Llanbadarn Fawr near Aberystwyth, and Ffynnon Samson is a holy well in the parish of Llangolman in Pembrokeshire.",
          "Ble y cofir Samson yng Nghymru?",
-         "Saif colofn Samson yn Eglwys Sant Illtud yn Llanilltud Fawr, saif Carreg Samson wrth y porth yn Llanbadarn Fawr ger Aberystwyth, ac mae Ffynnon Samson yn ffynnon sanctaidd ym mhlwyf Llangolman yn Sir Benfro."),
+         "Saif colofn Samson yn Eglwys Sant Illtud yn Llanilltud Fawr, mae Carreg Samson yn nhransept deheuol Eglwys Sant Padarn yn Llanbadarn Fawr ger Aberystwyth, ac mae Ffynnon Samson yn ffynnon sanctaidd ym mhlwyf Llangolman yn Sir Benfro."),
     ],
     "person-thomas-gee.html": [
         ("What did Thomas Gee publish?",

@@ -61,7 +61,7 @@ LONG["lucy-thomas"] = dict(
         "## Pwll y Graig",
         "Yn y blynyddoedd dilynol gweithiodd Lucy bwll y Graig, yn y tir gerllaw Waun Wyllt, a enillai lo ager yr Wythïen Bedair Troedfedd; datblygodd Cwmni Haearn Plymouth weithfeydd y Graig ymhellach yn ddiweddarach. Aeth ei mab William ymlaen i agor glofa Llety-Shenkin yn Aberdâr yn 1843.[[cite:g47-ggat-waunwyllt,g47-dwb-wtlewis]]",
         "## Ei choffa",
-        "Bu farw Lucy Thomas ar 27 Medi 1847. Priododd ei hwyres Anne, merch William Rees o Lety-Shenkin, â William Thomas Lewis, yr Arglwydd Merthyr yn ddiweddarach, a thua 1890 rhoddodd Syr W. T. Lewis a W. T. Rees o Aberdâr ganopi ffynnon haearn i Ferthyr, o waith Macfarlane o Glasgow, ‘in commemoration of Robert and Lucy Thomas of Waunwyllt’, er cof am Robert a Lucy Thomas o Waun Wyllt. Saif heddiw ger mynwent eglwys Sant Tudful.[[cite:g47-dwb-wtlewis,g47-cadw-thomasfountain]]",
+        "Bu farw Lucy Thomas ar 27 Medi 1847. Priododd ei hwyres Anne, merch William Rees o Lety-Shenkin, â William Thomas Lewis, yr Arglwydd Merthyr yn ddiweddarach, a thua 1890 rhoddodd Syr W. T. Lewis a W. T. Rees o Aberdâr ganopi ffynnon haearn i Ferthyr, o waith Macfarlane o Glasgow, ‘in commemoration of Robert and Lucy Thomas of Waunwyllt’, er cof am Robert a Lucy Thomas o Waun Wyllt. Saif heddiw ger mynwent eglwys Santes Tudful.[[cite:g47-dwb-wtlewis,g47-cadw-thomasfountain]]",
     ],
     refs=[JOHN_DAVIES, ENCYC],
 )

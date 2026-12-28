@@ -91,6 +91,6 @@ FAQ = {
         ("What did Ruth Jones find on Who Do You Think You Are?",
          "In 2020 she traced her mother’s family to Cardigan Bay: her great-great-great-grandfather Evan Jenkins rose from second mate of the Eleanor to captain and shipowner, and built a house in New Quay in 1846 that still stands. Her grandfather Henry Richard Jones wrote to Aneurin Bevan about the Medical Aid Societies and the new NHS.",
          "Beth a gafodd Ruth Jones ar Who Do You Think You Are?",
-         "Yn 2020 olrheiniodd deulu ei mam i Fae Ceredigion: cododd ei hen-hen-daid Evan Jenkins o fod yn ail fêt ar yr Eleanor i fod yn gapten ac yn berchennog llongau, a chododd dŷ yng Nghei Newydd yn 1846 sy’n dal i sefyll. Ysgrifennodd ei thaid Henry Richard Jones at Aneurin Bevan am y Cymdeithasau Cymorth Meddygol a’r Gwasanaeth Iechyd newydd."),
+         "Yn 2020 olrheiniodd deulu ei mam i Fae Ceredigion: cododd ei hen-hen-hen-daid Evan Jenkins o fod yn ail fêt ar yr Eleanor i fod yn gapten ac yn berchennog llongau, a chododd dŷ yng Nghei Newydd yn 1846 sy’n dal i sefyll. Ysgrifennodd ei thaid Henry Richard Jones at Aneurin Bevan am y Cymdeithasau Cymorth Meddygol a’r Gwasanaeth Iechyd newydd."),
     ],
 }

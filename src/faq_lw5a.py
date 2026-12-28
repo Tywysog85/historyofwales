@@ -15,7 +15,7 @@ FAQ = {
         ("What does the Welsh Language Commissioner do?",
          "The Commissioner’s principal aim is to promote and facilitate the use of Cymraeg. The office sets and enforces the Welsh language standards, investigates complaints, and can look into any attempt to stop people using Cymraeg with one another. The First Minister appoints the Commissioner for a single term of seven years.",
          "Beth y mae Comisiynydd y Gymraeg yn ei wneud?",
-         "Prif nod y Comisiynydd yw hybu a hwyluso defnyddio’r Gymraeg. Mae’r swydd yn gosod ac yn gorfodi safonau’r Gymraeg, yn ymchwilio i gwynion, a gall ymchwilio i unrhyw ymdrech i rwystro pobl rhag defnyddio’r Gymraeg â’i gilydd. Y Prif Weinidog sy’n penodi’r Comisiynydd am un tymor o saith mlynedd."),
+         "Prif nod y Comisiynydd yw hybu a hwyluso defnyddio’r Gymraeg. Gweinidogion Cymru sy’n pennu’r safonau drwy reoliadau. Mae’r Comisiynydd yn rhoi hysbysiadau cydymffurfio i sefydliadau, yn gorfodi’r dyletswyddau sydd ynddynt, yn ymchwilio i gwynion, ac yn gallu ymchwilio i ymdrechion i rwystro pobl rhag defnyddio’r Gymraeg â’i gilydd. Y Prif Weinidog sy’n penodi’r Comisiynydd am un tymor o saith mlynedd."),
         ("Who have the Welsh Language Commissioners been?",
          "Meri Huws, chair of the Welsh Language Board, was the first, starting in April 2012 when the Board was wound up. Aled Roberts of Rhosllannerchrugog followed in April 2019 and served until his death, and Efa Gruffudd Jones, former head of the Urdd and the National Centre for Learning Welsh, took up the post in January 2023.",
          "Pwy fu’n Gomisiynwyr y Gymraeg?",

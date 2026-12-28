@@ -713,7 +713,7 @@ LONG["gwydion"] = dict(
         "|| Mab maeth | Lleu Llaw Gyffes",
         "|| Yn y Trioedd | Dysgodd hud Math, y cyntaf o’r Tri Phrif Hud",
         "## Y cyfarwydd gorau yn y byd",
-        "I ennill moch Annwn i Wynedd, aeth Gwydion i’r de i lys Pryderi yn Rhuddlan Teifi gydag un cydymaith ar ddeg, pob un yn rhith beirdd. Y noson honno adroddodd straeon, a dywed y chwedl mai ef oedd y cyfarwydd gorau yn y byd: roedd yr holl lys wrth ei fodd ag ef. Gyda meirch, cŵn a tharianau wedi’u swyno o gaws llyffant, cyfnewidiodd Bryderi o’i foch a’u gyrru i’r gogledd, ac enwyd y mannau lle gorffwysent ar y ffordd, medd y chwedl, ar eu hôl.[[cite:g01-parker-math]]",
+        "I ennill moch Annwn i Wynedd, aeth Gwydion i’r de i lys Pryderi yn Rhuddlan Teifi gydag un cydymaith ar ddeg, pob un yn rhith bardd. Y noson honno adroddodd straeon, a dywed y chwedl mai ef oedd y cyfarwydd gorau yn y byd: roedd yr holl lys wrth ei fodd ag ef. Gyda meirch, cŵn a tharianau wedi’u swyno o gaws llyffant, cafodd foch Pryderi yn gyfnewid. Gyrrodd y moch i’r gogledd, ac enwyd y mannau lle gorffwysent ar y ffordd, medd y chwedl, ar eu hôl.[[cite:g01-parker-math]]",
         "## Tair blynedd yn y gwyllt",
         "Costiodd y rhyfel a ddilynodd ei fywyd i Bryderi, a phan glywodd Math beth a wnaeth ei neiaint i Goewin, cosbodd hwy ill dau. Am dair blynedd bu Gwydion a’i frawd yn byw fel anifeiliaid gwyllt: carw ac ewig, baedd a hwch, blaidd a bleiddast. Pan adferodd Math hwy maddeuodd iddynt: caent heddwch, meddai, a châi eu cyfeillgarwch.[[cite:g01-parker-math]]",
         "## Magu Lleu",
@@ -981,7 +981,7 @@ LONG["gronw-pebr"] = dict(
         "## Llech Ronw",
         "So Gronw faced it himself. He stood on the bank of the Cynfal where Lleu had stood, and asked only to hold a great stone between himself and the blow. Lleu threw the spear so hard that it went through the stone and through Gronw. ‘And there on the bank of the River Cynfael in Ardudwy the stone is still, with a hole through it,’ says the text, ‘and for that reason it is called the Stone of Gronw.’[[cite:g01-parker-math]]",
         "## Remembered",
-        "The Triads remember the place too, as the Stone of Goronwy at the head of the Cynfal. He is the lover and the rival of the Fourth Branch, a lord who, when no one else would stand for him, stood up himself.[[cite:g01-triads-hergest,g01-parker-math]]",
+        "The Triads remember the place too, as the Stone of Goronwy at the head of the Cynfal. Gronw is the lover and the rival of the Fourth Branch, a lord who, when no one else would stand for him, stood up himself.[[cite:g01-triads-hergest,g01-parker-math]]",
     ],
     cy=[
         "Gronw Pebr oedd arglwydd Penllyn, cantref ar y ffin rhwng Gwynedd a Phowys. Ym Mhedwaredd Gainc y Mabinogi ef yw’r heliwr a syrthiodd mewn cariad â Blodeuwedd, ac y trawodd ei waywffon Leu Llaw Gyffes i lawr; yn y diwedd wynebodd waywffon Lleu ei hun, ac mae llech ar afon Cynfal yn dal i ddwyn ei enw.[[cite:g01-parker-math]]",
@@ -998,7 +998,7 @@ LONG["gronw-pebr"] = dict(
         "## Llech Ronw",
         "Felly wynebodd Gronw hi ei hun. Safodd ar lan y Cynfal lle safasai Lleu, a gofyn yn unig am gael dal llech fawr rhyngddo a’r ergyd. Taflodd Lleu y waywffon mor galed nes iddi fynd drwy’r llech a thrwy Gronw. ‘Ac yno y mae’r llech ar lan afon Cynfal yn Ardudwy, a’r twll drwyddi,’ medd y chwedl, ‘ac am hynny y gelwir hi Llech Gronw.’[[cite:g01-parker-math]]",
         "## Ei gofio",
-        "Mae’r Trioedd hefyd yn cofio’r fan, fel Llech Goronwy ym mlaen Cynfal. Ef yw cariad a chystadleuydd y Bedwaredd Gainc, arglwydd a safodd ei hun pan na safai neb arall drosto.[[cite:g01-triads-hergest,g01-parker-math]]",
+        "Mae’r Trioedd hefyd yn cofio’r fan, fel Llech Goronwy ym mlaen Cynfal. Gronw yw cariad a chystadleuydd y Bedwaredd Gainc, arglwydd a safodd ei hun pan na safai neb arall drosto.[[cite:g01-triads-hergest,g01-parker-math]]",
     ],
     refs=FOUR + [SDAVIES_4B, GUIDE],
 )

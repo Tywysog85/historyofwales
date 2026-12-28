@@ -74,7 +74,7 @@ CITES["lth-mw-1135"] = src(
     "Monastic Wales: the canons go to Gloucester", "Monastic Wales: y canoniaid yn mynd i Gaerloyw", "Event detail for site: Llanthony Prima, 1135: Dispersal; 1136: Founds cell; c. 1140–70: Decline",
     _MW_BY[0], _MW_BY[1],
     "In the troubles of 1135 the community, then about forty canons, sought refuge first in Hereford with the former prior, "
-    "Bishop Robert, and then at Gloucester; a few stalwarts remained at the Welsh house throughout. In 1136 Miles, earl of "
+    "Bishop Robert, and then at Gloucester; a few stalwarts remained at the Welsh house throughout. In 1136 Miles of Gloucester, later Earl of "
     "Hereford, gave the canons a site at Hyde, just outside Gloucester, founded as a cell of Llanthony and later known as "
     "Llanthony Secunda; its church was dedicated in September 1137; the move was meant to be temporary, leaving thirteen "
     "canons at Gloucester when the rest returned, but they were reluctant to leave. Event 711: religious life at Llanthony "
@@ -82,7 +82,7 @@ CITES["lth-mw-1135"] = src(
     "house; Prior Clement (about 1150–70) insisted that every canon of Gloucester should spend time at the Welsh house.",
     "Yn helbulon 1135 aeth y gymuned, tua deugain o ganoniaid bryd hynny, i loches yn gyntaf yn Henffordd gyda’r cyn-brior, "
     "yr Esgob Robert, ac yna i Gaerloyw; arhosodd ychydig o rai ffyddlon yn y tŷ yng Nghymru drwy’r cyfan. Yn 1136 rhoddodd "
-    "Miles, iarll Henffordd, safle i’r canoniaid yn Hyde, ychydig y tu allan i Gaerloyw, yn gell i Landdewi Nant Hodni, a "
+    "Miles o Gaerloyw, a ddaeth yn Iarll Henffordd yn ddiweddarach, safle i’r canoniaid yn Hyde, ychydig y tu allan i Gaerloyw, yn gell i Landdewi Nant Hodni, a "
     "elwid wedyn yn Llanthony Secunda; cysegrwyd ei heglwys ym Medi 1137; bwriedid i’r symud fod dros dro, ond roedd y "
     "canoniaid yn amharod i adael. Digwyddiad 711: dirywiodd y bywyd crefyddol yn Llanddewi Nant Hodni wrth i’r rhan fwyaf "
     "aros yng Nghaerloyw, a chymerwyd llyfrau, creiriau a hyd yn oed y gloch o’r fam-dŷ; mynnodd y Prior Clement (tua "
@@ -303,7 +303,7 @@ LONG["llanthony"] = dict(
         "When Henry I died in 1135, the Cymry (the Welsh) rose across the south and won back much of the land taken from "
         "them, and the valley was at war. The canons, about forty of them, could not stay. Most went first to Hereford, to "
         "their former prior Robert de Bethune, now bishop there, who kept them for two years at his own cost; a few stayed "
-        "on in the valley throughout.[[cite:lth-mw-1135,lth-coxe,lth-vch-secunda]] In 1136 Miles, earl of Hereford, gave "
+        "on in the valley throughout.[[cite:lth-mw-1135,lth-coxe,lth-vch-secunda]] In 1136 Miles of Gloucester, later Earl of Hereford, gave "
         "them land at Hyde, just outside Gloucester, and on 10 September 1137 their new church was dedicated to the Virgin "
         "Mary. It took the name of the mother house and was called Llanthony Secunda.[[cite:lth-mw-1135,lth-vch-secunda]]",
         "Yet the priory at Nant Hodni lived on, and its great church was built between about 1175 and "
@@ -467,7 +467,7 @@ LONG["llanthony"] = dict(
         "newydd.[[cite:lth-mw-found,g78-gerald-llanthony,g73-cadw-llanthony]] Sefydlwyd y gymuned newydd yn "
         "ffurfiol rhwng 1108 a 1118, a chadwodd ei chanoniaid yr hawl i ddewis eu prior eu hunain.[[cite:lth-mw-found]]",
         "Cyrhaeddodd ei henw lys y brenin. Daeth Roger, esgob Salisbury, prif weinidog y brenin, i’w gweld, a threulio’r rhan "
-        "fwyaf o ddiwrnod yn ei chanmol i Harri I cyn gorffen â dychymyg:[[cite:lth-gerald-roger,lth-mw-found]]",
+        "fwyaf o ddiwrnod yn ei chanmol i Harri I cyn gorffen â phos:[[cite:lth-gerald-roger,lth-mw-found]]",
         "> Pam y dylwn ddweud rhagor? Ni fyddai holl drysor y brenin a’i deyrnas yn ddigon i godi’r fath glas. | Yr Esgob Roger o Salisbury, yn Hanes y Daith drwy Gymru gan Gerallt Gymro[[cite:lth-gerald-roger]]",
         "Wedi cadw’r llys mewn penbleth, eglurodd mai clas y mynyddoedd a amgylchynai’r eglwys ar bob tu a olygai.[[cite:lth-gerald-roger,g09-gerald-llanthony]] "
         "Nid oedd y ddau feudwy am gyfoeth. Gweddïent na fyddai’r tŷ byth yn mynd yn gyfoethog, gwrthodent gynigion o "
@@ -485,8 +485,7 @@ LONG["llanthony"] = dict(
         "Pan fu farw Harri I yn 1135, cododd y Cymry ar draws y de ac ennill yn ôl lawer o’r tir a gymerwyd oddi arnynt, ac "
         "roedd y cwm yn faes rhyfel. Ni allai’r canoniaid, tua deugain ohonynt, aros. Aeth y rhan fwyaf yn gyntaf i "
         "Henffordd, at eu cyn-brior Robert de Bethune, esgob yno bellach, a’u cadwodd am ddwy flynedd ar ei gost ei hun; "
-        "arhosodd ychydig yn y cwm drwy’r cyfan.[[cite:lth-mw-1135,lth-coxe,lth-vch-secunda]] Yn 1136 rhoddodd Miles, iarll "
-        "Henffordd, dir iddynt yn Hyde, ychydig y tu allan i Gaerloyw, ac ar 10 Medi 1137 cysegrwyd eu heglwys newydd i’r "
+        "arhosodd ychydig yn y cwm drwy’r cyfan.[[cite:lth-mw-1135,lth-coxe,lth-vch-secunda]] Yn 1136 rhoddodd Miles o Gaerloyw, a ddaeth yn Iarll Henffordd yn ddiweddarach, dir iddynt yn Hyde, ychydig y tu allan i Gaerloyw, ac ar 10 Medi 1137 cysegrwyd eu heglwys newydd i’r "
         "Forwyn Fair. Cymerodd enw’r fam-dŷ, a’i galw’n Llanthony Secunda.[[cite:lth-mw-1135,lth-vch-secunda]]",
         "Eto parhaodd y priordy yn Nant Hodni, a chodwyd ei eglwys fawr rhwng tua 1175 a 1220.[[cite:g73-cadw-llanthony,g78-gerald-llanthony]] "
         "Lloches dros dro oedd Caerloyw i fod, ond daeth y canoniaid yn hoff o’r dref a’i dolydd breision, a chlywodd y "

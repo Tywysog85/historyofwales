@@ -164,7 +164,7 @@ FAQ = {
          "Sut y cyfrifwyd y Gymraeg cyn 1891?",
          "Drwy amcangyfrif yn unig. Yn 1847 cyfrifodd Syr Thomas Phillips fod 800,000 o siaradwyr. Wedi cyfrifiad 1871 cyfrifodd y daearyddwr E. G. Ravenstein fod 1,006,100 o bobl allan o 1,426,514 yng Nghymru a sir Fynwy yn siarad Cymraeg fel arfer."),
         ("Who was Dan Isaac Davies?",
-         "Born at Llandovery in 1839, he was the leading friend of the language in his day. At the Aberdare National Eisteddfod of 1885 he helped found the Society for the Utilization of the Welsh Language, won recognition for Cymraeg as a grant-earning subject in 1886, and proposed questions on language for the 1891 census. He died on 28 May 1887.",
+         "Born at Llandovery in 1839, he was the leading friend of the language in his day. At the Aberdare National Eisteddfod of 1885 he helped found the Society for Utilizing the Welsh Language, won recognition for Cymraeg as a grant-earning subject in 1886, and proposed questions on language for the 1891 census. He died on 28 May 1887.",
          "Pwy oedd Dan Isaac Davies?",
          "Fe’i ganed yn Llanymddyfri yn 1839, a bu’n brif gyfaill yr iaith yn ei ddydd. Yn Eisteddfod Genedlaethol Aberdâr yn 1885 bu’n un o sefydlwyr y Gymdeithas er Defnyddio’r Iaith Gymraeg, enillodd gydnabyddiaeth i’r Gymraeg fel pwnc a enillai grant yn 1886, a chynigiodd gwestiynau am iaith ar gyfer cyfrifiad 1891. Bu farw ar 28 Mai 1887."),
     ],

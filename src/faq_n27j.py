@@ -33,7 +33,7 @@ FAQ = {
         ("Where did he go after landing?",
          "At break of day he marched to Haverfordwest, ten miles away, where he was welcomed, then on towards Cardigan. Rhys ap Thomas joined him near Welshpool, and on 22 August 1485 he won the battle of Bosworth.",
          "I ble yr aeth wedi glanio?",
-         "Ar doriad gwawr martsiodd i Hwlffordd, ddeng milltir i ffwrdd, lle cafodd groeso, ac yna ymlaen tua Aberteifi. Ymunodd Rhys ap Thomas ag ef ger y Trallwng, ac ar 22 Awst 1485 enillodd frwydr Bosworth."),
+         "Ar doriad gwawr gorymdeithiodd i Hwlffordd, ddeng milltir i ffwrdd, lle cafodd groeso, ac yna ymlaen tua Aberteifi. Ymunodd Rhys ap Thomas ag ef ger y Trallwng, ac ar 22 Awst 1485 enillodd frwydr Bosworth."),
         ("Was Dale a borough?",
          "Yes. Samuel Lewis and Richard Fenton both record that in the time of the De Vale lords Dale was a borough with its own freedoms and a market, and Lewis says Henry VII granted its burgesses the right to graze cattle on Dale Meadow after the hay was taken.",
          "A oedd Dale yn fwrdeistref?",

@@ -19,7 +19,7 @@ FAQ = {
         ("Which church stands on the site of her martyrdom?",
          "St Tydfil’s Church in Merthyr. Cadw records it as standing on the site of her martyrdom; it was rebuilt in 1895–1901 to the designs of J. L. Pearson, and keeps a medieval font and the early Christian stones of Artbeu and Annicius.",
          "Pa eglwys sy’n sefyll ar safle ei merthyrdod?",
-         "Eglwys Sant Tudful ym Merthyr. Mae Cadw yn ei chofnodi fel un sy’n sefyll ar safle ei merthyrdod; fe’i hailgodwyd yn 1895–1901 i gynlluniau J. L. Pearson, ac mae’n cadw bedyddfaen canoloesol a meini Cristnogol cynnar Artbeu ac Annicius."),
+         "Eglwys Santes Tudful ym Merthyr. Mae Cadw yn ei chofnodi fel un sy’n sefyll ar safle ei merthyrdod; fe’i hailgodwyd yn 1895–1901 i gynlluniau J. L. Pearson, ac mae’n cadw bedyddfaen canoloesol a meini Cristnogol cynnar Artbeu ac Annicius."),
     ],
     "person-rowland-laugharne.html": [
         ("Who was Rowland Laugharne?",
@@ -89,8 +89,8 @@ FAQ = {
          "Beth a ddywed y Fuchedd am farw Dewi?",
          "Dywedodd angel wrth Ddewi ar yr wythfed dydd cyn calan Mawrth fod ei ddydd yn agos, a’i rybuddio i fod yn barod erbyn calan Mawrth. Bu farw ar y dydd cyntaf o Fawrth, y dydd a geidw Cymru yn Ddydd Gŵyl Dewi."),
         ("Where is the Rhygyfarch Psalter now?",
-         "In Trinity College, Dublin. In November 2026 it came back on loan to the National Library of Wales in Aberystwyth for the exhibition ‘Normans: The Welsh Perspective’, open until 20 March 2027.",
+         "The Psalter is on display at the National Library of Wales in Aberystwyth for ‘Normans: The Welsh Perspective’, until 20 March 2027. It is on loan from Trinity College Dublin.",
          "Ble mae Sallwyr Rhygyfarch heddiw?",
-         "Yng Ngholeg y Drindod, Dulyn. Ym mis Tachwedd 2026 daeth yn ôl ar fenthyg i Lyfrgell Genedlaethol Cymru yn Aberystwyth ar gyfer yr arddangosfa ‘Normans: The Welsh Perspective’, ar agor hyd 20 Mawrth 2027."),
+         "Mae’r Sallwyr i’w weld yn Llyfrgell Genedlaethol Cymru yn Aberystwyth yn yr arddangosfa ‘Normaniaid: Safbwynt y Cymry’ hyd 20 Mawrth 2027. Mae ar fenthyg o Goleg y Drindod, Dulyn."),
     ],
 }

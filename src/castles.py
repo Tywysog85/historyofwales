@@ -653,8 +653,8 @@ add("Q13126881", "norman", "The lords of the manor of Aberyscir", "Arglwyddi mae
     "Mwnt wrth eglwys Aberysgir, dros afon Ysgir o gaer Rufeinig Y Gaer; rhoddodd Bernard de Neufmarché y faenor i Syr Hugh Surdwal.",
     ["place-aberyscir-castle.html", "place-ygaer.html"])
 add("Q20599698", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "by 1203",
-    "The castle mound of Llangadog where the Sawdde meets the Tywi, fought over by the sons of the Lord Rhys in 1203–1208.",
-    "Tomen gastell Llangadog lle mae Sawdde’n cwrdd â Thywi, yr ymladdodd meibion yr Arglwydd Rhys drosti yn 1203–1208.",
+    "The castle mound of Llangadog above the Sawdde, fought over by the sons of the Lord Rhys in 1203–1208.",
+    "Tomen gastell Llangadog uwchlaw Sawdde, yr ymladdodd meibion yr Arglwydd Rhys drosti yn 1203–1208.",
     ["place-castell-meurig.html", "place-dinefwr.html", "person-rhys-gryg.html"])
 add("Q20589812", "norman", "Probably Earl Gilbert", "Iarll Gilbert yn ôl pob tebyg", "1145",
     "The castle mound in Pencader, taken by the young sons of Gruffudd ap Rhys in 1146; Henry II came here in 1163.",

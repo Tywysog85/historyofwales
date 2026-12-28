@@ -32,7 +32,7 @@ FAQ = {
         ("What was the Great Tournament at Carew?",
          "In April 1507 Sir Rhys held a great tournament at Carew Castle to celebrate his Garter, inviting the leading families of every part of Wales; 600 nobles came. Cadw calls it the most magnificent entertainment in the history of Wales.",
          "Beth oedd y Twrnamaint Mawr yng Nghaeriw?",
-         "Yn Ebrill 1507 cynhaliodd Syr Rhys dwrnamaint mawr yng Nghastell Caeriw i ddathlu ei Ardas, gan wahodd prif deuluoedd pob rhan o Gymru; daeth 600 o uchelwyr. Geilw Cadw ef y wledd fwyaf godidog yn hanes Cymru."),
+         "Yn Ebrill 1507 cynhaliodd Syr Rhys dwrnamaint mawr yng Nghastell Caeriw i ddathlu ei urddo’n Farchog y Gardas, gan wahodd prif deuluoedd pob rhan o Gymru; daeth 600 o uchelwyr. Geilw Cadw ef y wledd fwyaf godidog yn hanes Cymru."),
         ("Where is Sir Rhys ap Thomas buried?",
          "He died in 1525 and was buried at the Grey Friars in Carmarthen. After the friary was dissolved his tomb was brought to St Peter’s Church, Carmarthen, where his armoured effigy lies today in the south aisle.",
          "Ble mae Syr Rhys ap Thomas wedi ei gladdu?",

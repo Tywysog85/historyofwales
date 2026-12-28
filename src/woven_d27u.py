@@ -885,7 +885,7 @@ WOVEN["person:pryce-pryce-jones"] = dict(
  'mewn dinas fawr na chanolfan masnach y byd ond yn nhref farchnad sir wledig yng nghanolbarth '
  'Cymru.[[cite:g33-bbc-ppj-2020]]',
  '## Ryg yr Euklisia',
- 'Roedd yn ddyfeisiwr hefyd. Yn 1876 patentodd y Euklisia Rug, a ddisgrifiwyd fel sach gysgu gyntaf y byd, ac enillodd archeb am 60,000 ohonynt gan fyddin Rwsia.[[cite:g33-bbc-euklisia]]',
+ 'Roedd yn ddyfeisiwr hefyd. Yn 1876 patentodd ryg yr Euklisia, a ddisgrifiwyd fel sach gysgu gyntaf y byd, ac enillodd archeb am 60,000 ohonynt gan fyddin Rwsia.[[cite:g33-bbc-euklisia]]',
  'Mae Amgueddfa Tecstilau’r Drenewydd yn galw ryg yr Euklisia yn sach gysgu gyntaf y byd i’w gwneud i’w gwerthu. Ryg '
  'wedi’i blygu ydoedd yn hytrach na sach, yn drwchus ac yn gynnes, â chlymau i’w ddal ynghyd a gobennydd wedi’i wnïo '
  'ynddo, wedi’i leinio â rwber a’i chwythu i fyny ag aer.[[cite:d27u7-ntm-euklisia]]',
@@ -928,10 +928,10 @@ WOVEN["person:pryce-pryce-jones"] = dict(
  'gynharach. Adeilad tal o frics coch ydyw, pum llawr a chroglofft, a’r dyddiad 1895 ar un o’i dalcenni ac, uwch '
  'drws y gornel, banel o ddreigiau’n cynnal arfau Gwynedd. Croesai pont y ffordd ar y trydydd llawr gan ei chysylltu '
  'ag adain 1901 y warws, gan gysylltu’r man lle gwnaed y nwyddau â’r man yr anfonid hwy ohono. Yn yr Ail Ryfel Byd '
- 'bu’r hen ffatri’n orsaf fwydo i’r Morlys, ac yn ddiweddarach daeth yn gartref i’r Pwyllgor Gweithredol Amaethyddol '
+ 'bu’r hen ffatri’n ganolfan cyflenwi bwyd i’r Morlys, ac yn ddiweddarach daeth yn gartref i’r Pwyllgor Gweithredol Amaethyddol '
  'ac wedyn i ADAS, cynghorwyr ffermio’r llywodraeth.[[cite:f24c-cadw-aghouse]] Saif y ddau adeilad ochr yn ochr yn y '
  'Drenewydd o hyd, ffatri a warws y bachgen o siop ddillad a anfonodd wlanen y Drenewydd o amgylch y byd.',
- 'Rhestrodd Cadw y warws ar Radd II ar 9 Mai 1988, ar yr un diwrnod â’r hen ffatri dros y ffordd, a chofnododd Cadw ei fod yn dal i gael ei ddefnyddio fel siop adrannol, fwy na chanrif wedi i’r parseli cyntaf ei adael am bob cwr o’r byd.[[cite:f24c-cadw-rww,f24c-cadw-aghouse]]',
+ 'Rhestrodd Cadw’r warws ar Radd II ar 9 Mai 1988, ar yr un diwrnod â’r hen ffatri dros y ffordd, a chofnododd Cadw ei fod yn dal i gael ei ddefnyddio fel siop adrannol, fwy na chanrif wedi i’r parseli cyntaf ei adael am bob cwr o’r byd.[[cite:f24c-cadw-rww,f24c-cadw-aghouse]]',
  '## Syr Pryce',
  'Urddodd y Frenhines Victoria ef yn farchog yn ei Hanrhydeddau Jiwbilî yn 1887, a chymerodd yr enw Pryce '
  'Pryce-Jones. Bu’n Aelod Seneddol Ceidwadol dros Fwrdeistrefi Maldwyn yn 1885–86 ac 1892–95, ac yn Uchel Siryf y '
@@ -939,7 +939,7 @@ WOVEN["person:pryce-pryce-jones"] = dict(
  'Urdd marchog gan un o’i gwsmeriaid ei hun ydoedd: gwnaeth y frenhines a wisgodd wlanen y Drenewydd ei gwneuthurwr '
  'yn Syr Pryce. Bu fyw nes ei fod yn bump a phedwar ugain oed.[[cite:g33-bbc-ppj-2020,pi-ppj-dwb]]',
  'Cariodd ei deulu’r enw ymhellach. Chwaraeodd dau o’i feibion bêl-droed dros Gymru.[[cite:g33-bbc-ppj-2020]] Aeth y '
- 'busnes yn ei flaen ar ei ôl, drwy flynyddoedd caled dirwasgiad yr 1920au a’r 1930au, nes iddo gael ei gymryd '
+ 'busnes yn ei flaen ar ei ôl, drwy flynyddoedd caled dirwasgiad y 1920au a’r 1930au, nes iddo gael ei gymryd '
  'drosodd ychydig cyn yr Ail Ryfel Byd.[[cite:g33-bbc-ppj-2020]]',
  'Bu farw Syr Pryce Pryce-Jones yn y Drenewydd ar 11 Ionawr 1920 a’i gladdu yn Llanllwchaearn. Galwodd y BBC ef yr '
  'arloeswr archebu drwy’r post a ddechreuodd ddiwydiant gwerth biliwn o '
@@ -1151,7 +1151,7 @@ WOVEN["person:llywelyn-sion"] = dict(
  'Roedd Llywelyn yn ffermio’i dir, ac am gyfnod bu’n grïwr mewn llysoedd barn.[[cite:ls-dwb]] Mae Barddas yn casglu '
  'hyn o’r cywyddau a fu rhyngddo a’i gyd-fardd Siôn Mawddwy, ac yn adrodd sut y daeth y swydd ag ef i gwmni bonedd y '
  'sir, a’i croesawai i’w tai ac agor eu llyfrgelloedd iddo.[[cite:ls-barddas-memoir]]',
- 'Un ohonynt oedd Syr Edward Mansel o Fargam, a ysgrifennodd hanes goresgyn Morgannwg tua 1591 ac a soniodd am '
+ 'Soniodd Syr Edward Mansel o Fargam, yn ei hanes am oresgyn Morgannwg a ysgrifennwyd tua 1591, am '
  '“Lewelyn John” fel ysgrifennwr gofalus ac uchel ei barch. Disgrifiodd Siôn Bradford, bardd o Forgannwg yn y ddeunawfed ganrif, ef fel gŵr a '
  'wnaeth yn dda yn y byd drwy werthu copïau o lawysgrifau, mewn barddoniaeth a rhyddiaith, ac a enillodd barch pob '
  'dosbarth o bobl drwy hynny.[[cite:ls-barddas-memoir]]',

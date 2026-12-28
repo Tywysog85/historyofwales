@@ -193,7 +193,7 @@ GROW["llanbadarn"] = dict(en=[
     "## The Ricemarch Psalter",
     "The Psalter made here is known as the Psalter of Ricemarch, one of two books known to come from the school of Llanbadarn. Ithael was its scribe, Rhygyfarch wrote its Latin verses, and his brother Ieuan painted it. Its leaves, which also hold a martyrology, are now in Trinity College Dublin.[[cite:k3-gameson,g50-lloyd2-sulien,k3-lawlor]]",
     "## Sulien the bishop",
-    "Sulien was twice bishop of St Davids, from 1072 or 1073 to 1078, and again from 1080 to 1085, called back after Bishop Abraham was killed by the Norsemen. His son Rhygyfarch, who died in 1099 in his forty-third year, wrote the Life of Saint David.[[cite:ki-sulien-dwb,g50-lloyd2-sulien,ki-rhyg-dwb]]",
+    "Sulien was twice bishop of St Davids, from 1072 or 1073 to 1078, and again from 1080 to 1085, called back after Bishop Abraham was killed by the Norsemen. Sulien’s son Rhygyfarch, who died in 1099 in his forty-third year, wrote the Life of Saint David.[[cite:ki-sulien-dwb,g50-lloyd2-sulien,ki-rhyg-dwb]]",
     "## The Great Parish",
     "Its parish, of 240 square miles, was the largest in Wales and took in Aberystwyth until the nineteenth century. From the middle of the thirteenth century the church was under royal control, and later it belonged to the abbey of Vale Royal, whose abbot William Stafford rebuilt the chancel under a roof of timber felled in 1491. Dafydd ap Gwilym wrote his poem on the girls of Llanbadarn here, and William Morgan, who translated the Bible into Welsh, was once its vicar.[[cite:g11-cadw-llanbadarn,lp-llanbadarn-coflein]]",
 ], cy=[
@@ -202,7 +202,7 @@ GROW["llanbadarn"] = dict(en=[
     "## Sallwyr Rhygyfarch",
     "Gelwir y Sallwyr a wnaed yma yn Sallwyr Rhygyfarch, un o ddau lyfr y gwyddys eu bod yn dod o ysgol Llanbadarn. Ithael oedd ei ysgrifydd, Rhygyfarch a ysgrifennodd ei benillion Lladin, a’i frawd Ieuan a’i haddurnodd. Mae ei ddalennau, sydd hefyd yn cynnwys merthyrdraeth, heddiw yng Ngholeg y Drindod Dulyn.[[cite:k3-gameson,g50-lloyd2-sulien,k3-lawlor]]",
     "## Sulien yr esgob",
-    "Bu Sulien ddwywaith yn esgob Tyddewi, o 1072 neu 1073 hyd 1078, ac eto o 1080 hyd 1085, wedi’i alw’n ôl ar ôl i’r Llychlynwyr ladd yr Esgob Abraham. Ysgrifennodd ei fab Rhygyfarch, a fu farw yn 1099 yn ei dair a deugeinfed flwyddyn, Fuchedd Dewi Sant.[[cite:ki-sulien-dwb,g50-lloyd2-sulien,ki-rhyg-dwb]]",
+    "Bu Sulien ddwywaith yn esgob Tyddewi, o 1072 neu 1073 hyd 1078, ac eto o 1080 hyd 1085, wedi’i alw’n ôl ar ôl i’r Llychlynwyr ladd yr Esgob Abraham. Ysgrifennodd Rhygyfarch, mab Sulien, a fu farw yn 1099 yn ei dair a deugeinfed flwyddyn, Fuchedd Dewi Sant.[[cite:ki-sulien-dwb,g50-lloyd2-sulien,ki-rhyg-dwb]]",
     "## Y Plwyf Mawr",
     "Ei blwyf, o 240 milltir sgwâr, oedd y mwyaf yng Nghymru, ac roedd yn cynnwys Aberystwyth hyd y bedwaredd ganrif ar bymtheg. O ganol y drydedd ganrif ar ddeg roedd yr eglwys dan reolaeth y brenin, ac yn ddiweddarach perthynai i abaty Vale Royal, a’i abad William Stafford a ailgododd y gangell dan do o goed a gwympwyd yn 1491. Ysgrifennodd Dafydd ap Gwilym ei gerdd i ferched Llanbadarn yma, a bu William Morgan, a gyfieithodd y Beibl i’r Gymraeg, yn ficer yma.[[cite:g11-cadw-llanbadarn,lp-llanbadarn-coflein]]",
 ])

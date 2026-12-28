@@ -7,7 +7,7 @@ FAQ = {
         ("Who was Gwallter Mechain?",
          "Gwallter Mechain was Walter Davies (1761–1849), born at Y Wern, Llanfechain, in Montgomeryshire. A cooper’s apprentice who became a poet, a parson and a scholar, he won the silver medal at the Corwen eisteddfod of 1789 and the medal for the ode at Carmarthen in 1819.",
          "Pwy oedd Gwallter Mechain?",
-         "Gwallter Mechain oedd Walter Davies (1761–1849), a aned yn Y Wern, Llanfechain, Sir Drefaldwyn. Yn brentis cowper a ddaeth yn fardd, yn offeiriad ac yn ysgolhaig, enillodd y fedal arian yn eisteddfod Corwen yn 1789 a’r fedal am yr awdl yng Nghaerfyrddin yn 1819."),
+         "Gwallter Mechain oedd Walter Davies (1761–1849), a aned yn Y Wern, Llanfechain, Sir Drefaldwyn. Bu’n brentis i gowper cyn dod yn fardd, yn offeiriad ac yn ysgolhaig. Enillodd y fedal arian yn eisteddfod Corwen yn 1789 a’r fedal am yr awdl yng Nghaerfyrddin yn 1819."),
         ("What did he write about the farming of Wales?",
          "For the Board of Agriculture he wrote a General View of the Agriculture and Domestic Economy of North Wales, published in 1813, and a companion work in two volumes on South Wales in 1815. The north Wales survey records the cattle of Anglesey swimming the Menai on their way to market.",
          "Beth a ysgrifennodd am amaeth Cymru?",

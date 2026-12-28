@@ -684,7 +684,7 @@ ADD["place:elan"] = dict(
     ],
     cy=[
         "## Plwyf y ddau ddŵr",
-        "Cyn i Birmingham ddod, perthynai Cwm Elan i blwyf mynydd mawr. Ystyr Cwmteuddwr, eglurodd Samuel Lewis yn 1849, yw ‘cwm y ddau ddŵr’, oherwydd gorwedd lle cyferfydd Gwy ac Elan, er mai’r enw hŷn yn fwy tebyg oedd Cwmwd Deuddwr, fel y’i ceir yn yr hen lawysgrifau. Ailgodwyd ei eglwys, a gysegrwyd i Sant Ffraid, yn 1778.[[cite:f25a-lewis-cwmdeuddwr]]",
+        "Cyn i Birmingham ddod, perthynai Cwm Elan i blwyf mynydd mawr. Ystyr Cwmteuddwr, eglurodd Samuel Lewis yn 1849, yw ‘cwm y ddau ddŵr’, oherwydd gorwedd lle cyferfydd Gwy ac Elan, er mai’r enw hŷn yn fwy tebyg oedd Cwmwd Deuddwr, fel y’i ceir yn yr hen lawysgrifau. Ailgodwyd ei eglwys, a gysegrwyd i’r Santes Ffraid, yn 1778.[[cite:f25a-lewis-cwmdeuddwr]]",
         "Roedd y plwyf bron yn ddeng milltir o hyd ac yn 32,000 o erwau, a dim ond rhan fechan a erddid. Mynydd oedd y gweddill, yn borfa i ddiadelloedd mawr o ddefaid a gyrroedd o wartheg a fegid i farchnadoedd Lloegr.[[cite:f25a-lewis-cwmdeuddwr]]",
         "## Cwm Elan cyn y dŵr",
         "Roedd gan y cwm a adwaenai Shelley ei ddiwydiannau bychain a’i blastai mawr. Yng nghwm Elan roedd gweithfeydd plwm Cwm Elan, a ddarganfuwyd yn 1796, lle’r oedd y mwyn yn galena, er eu bod wedi peidio erbyn dyddiau Lewis. Prynasai Thomas Grove o Wiltshire stad o ryw 10,000 o erwau yng Nghwm Elan, codi ei dŷ a phlannu coed yn helaeth; wedyn aeth y stad i Ddug Newcastle, a’i gwerthodd yn 1843.[[cite:f25a-lewis-cwmdeuddwr]]",
