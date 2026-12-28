@@ -2007,6 +2007,11 @@ def author_books(slug):
     return AUB.box(slug, bi, e, shop)
 
 
+# people whose name is only in the timeline through somebody else: Lewis Jones of Y Wladfa is not the rugby player, and Twm Siôn
+# Cati (Thomas Jones) is not the painter of Pencerrig (outside audit, 28 Dec 2026, J78)
+_EVENTS_OF_A_NAMESAKE = {"lewis-jones-rugby", "thomas-jones-pencerrig"}
+
+
 def person_page(p):
     slug, eid = p[0], p[1]
     era = ERA[eid]
@@ -2015,6 +2020,7 @@ def person_page(p):
     if full:
         long_en, long_cy = full["en"], full["cy"]
     related = [ev for ev in D.EVENTS if p[3] in ev[7] or p[3] in ev[5] or (slug == "dewi-sant" and "Dewi" in ev[7])]
+    related = [] if slug in _EVENTS_OF_A_NAMESAKE else related
     same = [x for x in D.PEOPLE if x[1] == eid and x[0] != slug][:4]
     idx = D.PEOPLE.index(p)
     prev_p, next_p = D.PEOPLE[idx - 1] if idx > 0 else None, D.PEOPLE[idx + 1] if idx + 1 < len(D.PEOPLE) else None

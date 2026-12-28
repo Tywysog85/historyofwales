@@ -241,6 +241,20 @@ CITES["abp-ch-barn"] = src(
     "priordy, y Jesse, Owain Glyndŵr a gipiodd y Fenni yn 1404, Syr Harry Llewellyn a Foxhunter, a delw Margaret.",
     url=_CH + "abergavenny-millennium-tapestry/")
 
+CITES["abp-ch-visit"] = src(
+    "St Mary’s Priory: visiting", "Priordy’r Santes Fair: ymweld", "St Mary’s Priory Church (visitor page)",
+    _CH_BY[0], _CH_BY[1],
+    "Core opening hours Monday to Saturday, 10am to 2pm; for a special trip, call 01873 858787 to check.",
+    "Oriau agor craidd o ddydd Llun i ddydd Sadwrn, 10am i 2pm; am daith arbennig, ffoniwch 01873 858787 i wneud yn siŵr.",
+    url=_CH + "churches/st-marys-priory/")
+
+CITES["abp-barn-visit"] = src(
+    "St Mary’s Priory: visiting the Tithe Barn", "Priordy’r Santes Fair: ymweld â’r Ysgubor Ddegwm", "The Tithe Barn (visitor page)",
+    _CH_BY[0], _CH_BY[1],
+    "The Tithe Barn’s own page for visitors, with its opening times and the tapestry exhibition.",
+    "Tudalen yr Ysgubor Ddegwm ei hun i ymwelwyr, gyda’i hamseroedd agor ac arddangosfa’r tapestri.",
+    url=_CH + "the-tithe-barn/")
+
 CITES["abp-ch-bells"] = src(
     "St Mary’s Priory: the bells", "Priordy’r Santes Fair: y clychau", "The bells of St Mary’s Priory Church Abergavenny",
     _CH_BY[0], _CH_BY[1],
@@ -317,7 +331,7 @@ LONG["abergavenny-priory"] = dict(
         "Those lords lie in the church still. The oldest monument is the sandstone effigy of Eva de Braose, of the middle "
         "of the thirteenth century; her shield bears the fleurs-de-lis of the Cantilupes, for she was the wife of William "
         "de Cantilupe, and her small tomb is believed to hold her heart.[[cite:abp-cadw-church,abp-ch-monuments,g09-nct-abg]] "
-        "Through Eva the lordship passed to the Cantilupes, and on the death of their son George in 1272 it went to his "
+        "Through Eva the lordship passed to the Cantilupes, and on the death of their son George in 1273 it went to his "
         "nephew, John de Hastings.[[cite:abp-ch-monuments,abp-coxe]]",
         "John de Hastings, who died in 1325, did more than anyone to rebuild the priory church in the fourteenth century. "
         "His great carved and coloured wooden effigy lies cross-legged, his feet on a lion; for many years it was taken for "
@@ -416,6 +430,9 @@ LONG["abergavenny-priory"] = dict(
         "more than four hundred shades of wool, and the finished work is 24 feet wide. It tells a thousand years of the "
         "town’s story, from St Benedict and the founding of the priory to the Jesse, Owain Glyndŵr in 1404, and Sir Harry "
         "Llewellyn and Foxhunter, the Olympic champions of 1952.[[cite:abp-ch-barn]]",
+        "The priory church is usually open from 10 am to 2 pm, Monday to Saturday. If you are making a special trip, the "
+        "church asks you to call 01873 858787 first. For the tapestry exhibition, check the Tithe Barn’s own visitor "
+        "information.[[cite:abp-ch-visit,abp-barn-visit]]",
         "St Mary’s began as the chapel of a Norman castle, given by Hamelin to the monks of Le Mans. It outlived its French "
         "monks, the fire of the Glyndŵr rising and the closing of the monasteries, and it became the church of the town. In "
         "its chapels lie the lords of Abergavenny and the family of Dafydd Gam, the star of Abergavenny beside the Blue "
@@ -486,7 +503,7 @@ LONG["abergavenny-priory"] = dict(
         "Mae’r arglwyddi hynny’n gorwedd yn yr eglwys o hyd. Y gofeb hynaf yw delw dywodfaen Eva de Braose, o ganol y "
         "drydedd ganrif ar ddeg; mae fleurs-de-lis y Cantilupe ar ei tharian, gan mai gwraig William de Cantilupe oedd hi, a "
         "chredir bod ei beddrod bach yn dal ei chalon.[[cite:abp-cadw-church,abp-ch-monuments,g09-nct-abg]] Drwy Eva aeth yr "
-        "arglwyddiaeth i’r Cantilupe, ac ar farw eu mab George yn 1272 aeth i’w nai, John de Hastings.[[cite:abp-ch-monuments,abp-coxe]]",
+        "arglwyddiaeth i’r Cantilupe, ac ar farw eu mab George yn 1273 aeth i’w nai, John de Hastings.[[cite:abp-ch-monuments,abp-coxe]]",
         "John de Hastings, a fu farw yn 1325, a wnaeth fwy na neb i ailgodi eglwys y priordy yn y bedwaredd ganrif ar ddeg. "
         "Gorwedd ei ddelw bren fawr, gerfiedig a lliwgar, â’i goesau wedi’u croesi a’i draed ar lew; am flynyddoedd lawer "
         "tybid mai George de Cantilupe ydoedd, ac mae’n gorwedd bellach ar feddrod newydd a godwyd â phaneli o’i feddrod "
@@ -578,6 +595,9 @@ LONG["abergavenny-priory"] = dict(
         "bedwar cant o liwiau gwlân, ac mae’r gwaith gorffenedig yn 24 troedfedd o led. Mae’n adrodd mil o flynyddoedd o hanes "
         "y dref, o Sant Bened a sefydlu’r priordy hyd y Jesse, Owain Glyndŵr yn 1404, a Syr Harry Llewellyn a Foxhunter, "
         "pencampwyr Olympaidd 1952.[[cite:abp-ch-barn]]",
+        "Mae eglwys y priordy ar agor fel arfer rhwng 10 y bore a 2 y prynhawn, o ddydd Llun i ddydd Sadwrn. Os ydych yn "
+        "gwneud taith arbennig, mae’r eglwys yn gofyn ichi ffonio 01873 858787 yn gyntaf. Am arddangosfa’r tapestri, "
+        "edrychwch ar wybodaeth yr Ysgubor Ddegwm i ymwelwyr.[[cite:abp-ch-visit,abp-barn-visit]]",
         "Dechreuodd y Santes Fair yn gapel castell Normanaidd, a roddodd Hamelin i fynaich Le Mans. Goroesodd ei mynaich "
         "Ffrengig, tân gwrthryfel Glyndŵr a chau’r mynachlogydd, a daeth yn eglwys y dref. Yn ei chapeli gorwedd arglwyddi’r "
         "Fenni a theulu Dafydd Gam, seren y Fenni wrth ochr Marchog Glas Gwent, a’r meibion a ddygodd yr enw Herbert i "

@@ -131,7 +131,7 @@ P_EN = _own([
     "## The Grange Pit",
     "The steelworks lies on top of it now.[[pit]] But there is a memorial, on the steel company’s own land, where the Grange Pit used to be. The Port Talbot Historical Society saw to that. It was unveiled in 1990, a hundred years after the last explosion, and it is for all the men and boys who died at Morfa from 1849 until 1913.[[stone]] Theatr na nÓg has put the story on the stage as well, and ‘The Ghost of Morfa Colliery’ has been one of its most popular plays.[[nog]]",
     "So the four who are missing from the list of 1870 are remembered with the rest. They were at Morfa on the morning of St Valentine’s Day, when the firemen came back and said that all was safe, and they went down to their work with John Vanstone and Thomas Vanstone and the others.",
-    "-> story-llanerch-colliery-explosion-1890.html | Llanerch, a month before Morfa",
+    "-> story-llanerch-colliery-explosion-1890.html | Llanerch, a month before the 1890 Morfa explosion",
     "-> town-port-talbot.html | Port Talbot and its story",
 ])
 
@@ -195,7 +195,7 @@ P_CY = _own([
     "## Pwll y Grange",
     "Mae’r gwaith dur yn gorwedd ar ei ben erbyn hyn.[[pit]] Ond mae cofeb, ar dir y cwmni dur ei hun, lle bu Pwll y Grange. Cymdeithas Hanes Port Talbot a fynnodd hynny. Dadorchuddiwyd hi yn 1990, gan mlynedd ar ôl y danchwa olaf, ac mae hi i’r holl ddynion a bechgyn a fu farw ym Morfa o 1849 hyd 1913.[[stone]] Mae Theatr na nÓg wedi rhoi’r hanes ar lwyfan hefyd, a bu ‘Ysbryd y Pwll’ yn un o’i dramâu mwyaf poblogaidd.[[nog]]",
     "Felly mae’r pedwar sydd ar goll o restr 1870 yn cael eu cofio gyda’r lleill. Roeddent ym Morfa fore Dydd Sant Ffolant, pan ddaeth y tanwyr yn ôl a dweud bod popeth yn ddiogel, ac aethant i lawr at eu gwaith gyda John Vanstone a Thomas Vanstone a’r lleill.",
-    "-> story-llanerch-colliery-explosion-1890.html | Llanerch, fis cyn Morfa",
+    "-> story-llanerch-colliery-explosion-1890.html | Llanerch, fis cyn tanchwa Morfa yn 1890",
     "-> town-port-talbot.html | Port Talbot a’i hanes",
 ])
 

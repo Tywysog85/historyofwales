@@ -27,8 +27,8 @@ FAQ = {
          "A yw’r gyfraith yn gymwys i ymwelwyr â Chymru?",
          "Ydy. Mae’n gymwys i gosbi plentyn yn gorfforol unrhyw le yng Nghymru, boed gan bobl sy’n byw yng Nghymru neu gan ymwelwyr."),
         ("Was Wales the first part of the UK to end the defence?",
-         "Wales and Scotland were the first two. Scotland’s Act received Royal Assent on 7 November 2019 and came into force in November 2020; the Welsh Act came into force on 21 March 2022.",
+         "Wales and Scotland were the first two. Scotland’s Act received Royal Assent on 7 November 2019 and came into force in November 2020; section 1 of the Welsh Act came into force on 21 March 2022.",
          "Ai Cymru oedd y rhan gyntaf o’r DU i roi terfyn ar yr amddiffyniad?",
-         "Cymru a’r Alban oedd y ddwy gyntaf. Cafodd Deddf yr Alban Gydsyniad Brenhinol ar 7 Tachwedd 2019 a daeth i rym ym mis Tachwedd 2020; daeth Deddf Cymru i rym ar 21 Mawrth 2022."),
+         "Cymru a’r Alban oedd y ddwy gyntaf. Cafodd Deddf yr Alban Gydsyniad Brenhinol ar 7 Tachwedd 2019 a daeth i rym ym mis Tachwedd 2020; daeth adran 1 o’r Ddeddf Gymreig i rym ar 21 Mawrth 2022."),
     ],
 }

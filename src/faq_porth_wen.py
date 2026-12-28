@@ -19,8 +19,8 @@ FAQ = {
          "Pam y caeodd Gwaith Brics Porth Wen?",
          "Nid oedd ffordd yn dod i lawr at y gwaith, felly roedd rhaid i bopeth ddod a mynd ar y môr, ac ni fu Porth Wen erioed yn harbwr diogel. Mae Cadw yn enwi diffyg mynediad dros y tir fel ffactor tyngedfennol, ac roedd y marchnadoedd wedi symud at wneuthurwyr rhatach."),
         ("Can you visit Porth Wen Brickworks?",
-         "The works stands on private land and the ruins are dangerous to enter. Walkers on the Anglesey Coast Path look down on it from the cliffs, and it is best seen from the path. It has been a scheduled monument since 27 October 1986.",
+         "The brickworks is on private land. There is no public access to the ruins, which are dangerous to enter. Walkers on the Anglesey Coast Path look down on it from the cliffs, and it is best seen from the path. It has been a scheduled monument since 27 October 1986.",
          "Allwch chi ymweld â Gwaith Brics Porth Wen?",
-         "Saif y gwaith ar dir preifat ac mae’r adfeilion yn beryglus i fynd iddynt. Mae cerddwyr ar Lwybr Arfordir Môn yn edrych i lawr arno o’r clogwyni, ac o’r llwybr y gwelir ef orau. Mae’n heneb gofrestredig ers 27 Hydref 1986."),
+         "Saif y gwaith ar dir preifat. Nid oes mynediad i’r cyhoedd i’r adfeilion, ac mae mynd iddynt yn beryglus. Mae cerddwyr ar Lwybr Arfordir Môn yn edrych i lawr arno o’r clogwyni, ac o’r llwybr y gwelir ef orau. Mae’n heneb gofrestredig ers 27 Hydref 1986."),
     ],
 }

@@ -18,7 +18,7 @@ FAQ = {
         ("Why was Adam Jones called Bomb?",
          "He was named after Adam Bomb, an American wrestler of the 1990s who shared his first name and his mass of curly hair. With the loosehead Duncan Jones he also made up the “Hair-Bears”. At his peak his scrummaging was so destructive that the name took on a second meaning.",
          "Pam y galwyd Adam Jones yn Bomb?",
-         "Cafodd ei enwi ar ôl Adam Bomb, ymgodymwr Americanaidd o’r 1990au a rannai ei enw cyntaf a’i fop o wallt cyrliog. Gyda’r prop pen rhydd Duncan Jones, ef hefyd oedd yr “Hair-Bears”. Ar ei anterth roedd ei sgrymio mor ddinistriol nes i’r enw gael ail ystyr."),
+         "Cafodd ei enwi ar ôl Adam Bomb, ymgodymwr Americanaidd o’r 1990au a rannai ei enw cyntaf a’i fop o wallt cyrliog. Roedd ef a’r prop pen rhydd Duncan Jones yn cael eu hadnabod fel yr “Hair-Bears”. Ar ei anterth roedd ei sgrymio mor ddinistriol nes i’r enw gael ail ystyr."),
         ("Did Adam Jones play for the British and Irish Lions?",
          "Yes, as Lion number 755, on two tours. In South Africa in 2009 he came on as a replacement in the first Test in Durban and started the second in Pretoria in the first all-Welsh Lions Test front row since 1955. In Australia in 2013 he started all three Tests, and the Lions won the series 2–1 with a 41–16 win in Sydney on 6 July 2013. He played 12 games for the Lions, five of them Tests.",
          "A chwaraeodd Adam Jones i Lewod Prydain ac Iwerddon?",

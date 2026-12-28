@@ -46,7 +46,7 @@ FAQ = {
         ("What is the tale of ‘Seiriol a Chybi’?",
          "It is an old tale of the two saints of Anglesey: Seiriol of Penmon in the east and Cybi of Holyhead in the west met at the wells of Clorach in the middle of the island. Walking with the sun behind him both ways, Seiriol stayed pale and was called Seiriol Wyn, while Cybi, walking into the sun, was called Cybi Felyn.",
          "Beth yw chwedl ‘Seiriol a Chybi’?",
-         "Hen chwedl dau sant Môn ydyw: cyfarfyddai Seiriol o Benmon yn y dwyrain a Chybi o Gaergybi yn y gorllewin wrth ffynhonnau Clorach yng nghanol yr ynys. Gan gerdded â’r haul o’i ôl y ddwy ffordd, arhosai Seiriol yn wyn a’i alw’n Seiriol Wyn, tra gelwid Cybi, a gerddai i wyneb yr haul, yn Gybi Felyn."),
+         "Hen cerdd am ddau sant Môn ydyw: cyfarfyddai Seiriol o Benmon yn y dwyrain a Chybi o Gaergybi yn y gorllewin wrth ffynhonnau Clorach yng nghanol yr ynys. Gan gerdded â’r haul o’i ôl y ddwy ffordd, arhosai Seiriol yn wyn a’i alw’n Seiriol Wyn, tra gelwid Cybi, a gerddai i wyneb yr haul, yn Gybi Felyn."),
         ("How many of Heine’s poems did John Morris-Jones translate?",
          "He turned thirty-eight of Heinrich Heine’s songs into Cymraeg, and many of them first appeared in Cymru Fydd in 1890. The Dictionary of Welsh Biography says that these translations, with his own songs in the same vein, made the lyric the chief form of Welsh poetry for many years.",
          "Faint o gerddi Heine a gyfieithodd John Morris-Jones?",

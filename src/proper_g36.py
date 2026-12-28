@@ -9,6 +9,11 @@ CITES["g36-cadw-aberfan"] = dict(short=("Cadw", "Cadw"), t="Aberfan: Cemetery, G
     note=("At 9.15am on 21 October 1966 one of a series of five coal tips on the Mynydd Merthyr ridge above Aberfan slid down the hillside, destroying a farmhouse, 20 houses and Pantglas School on Moy Road; 144 people lost their lives, among them 116 children (half the children of the school), five teachers including the headmistress, and 23 other adults; the tip belonged to Merthyr Vale Colliery.",
           "Am 9.15 y bore ar 21 Hydref 1966 llithrodd un o gyfres o bum tomen lo ar grib Mynydd Merthyr uwchben Aberfan i lawr y llethr, gan ddinistrio ffermdy, 20 o dai ac Ysgol Pantglas ar Heol Moy; collodd 144 o bobl eu bywydau, yn eu plith 116 o blant (hanner plant yr ysgol), pump o athrawon gan gynnwys y brifathrawes, a 23 o oedolion eraill; perthynai’r domen i Lofa Merthyr Vale."),
     url="https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?id=256", lang="en")
+CITES["abf-rcahmw"] = dict(short=("RCAHMW", "CBHC"), t="Aberfan: A Lost Generation",
+    by=("Royal Commission on the Ancient and Historical Monuments of Wales", "Comisiwn Brenhinol Henebion Cymru"),
+    note=("Seven tips of waste from Merthyr Vale Colliery were built on the hillside above Aberfan; it was Tip No. 7 that slid on 21 October 1966.",
+          "Codwyd saith tomen o wastraff Glofa Merthyr Vale ar y llethr uwchben Aberfan; Tomen Rhif 7 a lithrodd ar 21 Hydref 1966."),
+    url="https://rcahmw.gov.uk/aberfan-a-lost-generation/", lang="en")
 CITES["g36-aberfan-tech"] = dict(short=("Technical reports to the Tribunal, 1969", "Adroddiadau technegol i’r Tribiwnlys, 1969"),
     t="A Selection of Technical Reports Submitted to the Aberfan Tribunal (Disaster at Aberfan on October 21, 1966)",
     by=("Welsh Office, HMSO, 1969; digitised by the University of Southampton Library", "Y Swyddfa Gymreig, HMSO, 1969; wedi’i ddigido gan Lyfrgell Prifysgol Southampton"),
