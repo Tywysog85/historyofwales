@@ -53,8 +53,8 @@ FAQ = {
          "Pwy a wnaeth y Gadair Ddu?",
          "Fe’i gwnaed gan Eugene Van Fleteren, ffoadur o Wlad Belg a saer coed medrus o Mechelen a oedd wedi ymgartrefu ym Mhenbedw. Gwnaeth ail gadair Eisteddfod Genedlaethol i Gastell-nedd yn 1918, a enillwyd gan J. T. Jôb, ac fe’i dangoswyd wrth ochr y Gadair Ddu yn yr Ysgwrn."),
         ("Can people visit Yr Ysgwrn?",
-         "Yes. On St David’s Day 2012 the First Minister, Carwyn Jones, announced that Yr Ysgwrn had been bought for the nation, and the Eryri National Park renovated it. Hedd Wyn’s nephew Gerald Williams, who farmed it all his life, had kept the door open to everyone who came to honour the poet.",
+         "Yes, during the open season. Book a guided tour in advance to visit the farmhouse, and check Yr Ysgwrn’s current opening hours before travelling. On St David’s Day 2012 the First Minister, Carwyn Jones, announced that Yr Ysgwrn had been bought for the nation, and the Eryri National Park renovated it. Hedd Wyn’s nephew Gerald Williams, who farmed it all his life, had kept the door open to everyone who came to honour the poet.",
          "A all pobl ymweld â’r Ysgwrn?",
-         "Gallant. Ar Ddydd Gŵyl Dewi 2012 cyhoeddodd y Prif Weinidog, Carwyn Jones, fod yr Ysgwrn wedi’i brynu i’r genedl, ac adnewyddodd Parc Cenedlaethol Eryri ef. Roedd nai Hedd Wyn, Gerald Williams, a’i ffermiodd ar hyd ei oes, wedi cadw’r drws ar agor i bawb a ddeuai i anrhydeddu’r bardd."),
+         "Gallant yn ystod y tymor agored. Archebwch daith dywys ymlaen llaw i ymweld â’r ffermdy, a gwiriwch oriau agor presennol Yr Ysgwrn cyn teithio. Ar Ddydd Gŵyl Dewi 2012 cyhoeddodd y Prif Weinidog, Carwyn Jones, fod yr Ysgwrn wedi’i brynu i’r genedl, ac adnewyddodd Parc Cenedlaethol Eryri ef. Roedd nai Hedd Wyn, Gerald Williams, a’i ffermiodd ar hyd ei oes, wedi cadw’r drws ar agor i bawb a ddeuai i anrhydeddu’r bardd."),
     ],
 }
