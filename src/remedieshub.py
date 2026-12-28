@@ -13,6 +13,12 @@ def setup(build_globals):
 
 # (link, label EN, label CY, title EN, title CY, line EN, line CY), newest first
 CURES = [
+    ("story-remedies-joints-gout-and-cramp.html", "Long read", "Erthygl", "Joints, Gout and Cramp", "Cymalau, Gowt a Chwlwm Gwythi",
+     "Pain in the joints, the gout they called y gwst mawr, and the cramp they called y clwm gwythi.",
+     "Gwayw’r cymalau, y gwst mawr a’r clwm gwythi."),
+    ("story-remedies-skin-hair-and-sores.html", "Long read", "Erthygl", "Skin, Hair, Sores and Swellings", "Croen, Gwallt, Doluriau a Chwyddiadau",
+     "Warts, boils, the ringworm, the itch and the king’s evil, and care for the hair and the face.",
+     "Dafadennau, cornwydydd, y marchwriaint, y crafu a haint y brenhinoedd, a gofal am y gwallt a’r wyneb."),
     ("story-remedies-fevers-agues-and-plague.html", "Long read", "Erthygl", "Fevers, Agues and the Plague", "Twymyn, Cryd a’r Pla",
      "The Red Book’s five fevers, the ague and the pestilence the Welsh text calls y fad felen.",
      "Pum twymyn y Llyfr Coch, y cryd a’r haint a eilw’r testun Cymraeg yn fad felen."),
