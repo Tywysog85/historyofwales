@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-28", "Three More Castles: Ystrad Meurig, Trefilan and Tredustan", "Tri Chastell Arall: Ystrad Meurig, Trefilan a Thredwstan",
+     "Five-minute reads in English and Cymraeg: Ystrad Meurig Castle in Ceredigion, raised about 1110 and fought over for almost a century by the princes of Gwynedd and Deheubarth; Trefilan Castle by the Aeron, begun by Maelgwn ap Rhys, son of the Lord Rhys, and finished by his son Maelgwn Fychan in 1233; and Tredustan Motte above the Llynfi near Trefeca, in the cantref of Talgarth in Brycheiniog.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Castell Ystrad Meurig yng Ngheredigion, a godwyd tua 1110 ac yr ymladdodd tywysogion Gwynedd a Deheubarth drosto am bron i ganrif; Castell Trefilan ger Aeron, a ddechreuwyd gan Faelgwn ap Rhys, mab yr Arglwydd Rhys, ac a orffennwyd gan ei fab Maelgwn Fychan yn 1233; a Mwnt Tredwstan uwchben Llynfi ger Trefeca, yng nghantref Talgarth ym Mrycheiniog.",
+     "place-ystrad-meurig-castle.html"),
     ("2026-12-28", "Joints, Gout and Cramp: Cures of the Physicians of Myddfai", "Cymalau, Gowt a Chwlwm Gwythi: Meddyginiaethau Meddygon Myddfai",
      "A new long read in the Welsh Remedies section: the Physicians of Myddfai’s cures for pain in the joints, the gout they called y gwst mawr and the cramp they called y clwm gwythi, with the gout and rheumatism lore of later Welsh country life.",
      "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: meddyginiaethau Meddygon Myddfai at wayw’r cymalau, y gwst mawr, yr yrwest a’r clwm gwythi, gyda llên gowt a chryd cymalau cefn gwlad Cymru yn ddiweddarach.",
@@ -6138,6 +6142,7 @@ GROUPS = {
     "2026-12-22|person-melangell.html": ['people/melangell', 'people/gwynllyw'],
     '2026-12-21|person-iorwerth-drwyndwn.html': ['people/iorwerth-drwyndwn', 'people/rhodri-ab-owain-gwynedd', 'people/morgan-ab-owain', 'places/tudor-merchants-house-tenby', 'places/llanerchaeron'],
     "2026-12-21|text-padarn.html": ['texts/demensuris', 'texts/march', 'texts/padarn', 'texts/oil', 'texts/eiri', 'texts/crane', 'texts/bardic', 'texts/auguries', 'texts/braint', 'texts/mostyn', 'texts/branhorn', 'texts/peirian', 'texts/elaeth', 'texts/coronog', 'texts/bidiau', 'texts/amlyn', 'texts/troelus'],
+    "2026-12-28|place-ystrad-meurig-castle.html|Three More Castles: Ystrad Meurig, Trefilan and Tredustan": ['places/ystrad-meurig-castle', 'places/trefilan-castle', 'places/tredustan-motte'],
     "2026-12-25|place-tinboeth-castle.html|Three More Castles: St Illtyd’s Motte, Tinboeth and Upton": ['places/st-illtyds-motte', 'places/tinboeth-castle', 'places/upton-castle'],
     "2026-12-21|place-plas-baglan.html|Three More Castles: Plas Baglan, Prestatyn and Rudbaxton Rath": ['places/plas-baglan', 'places/prestatyn-castle', 'places/rudbaxton-rath'],
     "2026-12-17|place-hendy-castle.html": ['places/hendy-castle', 'people/gredifael'],
