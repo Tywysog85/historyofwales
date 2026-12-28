@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **ancientmonuments.uk blocks the cloud** (28 Dec 2026): Cadw record pages there answer 403 from cloud sessions; use the Cadw API report URL (`cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=<n>`) or leave the check for the PC browser.
 
 - **Short site-name titles are not weak (27 Dec 2026).** `src/seo.py` `tidy_title` adds " · History of Wales" and drops it only past 60 characters, so a short sharp title keeps the ending by design. When auditing titles, count only bare names as weak; a list of visited pages with real gaps is in `/mnt/project-files/searched-pages/visited-gaps.txt`.
 - **Woven page lost old sources** (27 Dec): a grown page must carry every fact of its old `five_*.py` `ADD["place:<id>"]` top-up (grep `src/five_*.py` first), or keep-info stops the build ("source f26c-… gone"); weave those lines in EN+CY (Clynnog, PR to follow), never allow-list them

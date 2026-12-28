@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-28", "New Long Read: Sir William Ouseley of Crickhowell", "Erthygl Newydd: Syr William Ouseley o Grucywel",
+     "The scholar of Persian who made his home at Crickhowell, travelled to Teheran with his brother’s embassy in 1810 and printed his travels in Brecon.",
+     "Yr ysgolhaig Perseg a wnaeth ei gartref yng Nghrucywel, a deithiodd i Tehran gyda llysgenhadaeth ei frawd yn 1810 ac a argraffodd ei deithiau yn Aberhonddu.",
+     "story-william-ouseley-crickhowell.html"),
+    ("2026-12-28", "New Long Read: The Origins of Hay", "Erthygl Newydd: Dechreuad y Gelli",
+     "How Roman roads and Norman castles shaped the town of Hay, with a companion page on Penderyn parish through the lives of three rectors, 1830 to 1930.",
+     "Sut y lluniodd ffyrdd Rhufeinig a chestyll Normanaidd dref y Gelli, gydag erthygl gydymaith am blwyf Penderyn trwy fywydau tri rheithor, 1830 i 1930.",
+     "story-origins-of-hay.html"),
 ("2026-12-27", "Caerleon Castle: the Page Has Grown", "Castell Caerllion: Mae’r Dudalen wedi Tyfu", "The page on Caerleon Castle has grown: it now tells how Gerald of Wales placed Arthur’s court at Caerleon, how the family of Caradog ap Gruffudd won the castle, Hywel ab Iorwerth’s good faith and patronage, the later Welsh lords at Machen, and Tennyson’s visit of 1856.", "Mae’r dudalen ar Gastell Caerllion wedi tyfu: mae’n adrodd yn awr sut y gosododd Gerallt Gymro lys Arthur yng Nghaerllion, sut yr enillodd teulu Caradog ap Gruffudd y castell, ffyddlondeb a nawdd Hywel ab Iorwerth, yr arglwyddi Cymreig diweddarach ym Machen, ac ymweliad Tennyson yn 1856.", "place-caerleon-castle.html"),
 ("2026-12-27", "Castell Deudraeth: the Page Has Grown", "Castell Deudraeth: Mae’r Dudalen wedi Tyfu", "The page on Castell Deudraeth has grown: it now tells of Cynan ab Owain Gwynedd and the lands he left his sons, their gifts to Cymer Abbey, their line down to Madog ap Llywelyn in 1294, the making of Portmeirion and the life of David Williams, Dewi Heli, who named the mansion.", "Mae’r dudalen ar Gastell Deudraeth wedi tyfu: mae’n adrodd yn awr am Gynan ab Owain Gwynedd a’r tiroedd a adawodd i’w feibion, eu rhoddion i Abaty Cymer, eu llinach hyd at Fadog ap Llywelyn yn 1294, creu Portmeirion a hanes David Williams, Dewi Heli, a enwodd y plasty.", "place-castell-deudraeth.html"),
 ("2026-12-27", "The Carew Cross: the Page Has Grown", "Croes Caeriw: Mae’r Dudalen wedi Tyfu", "The page on the Carew Cross has grown: it now traces Maredudd ab Edwin’s descent from Hywel Dda, the wars of his brother Hywel, the family of great crosses it belongs to, the long struggle to read its inscription until 1949, and the story of Carew Castle from Nest to the Civil War.", "Mae’r dudalen ar Groes Caeriw wedi tyfu: mae’n olrhain llinach Maredudd ab Edwin o Hywel Dda, rhyfeloedd ei frawd Hywel, y teulu o groesau mawr y mae’n perthyn iddo, yr ymdrech hir i ddarllen ei harysgrif hyd 1949, a hanes Castell Caeriw o Nest hyd y Rhyfel Cartref.", "place-carewcross.html"),
@@ -6086,6 +6094,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-origins-of-hay.html": ['long-reads/origins-of-hay', 'long-reads/penderyn-rectors'],
     "2026-12-27|person-llywelyn-ap-gruffudd.html|Twelve Medieval Pages: New Finds from the Old Records": ['people/llywelyn-ap-gruffudd', 'people/gruffudd-llwyd', 'people/owain-glyndwr', 'people/llywelyn-bren', 'people/rhys-ap-maredudd', 'people/eleanor-de-montfort', 'long-reads/welsh-in-flanders-1297', 'events/madog-ap-llywelyns-revolt', 'battles/castell-y-bere', 'places/harlech', 'places/cantref-maelienydd', 'towns/gresford'],
     "2026-12-26|person-saints-of-cardiff-and-gwent.html": ['people/saints-of-cardiff-and-gwent', 'people/saints-of-brycheiniog', 'people/saints-of-anglesey', 'people/saints-of-gower-and-glamorgan', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],
     '2026-12-25|person-llygad-gwr.html': ['people/elidir-sais', 'people/llygad-gwr', 'people/bleddyn-fardd', 'people/anian-bishop-of-bangor', 'places/gregynog', 'places/plas-yn-rhiw'],
