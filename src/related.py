@@ -245,6 +245,8 @@ STORY_SUBJECTS = {
     "remedies-stomach-and-bowels": ["books"],
     "remedies-liver-kidneys-and-stone": ["books"],
     "remedies-fevers-agues-and-plague": ["books", "faith"],
+    "remedies-skin-hair-and-sores": ["books"],
+    "remedies-joints-gout-and-cramp": ["books"],
     "when-did-wales-become-a-country": ["kings", "modern"],
     "sutton-hoo-british-king": ["britons", "kings"],
     "voice-for-peace": ["modern", "overseas"],

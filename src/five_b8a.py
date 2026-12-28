@@ -545,7 +545,7 @@ ADD["person:stepney-davies"] = dict(
     en=[
         "## Why a Spare Was So Hard",
         "To see why the brothers’ idea mattered so much, it helps to picture a car of 1904. Cars were not sold with spare wheels or tyres, and motorists had to find their own. Roads were often very poor, punctures were frequent, and there were few places to mend them far from home. Wheels were often of wood or heavy metal, so a spare was bulky to carry and clumsy to fit, and a tyre was hard to change without special tools.[[cite:f8a-www-stepney]]",
-        "The Stepney answered all of that at once. In their share prospectus of December 1906 the brothers could promise: ‘No levers or spanners are required to fix it.’[[cite:f8a-www-stepney]]",
+        "The wheel’s great selling point was its simplicity. In their share prospectus of December 1906 the brothers could promise: ‘No levers or spanners are required to fix it.’[[cite:f8a-www-stepney]]",
         "## The Company of 1906",
         "The firm the brothers built was a serious business. The Stepney Spare Motor Wheel company was registered on 25 November 1906 to take over the patent rights for Britain and other countries, together with the business of Davies Brothers of Llanelly. It had its works in Llanelli and an office at 168 Great Portland Street in London.[[cite:f8a-grace-stepney]]",
         "Thomas Morris Davies and Walter Davies sat on its board beside Walter Budworth Jessop of the Humber motor company, Major John Albert Cole and Robert Lee Woods of Lloyds. In 1906 the works was already turning out a thousand wheels a month, with room to make twice as many, and in 1913 it was advertising a new flange wheel. In later years the name went on as Stepney Tyres.[[cite:f8a-grace-stepney]]",
@@ -559,7 +559,7 @@ ADD["person:stepney-davies"] = dict(
     cy=[
         "## Pam roedd olwyn sbâr mor anodd",
         "I weld pam roedd syniad y brodyr mor bwysig, mae’n help dychmygu car yn 1904. Nid oedd ceir yn cael eu gwerthu gydag olwynion na theiars sbâr, a rhaid oedd i yrwyr ddod o hyd i’w rhai eu hunain. Roedd y ffyrdd yn aml yn wael iawn, tyllau’n gyffredin, ac ychydig o lefydd i’w trwsio ymhell o gartref. Roedd olwynion yn aml o bren neu fetel trwm, felly roedd olwyn sbâr yn swmpus i’w chario ac yn lletchwith i’w gosod, ac roedd yn anodd newid teiar heb offer arbennig.[[cite:f8a-www-stepney]]",
-        "Atebodd y Stepney hyn i gyd ar unwaith. Yn eu prosbectws cyfranddaliadau yn Rhagfyr 1906 gallai’r brodyr addo nad oedd angen trosolion na sbaneri i’w gosod.[[cite:f8a-www-stepney]]",
+        "Symlrwydd oedd rhinwedd fawr yr olwyn. Yn eu prosbectws cyfranddaliadau yn Rhagfyr 1906 gallai’r brodyr addo nad oedd angen trosolion na sbaneri i’w gosod.[[cite:f8a-www-stepney]]",
         "## Cwmni 1906",
         "Roedd y cwmni a gododd y brodyr yn fusnes o ddifrif. Cofrestrwyd cwmni’r Stepney Spare Motor Wheel ar 25 Tachwedd 1906 i gymryd hawliau’r patent ym Mhrydain a gwledydd eraill, ynghyd â busnes Davies Brothers o Lanelli. Roedd ei waith yn Llanelli a swyddfa ganddo yn 168 Great Portland Street yn Llundain.[[cite:f8a-grace-stepney]]",
         "Eisteddai Thomas Morris Davies a Walter Davies ar ei fwrdd gyda Walter Budworth Jessop o gwmni moduron Humber, yr Uwchgapten John Albert Cole a Robert Lee Woods o Lloyds. Yn 1906 roedd y gwaith eisoes yn gwneud mil o olwynion y mis, gyda lle i wneud dwywaith cymaint, ac yn 1913 roedd yn hysbysebu olwyn fflans newydd. Yn ddiweddarach parhaodd yr enw fel Stepney Tyres.[[cite:f8a-grace-stepney]]",

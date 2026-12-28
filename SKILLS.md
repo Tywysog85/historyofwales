@@ -80,6 +80,11 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 ## New skills
 
+- **Night writers and a busy machine (28 Dec 2026).** With 15 helpers' page_lines runs at once a run takes 8–9 min and writers stop short; give each writer at most 3 living-source pages, or resume the same writer to finish. BBC, Guardian and web.archive.org can be blocked to WebFetch while plain curl reaches BBC.
+- **ancientmonuments.uk blocks the cloud** (28 Dec 2026): Cadw record pages there answer 403 from cloud sessions; use the Cadw API report URL (`cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=<n>`) or leave the check for the PC browser.
+- **"the Welsh" meaning a text** (28 Dec 2026): on English pages write "the Cymraeg text", never "the Welsh adds/gives": `src/cymraeg_rule.py` turns a bare "the Welsh" into "the Cymry". Test a paragraph with `cymraeg_rule.fix_text()` before the build.
+
+- **Brut years vs Lloyd, and a picture when Commons is down** (28 Dec 2026): the 1860 Rolls Brut y Tywysogion often files events a year early (1136 for 1137, 1150 for 1151, 1207 for 1208); follow Lloyd/Cadw and check by a datable event in the same entry. When the Commons search API returns nothing (blocked all night), use a fitting picture already in `src/photo_files.json` (grep its keys by place name) and copy the credit from the src file that already uses it.
 - **Short site-name titles are not weak (27 Dec 2026).** `src/seo.py` `tidy_title` adds " · History of Wales" and drops it only past 60 characters, so a short sharp title keeps the ending by design. When auditing titles, count only bare names as weak; a list of visited pages with real gaps is in `/mnt/project-files/searched-pages/visited-gaps.txt`.
 - **Woven page lost old sources** (27 Dec): a grown page must carry every fact of its old `five_*.py` `ADD["place:<id>"]` top-up (grep `src/five_*.py` first), or keep-info stops the build ("source f26c-… gone"); weave those lines in EN+CY (Clynnog, PR to follow), never allow-list them
 - **Fan sites can be Wikipedia copies** (27 Dec): a checker found historicaltenors.net word for word from Wikipedia; facts resting only on such a page are dropped. Check an enthusiast site against Wikipedia's text before citing it.
