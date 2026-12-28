@@ -3295,6 +3295,10 @@ cy/testunau/gwynfardd-rhys	s26fb330a s31d210f0 s3ef63542 s432a4384 s5acbb2f0 s61
 cy/testunau/gyc-moli-duw	s0417e439 s0daa473e s432a4384 sc34575c2 sc891e2c0 se84b2e5e
 cy/testunau/gyc-yn-enw-domini	s0daa473e s3cbdd93f s432a4384 s467f1880 s56c41dc5 s8158a5fc s960b2bc7 sa4f5fa43 scedb7f2c se84b2e5e sf8c74f14
 cy/testunau/harleian	p85520715 p9831149d s04217b10 s06f11e4b s1e10880c s25028cf8 s2eec66da s30b4a17d s352f25d1 s5c3e08fc s5f4a8a47 s62cb44e9 s6d06032d s77ca4478 s7b0797a7 s87759f41 s89c96ee2 s951f6f49 sa9f3c7c7 safd6e919 sc993072d se37b102b seda06af3
+cy/testunau/hedd-wyn-englynion	s359e31c7 s7a160f2f sb6067627 scc99c6af see613450
+cy/testunau/hedd-wyn-trawsfynydd	s1020e2e2 s846f7225 s8d1e80ff sea2578be
+cy/testunau/hedd-wyn-war	s0eb0b98b s0f391169 scb7011b7 sdb5d98f3
+cy/testunau/hedd-wyn-yr-arwr	s77b761b9 s8c63e077 sa551f58f sd73c769f
 cy/testunau/hen-gyfreithiau	s0a32d336 s19ccc493 s24fd49ef s3f623c4d s53b46fa5 s616506e6 s7eb53756 s9aa7b222 sa71c5bdf sb92ff737 sceae355c scfeafa01 se8df1b04
 cy/testunau/henry-vaughan-retreat	s726be06b s75fcba5e sbd47d33f sddf02070
 cy/testunau/henry-vaughan-usk	s1aa2dc53 s5e382b32 s70f53274 sbb7487fd sd62fbe6d sf63bfd84
@@ -3325,6 +3329,8 @@ cy/testunau/iolo-poems	s182c3284 s2d9ff7bd s56c41dc5 s5e84e4cf s7a862a40 sdf2688
 cy/testunau/islwyn-hymns	s122347da saea31766
 cy/testunau/islwyn-love-memory	s040962f0 s666b42ff sd1c46d95
 cy/testunau/islwyn-storm	s343b1cf6 s94d0958e sfdb39384
+cy/testunau/john-morris-jones-cymru-heine	s846a3687 sacd02e08
+cy/testunau/john-morris-jones-omar	s9a607461 sfd524da7
 cy/testunau/kervit-vrten	p09d0b4e1 s011b6740 s0a3c64b8 s138bb080 s174cec7a s175bc9c4 s17f7fa85 s1e40f136 s30b4a17d s3b78994d s3c0f2046 s3ef63542 s4037c6b3 s578571ff s5b341b91 s685f418a s8e03b761 saac4ccab sbdc8408e sbe5f6445 sbf338aad sc606ac80 sc665a913 scadc76ca se7fab645 se834b4f4 sec2ac351 sef287e85 sfb4a734f
 cy/testunau/knights	pac91d986 pe36afe82 s033af261 s036afb65 s091fa129 s115e6a12 s1248460d s25f4f102 s5f5bb074 s6798e257 s753846e6 s76b8867e s7debb8fd s8381252e s891184cf s92898684 s9caa5495 saff9958e scf3b8687 sd0da171f sd231d7d2 sd2d818e6 sdab56455 se1325cb5
 cy/testunau/kyd-karhwine-morva	s138bb080 s1e40f136 s25e5b25d s36bcdc16 s3d8e438b s56b5b91b s5b341b91 s5c337b0b s9fd213e1 sa243c90f sc87a7410 sea62d2f4
@@ -3507,6 +3513,8 @@ cy/testunau/sion-eos	p31371888 p45ec67b9 s14abff82 s1f766157 s3b906af3 s65e3ed44
 cy/testunau/sion-y-glyn	p4df9f6d5 pf708ae18 s07786e83 s1f766157 s2c391ce6 s30b1f9f0 s36a8734e s65e3ed44 s6bb15fbf s904ad490 sbc631d80 scc630a25 sccf4e278 sd67c41ee
 cy/testunau/six-ages	p7f9b8f59 s0625dcd3 s11a1a3c3 s38baf863 s78354918 s8ca14b0a s907a601f sa1694622 sbfbcf2d4 sc4c25604 sd51ce308 sed5146f4 sf9345995
 cy/testunau/sycharth	s070b65a1 s0a317c2c s0b042bb9 s0c5e3e28 s115e6a12 s1e1b881d s351939ec s58364590 s5a539844 s644a72b7 sb02ebeb0 scd241141
+cy/testunau/t-gwynn-jones-gwlad	s1b1f0e34 s25206812 s82dfc9b5 s88c99072 s9bc6ce18 sca6d61fb scfea57b4 sdabfd44f secc5c7ef
+cy/testunau/t-gwynn-jones-love-brittany	s04b768da s8685c0cf sd2186214 sec566cf1
 cy/testunau/taliesin-ac-ugnach	s01438f6f s0a37757a s138bb080 s1a9198f7 s1e40f136 s22003a83 s3d462541 s5b341b91 sc40abc02 seee7b7b2
 cy/testunau/teilo	s01f77588 s159cd168 s4bae4b48 s98e5f983 sa090c55d sb16b96af sbf338aad sc6479fae sd8864368 sd966f7d2 se872e15e
 cy/testunau/third-triads	s0572f682 s11b18b45 s1915b247 s1bb9cf14 s2cfdbb9c s2d9ff7bd s36d50a3f s42f9b722 s482b0360 s4bd13282 s5e84e4cf s68b3a80f s77015cf6 s77fcfd0f s8e54c47a s99dc552a s9aee7442 sb55f11e2 sb5cc490f sc465a355 se658b626
@@ -7067,6 +7075,10 @@ en/texts/gwynfardd-rhys	s26fb330a s31d210f0 s3ef63542 s432a4384 s5acbb2f0 s6184a
 en/texts/gyc-moli-duw	s0417e439 s0daa473e s432a4384 sc34575c2 sc891e2c0 se84b2e5e
 en/texts/gyc-yn-enw-domini	s0daa473e s3cbdd93f s432a4384 s467f1880 s56c41dc5 s8158a5fc s960b2bc7 sa4f5fa43 scedb7f2c se84b2e5e sf8c74f14
 en/texts/harleian	p85520715 p9831149d s04217b10 s06f11e4b s1e10880c s25028cf8 s2eec66da s30b4a17d s352f25d1 s5c3e08fc s5f4a8a47 s62cb44e9 s6d06032d s77ca4478 s7b0797a7 s87759f41 s89c96ee2 s951f6f49 sa9f3c7c7 safd6e919 sc993072d se37b102b seda06af3
+en/texts/hedd-wyn-englynion	s359e31c7 s7a160f2f sb6067627 scc99c6af see613450
+en/texts/hedd-wyn-trawsfynydd	s1020e2e2 s846f7225 s8d1e80ff sea2578be
+en/texts/hedd-wyn-war	s0eb0b98b s0f391169 scb7011b7 sdb5d98f3
+en/texts/hedd-wyn-yr-arwr	s77b761b9 s8c63e077 sa551f58f sd73c769f
 en/texts/hen-gyfreithiau	s0a32d336 s19ccc493 s24fd49ef s3f623c4d s53b46fa5 s616506e6 s7eb53756 s9aa7b222 sa71c5bdf sb92ff737 sceae355c scfeafa01 se8df1b04
 en/texts/henry-vaughan-retreat	s726be06b s75fcba5e sbd47d33f sddf02070
 en/texts/henry-vaughan-usk	s1aa2dc53 s5e382b32 s70f53274 sbb7487fd sd62fbe6d sf63bfd84
@@ -7097,6 +7109,8 @@ en/texts/iolo-poems	s182c3284 s2d9ff7bd s56c41dc5 s5e84e4cf s7a862a40 sdf26889e 
 en/texts/islwyn-hymns	s122347da saea31766
 en/texts/islwyn-love-memory	s040962f0 s666b42ff sd1c46d95
 en/texts/islwyn-storm	s343b1cf6 s94d0958e sfdb39384
+en/texts/john-morris-jones-cymru-heine	s846a3687 sacd02e08
+en/texts/john-morris-jones-omar	s9a607461 sfd524da7
 en/texts/kervit-vrten	p09d0b4e1 s011b6740 s0a3c64b8 s138bb080 s174cec7a s175bc9c4 s17f7fa85 s1e40f136 s30b4a17d s3b78994d s3c0f2046 s3ef63542 s4037c6b3 s578571ff s5b341b91 s685f418a s8e03b761 saac4ccab sbdc8408e sbe5f6445 sbf338aad sc606ac80 sc665a913 scadc76ca se7fab645 se834b4f4 sec2ac351 sef287e85 sfb4a734f
 en/texts/knights	pac91d986 pe36afe82 s033af261 s036afb65 s091fa129 s115e6a12 s1248460d s25f4f102 s5f5bb074 s6798e257 s753846e6 s76b8867e s7debb8fd s8381252e s891184cf s92898684 s9caa5495 saff9958e scf3b8687 sd0da171f sd231d7d2 sd2d818e6 sdab56455 se1325cb5
 en/texts/kyd-karhwine-morva	s138bb080 s1e40f136 s25e5b25d s36bcdc16 s3d8e438b s56b5b91b s5b341b91 s5c337b0b s9fd213e1 sa243c90f sc87a7410 sea62d2f4
@@ -7279,6 +7293,8 @@ en/texts/sion-eos	p31371888 p45ec67b9 s14abff82 s1f766157 s3b906af3 s65e3ed44 sa
 en/texts/sion-y-glyn	p4df9f6d5 pf708ae18 s07786e83 s1f766157 s2c391ce6 s30b1f9f0 s36a8734e s65e3ed44 s6bb15fbf s904ad490 sbc631d80 scc630a25 sccf4e278 sd67c41ee
 en/texts/six-ages	p7f9b8f59 s0625dcd3 s11a1a3c3 s38baf863 s78354918 s8ca14b0a s907a601f sa1694622 sbfbcf2d4 sc4c25604 sd51ce308 sed5146f4 sf9345995
 en/texts/sycharth	s070b65a1 s0a317c2c s0b042bb9 s0c5e3e28 s115e6a12 s1e1b881d s351939ec s58364590 s5a539844 s644a72b7 sb02ebeb0 scd241141
+en/texts/t-gwynn-jones-gwlad	s1b1f0e34 s25206812 s82dfc9b5 s88c99072 s9bc6ce18 sca6d61fb scfea57b4 sdabfd44f secc5c7ef
+en/texts/t-gwynn-jones-love-brittany	s04b768da s8685c0cf sd2186214 sec566cf1
 en/texts/taliesin-ac-ugnach	s01438f6f s0a37757a s138bb080 s1a9198f7 s1e40f136 s22003a83 s3d462541 s5b341b91 sc40abc02 seee7b7b2
 en/texts/teilo	s01f77588 s159cd168 s4bae4b48 s98e5f983 sa090c55d sb16b96af sbf338aad sc6479fae sd8864368 sd966f7d2 se872e15e
 en/texts/third-triads	s0572f682 s11b18b45 s1915b247 s1bb9cf14 s2cfdbb9c s2d9ff7bd s36d50a3f s42f9b722 s482b0360 s4bd13282 s5e84e4cf s68b3a80f s77015cf6 s77fcfd0f s8e54c47a s99dc552a s9aee7442 sb55f11e2 sb5cc490f sc465a355 se658b626

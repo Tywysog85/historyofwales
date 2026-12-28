@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 ## New skills
 
+- **Scans held only on Wikimedia Commons (28 Dec 2026).** Cerddi’r Bugail (1918) is on archive.org only as a modern lending reprint; the free 1918 scan is a Commons .djvu with a proofread cy.wikisource transcription. Cite and link the Commons scan (not Wikipedia), read the text from the transcription, and check doubtful lines on the scan. Ymadawiad Arthur (1910) is not online at all: describe it, quote short lines from other old books. Wikisource rate-limits the cloud (429): one `index.php?title=<composite text>&action=render` fetch gets a whole proofread book.
 - **Short site-name titles are not weak (27 Dec 2026).** `src/seo.py` `tidy_title` adds " · History of Wales" and drops it only past 60 characters, so a short sharp title keeps the ending by design. When auditing titles, count only bare names as weak; a list of visited pages with real gaps is in `/mnt/project-files/searched-pages/visited-gaps.txt`.
 - **Woven page lost old sources** (27 Dec): a grown page must carry every fact of its old `five_*.py` `ADD["place:<id>"]` top-up (grep `src/five_*.py` first), or keep-info stops the build ("source f26c-… gone"); weave those lines in EN+CY (Clynnog, PR to follow), never allow-list them
 - **Fan sites can be Wikipedia copies** (27 Dec): a checker found historicaltenors.net word for word from Wikipedia; facts resting only on such a page are dropped. Check an enthusiast site against Wikipedia's text before citing it.
