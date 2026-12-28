@@ -20,7 +20,8 @@ from refs import B as _B, W as _W
 
 STORY = dict(id="llandovery-college", era="industrial", art="book", mins=12,
   people=["llywelyn-ap-gruffudd-fychan", "alun-wyn-jones", "ernest-jones", "lady-llanover"],
-  links=[("town-llandovery.html", "Llandovery", "Llanymddyfri"),
+  links=[("story-andy-powell-rugby.html", "Andy Powell of Brecon, Wales and Lions number eight", "Andy Powell o Aberhonddu, wythwr Cymru a’r Llewod"),
+         ("town-llandovery.html", "Llandovery", "Llanymddyfri"),
          ("person-llywelyn-ap-gruffudd-fychan.html", "Llywelyn ap Gruffudd Fychan, the hero of Llandovery", "Llywelyn ap Gruffudd Fychan, arwr Llanymddyfri"),
          ("person-alun-wyn-jones.html", "Alun Wyn Jones", "Alun Wyn Jones"),
          ("story-blue-books.html", "The Treachery of the Blue Books", "Brad y Llyfrau Gleision"),

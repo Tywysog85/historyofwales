@@ -214,7 +214,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="llanerch-colliery-explosion-1890", era="industrial", art="pit", mins=11, figs=FIGS, people=[], places=[],
-  links=[("town-pontypool.html", "Pontypool", "Pont-y-pŵl"), ("place-bigpit.html", "Big Pit", "Y Pwll Mawr"),
+  links=[("story-morfa-colliery-explosion-1870.html", "The Morfa Colliery explosions, Port Talbot", "Tanchwaoedd Glofa Morfa, Port Talbot"),
+         ("town-pontypool.html", "Pontypool", "Pont-y-pŵl"), ("place-bigpit.html", "Big Pit", "Y Pwll Mawr"),
          ("story-dinas-colliery-explosion-1879.html", "Dinas, Rhondda, 1879", "Dinas, Rhondda, 1879")],
   en=TITLE, cy=TITLE_CY,
   sumEn="On 6 February 1890 an explosion at Llanerch Colliery, near Abersychan, killed 176 men and boys. The youngest was eleven. The inspector had advised safety lamps two months before. The story of the rescue, the hymn at the funerals, and the daffodils at the pit head.",
