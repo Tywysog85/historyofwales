@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Skin, Hair, Sores and Swellings: Cures from Myddfai (28 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-remedies-skin-hair-and-sores.html": [
+        ("How did the Physicians of Myddfai remove warts?",
+         "The Red Book of Hergest applied daisy bruised in dog’s urine, or a plaster of willow bark and vinegar. The later book used sheep’s sorrel and bay salt, puffballs with butter, the blood of an eel whose head was buried so that ‘as the head rottens, so will the warts disappear’, and water from a font in which a seventh son was baptized.",
+         "Sut y tynnai Meddygon Myddfai ddafadennau?",
+         "Rhoddai Llyfr Coch Hergest lygad y dydd wedi’i friwio yn nŵr ci, neu blastr o risgl yr helyg a gwin egr. Defnyddiai’r llyfr diweddarach sudd y dringol a halen gwinau, ‘fwydon y ddaear’ gydag ymenyn, gwaed llysywen a’i phen wedi’i gladdu, ‘fel y bo y penn yn pydru, felly y bydd y defaid yn darfod’, a dŵr o’r bedyddfaen lle bedyddiwyd y seithfed fab."),
+        ("What is ‘haint y brenhinoedd’?",
+         "It is the later book’s Cymraeg name for scrofula, the king’s evil: the disease of kings. Its cure was lily root baked under the embers, powdered and mixed with goose grease or lard. The book also gives vervain as the sole drink, ointments of wax, rosin and honey, and cleavers for nine days, marked ‘It is proven’.",
+         "Beth yw ‘haint y brenhinoedd’?",
+         "Dyna enw Cymraeg y llyfr diweddarach ar y manwynion. Y feddyginiaeth oedd gwraidd y lili wedi’i grasu dan y lludw, ei falu’n bylor a’i gymysgu â saim gŵydd neu floneg. Mae’r llyfr hefyd yn rhoi’r dderwen fendigaid yn unig ddiod, eli o gwyr, ystor a mêl, a gwlydd y perthi am naw diwrnod, gyda’r nod ‘profedig yw’."),
+        ("Did the Red Book’s cures carry on into the later book?",
+         "Yes. The Red Book’s plaster for boils (morella, plantain, barley meal and egg white) and its ointment for the tetter (honey, fox marrow and white rosin) stand again, almost word for word, in Howel the Physician’s later book. The Red Book calls the fox ‘katno’, the later book ‘llwynog’.",
+         "A barhaodd meddyginiaethau’r Llyfr Coch yn y llyfr diweddarach?",
+         "Do. Mae plastr y Llyfr Coch at gornwydydd (y morella, y llyriad, blawd haidd a gwyn wy) a’i eli at y ddarwden (mêl, mêr cadno ac ystor gwyn) yn sefyll eto, bron air am air, yn llyfr diweddarach Hywel Feddyg. ‘Katno’ yw’r cadno yn y Llyfr Coch, a ‘llwynog’ yn y llyfr diweddarach."),
+        ("What did the Physicians use for the hair?",
+         "For golden hair, rhubarb bark steeped in white wine; for falling hair, watercress juice; to make hair grow, a shaved head rubbed with honey and onion juice, ‘It is proven’; to remove hair for good, powdered ants and henbane seed; and for lice, olibanum boiled in lard.",
+         "Beth a ddefnyddiai’r Meddygon at y gwallt?",
+         "At wallt melyn, rhisgl y riwbob mewn gwin gwyn; at wallt yn cwympo, sudd berwr y ffynhonnau; i beri i’r gwallt dyfu, pen wedi’i eillio a’i rwbio â mêl a sudd wynwyn, ‘profedig yw’; i dynnu gwallt am byth, morgrug a had llewyg yr iâr wedi’u malu; ac i ladd llau, olibanwm wedi’i ferwi mewn bloneg."),
+        ("How was erysipelas treated in Wales?",
+         "The later book calls it ‘y fflam iddiw’, the flame, and gives an ointment of goose dung, hartwort, daisy, betony and unsalted May butter. Marie Trevelyan (1909) records that it was later charmed with sparks struck from stone or steel against the face.",
+         "Sut y trinid y fflamwydden yng Nghymru?",
+         "Mae’r llyfr diweddarach yn ei galw’n ‘y fflam iddiw’ ac yn rhoi eli o dom gwyddau, y carllys, llygad y dydd, y bettain ac ymenyn Mai heb halen. Mae Marie Trevelyan (1909) yn cofnodi y’i swynid yn ddiweddarach â gwreichion wedi’u taro o garreg neu ddur yn erbyn yr wyneb."),
+        ("Who charmed skin troubles in later Welsh country life?",
+         "Elias Owen (1896) describes charmers of the shingles, whose gift came from an ancestor who ate eagle’s flesh, up to the ninth generation; the last in Montgomeryshire died in 1864. Marie Trevelyan (1909) records holy wells that cured warts and wart-healing blacksmiths at Cardiff and Porthcawl.",
+         "Pwy a swynai anhwylderau’r croen yng nghefn gwlad Cymru yn ddiweddarach?",
+         "Mae Elias Owen (1896) yn disgrifio swynwyr yr eryr, a gafodd eu dawn gan hynafiad a fwytaodd gig eryr, hyd y nawfed genhedlaeth; bu farw’r olaf yn Sir Drefaldwyn yn 1864. Mae Marie Trevelyan (1909) yn cofnodi ffynhonnau sanctaidd a iachâi ddafadennau, a gofaint yng Nghaerdydd a Phorthcawl a’u hiachâi."),
+    ],
+}

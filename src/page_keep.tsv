@@ -1143,6 +1143,8 @@ cy/erthyglau/meddyginiaethau-brathiadau-a-llosgiadau	5672	26	0	0	0	177	5	1	31	14
 cy/erthyglau/meddyginiaethau-brest-a-chalon	5718	27	0	0	0	167	5	1	26	15
 cy/erthyglau/meddyginiaethau-clustiau-dannedd-a-gwddf	6055	27	0	0	0	207	5	1	33	18
 cy/erthyglau/meddyginiaethau-clwyfau	6101	25	0	0	0	222	5	1	34	20
+cy/erthyglau/meddyginiaethau-croen-gwallt-a-doluriau	5935	25	0	0	0	171	5	1	29	15
+cy/erthyglau/meddyginiaethau-cymalau-gowt-a-chwlwm-gwythi	5834	26	0	0	0	162	5	1	28	13
 cy/erthyglau/meddyginiaethau-llygaid	5711	25	0	0	0	175	5	1	30	15
 cy/erthyglau/meddyginiaethau-ocsimel	5909	28	0	0	0	215	6	1	36	18
 cy/erthyglau/meddyginiaethau-pen-a-chwsg	6031	25	0	0	0	190	6	1	28	18
@@ -1558,7 +1560,7 @@ cy/lleoedd/crosses-of-mitchel-troy-penallt-kilgwrrwg-and-st-arvans	9561	33	0	0	1
 cy/lleoedd/crug-eryr-castle	4136	21	0	0	10	247	10	1	38	26
 cy/lleoedd/crug-hywel	5057	33	0	0	7	234	9	1	39	22
 cy/lleoedd/cwmbiga-kerry-hill-and-the-llwyn-wron-cursus	8051	33	0	0	6	363	13	1	35	53
-cy/lleoedd/cwmhir	6840	47	0	0	10	304	13	1	42	34
+cy/lleoedd/cwmhir	6982	48	0	0	10	304	14	1	42	34
 cy/lleoedd/cwmystwyth	6265	31	0	0	7	339	12	1	47	38
 cy/lleoedd/cyfarthfa-castle	6635	31	0	0	6	403	14	1	64	39
 cy/lleoedd/cymer	8015	41	0	0	10	633	11	1	72	84
@@ -1947,11 +1949,13 @@ cy/lleoedd/tonypandy	7384	40	0	0	6	420	17	1	48	54
 cy/lleoedd/trawsfynydd	6804	38	0	0	7	481	8	1	70	55
 cy/lleoedd/tre-wallter-llwyd-and-the-tombs-of-mathry	8341	34	0	0	6	392	10	1	50	47
 cy/lleoedd/tredegar-house	7284	32	0	0	4	326	13	1	55	30
+cy/lleoedd/tredustan-motte	5283	24	0	0	10	286	9	1	43	28
 cy/lleoedd/trefeca	6863	32	1	0	4	451	11	1	57	57
 cy/lleoedd/trefeca-college	5913	32	1	0	4	328	8	1	33	47
 cy/lleoedd/trefflemin	5577	32	0	0	4	335	12	1	42	42
 cy/lleoedd/treffynnon	7714	34	0	0	7	400	22	1	44	54
 cy/lleoedd/trefignath-chambered-tomb	6648	31	0	0	7	280	11	1	49	24
+cy/lleoedd/trefilan-castle	5261	24	0	0	10	340	10	1	50	37
 cy/lleoedd/trellyffaint-and-the-cup-marked-stones	6750	33	0	0	6	261	10	1	46	22
 cy/lleoedd/trerceiri	5656	46	1	0	7	250	23	1	33	30
 cy/lleoedd/tretower	7106	42	0	0	9	399	12	1	60	42
@@ -1992,6 +1996,7 @@ cy/lleoedd/ygaer	8113	31	0	0	5	375	13	1	44	47
 cy/lleoedd/ynys-seiriol	7386	36	0	0	10	438	8	1	56	54
 cy/lleoedd/yrysgwrn	8099	27	0	0	7	529	11	1	48	78
 cy/lleoedd/ystrad-meurig	5605	31	1	0	4	274	9	1	36	34
+cy/lleoedd/ystrad-meurig-castle	6804	24	0	0	10	354	10	1	48	39
 cy/lleoedd/ystumgwern	6649	36	0	0	9	265	9	1	48	21
 cy/llwybrau-ysgol/arthur	2682	27	0	0	13	0	11	1	0	0
 cy/llwybrau-ysgol/britons-and-rome	2358	27	0	0	5	0	12	1	0	0
@@ -2567,7 +2572,7 @@ cy/oesoedd/britons	7212	66	0	0	7	19	167	1	1	3
 cy/oesoedd/glyndwr	16919	104	0	0	9	565	113	1	46	79
 cy/oesoedd/industrial	14893	220	0	0	6	132	260	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
-cy/oesoedd/medieval	10236	115	0	0	10	9	296	1	1	1
+cy/oesoedd/medieval	10300	115	0	0	10	9	299	1	1	1
 cy/oesoedd/modern	14399	254	0	0	7	9	288	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
@@ -3230,7 +3235,7 @@ cy/pobl/math	4392	36	0	0	5	93	73	1	17	7
 cy/pobl/matholwch	5352	37	0	0	5	140	73	1	25	13
 cy/pobl/maurice-turnbull	6727	31	2	0	1	552	17	1	50	87
 cy/pobl/max-boyce	6021	30	1	0	1	330	19	1	43	39
-cy/pobl/meddygon-myddfai	7922	43	0	0	3	276	25	1	35	32
+cy/pobl/meddygon-myddfai	8107	45	0	0	3	276	27	1	35	32
 cy/pobl/medrawd	7588	50	1	0	5	195	89	1	25	23
 cy/pobl/medwy	5777	26	2	0	7	266	8	1	34	31
 cy/pobl/megan-lloyd-george	6349	27	1	0	1	334	21	1	32	49
@@ -3355,7 +3360,7 @@ cy/pobl/rhys-ap-maredudd	7709	30	2	0	7	409	16	1	58	45
 cy/pobl/rhys-ap-tewdwr	10473	51	0	0	5	321	83	1	27	49
 cy/pobl/rhys-ap-thomas	4005	29	0	0	4	136	31	1	15	18
 cy/pobl/rhys-davies	6967	25	0	0	1	418	16	1	47	54
-cy/pobl/rhys-gryg	8069	44	4	0	6	342	63	1	41	43
+cy/pobl/rhys-gryg	8160	45	4	0	6	342	64	1	41	43
 cy/pobl/rhys-gwilym-ap-tudur	9243	31	0	0	11	515	16	1	46	75
 cy/pobl/rhys-prichard	3415	26	1	0	3	134	21	1	17	16
 cy/pobl/richard-amerike	3814	25	0	0	4	160	27	1	18	21
@@ -4077,7 +4082,7 @@ cy/testunau/yr-afallennau	7417	22	0	176	3	266	10	1	22	39
 cy/testunau/yr-oianau	6996	22	0	428	3	126	10	1	14	16
 cy/testunau/yspeil-taliesin	4642	22	0	96	2	129	10	1	16	14
 cy/testunau/ystorie	4813	21	0	0	1	201	9	1	40	14
-cy/trefi/aberaeron	4752	26	0	0	4	250	11	1	49	19
+cy/trefi/aberaeron	4779	26	0	0	4	250	12	1	49	19
 cy/trefi/abercarn	4499	31	0	0	4	168	21	1	32	14
 cy/trefi/abercynon	5193	26	0	0	4	243	16	1	45	19
 cy/trefi/aberdare	7902	42	0	0	4	391	17	1	44	46
@@ -4359,7 +4364,7 @@ en/ages/britons	7681	66	0	0	7	19	167	1	1	3
 en/ages/glyndwr	18174	104	0	0	9	574	113	1	47	80
 en/ages/industrial	15125	220	0	0	6	132	260	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
-en/ages/medieval	10741	115	0	0	10	9	296	1	1	1
+en/ages/medieval	10805	115	0	0	10	9	299	1	1	1
 en/ages/modern	14327	254	0	0	7	9	288	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
@@ -6057,8 +6062,10 @@ en/long-reads/remedies-ears-teeth-and-throat	7823	27	0	0	0	207	5	1	33	18
 en/long-reads/remedies-eyes	7180	25	0	0	0	175	5	1	30	15
 en/long-reads/remedies-fevers-agues-and-plague	7639	27	0	0	0	184	5	1	28	17
 en/long-reads/remedies-head-and-sleep	7324	25	0	0	0	190	6	1	28	18
+en/long-reads/remedies-joints-gout-and-cramp	7358	26	0	0	0	162	5	1	28	13
 en/long-reads/remedies-liver-kidneys-and-stone	7725	26	0	0	0	234	5	1	39	21
 en/long-reads/remedies-oxymel	6822	28	0	0	0	215	6	1	36	18
+en/long-reads/remedies-skin-hair-and-sores	7428	25	0	0	0	171	5	1	29	15
 en/long-reads/remedies-stomach-and-bowels	8073	27	0	0	0	220	5	1	36	20
 en/long-reads/remedies-wounds	7339	25	0	0	0	222	5	1	34	20
 en/long-reads/renaissance-houses-glamorgan-gwent	6693	25	0	0	0	202	8	1	29	23
@@ -6863,7 +6870,7 @@ en/people/math	4788	36	0	0	5	93	73	1	17	7
 en/people/matholwch	5898	37	0	0	5	140	73	1	25	13
 en/people/maurice-turnbull	6658	31	2	0	1	552	17	1	50	87
 en/people/max-boyce	6109	30	1	0	1	330	19	1	43	39
-en/people/meddygon-myddfai	8578	43	0	0	3	276	25	1	35	32
+en/people/meddygon-myddfai	8787	45	0	0	3	276	27	1	35	32
 en/people/medrawd	8135	50	1	0	5	195	89	1	25	23
 en/people/medwy	7167	26	2	0	7	266	8	1	34	31
 en/people/megan-lloyd-george	6768	27	1	0	1	334	21	1	32	49
@@ -6988,7 +6995,7 @@ en/people/rhys-ap-maredudd	8368	30	2	0	7	409	16	1	58	45
 en/people/rhys-ap-tewdwr	11418	51	0	0	5	321	83	1	27	49
 en/people/rhys-ap-thomas	4204	29	0	0	4	136	31	1	15	18
 en/people/rhys-davies	7061	25	0	0	1	418	16	1	47	54
-en/people/rhys-gryg	8689	44	4	0	6	342	63	1	41	43
+en/people/rhys-gryg	8786	45	4	0	6	342	64	1	41	43
 en/people/rhys-gwilym-ap-tudur	9701	31	0	0	11	515	16	1	46	75
 en/people/rhys-prichard	3693	26	1	0	3	134	21	1	17	16
 en/people/richard-amerike	3908	25	0	0	4	160	27	1	18	21
@@ -7413,7 +7420,7 @@ en/places/crosses-of-mitchel-troy-penallt-kilgwrrwg-and-st-arvans	9943	33	0	0	10
 en/places/crug-eryr-castle	4352	21	0	0	10	247	10	1	38	26
 en/places/crug-hywel	5238	33	0	0	7	234	9	1	39	22
 en/places/cwmbiga-kerry-hill-and-the-llwyn-wron-cursus	8423	33	0	0	6	359	13	1	35	52
-en/places/cwmhir	7332	47	0	0	10	304	13	1	42	34
+en/places/cwmhir	7483	48	0	0	10	304	14	1	42	34
 en/places/cwmystwyth	6602	31	0	0	7	339	12	1	47	38
 en/places/cyfarthfa-castle	6854	31	0	0	6	403	14	1	64	39
 en/places/cymer	8503	41	0	0	10	633	11	1	72	84
@@ -7802,11 +7809,13 @@ en/places/tonypandy	7489	40	0	0	6	420	17	1	48	54
 en/places/trawsfynydd	6996	38	0	0	7	481	8	1	70	55
 en/places/tre-wallter-llwyd-and-the-tombs-of-mathry	8474	34	0	0	6	392	10	1	50	47
 en/places/tredegar-house	7614	32	0	0	4	326	13	1	55	30
+en/places/tredustan-motte	5697	24	0	0	10	286	9	1	43	28
 en/places/trefeca	7314	32	1	0	4	451	11	1	57	57
 en/places/trefeca-college	6153	32	1	0	4	328	8	1	33	47
 en/places/trefflemin	5998	32	0	0	4	335	12	1	42	42
 en/places/treffynnon	8044	34	0	0	7	400	22	1	44	54
 en/places/trefignath-chambered-tomb	7258	31	0	0	7	280	11	1	49	24
+en/places/trefilan-castle	5801	24	0	0	10	340	10	1	50	37
 en/places/trellyffaint-and-the-cup-marked-stones	6821	33	0	0	6	261	10	1	46	22
 en/places/trerceiri	5907	46	1	0	7	250	23	1	33	30
 en/places/tretower	7557	42	0	0	9	399	12	1	60	42
@@ -7847,6 +7856,7 @@ en/places/ygaer	8761	31	0	0	5	375	13	1	44	47
 en/places/ynys-seiriol	7694	36	0	0	10	438	8	1	56	54
 en/places/yrysgwrn	8552	27	0	0	7	529	11	1	48	78
 en/places/ystrad-meurig	5853	31	1	0	4	274	9	1	36	34
+en/places/ystrad-meurig-castle	7351	24	0	0	10	354	10	1	48	39
 en/places/ystumgwern	7181	36	0	0	9	265	9	1	48	21
 en/saints/brycheiniog	3562	28	0	0	14	78	16	1	14	6
 en/saints/ceredigion	3782	35	0	0	14	81	22	1	11	8
@@ -8400,7 +8410,7 @@ en/topics/science	9943	33	0	0	12	376	32	1	36	48
 en/topics/sport	7825	31	0	0	3	228	30	1	30	24
 en/topics/war	6835	31	0	0	9	123	24	1	11	16
 en/topics/women	4582	23	0	0	6	130	43	1	13	16
-en/towns/aberaeron	5273	26	0	0	4	250	11	1	49	19
+en/towns/aberaeron	5300	26	0	0	4	250	12	1	49	19
 en/towns/abercarn	4757	31	0	0	4	168	21	1	32	14
 en/towns/abercynon	5464	26	0	0	4	243	16	1	45	19
 en/towns/aberdare	8246	42	0	0	4	391	17	1	44	46
