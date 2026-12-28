@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-28", "New Long Read: Sir William Ouseley of Crickhowell", "Erthygl Newydd: Syr William Ouseley o Grucywel",
+     "The scholar of Persian who made his home at Crickhowell, travelled to Teheran with his brother’s embassy in 1810 and printed his travels in Brecon.",
+     "Yr ysgolhaig Perseg a wnaeth ei gartref yng Nghrucywel, a deithiodd i Tehran gyda llysgenhadaeth ei frawd yn 1810 ac a argraffodd ei deithiau yn Aberhonddu.",
+     "story-william-ouseley-crickhowell.html"),
+    ("2026-12-28", "New Long Read: The Origins of Hay", "Erthygl Newydd: Dechreuad y Gelli",
+     "How Roman roads and Norman castles shaped the town of Hay, with a companion page on Penderyn parish through the lives of three rectors, 1830 to 1930.",
+     "Sut y lluniodd ffyrdd Rhufeinig a chestyll Normanaidd dref y Gelli, gydag erthygl gydymaith am blwyf Penderyn trwy fywydau tri rheithor, 1830 i 1930.",
+     "story-origins-of-hay.html"),
     ("2026-12-28", "Three More Castles: Ystrad Meurig, Trefilan and Tredustan", "Tri Chastell Arall: Ystrad Meurig, Trefilan a Thredwstan",
      "Five-minute reads in English and Cymraeg: Ystrad Meurig Castle in Ceredigion, raised about 1110 and fought over for almost a century by the princes of Gwynedd and Deheubarth; Trefilan Castle by the Aeron, begun by Maelgwn ap Rhys, son of the Lord Rhys, and finished by his son Maelgwn Fychan in 1233; and Tredustan Motte above the Llynfi near Trefeca, in the cantref of Talgarth in Brycheiniog.",
      "Darlleniadau pum munud yn Saesneg a Chymraeg: Castell Ystrad Meurig yng Ngheredigion, a godwyd tua 1110 ac yr ymladdodd tywysogion Gwynedd a Deheubarth drosto am bron i ganrif; Castell Trefilan ger Aeron, a ddechreuwyd gan Faelgwn ap Rhys, mab yr Arglwydd Rhys, ac a orffennwyd gan ei fab Maelgwn Fychan yn 1233; a Mwnt Tredwstan uwchben Llynfi ger Trefeca, yng nghantref Talgarth ym Mrycheiniog.",
@@ -6098,6 +6106,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-origins-of-hay.html": ['long-reads/origins-of-hay', 'long-reads/penderyn-rectors'],
     "2026-12-27|person-llywelyn-ap-gruffudd.html|Twelve Medieval Pages: New Finds from the Old Records": ['people/llywelyn-ap-gruffudd', 'people/gruffudd-llwyd', 'people/owain-glyndwr', 'people/llywelyn-bren', 'people/rhys-ap-maredudd', 'people/eleanor-de-montfort', 'long-reads/welsh-in-flanders-1297', 'events/madog-ap-llywelyns-revolt', 'battles/castell-y-bere', 'places/harlech', 'places/cantref-maelienydd', 'towns/gresford'],
     "2026-12-26|person-saints-of-cardiff-and-gwent.html": ['people/saints-of-cardiff-and-gwent', 'people/saints-of-brycheiniog', 'people/saints-of-anglesey', 'people/saints-of-gower-and-glamorgan', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],
     '2026-12-25|person-llygad-gwr.html': ['people/elidir-sais', 'people/llygad-gwr', 'people/bleddyn-fardd', 'people/anian-bishop-of-bangor', 'places/gregynog', 'places/plas-yn-rhiw'],
