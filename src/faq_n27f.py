@@ -71,9 +71,9 @@ FAQ = {
     ],
     "place-hawarden-old-castle.html": [
         ("Where is Hawarden Old Castle?",
-         "On a high mound at the eastern end of Hawarden in Flintshire, in the park of the later Hawarden Castle, above the marshes of the Dee and the road to Chester. Its Welsh name is Penarlâg.",
+         "On a high mound at the eastern end of Hawarden in Flintshire, in the park of the later Hawarden Castle, above the marshes of the Dee and the road to Chester. Its Welsh name is Penarlâg. The Old Castle is on a private estate and opens to the public on selected days. Check Hawarden Estate’s events listings before travelling. The paths up to the castle are steep and uneven.",
          "Ble mae Hen Gastell Penarlâg?",
-         "Ar dwmpath uchel ym mhen dwyreiniol Penarlâg yn Sir y Fflint, ym mharc Castell Penarlâg diweddarach, uwchben corsydd Dyfrdwy a’r ffordd i Gaer."),
+         "Ar dwmpath uchel ym mhen dwyreiniol Penarlâg yn Sir y Fflint, ym mharc Castell Penarlâg diweddarach, uwchben corsydd Dyfrdwy a’r ffordd i Gaer. Mae’r Hen Gastell ar stad breifat ac yn agor i’r cyhoedd ar ddiwrnodau penodol. Edrychwch ar restr digwyddiadau Stad Penarlâg cyn teithio. Mae’r llwybrau i fyny at y castell yn serth ac yn anwastad."),
         ("What did Llywelyn ap Gruffudd do at Hawarden?",
          "He made peace with Henry de Montfort here on 5 January 1265. After Simon de Montfort’s death that August he besieged Hawarden, took it in September and destroyed it, and under the Treaty of Montgomery in 1267 he gave the lordship back to Robert of Montalt.",
          "Beth a wnaeth Llywelyn ap Gruffudd ym Mhenarlâg?",
