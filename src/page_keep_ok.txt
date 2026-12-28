@@ -270,3 +270,5 @@ en/people/lewis-jones-rugby | source g33-dp-lewisjones, source g33-pcw-lewisjone
 cy/pobl/lewis-jones-rugby | source g33-dp-lewisjones, source g33-pcw-lewisjones, source g41-gov-fmpatagonia, source pi-ljp-dwb, source wl-dwb-edwyn, source wl-merco-2005 | 2026-12-28 | outside audit, 27 Dec 2026, J78: the sources of those five cards, all on Lewis Jones of Patagonia
 en/ages/glyndwr | pictures 116->115 | 2026-12-28 | Goronwy ab Ednyfed (died 1268) moved to the Age of Princes, his card with him
 cy/oesoedd/glyndwr | pictures 116->115 | 2026-12-28 | Goronwy ab Ednyfed (died 1268) moved to the Age of Princes, his card with him
+en/people/robert-vaughan-hengwrt | source mu2-walescom | 2026-12-28 | audit J419: the National Library's own account of the Hengwrt manuscripts takes the place of a tourism page
+cy/pobl/robert-vaughan-hengwrt | source mu2-walescom | 2026-12-28 | audit J419: the National Library's own account of the Hengwrt manuscripts takes the place of a tourism page

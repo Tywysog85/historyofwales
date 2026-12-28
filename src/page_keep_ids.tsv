@@ -113,7 +113,7 @@ cy/brwydrau/einion-ab-owain-in-gower	s033caa45 s07745184 s10008159 s435b19f5 s52
 cy/brwydrau/ewloe-coed-eulo	s0529f68c s2face15b s3462249c s348899b1 s355ddca9 s382a187a s7a6587d3 s7bdc5098 s7d3b86d0 sb6594462 sb7d05be8 sc89a4555 se6a2e87b sf7bad034
 cy/brwydrau/ffinnant	s0233077f s06f11e4b s3b9a082b s3ef157f9 s8255f201 s8d1f0aa1 sc222c970 se2189fbf
 cy/brwydrau/fishguard-the-last-invasion	pe82dd694 s19d7dd4a s1b491b43 s2219efb7 s2e21d9e2 s5b5e796f s6de90b77 s70156d08 s7d574d86 s88d879ee s99ef1727 saa7744e8 sceee64ef se87e9814
-cy/brwydrau/fitzroy-and-the-sir-galahad	s27323ebd s2f449164 s4fbc562c s578b61bd s9733c2f3 sad74bfae saedf7ac5 sd16c97b8 sd9313e4e sf0ad47f5
+cy/brwydrau/fitzroy-and-the-sir-galahad	s27323ebd s2f449164 s4fbc562c s578b61bd s9733c2f3 sad74bfae saedf7ac5 sd16c97b8 sd9313e4e se1ed5061 sf0ad47f5
 cy/brwydrau/frontinus-and-the-silures	p797b79aa s14372f96 s218f2d17 s3e244f4d s413d49b6 s4dda32c8 s5c8420e6 s60d0b481 s653175ce s68a7063d s69bbe644 s6e439aa0 s79acef2b s7c88b6c7 s91e0f795 s9e17155e s9ee033d2 sb731e995 sb8a68b98 sc070acca sc411430f sc603a0ec sc913f384 scd9df1f7 sd77c6305 se399a141 se8c56881 sf416be46 sf94b5568 sfd4a167a sfe512cc0
 cy/brwydrau/gaza-and-jerusalem	s07e5bbfc s2a00badf s2e2a2c1a s5b05899a s6d4f5f60 s810404e8 s8f7b2fba s96de0952 sada05cae sbb80f46d sd73c0ae6 se0fa5b78 sf5cdb2f8
 cy/brwydrau/gelli-carnant	s0f1c73e8 s1ea7a640 s4793dc61 s57160fc6 s5c960e79 s77ca1717 s972ca8b8 sa94ce331 sb80d8fa2 sb82bbcba sdb55c400
@@ -259,7 +259,7 @@ cy/brwydrau/the-flemings-take-rhos	s0126d5a7 s020377d1 s1b39fcc6 s4479632a s471f
 cy/brwydrau/the-four-battles-of-the-dubglas	s00df15a0 s07d0027a s0a81523a s16e1f17c s2d01eb02 s3ea1e4ac s62366040 s6f5e5553 s8ab2241b s8e375a98 sd7e468a2 sdc2ff571 se5658cf9 sf45d2f3c sfb30b2bc
 cy/brwydrau/the-great-redan	s5e3c93c2 s7519d039 se5dad79e
 cy/brwydrau/the-landing-in-mon	s3cc6bae6 s6b46f638 s7a6587d3 sb7d05be8 scd6e89b0 sf300b0bb sf7999141
-cy/brwydrau/the-liberation-of-brussels	s4e243957 s516a9ba0 s66356c72 s785d4dc5 s9733c2f3 s9a4caf14 sad74bfae sf4c1d158
+cy/brwydrau/the-liberation-of-brussels	s4e243957 s516a9ba0 s66356c72 s785d4dc5 s9733c2f3 s9a4caf14 sad74bfae se1ed5061 sf4c1d158
 cy/brwydrau/the-llanelli-railway-strike	s21ef389b s2cf09159 s2e74e56b s3e104579 s429a2c3a s4ec318e3 s64d1ae53 s64d54639 s7723834c s77866a15 s87392136 sa61fb632 sb455e4ac sb5580dbc sb5a21dba sef22a060 sf14637d8
 cy/brwydrau/the-long-siege-of-harlech	s0598ce33 s0c21a671 s0f24c679 s230a3cc2 s2e5139b7 s48d56bc1 s4b50bc84 s4b946c6b s76a176ac s7c944d66 s8197a78d sa444e958 sa8294ed1 sb5265a28 scb90153e sd3b956e7 sdfb2cef3 secb5e98a see5b018f sf492982a sf6ccea54
 cy/brwydrau/the-lord-rhys-takes-the-castles	p5bf975c0 pb035bd61 s13484d7f s1e20d483 s2e1fdbd4 s34ad2442 s352969fe s36f61b0e s46f10d14 s4e61baca s569a3463 s86b88494 s919de8c5 s91f38363 s9be5f27f s9f36b64b se6ed1d0a
@@ -1459,7 +1459,7 @@ cy/lleoedd/carmarthen-castle	p6451801a s11571cab s11bf881c s16b91abd s1a25447a s
 cy/lleoedd/carn-ingli	s3baa6cdd s429c0196 s4601cc2e s576d8ac2 s69451a93 s7299ff74 s8173b651 s8b767d37 sf32025b2
 cy/lleoedd/carn-llechart-and-pen-yr-alltwen	p13e78f15 p890af814 s18ddade4 s1b1ced90 s3eefd438 s41146396 s43c02e05 s48f4ec07 s54393535 s556beeb6 s5914c32d s5b37c440 s809e330b s82dd1c47 sae09c101 sb1c7b347 sb6859c2c sd7340dd3 sf0dab230 sf6cf9718 sfcd68f1c
 cy/lleoedd/carn-llidi-burial-chambers	p71824b47 s240ba4c0 s35f69e58 s4808aa5c s4b829d3d s5d513033 s741791db s8248ae94 s9fd79ca7 sb6740e4d sbcadab00 sbe459dd1 sbee132bb sc9ef5d01 se137a977 se4095715
-cy/lleoedd/carn-menyn-bluestones	p189c2a92 p3a721da6 p65e00119 s0347b2b8 s101111e8 s1248460d s1883cbd9 s25c075aa s2c52e217 s30a499d1 s4efb06a9 s56292094 s5f4e7bc1 s60e607c9 s622c6732 s8330bfc4 s92fae06a sa4353d5b sca04a7b6 sd6310696 sde0fd75a se4bc7025 sed697d1b sf48a13f0
+cy/lleoedd/carn-menyn-bluestones	p189c2a92 p3a721da6 p65e00119 s0347b2b8 s101111e8 s1248460d s1883cbd9 s25c075aa s2c52e217 s30a499d1 s4efb06a9 s56292094 s5f4e7bc1 s60e607c9 s622c6732 s8330bfc4 s92fae06a sa4353d5b sca04a7b6 sd6310696 sde0fd75a se4bc7025 se9a2d438 sed697d1b sf48a13f0
 cy/lleoedd/carn-wnda-llanwnda	pb749f660 s19d7dd4a s240ba4c0 s35f69e58 s3a000642 s6a9e7489 s7c20d22f s8248ae94 s82a8f305 s9fd79ca7 sbe459dd1 sc71c0577 sceee64ef sd2679f34 sf45d1403
 cy/lleoedd/carndochan-castle	pad272cea s0e101d78 s2a79922b s753fc6b9 s92223e8b s9234bbee s9a5394de sa5cc3454 se276ddb8 se4125e9f se703fbaa
 cy/lleoedd/carneddau-hengwm-and-the-circles-of-ardudwy	p23391af0 p39197368 s0eba5254 s287afec6 s3126f2e2 s32be9707 s407c7a1d s41d2a979 s4579e413 s4db67960 s7f388402 s893bc6fa s8f202423 s9fba02e5 sa0aa6fbf sa3af99ae sbf801cc6 sd0656a62 sd0c2ca6d sde985567 sfdb40abc
@@ -2410,7 +2410,7 @@ cy/pobl/geoffrey-of-monmouth	p7edf641c p8e8771be pdf9f1e9b sdd206f7c
 cy/pobl/george-douglas-pennant	p0c21967e p864b2a3b pb941c0fb s03bf6835 s05162338 s08685b81 s0a8cd53d s1b0b5ceb s223d1d6d s24a640b6 s2f4c0c64 s33038e0f s493fc36c s506ddd2b s5792af74 s5b5809a4 s61dc7720 s6cd83a41 s7c5b67df s85fd07d2 s94483fd6 s983c3339 sa7615399 sb33d1d15 sc359e60a sc5a4682c sc9005a96 sdce821ee sdd8fecba seccbcc8d sf33bd38d sf846b4bc
 cy/pobl/george-herbert	p1467259a p19beaa4e p59083cf9 p9407d65c s01377cb7 s1569c0dc s17fdcb32 s243f615e s5060cd16 s536cd074 s5cf3ef07 s6dc34ba7 s77863af9 s78f5874d s7f8f5a08 s828e718d s84a80689 s9668c0bc sa3ada5be sa3e71ee1 sb6e8ced4 sb73afb43 sba2f4fb6 sbf1e8574 sc2f4ec52 sd451ac50 sf7b0c4b4
 cy/pobl/george-north	p735df5c4 pcaa3e0b7 pec55dbf9 s0a2b8a0a s1d4ba5f9 s201784ad s33ef5a40 s342c848c s36047395 s73a6acbf s7b88ece8 s82f3309e s87d49bb2 s91c6df22 sa03e1aa1 sa7c87c6d sbc821b81 sc4b06ac1 sd85c2646 sf266d169
-cy/pobl/george-owen-henllys	p0f385bc2 p430f7175 p8d31e471 pf487264a s00a15bb6 s1883cbd9 s6f7947d5 s87781007 s955aea55 s99f30cac s9dc2195e saaf54a8b se617d97e
+cy/pobl/george-owen-henllys	p0f385bc2 p430f7175 p8d31e471 pf487264a s00a15bb6 s0de539be s1883cbd9 s6f7947d5 s87781007 s955aea55 s99f30cac s9dc2195e saaf54a8b se617d97e
 cy/pobl/geraint-evans	p35ebbc1e p9d07cd85 pa408a8e3 s03a71f6c s0927174c s0ac5ae48 s1f1e19c0 s47ba53ea s541f7f75 s6ed1af07 s7087b54f s7835b877 s82e54874 s9b891830 s9bac217f sa393905b sa97e4fa4 sc18ac75c scc41aff6
 cy/pobl/geraint-fab-erbin	p09d0b4e1 p797b79aa p9f0de860 s246dc3b3 s3b39a5fb s5a0a4862 s60db2127 s6ca4a8c7 s6df0bfdf s732cb387 s8535526a sa72501ba sc092d9c2 se02ec8f2 see85313c
 cy/pobl/geraint-h-jenkins	p0456078f pb035bd61 pfcf1b863 s00f3e692 s016cfa07 s0388f9f8 s155fea29 s16a90622 s2abe1f61 s5670bb39 s625f5c50 s66a266c6 s82ba9274 sb1b31188 sd88f3a86 sde269058 sf011cdb7
@@ -2868,7 +2868,7 @@ cy/pobl/rhys-gwilym-ap-tudur	p1bd9389d pe552776b s05d9fdf4 s0c339622 s1356ad95 s
 cy/pobl/rhys-prichard	p00afa5d7 s2bc6f0ce s370fcd62 s7920d9c4 s80aca009 s8f601ce2 s94bf54d4 scb60c793 sd476459a sfa196349
 cy/pobl/richard-amerike	p7fc309a2 s14526b48 s4569391b s4cf7204b s66d803f5 s717c7711 s7281dba7 s99ff54e3 sb839645d sbb16dd02
 cy/pobl/richard-burton	p7aed9372 s47e28000 s81a16b9d sb79d5c8d se5898ac0
-cy/pobl/richard-clough	p64fa31a8 s03ce199f s2813e93e s28389633 s626a4c98 s73d7ba2a s74b92727 sa81d2456 saf089087 sc68aa634 sd3a9a6ec se126bc7b se33783ad se433d6d3 se939c492
+cy/pobl/richard-clough	p64fa31a8 s03ce199f s2813e93e s28389633 s626a4c98 s69018ff1 s73d7ba2a s74b92727 sa81d2456 saf089087 sc68aa634 sd3a9a6ec se126bc7b se33783ad se433d6d3 se939c492
 cy/pobl/richard-crawshay	p5d482368 p7bdc8110 s013bf9d3 s1a918253 s1e445b0d s301e75e9 s4ead07cb s59a01b7b s6ce20f54 s6d607a4b s798c62c7 s87b52d4d s89aad1e4 sa559906a sb7cfe57b sc1ab7b2a sce21c70c sd485d954 sf441ed29 sf9e1a517 sfd650e96
 cy/pobl/richard-davies	p86b3d192 s06577ea8 sa6a30623 sa6e115ab sa8c42e4e sd4844a82 sddb49931
 cy/pobl/richard-gwyn	pba65e022 s2b7d3b79 s31a955fe s3ad77be3 s7ab012ef s887f43d0 s9ae6fbd0 sab913848 sabd38fe9 sb4442852 sc04b0bdf sf91bec12
@@ -2888,7 +2888,7 @@ cy/pobl/robert-ap-gwilym-ddu	p26d84749 s2a264fdb s3a22c172 s45a23a2b s64d1ae53 s
 cy/pobl/robert-jones-surgeon	p2c2190db p67ced5a2 s0947f4bc s22a9a17f s31b637f6 s5c884184 s6f29407d s9aa04ae9 sb26f89f3 sde5c720f
 cy/pobl/robert-owen	p80efac58 s0ea32e1d s1f520434 s2056abab s3ee789d5 s42f94acb s45646498 s4c235dff s5b30e463 s6c16bf1d s6d58d559 s80a5575f s8ed6e4b2 s8f030ce0 s99e390f1 sb5cf0d34 sc132d93a sdb2b12bf sf087f38d sf224886b
 cy/pobl/robert-recorde	p44ebc9e8 pfc7a54a4 s07b25291 s0910b4d5 s2421da1d s35352d04 s6290b71f s90e2cec3 s98109bde saf3404fa sbdd29ae8 sc11cb8b0 sf1ef1f8b
-cy/pobl/robert-vaughan-hengwrt	p8086dca2 s07da2ef7 s0a3c64b8 s24af4b5c s26b7c7de s465c5459 s5acbb2f0 s5d4f8925 s5d687bab s74db338a s8706073d s8926800f s90112ff6 sa18d5b1c sbc71acf0 sc311f84e se6c585ff sec6bc8b2 sf2f760b2 sf62ed473
+cy/pobl/robert-vaughan-hengwrt	p8086dca2 s07da2ef7 s0a3c64b8 s24af4b5c s26b7c7de s465c5459 s5acbb2f0 s5d4f8925 s5d687bab s74db338a s8706073d s8926800f sa18d5b1c sace7a59b sbc71acf0 sc311f84e se6c585ff sec6bc8b2 sf2f760b2 sf62ed473
 cy/pobl/roger-williams	p078e3c89 s0e4ac2cf s74b92727 s7db90c37 s87781007 sb2858705
 cy/pobl/ron-davies	p0f7468ce pc88c6226 s001a52d9 s067f9e81 s4113d36e s52389286 s585948a7 s6352c5cb s7b5f3bcc s8d4da201 sa6989b6c saa7aa577 sb50b58f9 sb8ed6ef3 sdd54c3c9 se37e2ac0 se8696f86 seb514f84 sefa8e99f
 cy/pobl/ross-lovegrove	p8e19e622 s101111e8 s1a95d9fb s233f65b8 s26c97e94 s2ead9cd0 s35047b03 s3881ab01 s3a5d02b5 s5e227681 s6c04c92b s6dad9bac s74fe5fc6 s8de4e719 s8e4dea30 s9a2b8486 sa3191815 sc4a61324 scde6154a seaae7540
@@ -3626,7 +3626,7 @@ cy/trefi/buckley	p02805eed p2e10a6c9 pe84eb97a s0529f68c s0f93aff3 s1605127a s2d
 cy/trefi/builth-wells	p32d840e6 pb58363f7 s0a8881d1 s101ea739 s2d78d4f4 s416785ad s44500316 s4b1c3b63 s4cb94314 s75030116 s80b2ca9b s8f506a11 s9070d64f sae73b973 sc180e8d1 sc895d342 sce945b58 sddb661c0 sf68a5982
 cy/trefi/burry-port	p3b340774 pc426b66a pd0ca667a s0a195d9c s144f29ad s1a045784 s2143f610 s389c2c0b s3a69edd9 s4c5c9617 s5af5449c s77b79aaa s9de58237 s9fc0052f sb37847a4 se46fef1d sf5802a35
 cy/trefi/caergwrle	p917dcb9e pc33dbde8 pe7006795 s04ceb0d0 s13785aa3 s28945e59 s34481f71 s3bee30ec s40f5679c s4e144b5f s629a6308 s633ca296 s69035a2e s6f248a80 s8114a74e s88031ba1 s8e934b18 s95268ad5 s97f8dc2e sabaa7891 sb50a1bc3 sf57edcd3 sf90d1e76
-cy/trefi/caerleon	p161cec8f p8a1f9757 pa7c3e794 s0b51eacb s0d4eced7 s10e97938 s13290f47 s17afca8c s1c88127c s1c9ae737 s42236ba2 s43d18c02 s47069ca6 s6d2d9533 s6fadb85a s77b8a7df s83cec3ac s862cdcfe s987e9b83 s98a75bbd s9e17155e sabc88be8 sabd991d3 sbd80c463 sbe9b7080 sc030da99 sc296d7d7 sc77c165a sddc7a4bf sf51b2008 sf5a025f7
+cy/trefi/caerleon	p161cec8f p8a1f9757 pa7c3e794 s0b51eacb s0d4eced7 s10e97938 s13290f47 s17afca8c s1c88127c s1c9ae737 s42236ba2 s43d18c02 s47069ca6 s6d2d9533 s6fadb85a s77b8a7df s83cec3ac s862cdcfe s942e0a43 s987e9b83 s98a75bbd s9e17155e sabc88be8 sabd991d3 sbd80c463 sbe9b7080 sc030da99 sc296d7d7 sc77c165a sddc7a4bf sf51b2008 sf5a025f7
 cy/trefi/caernarfon	s13372f11 s158119eb s1d13d248 s22204318 s2831ffcf s47a908b4 s5345eece s604f3d62 s6e44b3d1 s8c6671f9 s93a71c04 s93ca14a8 s94731b5e s998188cb sada4bc00 safd5552b sb59ce409 sb683eaf8 sc8460d25 sd557e02d se4f4e9ac sed9dad56 sfbf6f7fd
 cy/trefi/caerphilly	p4610e349 p555bb04f s046e9dad s15b80e1c s1dc8448e s2047c553 s2a78b555 s2b0584da s37de9776 s465e1f41 s4efa5d81 s58c841d7 s5bfc69fe s7dbf6ca8 s849e23c0 s86232c2c s8a159ad3 s8b3d623d s93096bb0 s995fbbec sb129c0c3 sb393e873 sb69736c1 sbd646594 sc26b5d25 sc6e7a48f scca147c8 scd3e0de3 sce70fc03 sdd9b10a1 se8b62d3a see33cc7b sf07d8136
 cy/trefi/caerwent	p44144880 p4f2a6055 pb881c102 s0babd91d s14372f96 s2f412ae3 s3405af7f s34481f71 s4688b7ec s4bbea972 s4dda32c8 s69aa124d s72cf323f s87582bc3 s95b95fb1 s9be9d0dd sa4cecc84 scdcd208b sce073bea sd19a4a9f sd9149d47 seba63d59 sefdc7af7 seffde0e5 sf38d5f35 sfc4a93f5
@@ -3938,7 +3938,7 @@ en/battles/einion-ab-owain-in-gower	s033caa45 s07745184 s10008159 s435b19f5 s528
 en/battles/ewloe-coed-eulo	s0529f68c s2face15b s3462249c s348899b1 s355ddca9 s382a187a s7a6587d3 s7bdc5098 s7d3b86d0 sb6594462 sb7d05be8 sc89a4555 se6a2e87b sf7bad034
 en/battles/ffinnant	s0233077f s06f11e4b s3b9a082b s3ef157f9 s8255f201 s8d1f0aa1 sc222c970 se2189fbf
 en/battles/fishguard-the-last-invasion	pe82dd694 s19d7dd4a s1b491b43 s2219efb7 s2e21d9e2 s5b5e796f s6de90b77 s70156d08 s7d574d86 s88d879ee s99ef1727 saa7744e8 sceee64ef se87e9814
-en/battles/fitzroy-and-the-sir-galahad	s27323ebd s2f449164 s4fbc562c s578b61bd s9733c2f3 sad74bfae saedf7ac5 sd16c97b8 sd9313e4e sf0ad47f5
+en/battles/fitzroy-and-the-sir-galahad	s27323ebd s2f449164 s4fbc562c s578b61bd s9733c2f3 sad74bfae saedf7ac5 sd16c97b8 sd9313e4e se1ed5061 sf0ad47f5
 en/battles/frontinus-and-the-silures	p797b79aa s14372f96 s218f2d17 s3e244f4d s413d49b6 s4dda32c8 s5c8420e6 s60d0b481 s653175ce s68a7063d s69bbe644 s6e439aa0 s79acef2b s7c88b6c7 s91e0f795 s9e17155e s9ee033d2 sb731e995 sb8a68b98 sc070acca sc411430f sc603a0ec sc913f384 scd9df1f7 sd77c6305 se399a141 se8c56881 sf416be46 sf94b5568 sfd4a167a sfe512cc0
 en/battles/gaza-and-jerusalem	s07e5bbfc s2a00badf s2e2a2c1a s5b05899a s6d4f5f60 s810404e8 s8f7b2fba s96de0952 sada05cae sbb80f46d sd73c0ae6 se0fa5b78 sf5cdb2f8
 en/battles/gelli-carnant	s0f1c73e8 s1ea7a640 s4793dc61 s57160fc6 s5c960e79 s77ca1717 s972ca8b8 sa94ce331 sb80d8fa2 sb82bbcba sdb55c400
@@ -4084,7 +4084,7 @@ en/battles/the-flemings-take-rhos	s0126d5a7 s020377d1 s1b39fcc6 s4479632a s471f5
 en/battles/the-four-battles-of-the-dubglas	s00df15a0 s07d0027a s0a81523a s16e1f17c s2d01eb02 s3ea1e4ac s62366040 s6f5e5553 s8ab2241b s8e375a98 sd7e468a2 sdc2ff571 se5658cf9 sf45d2f3c sfb30b2bc
 en/battles/the-great-redan	s5e3c93c2 s7519d039 se5dad79e
 en/battles/the-landing-in-mon	s3cc6bae6 s6b46f638 s7a6587d3 sb7d05be8 scd6e89b0 sf300b0bb sf7999141
-en/battles/the-liberation-of-brussels	s4e243957 s516a9ba0 s66356c72 s785d4dc5 s9733c2f3 s9a4caf14 sad74bfae sf4c1d158
+en/battles/the-liberation-of-brussels	s4e243957 s516a9ba0 s66356c72 s785d4dc5 s9733c2f3 s9a4caf14 sad74bfae se1ed5061 sf4c1d158
 en/battles/the-llanelli-railway-strike	s21ef389b s2cf09159 s2e74e56b s3e104579 s429a2c3a s4ec318e3 s64d1ae53 s64d54639 s7723834c s77866a15 s87392136 sa61fb632 sb455e4ac sb5580dbc sb5a21dba sef22a060 sf14637d8
 en/battles/the-long-siege-of-harlech	s0598ce33 s0c21a671 s0f24c679 s230a3cc2 s2e5139b7 s48d56bc1 s4b50bc84 s4b946c6b s76a176ac s7c944d66 s8197a78d sa444e958 sa8294ed1 sb5265a28 scb90153e sd3b956e7 sdfb2cef3 secb5e98a see5b018f sf492982a sf6ccea54
 en/battles/the-lord-rhys-takes-the-castles	p5bf975c0 pb035bd61 s13484d7f s1e20d483 s2e1fdbd4 s34ad2442 s352969fe s36f61b0e s46f10d14 s4e61baca s569a3463 s86b88494 s919de8c5 s91f38363 s9be5f27f s9f36b64b se6ed1d0a
@@ -5550,7 +5550,7 @@ en/people/geoffrey-of-monmouth	p7edf641c p8e8771be pdf9f1e9b sdd206f7c
 en/people/george-douglas-pennant	p0c21967e p864b2a3b pb941c0fb s03bf6835 s05162338 s08685b81 s0a8cd53d s1b0b5ceb s223d1d6d s24a640b6 s2f4c0c64 s33038e0f s493fc36c s506ddd2b s5792af74 s5b5809a4 s61dc7720 s6cd83a41 s7c5b67df s85fd07d2 s94483fd6 s983c3339 sa7615399 sb33d1d15 sc359e60a sc5a4682c sc9005a96 sdce821ee sdd8fecba seccbcc8d sf33bd38d sf846b4bc
 en/people/george-herbert	p1467259a p19beaa4e p59083cf9 p9407d65c s01377cb7 s1569c0dc s17fdcb32 s243f615e s5060cd16 s536cd074 s5cf3ef07 s6dc34ba7 s77863af9 s78f5874d s7f8f5a08 s828e718d s84a80689 s9668c0bc sa3ada5be sa3e71ee1 sb6e8ced4 sb73afb43 sba2f4fb6 sbf1e8574 sc2f4ec52 sd451ac50 sf7b0c4b4
 en/people/george-north	p735df5c4 pcaa3e0b7 pec55dbf9 s0a2b8a0a s1d4ba5f9 s201784ad s33ef5a40 s342c848c s36047395 s73a6acbf s7b88ece8 s82f3309e s87d49bb2 s91c6df22 sa03e1aa1 sa7c87c6d sbc821b81 sc4b06ac1 sd85c2646 sf266d169
-en/people/george-owen-henllys	p0f385bc2 p430f7175 p8d31e471 pf487264a s00a15bb6 s1883cbd9 s6f7947d5 s87781007 s955aea55 s99f30cac s9dc2195e saaf54a8b se617d97e
+en/people/george-owen-henllys	p0f385bc2 p430f7175 p8d31e471 pf487264a s00a15bb6 s0de539be s1883cbd9 s6f7947d5 s87781007 s955aea55 s99f30cac s9dc2195e saaf54a8b se617d97e
 en/people/geraint-evans	p35ebbc1e p9d07cd85 pa408a8e3 s03a71f6c s0927174c s0ac5ae48 s1f1e19c0 s47ba53ea s541f7f75 s6ed1af07 s7087b54f s7835b877 s82e54874 s9b891830 s9bac217f sa393905b sa97e4fa4 sc18ac75c scc41aff6
 en/people/geraint-fab-erbin	p09d0b4e1 p797b79aa p9f0de860 s246dc3b3 s3b39a5fb s5a0a4862 s60db2127 s6ca4a8c7 s6df0bfdf s732cb387 s8535526a sa72501ba sc092d9c2 se02ec8f2 see85313c
 en/people/geraint-h-jenkins	p0456078f pb035bd61 pfcf1b863 s00f3e692 s016cfa07 s0388f9f8 s155fea29 s16a90622 s2abe1f61 s5670bb39 s625f5c50 s66a266c6 s82ba9274 sb1b31188 sd88f3a86 sde269058 sf011cdb7
@@ -6008,7 +6008,7 @@ en/people/rhys-gwilym-ap-tudur	p1bd9389d pe552776b s05d9fdf4 s0c339622 s1356ad95
 en/people/rhys-prichard	p00afa5d7 s2bc6f0ce s370fcd62 s7920d9c4 s80aca009 s8f601ce2 s94bf54d4 scb60c793 sd476459a sfa196349
 en/people/richard-amerike	p7fc309a2 s14526b48 s4569391b s4cf7204b s66d803f5 s717c7711 s7281dba7 s99ff54e3 sb839645d sbb16dd02
 en/people/richard-burton	p7aed9372 s47e28000 s81a16b9d sb79d5c8d se5898ac0
-en/people/richard-clough	p64fa31a8 s03ce199f s2813e93e s28389633 s626a4c98 s73d7ba2a s74b92727 sa81d2456 saf089087 sc68aa634 sd3a9a6ec se126bc7b se33783ad se433d6d3 se939c492
+en/people/richard-clough	p64fa31a8 s03ce199f s2813e93e s28389633 s626a4c98 s69018ff1 s73d7ba2a s74b92727 sa81d2456 saf089087 sc68aa634 sd3a9a6ec se126bc7b se33783ad se433d6d3 se939c492
 en/people/richard-crawshay	p5d482368 p7bdc8110 s013bf9d3 s1a918253 s1e445b0d s301e75e9 s4ead07cb s59a01b7b s6ce20f54 s6d607a4b s798c62c7 s87b52d4d s89aad1e4 sa559906a sb7cfe57b sc1ab7b2a sce21c70c sd485d954 sf441ed29 sf9e1a517 sfd650e96
 en/people/richard-davies	p86b3d192 s06577ea8 sa6a30623 sa6e115ab sa8c42e4e sd4844a82 sddb49931
 en/people/richard-gwyn	pba65e022 s2b7d3b79 s31a955fe s3ad77be3 s7ab012ef s887f43d0 s9ae6fbd0 sab913848 sabd38fe9 sb4442852 sc04b0bdf sf91bec12
@@ -6028,7 +6028,7 @@ en/people/robert-ap-gwilym-ddu	p26d84749 s2a264fdb s3a22c172 s45a23a2b s64d1ae53
 en/people/robert-jones-surgeon	p2c2190db p67ced5a2 s0947f4bc s22a9a17f s31b637f6 s5c884184 s6f29407d s9aa04ae9 sb26f89f3 sde5c720f
 en/people/robert-owen	p80efac58 s0ea32e1d s1f520434 s2056abab s3ee789d5 s42f94acb s45646498 s4c235dff s5b30e463 s6c16bf1d s6d58d559 s80a5575f s8ed6e4b2 s8f030ce0 s99e390f1 sb5cf0d34 sc132d93a sdb2b12bf sf087f38d sf224886b
 en/people/robert-recorde	p44ebc9e8 pfc7a54a4 s07b25291 s0910b4d5 s2421da1d s35352d04 s6290b71f s90e2cec3 s98109bde saf3404fa sbdd29ae8 sc11cb8b0 sf1ef1f8b
-en/people/robert-vaughan-hengwrt	p8086dca2 s07da2ef7 s0a3c64b8 s24af4b5c s26b7c7de s465c5459 s5acbb2f0 s5d4f8925 s5d687bab s74db338a s8706073d s8926800f s90112ff6 sa18d5b1c sbc71acf0 sc311f84e se6c585ff sec6bc8b2 sf2f760b2 sf62ed473
+en/people/robert-vaughan-hengwrt	p8086dca2 s07da2ef7 s0a3c64b8 s24af4b5c s26b7c7de s465c5459 s5acbb2f0 s5d4f8925 s5d687bab s74db338a s8706073d s8926800f sa18d5b1c sace7a59b sbc71acf0 sc311f84e se6c585ff sec6bc8b2 sf2f760b2 sf62ed473
 en/people/roger-williams	p078e3c89 s0e4ac2cf s74b92727 s7db90c37 s87781007 sb2858705
 en/people/ron-davies	p0f7468ce pc88c6226 s001a52d9 s067f9e81 s4113d36e s52389286 s585948a7 s6352c5cb s7b5f3bcc s8d4da201 sa6989b6c saa7aa577 sb50b58f9 sb8ed6ef3 sdd54c3c9 se37e2ac0 se8696f86 seb514f84 sefa8e99f
 en/people/ross-lovegrove	p8e19e622 s101111e8 s1a95d9fb s233f65b8 s26c97e94 s2ead9cd0 s35047b03 s3881ab01 s3a5d02b5 s5e227681 s6c04c92b s6dad9bac s74fe5fc6 s8de4e719 s8e4dea30 s9a2b8486 sa3191815 sc4a61324 scde6154a seaae7540
@@ -6051,7 +6051,7 @@ en/people/saints-of-gower-and-glamorgan	s099b899d s0ca2ffbf s15af3b31 s2c17e9a9 
 en/people/saints-of-llandeilo-fawr	s136881ef s166df855 s180c163b s379ef46c s60240903 s63cef636 s80e2f615 s891df9db sadf96f54 sb5421d6e sbdbff4de sd2f4aa2d sd70d221d sdd62b8d0 se8edc992 se9bfd039 sf34bc5a1 sf99069c9 sf9aa2e63
 en/people/saints-of-north-pembrokeshire	s021b43c6 s0f9329e2 s265b9cdb s29196edd s3692a05e s8a7abeca s8cc15820 s8d7981ad s930efb9c s94b13e96 s9a483f6b s9d542c69 sa0786518 sa4fc1eb4 sa6ff0cb4 sb48c4e38 sc368c6d7 sdfa25668 se4797c01 sf611e4dc sfa6a3bac
 en/people/sam-warburton	p470b5e34 p72a099f4 pea4b6825 s03a00976 s06021271 s07993130 s0a06b074 s15102283 s275e94d1 s2ab7aacf s3e460421 s4e759b67 s5c1c8ecc s75e0e5b2 s824699e0 s884649af s88a42a89 s89c4acd7 s9f27387a sa66e827d saaed122d sad9135f8 se4d23bd8
-en/people/samson	p15555219 p4745ceba pd8b44199 s23f731da s39b31c4d s69d6bd5d s90c3588d sc9ac7b93 sd00e30ff see85313c
+en/people/samson	p15555219 p4745ceba pd8b44199 s23f731da s39b31c4d s69d6bd5d s6e1e4e54 s90c3588d sc9ac7b93 sd00e30ff see85313c
 en/people/samuel-griffith	p4eb129a2 s301e75e9 s497a7ec1 sa1cc7ba5 sb537fced sc03abf43 sc6820a93 se11771d7 se1994e3a se54225f7 sf7c9f3e6 sfd650e96
 en/people/samuel-roberts-sr	pe0294437 s186e6ec8 s32a29f85 s5d05ef66 s68738ab7 s6dce99d1 s7b29607e s86bb02f8 sc153a8df scb8865be sd2cc8dca se382ab4f sf3e6d3fa
 en/people/sant-ab-ceredig	s39165de4 s4678cbf0 s4b5a66c8 s517d8dbe s656f76d4 s90d68068 s94dd0f50 s99228e40 sa9e99b56 sf0b2dc14
@@ -6345,7 +6345,7 @@ en/places/carmarthen-castle	p6451801a s11571cab s11bf881c s16b91abd s1a25447a s1
 en/places/carn-ingli	s3baa6cdd s429c0196 s4601cc2e s576d8ac2 s69451a93 s7299ff74 s8173b651 s8b767d37 sf32025b2
 en/places/carn-llechart-and-pen-yr-alltwen	p13e78f15 p890af814 s18ddade4 s1b1ced90 s3eefd438 s41146396 s43c02e05 s48f4ec07 s54393535 s556beeb6 s5914c32d s5b37c440 s809e330b s82dd1c47 sae09c101 sb1c7b347 sb6859c2c sd7340dd3 sf0dab230 sf6cf9718 sfcd68f1c
 en/places/carn-llidi-burial-chambers	p71824b47 s240ba4c0 s35f69e58 s4808aa5c s4b829d3d s5d513033 s741791db s8248ae94 s9fd79ca7 sb6740e4d sbcadab00 sbe459dd1 sbee132bb sc9ef5d01 se137a977 se4095715
-en/places/carn-menyn-bluestones	p189c2a92 p3a721da6 p65e00119 s0347b2b8 s101111e8 s1248460d s1883cbd9 s25c075aa s2c52e217 s30a499d1 s4efb06a9 s56292094 s5f4e7bc1 s60e607c9 s622c6732 s8330bfc4 s92fae06a sa4353d5b sca04a7b6 sd6310696 sde0fd75a se4bc7025 sed697d1b sf48a13f0
+en/places/carn-menyn-bluestones	p189c2a92 p3a721da6 p65e00119 s0347b2b8 s101111e8 s1248460d s1883cbd9 s25c075aa s2c52e217 s30a499d1 s4efb06a9 s56292094 s5f4e7bc1 s60e607c9 s622c6732 s8330bfc4 s92fae06a sa4353d5b sca04a7b6 sd6310696 sde0fd75a se4bc7025 se9a2d438 sed697d1b sf48a13f0
 en/places/carn-wnda-llanwnda	pb749f660 s19d7dd4a s240ba4c0 s35f69e58 s3a000642 s6a9e7489 s7c20d22f s8248ae94 s82a8f305 s9fd79ca7 sbe459dd1 sc71c0577 sceee64ef sd2679f34 sf45d1403
 en/places/carndochan-castle	pad272cea s0e101d78 s2a79922b s753fc6b9 s92223e8b s9234bbee s9a5394de sa5cc3454 se276ddb8 se4125e9f se703fbaa
 en/places/carneddau-hengwm-and-the-circles-of-ardudwy	p23391af0 p39197368 s0eba5254 s287afec6 s3126f2e2 s32be9707 s407c7a1d s41d2a979 s4579e413 s4db67960 s7f388402 s893bc6fa s8f202423 s9fba02e5 sa0aa6fbf sa3af99ae sbf801cc6 sd0656a62 sd0c2ca6d sde985567 sfdb40abc
@@ -7445,7 +7445,7 @@ en/towns/buckley	p02805eed p2e10a6c9 pe84eb97a s0529f68c s0f93aff3 s1605127a s2d
 en/towns/builth-wells	p32d840e6 pb58363f7 s0a8881d1 s101ea739 s2d78d4f4 s416785ad s44500316 s4b1c3b63 s4cb94314 s75030116 s80b2ca9b s8f506a11 s9070d64f sae73b973 sc180e8d1 sc895d342 sce945b58 sddb661c0 sf68a5982
 en/towns/burry-port	p3b340774 pc426b66a pd0ca667a s0a195d9c s144f29ad s1a045784 s2143f610 s389c2c0b s3a69edd9 s4c5c9617 s5af5449c s77b79aaa s9de58237 s9fc0052f sb37847a4 se46fef1d sf5802a35
 en/towns/caergwrle	p917dcb9e pc33dbde8 pe7006795 s04ceb0d0 s13785aa3 s28945e59 s34481f71 s3bee30ec s40f5679c s4e144b5f s629a6308 s633ca296 s69035a2e s6f248a80 s8114a74e s88031ba1 s8e934b18 s95268ad5 s97f8dc2e sabaa7891 sb50a1bc3 sf57edcd3 sf90d1e76
-en/towns/caerleon	p161cec8f p8a1f9757 pa7c3e794 s0b51eacb s0d4eced7 s10e97938 s13290f47 s17afca8c s1c88127c s1c9ae737 s42236ba2 s43d18c02 s47069ca6 s6d2d9533 s6fadb85a s77b8a7df s83cec3ac s862cdcfe s987e9b83 s98a75bbd s9e17155e sabc88be8 sabd991d3 sbd80c463 sbe9b7080 sc030da99 sc296d7d7 sc77c165a sddc7a4bf sf51b2008 sf5a025f7
+en/towns/caerleon	p161cec8f p8a1f9757 pa7c3e794 s0b51eacb s0d4eced7 s10e97938 s13290f47 s17afca8c s1c88127c s1c9ae737 s42236ba2 s43d18c02 s47069ca6 s6d2d9533 s6fadb85a s77b8a7df s83cec3ac s862cdcfe s942e0a43 s987e9b83 s98a75bbd s9e17155e sabc88be8 sabd991d3 sbd80c463 sbe9b7080 sc030da99 sc296d7d7 sc77c165a sddc7a4bf sf51b2008 sf5a025f7
 en/towns/caernarfon	s13372f11 s158119eb s1d13d248 s22204318 s2831ffcf s47a908b4 s5345eece s604f3d62 s6e44b3d1 s8c6671f9 s93a71c04 s93ca14a8 s94731b5e s998188cb sada4bc00 safd5552b sb59ce409 sb683eaf8 sc8460d25 sd557e02d se4f4e9ac sed9dad56 sfbf6f7fd
 en/towns/caerphilly	p4610e349 p555bb04f s046e9dad s15b80e1c s1dc8448e s2047c553 s2a78b555 s2b0584da s37de9776 s465e1f41 s4efa5d81 s58c841d7 s5bfc69fe s7dbf6ca8 s849e23c0 s86232c2c s8a159ad3 s8b3d623d s93096bb0 s995fbbec sb129c0c3 sb393e873 sb69736c1 sbd646594 sc26b5d25 sc6e7a48f scca147c8 scd3e0de3 sce70fc03 sdd9b10a1 se8b62d3a see33cc7b sf07d8136
 en/towns/caerwent	p44144880 p4f2a6055 pb881c102 s0babd91d s14372f96 s2f412ae3 s3405af7f s34481f71 s4688b7ec s4bbea972 s4dda32c8 s69aa124d s72cf323f s87582bc3 s95b95fb1 s9be9d0dd sa4cecc84 scdcd208b sce073bea sd19a4a9f sd9149d47 seba63d59 sefdc7af7 seffde0e5 sf38d5f35 sfc4a93f5
