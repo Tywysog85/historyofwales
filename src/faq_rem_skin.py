@@ -5,7 +5,7 @@ FAQ = {
         ("How did the Physicians of Myddfai remove warts?",
          "The Red Book of Hergest applied daisy bruised in dog’s urine, or a plaster of willow bark and vinegar. The later book used sheep’s sorrel and bay salt, puffballs with butter, the blood of an eel whose head was buried so that ‘as the head rottens, so will the warts disappear’, and water from a font in which a seventh son was baptized.",
          "Sut y tynnai Meddygon Myddfai ddafadennau?",
-         "Rhoddai Llyfr Coch Hergest lygad y dydd wedi’i friwio yn nŵr ci, neu blastr o risgl yr helyg a gwin egr. Defnyddiai’r llyfr diweddarach sudd y dringol a halen gwinau, codau mwg gydag ymenyn, gwaed llysywen a’i phen wedi’i gladdu, ‘fel y bo y penn yn pydru, felly y bydd y defaid yn darfod’, a dŵr o’r bedyddfaen lle bedyddiwyd y seithfed fab."),
+         "Rhoddai Llyfr Coch Hergest lygad y dydd wedi’i friwio yn nŵr ci, neu blastr o risgl yr helyg a gwin egr. Defnyddiai’r llyfr diweddarach sudd y dringol a halen gwinau, ‘fwydon y ddaear’ gydag ymenyn, gwaed llysywen a’i phen wedi’i gladdu, ‘fel y bo y penn yn pydru, felly y bydd y defaid yn darfod’, a dŵr o’r bedyddfaen lle bedyddiwyd y seithfed fab."),
         ("What is ‘haint y brenhinoedd’?",
          "It is the later book’s Cymraeg name for scrofula, the king’s evil: the disease of kings. Its cure was lily root baked under the embers, powdered and mixed with goose grease or lard. The book also gives vervain as the sole drink, ointments of wax, rosin and honey, and cleavers for nine days, marked ‘It is proven’.",
          "Beth yw ‘haint y brenhinoedd’?",
