@@ -326,6 +326,7 @@ LONG["garn-boduan"] = dict(
         "-> person-gerallt-gymro.html | Gerald of Wales, who slept at Nefyn in 1188",
         "-> person-myrddin.html | Myrddin, whose book was found at Nefyn",
         "-> person-gruffudd-ap-cynan.html | Gruffudd ap Cynan, who landed at Nefyn",
+        "-> person-mared-ferch-gruffudd.html | Mared, sister of Llywelyn the Last, who held Boduan",
         "-> story-hillforts.html | The hill forts of Wales",
     ],
     cy=[
@@ -479,6 +480,7 @@ LONG["garn-boduan"] = dict(
         "-> person-gerallt-gymro.html | Gerallt Gymro, a gysgodd yn Nefyn yn 1188",
         "-> person-myrddin.html | Myrddin, y cafwyd ei lyfr yn Nefyn",
         "-> person-gruffudd-ap-cynan.html | Gruffudd ap Cynan, a laniodd yn Nefyn",
+        "-> person-mared-ferch-gruffudd.html | Mared, chwaer Llywelyn ein Llyw Olaf, a ddaliai Foduan",
         "-> story-hillforts.html | Bryngaerau Cymru",
     ],
 )

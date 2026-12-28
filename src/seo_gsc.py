@@ -6475,3 +6475,11 @@ D28A = {'person-phil-campbell.html': 'Phil Campbell of Pontypridd, Motörhead’
 DC28A = {'person-phil-campbell.html': 'Phil Campbell o Bontypridd, gitarydd Motörhead o 1984 hyd 2015, a thref yr Hen Bont, yr anthem a Freddie Welsh a’i lluniodd.', 'person-pelagius.html': 'Pelagius, y Brython a ddysgai yn Rhufain fod pobl yn rhydd i ddewis y da, a gliriwyd yn Diospolis yn 415, a pham y daeth Garmon i Gymru.', 'person-ruth-jones.html': 'Ruth Jones o Borthcawl, cyd-awdur Gavin & Stacey a chreawdwr Stella, o gapteiniaid môr Cei Newydd i’w BAFTA yn 2025.', 'person-twm-or-nant.html': 'Thomas Edwards, Twm o’r Nant (1739–1810), awdur ac actor anterliwtiau’r gogledd, bardd eisteddfodol a llais y werin.', 'person-rhygyfarch.html': 'Rhygyfarch ap Sulien (1057–1099) o Lanbadarn Fawr, awdur y Fuchedd Ladin i Ddewi Sant, penillion y Sallwyr a’r Galarnad dros Gymru.', 'person-hugh-griffith.html': 'Y clerc banc o Fôn a chwaraeodd Lŷr a Falstaff yn Stratford, a enillodd Oscar am Ben-Hur ac a ddaeth yn ymgymerwr Grand Slam.', 'person-rhys-ap-thomas.html': 'Sut y daeth arglwydd dyffryn Tywi â Chymru i Bosworth dros Harri Tudur yn 1485, ennill y Gardas a chynnal y Twrnamaint Mawr yng Nghaeriw yn 1507.'}
 assert all(len(v) <= 65 for v in list(T28A.values()) + list(TC28A.values()))
 T.update(T28A); TC.update(TC28A); D.update(D28A); DC.update(DC28A)
+
+# Mared ferch Gruffudd, sister of Llywelyn ap Gruffudd (new page, 28 December 2026; src/people2md.py)
+TMD = {"person-mared-ferch-gruffudd.html": "Mared, Sister of Llywelyn the Last and Lady of Bromfield"}
+TCMD = {"person-mared-ferch-gruffudd.html": "Mared ferch Gruffudd: chwaer Llywelyn ein Llyw Olaf"}
+DMD = {"person-mared-ferch-gruffudd.html": "Mared ferch Gruffudd, Margaret of Bromfield: the sister of Llywelyn the Last whom Henry III ordered seized in 1258, and her long fight for her land."}
+DCMD = {"person-mared-ferch-gruffudd.html": "Mared ferch Gruffudd, chwaer Llywelyn ein Llyw Olaf: y gorchymyn i’w chipio yn 1258, ei phriodas ym Mhowys Fadog a’i brwydr hir dros ei thir."}
+assert all(len(v) <= 65 for v in list(TMD.values()) + list(TCMD.values()))
+T.update(TMD); TC.update(TCMD); D.update(DMD); DC.update(DCMD)

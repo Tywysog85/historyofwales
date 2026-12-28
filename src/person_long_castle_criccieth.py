@@ -16,7 +16,7 @@ LONG["gruffudd-ap-llywelyn-fawr"] = dict(
         "|| Father | Llywelyn ab Iorwerth, Llywelyn Fawr",
         "|| Mother | Tangwystl, daughter of Llywarch Goch of Rhos[[cite:pm-gllew-dwb]]",
         "|| Wife | Senena[[cite:pm-gllew-dwb]]",
-        "|| Children | Owain Goch, Llywelyn, Dafydd, Rhodri and Gwladus[[cite:pm-gllew-dwb]]",
+        "|| Children | Owain Goch, Llywelyn, Dafydd, Rhodri, Gwladus and Mared[[cite:pm-gllew-dwb,md-richards]]",
         "|| Buried | Aberconwy, 1248[[cite:g04-bj-1240]]",
         "## The prince’s eldest son",
         "Gruffudd was born to Llywelyn ab Iorwerth and Tangwystl, daughter of Llywarch Goch of Rhos, some time before his father married Joan, daughter of King John, in 1206.[[cite:pm-gllew-dwb]] He was the son of a Welsh mother, and J. E. Lloyd wrote that this, and his fiery and enterprising spirit, made him a popular hero.[[cite:cr-lloyd-686]]",
@@ -69,7 +69,7 @@ LONG["gruffudd-ap-llywelyn-fawr"] = dict(
         "Aberconwy was the abbey of his house. It was founded on 24 July 1186 with monks from Strata Florida, and moved to the mouth of the Conwy about 1192. Under Llywelyn Fawr, whose charter to it was extremely generous, it became the most important monastery in North Wales, and its church the burial place of the greatest of his line.[[cite:g05-monwales-aberconwy,g04-dhi-aberconwy]] Llywelyn himself lay there from 1240, Dafydd from 1246, and now Gruffudd joined them.[[cite:g05-monwales-aberconwy]]",
         "In 1283 Edward I moved the monks up the valley to Maenan to make room for his castle and walled town, and Llywelyn’s stone coffin is now in the church at Llanrwst.[[cite:g05-monwales-aberconwy,g04-dhi-aberconwy]]",
         "## Father of princes",
-        "Gruffudd had four sons, Owain Goch, Llywelyn, Dafydd and Rhodri, and a daughter, Gwladus, who married Rhys ap Rhys Mechyll of the house of Dinefwr.[[cite:pm-gllew-dwb]] After Dafydd’s death in 1246 his sons Owain and Llywelyn ruled Gwynedd between them.[[cite:b3g-brut-1255]] Owain Goch, who had shared his father’s prison at Cricieth and in London, was given part of Eryri by the treaty of Woodstock in 1247.[[cite:g05-dwb-owaingoch]]",
+        "Gruffudd had four sons, Owain Goch, Llywelyn, Dafydd and Rhodri, and a daughter, Gwladus, who married Rhys ap Rhys Mechyll of the house of Dinefwr.[[cite:pm-gllew-dwb]] Another daughter, Mared, married Madog ap Gruffudd of Powys Fadog and defended her lands before the courts of the king and of her brother Llywelyn.[[cite:md-richards]] After Dafydd’s death in 1246 his sons Owain and Llywelyn ruled Gwynedd between them.[[cite:b3g-brut-1255]] Owain Goch, who had shared his father’s prison at Cricieth and in London, was given part of Eryri by the treaty of Woodstock in 1247.[[cite:g05-dwb-owaingoch]]",
         "His second son became the greatest of them all. Llywelyn ap Gruffudd won Gwynedd at Bryn Derwin in 1255, reunited North Wales from the Dyfi to the Dee, and in 1267 was recognised by the English crown, in the peace of Montgomery, as Prince of Wales.[[cite:g05-dwb-llew2]] His third son, Dafydd ap Gruffudd, fought on after Llywelyn’s death in 1282, writing as Prince of Wales, until June 1283.[[cite:g05-dwb-dafydd3]] His youngest son, Rhodri, was the grandfather of Owain Lawgoch, who won a great name as a soldier in France and in 1372 sailed with a fleet to claim the inheritance of the two Llywelyns.[[cite:g19-dwb-rhodri,g05-dwb-lawgoch]]",
         "So the prisoner of Cricieth was the father of the last two princes of independent Wales. And it was his son Llywelyn who, about 1260–70, made the castle where his father had been held much larger, adding its outer ward and two great towers.[[cite:g23-cadw-cricieth,cr-cadw-visit]]",
         "## More on Gruffudd and Cricieth",
@@ -78,6 +78,7 @@ LONG["gruffudd-ap-llywelyn-fawr"] = dict(
         "-> person-llywelyn-fawr.html | Llywelyn Fawr, his father",
         "-> person-dafydd-ap-llywelyn.html | Dafydd ap Llywelyn, his brother",
         "-> person-llywelyn-ap-gruffudd.html | Llywelyn ap Gruffudd, his son",
+        "-> person-mared-ferch-gruffudd.html | Mared ferch Gruffudd, his daughter",
     ],
     cy=[
         "Gruffudd ap Llywelyn oedd mab hynaf Llywelyn Fawr a thad Llywelyn ap Gruffudd, tywysog olaf Cymru o’r hen linach. Bu’n wystl i’r Brenin John yn fachgen, yn filwr ac yn arglwydd dros ei dad, ac yn arwr i lawer yng Nghymru a obeithiai ei weld yn cael cyfran o dir ei dad. Fe’i cadwyd yng Nghastell Cricieth ac yna yn Nhŵr Llundain, a bu farw yno ar Ddydd Gŵyl Dewi 1244, wrth geisio dianc.[[cite:pm-gllew-dwb,cr-lloyd-686,g50-lloyd2-gllew]]",
@@ -86,7 +87,7 @@ LONG["gruffudd-ap-llywelyn-fawr"] = dict(
         "|| Tad | Llywelyn ab Iorwerth, Llywelyn Fawr",
         "|| Mam | Tangwystl ferch Llywarch Goch o Ros[[cite:pm-gllew-dwb]]",
         "|| Gwraig | Senena[[cite:pm-gllew-dwb]]",
-        "|| Plant | Owain Goch, Llywelyn, Dafydd, Rhodri a Gwladus[[cite:pm-gllew-dwb]]",
+        "|| Plant | Owain Goch, Llywelyn, Dafydd, Rhodri, Gwladus a Mared[[cite:pm-gllew-dwb,md-richards]]",
         "|| Claddwyd | Aberconwy, 1248[[cite:g04-bj-1240]]",
         "## Mab hynaf y tywysog",
         "Ganed Gruffudd i Lywelyn ab Iorwerth a Thangwystl ferch Llywarch Goch o Ros, beth amser cyn i’w dad briodi Siwan, merch y Brenin John, yn 1206.[[cite:pm-gllew-dwb]] Mab i fam Gymreig ydoedd, ac ysgrifennodd J. E. Lloyd mai hynny, a’i ysbryd tanllyd a mentrus, a’i gwnaeth yn arwr y bobl.[[cite:cr-lloyd-686]]",
@@ -139,7 +140,7 @@ LONG["gruffudd-ap-llywelyn-fawr"] = dict(
         "Aberconwy oedd abaty ei dylwyth. Fe’i sefydlwyd ar 24 Gorffennaf 1186 gyda mynaich o Ystrad Fflur, a symudodd i aber Conwy tua 1192. Dan Lywelyn Fawr, a roes siarter hael dros ben iddo, daeth yn fynachlog bwysicaf y gogledd, a’i eglwys yn fan claddu mawrion ei linach.[[cite:g05-monwales-aberconwy,g04-dhi-aberconwy]] Gorweddai Llywelyn ei hun yno o 1240, Dafydd o 1246, ac yn awr ymunodd Gruffudd â hwy.[[cite:g05-monwales-aberconwy]]",
         "Yn 1283 symudodd Edward I y mynaich i fyny’r dyffryn i Faenan i wneud lle i’w gastell a’i dref gaerog, ac mae arch garreg Llywelyn bellach yn yr eglwys yn Llanrwst.[[cite:g05-monwales-aberconwy,g04-dhi-aberconwy]]",
         "## Tad tywysogion",
-        "Roedd gan Ruffudd bedwar mab, Owain Goch, Llywelyn, Dafydd a Rhodri, a merch, Gwladus, a briododd Rys ap Rhys Mechyll o dŷ Dinefwr.[[cite:pm-gllew-dwb]] Wedi marw Dafydd yn 1246 rheolodd ei feibion Owain a Llywelyn Wynedd rhyngddynt.[[cite:b3g-brut-1255]] Cafodd Owain Goch, a rannodd garchar ei dad yng Nghricieth ac yn Llundain, ran o Eryri drwy gytundeb Woodstock yn 1247.[[cite:g05-dwb-owaingoch]]",
+        "Roedd gan Ruffudd bedwar mab, Owain Goch, Llywelyn, Dafydd a Rhodri, a merch, Gwladus, a briododd Rys ap Rhys Mechyll o dŷ Dinefwr.[[cite:pm-gllew-dwb]] Priododd merch arall, Mared, Fadog ap Gruffudd o Bowys Fadog, ac amddiffynnodd ei thiroedd gerbron llysoedd y brenin a’i brawd Llywelyn.[[cite:md-richards]] Wedi marw Dafydd yn 1246 rheolodd ei feibion Owain a Llywelyn Wynedd rhyngddynt.[[cite:b3g-brut-1255]] Cafodd Owain Goch, a rannodd garchar ei dad yng Nghricieth ac yn Llundain, ran o Eryri drwy gytundeb Woodstock yn 1247.[[cite:g05-dwb-owaingoch]]",
         "Daeth ei ail fab yn fwyaf ohonynt oll. Enillodd Llywelyn ap Gruffudd Wynedd ym Mryn Derwin yn 1255, ailuno’r gogledd o Ddyfi i Ddyfrdwy, ac yn 1267 fe’i cydnabuwyd gan goron Lloegr, yng nghytundeb Trefaldwyn, yn Dywysog Cymru.[[cite:g05-dwb-llew2]] Ymladdodd ei drydydd mab, Dafydd ap Gruffudd, ymlaen wedi marw Llywelyn yn 1282, gan ysgrifennu fel Tywysog Cymru, hyd fis Mehefin 1283.[[cite:g05-dwb-dafydd3]] Ei fab ieuengaf, Rhodri, oedd taid Owain Lawgoch, a enillodd enw mawr fel milwr yn Ffrainc ac a hwyliodd gyda llynges yn 1372 i hawlio etifeddiaeth y ddau Lywelyn.[[cite:g19-dwb-rhodri,g05-dwb-lawgoch]]",
         "Felly carcharor Cricieth oedd tad dau dywysog olaf Cymru annibynnol. A’i fab Llywelyn, tua 1260–70, a wnaeth y castell lle cadwyd ei dad yn llawer mwy, gan ychwanegu ei ward allanol a dau dŵr mawr.[[cite:g23-cadw-cricieth,cr-cadw-visit]]",
         "## Rhagor am Ruffudd a Chricieth",
@@ -148,6 +149,7 @@ LONG["gruffudd-ap-llywelyn-fawr"] = dict(
         "-> person-llywelyn-fawr.html | Llywelyn Fawr, ei dad",
         "-> person-dafydd-ap-llywelyn.html | Dafydd ap Llywelyn, ei frawd",
         "-> person-llywelyn-ap-gruffudd.html | Llywelyn ap Gruffudd, ei fab",
+        "-> person-mared-ferch-gruffudd.html | Mared ferch Gruffudd, ei ferch",
     ])
 
 

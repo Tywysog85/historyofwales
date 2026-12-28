@@ -21,7 +21,7 @@ SETS = [
     ("powys", "The house of Powys", "Tŷ Powys",
      "The kings and princes of Powys, and the heir of Powys who rose for all Wales.",
      "Brenhinoedd a thywysogion Powys, ac etifedd Powys a gododd dros Gymru gyfan.",
-     ["person:elisedd", "person:cyngen", "person:bleddyn-ap-cynfyn", "person:owain-cyfeiliog", "person:owain-glyndwr"]),
+     ["person:elisedd", "person:cyngen", "person:bleddyn-ap-cynfyn", "person:owain-cyfeiliog", "person:mared-ferch-gruffudd", "person:owain-glyndwr"]),
     ("hen-ogledd", "The Old North", "Yr Hen Ogledd",
      "The Britons of the north, where the oldest Welsh poetry was made.",
      "Brythoniaid y gogledd, lle y canwyd y farddoniaeth Gymraeg hynaf.",

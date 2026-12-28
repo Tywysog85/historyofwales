@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Medieval people in the royal rolls** (28 Dec 2026, Mared ferch Gruffudd): full texts on archive.org are Welsh Rolls `cu31924026113880`; Close Rolls 1272–79 `calendarofcloser01grea`, 1279–88 `cu31924096297969`, 1296–1302 `cu31924081297990`; Patent Rolls 1247–58 `patentrollsreig00unkngoog`, 1292–1301 `calendarofpatent03grea`. Check sums on the page image (OCR read 15l. as "lo/.") and turn feast days into dates from Easter. National Archives catalogue pages answer 403/503.
 - **London Gazette text from the cloud** (28 Dec 2026, dams): Gazette `data.pdf` pages have a text layer, so `pdftotext` reads them (two columns interleave; render with `pdftoppm -r 150 -png` to check).
 
 - **Scans held only on Wikimedia Commons (28 Dec 2026).** Cerddi’r Bugail (1918) is on archive.org only as a modern lending reprint; the free 1918 scan is a Commons .djvu with a proofread cy.wikisource transcription. Cite and link the Commons scan (not Wikipedia), read the text from the transcription, and check doubtful lines on the scan. Ymadawiad Arthur (1910) is not online at all: describe it, quote short lines from other old books. Wikisource rate-limits the cloud (429): one `index.php?title=<composite text>&action=render` fetch gets a whole proofread book.
