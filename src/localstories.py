@@ -68,6 +68,7 @@ STORIES = [
     ("pontypool-folly", "torfaen"),
     ("point-of-ayr-talacre", "flintshire"),
     ("nine-mile-point-stay-down", "caerphilly"),
+    ("loggerheads-and-the-leete", "denbighshire"),
     ("moel-famau-jubilee-tower", "denbighshire"),
     ("porth-wen-brickworks", "anglesey"),
     ("abergynolwyn-bryn-eglwys", "gwynedd"),
