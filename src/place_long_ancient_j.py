@@ -63,7 +63,7 @@ CITES["d8s-coflein-tynewydd"] = src(
 CITES["d8s-cadw-tynewydd"] = src(
     "Cadw", "Cadw", "Tŷ Newydd Chambered Tomb", *_CADW,
     "Cadw’s page, ‘Prehistoric art and arrowheads’: its wedge-shaped capstone, 12 ft (3.7 m) by 5 ft (1.5 m), is now partly held up by brick supports; the tomb was once covered by a round cairn, now marked out by small bollards around it; the layout of the chamber points to the New Stone Age; digs in 1936 found pottery and an arrowhead of the later Beaker and Bronze Age periods; more recently prehistoric art, ‘cup marks’, has been found on the capstone; all this suggests a long working life; 0.7 miles north-east of Llanfaelog, off the A4080; grid reference SH344738; moderate terrain.",
-    "Tudalen Cadw, ‘Celf ac arfbennau cynhanesyddol’: mae ei faen capan siâp lletem, 12 troedfedd (3.7 m) wrth 5 troedfedd (1.5 m), yn cael ei ddal yn rhannol bellach gan gynhalwyr brics; gorchuddiwyd y beddrod unwaith gan garnedd gron, a nodir bellach gan bolardiau bach o’i gwmpas; mae cynllun y siambr yn cyfeirio at Oes Newydd y Cerrig; cafodd cloddio yn 1936 grochenwaith a phen saeth o gyfnodau diweddarach y Biceri a’r Oes Efydd; yn fwy diweddar cafwyd celf gynhanesyddol, ‘nodau cwpan’, ar y maen capan; mae hyn oll yn awgrymu oes waith hir; 0.7 milltir i’r gogledd-ddwyrain o Lanfaelog, oddi ar yr A4080; cyfeirnod grid SH344738; tir cymedrol.",
+    "Tudalen Cadw, ‘Celf ac arfbennau cynhanesyddol’: mae ei faen capan siâp lletem, 12 troedfedd (3.7 m) wrth 5 troedfedd (1.5 m), yn cael ei ddal yn rhannol bellach gan gynhalwyr brics; gorchuddiwyd y beddrod unwaith gan garnedd gron, a nodir bellach gan folardiau bach o’i gwmpas; mae cynllun y siambr yn cyfeirio at Oes Newydd y Cerrig; cafodd cloddio yn 1936 grochenwaith a phen saeth o gyfnodau diweddarach y Biceri a’r Oes Efydd; yn fwy diweddar cafwyd celf gynhanesyddol, ‘nodau cwpan’, ar y maen capan; mae hyn oll yn awgrymu oes waith hir; 0.7 milltir i’r gogledd-ddwyrain o Lanfaelog, oddi ar yr A4080; cyfeirnod grid SH344738; tir cymedrol.",
     url="https://cadw.gov.wales/visit/places-to-visit/ty-newydd-chambered-tomb")
 
 
@@ -389,7 +389,7 @@ LONG["ty-newydd-chambered-tomb"] = _page([
     ("## The Round Cairn",
      "## Y Garnedd Gron"),
     ("Like the other tombs of Anglesey, Tŷ Newydd was once buried in a mound. Here it was a round cairn, and today a ring of small bollards marks out where it lay.[[cite:d8s-cadw-tynewydd]]",
-     "Fel beddrodau eraill Môn, roedd Tŷ Newydd wedi’i gladdu unwaith mewn twmpath. Carnedd gron oedd hi yma, a heddiw mae cylch o bolardiau bach yn nodi lle’r oedd hi.[[cite:d8s-cadw-tynewydd]]"),
+     "Fel beddrodau eraill Môn, roedd Tŷ Newydd wedi’i gladdu unwaith mewn twmpath. Carnedd gron oedd hi yma, a heddiw mae cylch o folardiau bach yn nodi lle’r oedd hi.[[cite:d8s-cadw-tynewydd]]"),
     ("It is said that a circular wall about thirty-two metres across once ran round the tomb, and that wall may have followed the edge of the old cairn.[[cite:d8s-coflein-tynewydd]] Standing inside the ring of bollards, a visitor can picture how large the mound once was, and how small the chamber at its heart.",
      "Dywedir bod mur crwn tua thri deg dau fetr ar draws yn rhedeg o amgylch y beddrod unwaith, ac efallai i’r mur hwnnw ddilyn ymyl yr hen garnedd.[[cite:d8s-coflein-tynewydd]] O sefyll y tu mewn i gylch y polardiau, gall ymwelydd ddychmygu mor fawr oedd y twmpath unwaith, ac mor fach y siambr yn ei galon."),
     ("## The Dig of 1936",

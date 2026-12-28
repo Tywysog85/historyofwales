@@ -11,7 +11,7 @@ FAQ = {
         ("What was the chapel made from?",
          "From whatever the camp threw away. Wood came from packing cases, cement bags, tins and roofing felt went into the altar and walls, and food tins became candlesticks and vases. The paints were made from tea leaves, carrot pulp, onion skins and berries, with dye tablets given by workers at a nearby woollen mill.",
          "O beth y gwnaed y capel?",
-         "O beth bynnag a daflai’r gwersyll. Daeth pren o gewyll pacio, aeth sachau sment, tuniau a ffelt toi i’r allor a’r waliau, a daeth tuniau bwyd yn ganhwyllbrennau ac yn fasys. Gwnaed y paent o ddail te, mwydion moron, crwyn nionod ac aeron, gyda thabledi lliw a roddwyd gan weithwyr melin wlân gyfagos."),
+         "O beth bynnag a daflai’r gwersyll. Daeth pren o gewyll pacio, aeth sachau sment, tuniau a ffelt toi i’r allor a’r waliau, a daeth tuniau bwyd yn ganwyllbrennau ac yn fasys. Gwnaed y paent o ddail te, mwydion moron, crwyn nionod ac aeron, gyda thabledi lliw a roddwyd gan weithwyr melin wlân gyfagos."),
         ("Who painted the Last Supper in the chapel?",
          "Mario Ferlito, a young Italian soldier who was twenty-one when he was captured in 1943. He also painted the scenery for the prisoners’ theatre. He came back to Henllan in 1977, painted the Stations of the Cross for the chapel in 1996, and died in 2008 at Ornavasso on Lake Maggiore.",
          "Pwy a beintiodd y Swper Olaf yn y capel?",
