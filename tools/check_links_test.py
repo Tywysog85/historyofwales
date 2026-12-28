@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tests for tools/check_links.py, with no network: every website answer here is made up (audit 21 Dec 2026).
 Run: python3 tools/check_links_test.py"""
-import contextlib, io, os, shutil, sys, tempfile
+import contextlib, io, os, shutil, socket, sys, tempfile
 import urllib.error, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -179,6 +179,36 @@ c.HOST_BUDGET = old_budget
 if got[0] != "deferred" or len(asked) != 1:
     fails.append(f"time budget: {got}, asked {len(asked)}")
 
+# ---- name look-ups that fail: broken only when both say "no such name"; anything unsure is never broken ----
+NONAME = socket.gaierror(socket.EAI_NONAME, "Name or service not known")
+AGAIN = socket.gaierror(socket.EAI_AGAIN, "Temporary failure in name resolution")
+FOUND = [(socket.AF_INET, socket.SOCK_STREAM, 6, "", ("192.0.2.1", 443))]
+real_lookup = socket.getaddrinfo
+for first, second, kind, broken in ((NONAME, NONAME, "dns", True), (AGAIN, AGAIN, "dnswait", False),
+                                    (NONAME, AGAIN, "dnswait", False), (AGAIN, NONAME, "dnswait", False),
+                                    (NONAME, FOUND, "dnswait", False), (AGAIN, FOUND, "dnswait", False),
+                                    (NONAME, OSError("network is unreachable"), "dnswait", False)):
+    looked = []
+
+    def lookup(host, port, *rest, **named):
+        looked.append((host, port))
+        if isinstance(second, BaseException):
+            raise second
+        return second
+
+    c._hosts.clear(); slept.clear()
+    socket.getaddrinfo = lookup
+    try:
+        got = run("https://names.example/a", {"GET": urllib.error.URLError(first)})
+    finally:
+        socket.getaddrinfo = real_lookup
+    if got[0] != kind or (c.section(got[0], got[1]) == "broken") != broken:
+        fails.append(f"look-ups {first!r} then {second!r}: {got}, want {kind}, broken {broken}")
+    if second is FOUND and got[2] != "name look-up failed once, then worked":
+        fails.append(f"a second look-up that works should stay a hiccup: {got}")
+    if looked != [("names.example", 443)] or slept != [5]:
+        fails.append(f"one more look-up after 5 seconds: looked {looked}, waited {slept}")
+
 # ---- generated shop searches: checked here, a few asked, a different few each week ----
 amazon = [f"https://www.amazon.co.uk/s?k=Book+{n:02d}+Jones&i=stripbooks" for n in range(12)]
 abe = [f"https://www.abebooks.co.uk/servlet/SearchResults?kn=Llyfr+{n:02d}&sts=t" for n in range(8)]
@@ -237,11 +267,36 @@ if sum("amazon" in u for _, u in asked) != c.SAMPLE or sum("abebooks" in u for _
 for words in ("## Confirmed broken", "https://a.example/x (404; still broken)", "## No longer listed: check (1)", "- https://b.example/y",
               "## Wrong language", "## Login required", "## Access denied (401/403)", "## Rate limited (429)", "## Certificate problem",
               "## Timeout", "## Deferred", "## Locally validated generated search (20)", "Untested this run (well made, not asked; not counted as ok): 10",
-              "## Verified ok (2)", "new)"):
+              "## Verified ok (2)", "new)", f"addresses, {len(asked)} attempted, 0 deferred)"):
     if words not in report:
         fails.append(f"report lacks {words!r}")
 if "repaired" in report.lower():
     fails.append("the report must never say repaired")
+
+# ---- the first line of the report: 100 addresses queued, 15 of them on a website already left alone this run ----
+little = os.path.join(tmp, "hundred")
+os.makedirs(os.path.join(little, "en"))
+hundred = [f"https://site{n}.example/a" for n in range(85)] + [f"https://stopped.example/{n}" for n in range(15)]
+open(os.path.join(little, "en", "a.html"), "w", encoding="utf-8").write("".join(f'<a href="{u}">x</a>' for u in hundred))
+c.SITE = c.ROOT = little
+c._hosts.clear(); asked.clear()
+c._hosts["stopped.example"]["deferred"] = "stopped for the test"
+
+
+def fine(req, timeout=None):
+    asked.append((req.get_method(), req.full_url))
+    return Resp(req.full_url, "<title>A</title>")
+
+
+urllib.request.urlopen = fine
+with contextlib.redirect_stdout(io.StringIO()):
+    c.main([])
+report = open(os.path.join(little, "link-report.md"), encoding="utf-8").read()
+if len(asked) != 85 or any("stopped.example" in u for _, u in asked):
+    fails.append(f"100 queued, 15 deferred: {len(asked)} requests made, want 85")
+for words in ("(100 addresses, 85 attempted, 15 deferred). Made by", "## Deferred (15)", "## Verified ok (85)", "## Confirmed broken (0)"):
+    if words not in report:
+        fails.append(f"100 queued, 15 deferred: report lacks {words!r}")
 
 urllib.request.urlopen, c.time.sleep = real_open, real_sleep
 shutil.rmtree(tmp)

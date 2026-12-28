@@ -147,6 +147,12 @@ RETIRED = {
 }
 RETIRED.update({f"/en/courts/{c}": en for c, (en, cy) in COURT_FINAL.items()})
 RETIRED.update({f"/cy/llysoedd/{c}": cy for c, (en, cy) in COURT_FINAL.items()})
+# The same, for old names that only ever ended in .html (they took two hops until the audit of 28 Dec 2026)
+RETIRED_HTML = {
+    "/en/court-aberffraw.html": "/en/places/aberffraw", "/en/court-dolwyddelan.html": "/en/places/dolwyddelan",
+    "/en/court-dinefwr-tour.html": "/en/3d/dinefwr", "/en/court-sycharth-tour.html": "/en/3d/sycharth",
+    "/en/court-glyndyfrdwy-tour.html": "/en/3d/glyndyfrdwy",
+}
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
 STAY = {"404.html", "cy/404.html"}   # served by GitHub for any missing address, so it stays at the top
 
@@ -669,8 +675,8 @@ def check_redirects(rules, names, served):
             if got != want:
                 probs.append(f"/{name} would go to {got}, not {want}")
     # Retired addresses (RETIRED), with and without .html: one hop to a real page, English to English, Welsh to Welsh
-    for old, want in RETIRED.items():
-        for path in (old, old + ".html"):
+    for olds, want in [((o, o + ".html"), w) for o, w in RETIRED.items()] + [((o,), w) for o, w in RETIRED_HTML.items()]:
+        for path in olds:
             got = go(path)
             if path in real:
                 continue   # a real page again: Cloudflare serves it, and the check above stops any rule catching it

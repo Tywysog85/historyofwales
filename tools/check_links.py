@@ -307,8 +307,13 @@ def _fetch(url, host):
                 try:
                     socket.getaddrinfo(host, 443)
                     return ("dnswait", 0, "name look-up failed once, then worked")
-                except OSError:
-                    return ("dns", 0, str(reason))
+                except socket.gaierror as retry_error:
+                    if (reason.errno == socket.EAI_NONAME and
+                            retry_error.errno == socket.EAI_NONAME):
+                        return ("dns", 0, str(retry_error))
+                    return ("dnswait", 0, str(retry_error))
+                except OSError as retry_error:
+                    return ("dnswait", 0, str(retry_error))
             if isinstance(reason, ssl.SSLError) or "CERTIFICATE" in str(reason).upper():
                 return ("ssl", 0, str(reason)[:120])
             return (("timeout" if "timed out" in str(reason) else "error"), 0, str(reason)[:120])
@@ -436,7 +441,9 @@ def main(argv=None):
         return "\n".join(f"- {u} ({c}): on {', '.join(p)}" for u, c, p in items)
 
     broken = found["broken"]
-    report = [f"Weekly check of every link from the site to other websites ({len(urls)} addresses, {len(order)} asked). "
+    deferred_count = len(found["deferred"])
+    attempted_count = len(order) - deferred_count
+    report = [f"Weekly check of every link from the site to other websites ({len(urls)} addresses, {attempted_count} attempted, {deferred_count} deferred). "
               "Made by tools/check_links.py; this issue is updated each week, and closes itself when nothing is broken.", ""]
     for key, heading, blurb in SECTIONS:
         items = found[key]
