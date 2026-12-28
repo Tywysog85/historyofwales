@@ -550,6 +550,7 @@ LONG["wynford-vaughan-thomas"] = dict(
         "-> town-machynlleth.html | Machynlleth",
         "## The Voice That Told the Story of Wales",
         "The musician’s son from Calvert Terrace went from the Kardomah Café to the National Library, from the BBC in Cardiff to the night sky over Berlin, and from the Coronation to the founding of a television company for Wales. In his last years he turned his voice and his pen to the story of his own country, from its princes to its countryside. Today his name stands on a stone above the Dyfi, where all Wales lies open to the north, and his papers are kept in the National Library, so that his work is there for every reader who comes after him.[[cite:d12a-wvt,cw-mach]]",
+    "-> story-leslie-hardman-belsen.html | Leslie Hardman of Glynneath, the first Jewish chaplain at Belsen",
     ],
     cy=[
         "Roedd Wynford Vaughan-Thomas o Abertawe yn un o leisiau mawr y BBC. Hedfanodd dros Berlin mewn awyren fomio Lancaster i ddweud wrth wrandawyr beth a wynebai’r criwiau, siaradodd o draethau Anzio a strydoedd Rhufain wedi’i rhyddhau, a disgrifiodd Goroni 1953 i’r byd. Yna daeth adref i helpu i sefydlu Teledu Harlech, ysgrifennodd hanes Cymru i gynulleidfa eang, dadleuodd amdano â Gwyn Alf Williams ar y sgrin, ac ymladdodd dros harddwch cefn gwlad Cymru. Dywed ei erthygl yn y Bywgraffiadur Cymreig ei fod yn ymfalchïo yn hanes Cymru.[[cite:d12a-wvt]]",
@@ -633,5 +634,6 @@ LONG["wynford-vaughan-thomas"] = dict(
         "-> town-machynlleth.html | Machynlleth",
         "## Y Llais a Adroddodd Hanes Cymru",
         "Aeth mab y cerddor o Calvert Terrace o Gaffi’r Kardomah i’r Llyfrgell Genedlaethol, o’r BBC yng Nghaerdydd i’r awyr liw nos uwchben Berlin, ac o’r Coroni i sefydlu cwmni teledu i Gymru. Yn ei flynyddoedd olaf trodd ei lais a’i ysgrifbin at hanes ei wlad ei hun, o’i thywysogion i’w chefn gwlad. Heddiw saif ei enw ar garreg uwchben y Dyfi, lle mae Cymru gyfan yn agored tua’r gogledd, a chedwir ei bapurau yn y Llyfrgell Genedlaethol, fel bod ei waith yno i bob darllenydd a ddaw ar ei ôl.[[cite:d12a-wvt,cw-mach]]",
+    "-> story-leslie-hardman-belsen.html | Leslie Hardman o Lyn-nedd, y caplan Iddewig cyntaf yn Belsen",
     ],
 )

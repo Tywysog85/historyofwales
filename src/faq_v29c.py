@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer set, batch v29c (28 December 2026): Hugh Griffith and Sir Rhys ap Thomas, in English and Cymraeg."""
+
+FAQ = {
+    "person-hugh-griffith.html": [
+        ("Where was Hugh Griffith born?",
+         "Hugh Emrys Griffith was born at Marian-glas in Anglesey on 30 May 1912 and grew up at Angorfa, the family home, the youngest of the family. His sister was the actress Elen Roger Jones, and a plaque on the Old School at Marian-glas remembers him.",
+         "Ble ganed Hugh Griffith?",
+         "Ganed Hugh Emrys Griffith ym Marian-glas, Môn, ar 30 Mai 1912, a’i fagu yn Angorfa, cartref y teulu, yr ieuengaf o’r teulu. Ei chwaer oedd yr actores Elen Roger Jones, ac mae plac ar yr Hen Ysgol ym Marian-glas yn ei gofio."),
+        ("What did Hugh Griffith win the Oscar for?",
+         "He won the Academy Award for Best Supporting Actor for playing the Sheik Ilderim in Ben-Hur (1959), beside Charlton Heston. The same part won him the National Board of Review’s best supporting actor award.",
+         "Am beth yr enillodd Hugh Griffith Oscar?",
+         "Enillodd Oscar yr Actor Cynorthwyol Gorau am chwarae’r Sheikh Ilderim yn Ben-Hur (1959), wrth ochr Charlton Heston. Enillodd yr un rhan iddo wobr yr actor cynorthwyol gorau gan y National Board of Review."),
+        ("What part did he play in Grand Slam?",
+         "In the 1978 television comedy Grand Slam, about Welsh rugby fans on their way to Paris for the last match of the season, he played the undertaker Caradog Lloyd-Evans, with Windsor Davies and Dewi Morris. It is still a favourite with Welsh rugby fans.",
+         "Pa ran a chwaraeodd yn Grand Slam?",
+         "Yn y gomedi deledu Grand Slam yn 1978, am gefnogwyr rygbi Cymru ar eu ffordd i Baris i gêm olaf y tymor, chwaraeodd yr ymgymerwr Caradog Lloyd-Evans, gyda Windsor Davies a Dewi Morris. Mae’n dal yn ffefryn gyda chefnogwyr rygbi Cymru."),
+        ("Which Shakespeare parts did he play?",
+         "For the Shakespeare company at Stratford he played King Lear in 1949 and Falstaff in 1964, and he was praised as Prospero. In 1949 he also played Lear at the Grand Theatre in Swansea.",
+         "Pa rannau Shakespeare a chwaraeodd?",
+         "I gwmni Shakespeare yn Stratford chwaraeodd y Brenin Llŷr yn 1949 a Falstaff yn 1964, a chafodd glod fel Prospero. Yn 1949 chwaraeodd Llŷr hefyd yn y Grand Theatre yn Abertawe."),
+    ],
+    "person-rhys-ap-thomas.html": [
+        ("What did Sir Rhys ap Thomas do at Bosworth?",
+         "He raised the men of the Tywi valley for Henry Tudor, joined him two days before the army reached Shrewsbury, and fought at Bosworth on 22 August 1485. Guto’r Glyn sang of him riding among the enemy with his spear, and Henry knighted him on the field.",
+         "Beth a wnaeth Syr Rhys ap Thomas ym Mosworth?",
+         "Cododd wŷr dyffryn Tywi i Harri Tudur, ymunodd ag ef ddeuddydd cyn i’r fyddin gyrraedd Amwythig, ac ymladdodd ym Mosworth ar 22 Awst 1485. Canodd Guto’r Glyn amdano’n marchogaeth yng nghanol y gelyn â’i waywffon, ac urddodd Harri ef yn farchog ar y maes."),
+        ("What is the story of Mullock Bridge?",
+         "A story long told says that Rhys had vowed to King Richard that Henry would land in Wales only over his belly, and that he eased his conscience by lying beneath Mullock Bridge while Henry and his men marched over it.",
+         "Beth yw stori Pont Mullock?",
+         "Dywed stori a adroddwyd ers tro i Rys addunedu i’r Brenin Rhisiart mai dros ei fol yn unig y glaniai Harri yng Nghymru, ac iddo esmwytho ei gydwybod drwy orwedd dan Bont Mullock tra gorymdeithiodd Harri a’i wŷr drosti."),
+        ("What was the Great Tournament at Carew?",
+         "In April 1507 Sir Rhys held a great tournament at Carew Castle to celebrate his Garter, inviting the leading families of every part of Wales; 600 nobles came. Cadw calls it the most magnificent entertainment in the history of Wales.",
+         "Beth oedd y Twrnamaint Mawr yng Nghaeriw?",
+         "Yn Ebrill 1507 cynhaliodd Syr Rhys dwrnamaint mawr yng Nghastell Caeriw i ddathlu ei Ardas, gan wahodd prif deuluoedd pob rhan o Gymru; daeth 600 o uchelwyr. Geilw Cadw ef y wledd fwyaf godidog yn hanes Cymru."),
+        ("Where is Sir Rhys ap Thomas buried?",
+         "He died in 1525 and was buried at the Grey Friars in Carmarthen. After the friary was dissolved his tomb was brought to St Peter’s Church, Carmarthen, where his armoured effigy lies today in the south aisle.",
+         "Ble mae Syr Rhys ap Thomas wedi ei gladdu?",
+         "Bu farw yn 1525 a’i gladdu gyda’r Brodyr Llwydion yng Nghaerfyrddin. Wedi diddymu’r brodordy dygwyd ei feddrod i Eglwys San Pedr, Caerfyrddin, lle gorwedd ei ddelw mewn arfwisg heddiw yn yr eil ddeheuol."),
+    ],
+}

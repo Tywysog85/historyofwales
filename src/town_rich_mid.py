@@ -70,6 +70,7 @@ LONG["town-machynlleth"] = dict(rich=True, en=[
     "## Visiting",
     "The tall clock tower is the town’s emblem, and the whole Dyfi valley around it is a UNESCO biosphere.[[cite:g02-bbc-machclock,g02-dyfibiosphere]]",
     "-> story-ted-lewis-machynlleth-baseball.html | Ted Lewis, the Machynlleth boy who pitched for Boston",
+    "-> story-operation-julie.html | Operation Julie, the police watch of 1976–77",
 ], cy=[
     "Mae Machynlleth, yn nyffryn Dyfi, yn galw ei hun yn hen brifddinas Cymru. Yma yn 1404 y cynhaliodd Owain Glyndŵr senedd, a choronwyd ef yn Dywysog Cymru gerbron cenhadon o Ffrainc, yr Alban a Chastîl.[[cite:g02-bbc-machclock,g02-bbc-wales-ch10]]",
     "|| Senedd Owain | 1404[[cite:k5-ogs-parliaments]]",
@@ -86,6 +87,7 @@ LONG["town-machynlleth"] = dict(rich=True, en=[
     "## Ymweld",
     "Y tŵr cloc tal yw arwydd y dref, ac mae dyffryn Dyfi cyfan o’i chwmpas yn fiosffer UNESCO.[[cite:g02-bbc-machclock,g02-dyfibiosphere]]",
     "-> story-ted-lewis-machynlleth-baseball.html | Ted Lewis, y bachgen o Fachynlleth a fu’n daflwr i Boston",
+    "-> story-operation-julie.html | Operation Julie, gwylio cudd 1976–77",
 ])
 LONG["town-brecon"] = dict(rich=True, en=[
     "Brecon, Aberhonddu, stands where the Honddu meets the Usk, the chief town of Brycheiniog, the kingdom that takes its name from Brychan.[[cite:g02-gerald-hay-brecon,g02-dwb-brychan]]",
@@ -103,6 +105,7 @@ LONG["town-brecon"] = dict(rich=True, en=[
     "## The cathedral",
     "The priory church became a cathedral in 1923, when the diocese of Swansea and Brecon was made. Cadw lists it Grade I for its very fine Early English and later work, and with the buildings around it, it makes one of the most complete groups of church buildings in Wales.[[cite:g02-cadw-breconcathedral]]",
     "-> story-richard-maybery-flying-ace.html | Richard Maybery, the Brecon flying ace",
+    "-> story-andy-powell-rugby.html | Andy Powell of Brecon, Wales and Lions number eight",
 ], cy=[
     "Saif Aberhonddu lle mae’r Honddu’n cwrdd â’r Wysg, prif dref Brycheiniog, y deyrnas a gafodd ei henw o Frychan.[[cite:g02-gerald-hay-brecon,g02-dwb-brychan]]",
     "|| Enw Cymraeg | Aberhonddu, ‘ceg yr Honddu’[[cite:g02-gerald-hay-brecon]]",
@@ -119,6 +122,7 @@ LONG["town-brecon"] = dict(rich=True, en=[
     "## Yr eglwys gadeiriol",
     "Daeth eglwys y priordy yn eglwys gadeiriol yn 1923, pan grëwyd esgobaeth Abertawe ac Aberhonddu. Mae Cadw wedi’i rhestru’n Radd I am ei gwaith Seisnig Cynnar a diweddarach gwych, a chyda’r adeiladau o’i chwmpas mae’n un o’r grwpiau mwyaf cyflawn o adeiladau eglwysig yng Nghymru.[[cite:g02-cadw-breconcathedral]]",
     "-> story-richard-maybery-flying-ace.html | Richard Maybery, y peilot o Aberhonddu",
+    "-> story-andy-powell-rugby.html | Andy Powell o Aberhonddu, wythwr Cymru a’r Llewod",
 ])
 LONG["town-welshpool"] = dict(rich=True, en=[
     "Welshpool, Y Trallwng, was made a borough by the princes of Powys, perhaps as early as the 1240s, and above it stands Powis Castle, which began as a Welsh stronghold, not as the castle of a Norman baron.[[cite:g02-cpat-welshpool,g02-cadw-powis]]",
@@ -975,6 +979,7 @@ LONG["town-tregaron"] = dict(rich=True, en=[
     "## Welsh Tregaron",
     "Tregaron is a truly Welsh town: more than 60% of its people can speak Welsh, and the National Eisteddfod came here in 2022.[[cite:g02-discover-tregaron]]",
     "-> story-benbow-phillips-brazil.html | Nova Cambria, the Welsh in Brazil",
+    "-> story-operation-julie.html | Operation Julie, the police watch of 1976–77",
 ], cy=[
     "Bu Tregaron, ‘tref Sant Caron’, yn fan casglu i borthmyn Cymru, yn gartref i Twm Siôn Cati ac yn fan geni Henry Richard, gŵr yr heddwch.[[cite:g02-discover-tregaron,pt-twm-dwb,pi-hrich-dwb]]",
     "|| Siarter marchnad | 1292[[cite:g02-discover-tregaron]]",
@@ -993,6 +998,7 @@ LONG["town-tregaron"] = dict(rich=True, en=[
     "## Tregaron Gymraeg",
     "Mae Tregaron yn dref wirioneddol Gymreig: gall dros 60% o’i phobl siarad Cymraeg, a daeth yr Eisteddfod Genedlaethol yma yn 2022.[[cite:g02-discover-tregaron]]",
     "-> story-benbow-phillips-brazil.html | Nova Cambria, Cymry Brasil",
+    "-> story-operation-julie.html | Operation Julie, gwylio cudd 1976–77",
 ])
 LONG["town-llandysul"] = dict(rich=True, en=[
     "Llandysul stands on a beautiful reach of the Teifi, where, as Samuel Lewis wrote in 1833, bold and richly wooded heights close round the vale in scenery of great beauty and grandeur.[[cite:g02-chs-llandysul]]",
@@ -1321,6 +1327,7 @@ LONG["town-tenby"] = dict(rich=True, en=[
     "## Augustus and Gwen John",
     "Gwen and Augustus John grew up here after their mother died in 1884, and Gwen’s first surviving oil paintings include a view of Tenby harbour.[[cite:pm-gj-dwb,pm-ajo-dwb]]",
     "-> story-welsh-christmas-customs.html | Torches, toffee and carols: the old Welsh Christmas Eve",
+    "-> story-sea-empress-oil-spill-1996.html | The Sea Empress oil spill, 1996",
 ], cy=[
     "Canwyd clod Dinbych-y-pysgod mewn cerdd Gymraeg o’r 800au fel caer brenhinoedd Dyfed, ac mae ei muriau canoloesol, ymhlith y pwysicaf ym Mhrydain, yn dal i amgylchynu’r hen dref.[[cite:g03-dark-etmic,g03-cadw-tenby-walls]]",
     "|| Etmic Dinbych | yr 800au[[cite:g03-dark-etmic]]",
@@ -1342,6 +1349,7 @@ LONG["town-tenby"] = dict(rich=True, en=[
     "## Augustus a Gwen John",
     "Magwyd Gwen ac Augustus John yma wedi i’w mam farw yn 1884, ac ymhlith darluniau olew cynharaf Gwen sydd wedi goroesi mae golygfa o harbwr Dinbych-y-pysgod.[[cite:pm-gj-dwb,pm-ajo-dwb]]",
     "-> story-welsh-christmas-customs.html | Ffaglau, cyflaith a charolau: yr hen Noswyl Nadolig Gymreig",
+    "-> story-sea-empress-oil-spill-1996.html | Olew y Sea Empress, 1996",
 ])
 LONG["town-milford-haven"] = dict(rich=True, en=[
     "Milford Haven, Aberdaugleddau, is a planned town of the 1790s, laid out on a grid of streets on the north shore of the great waterway of the haven.[[cite:g03-heneb-milford]]",
@@ -1398,6 +1406,7 @@ LONG["town-milford-haven"] = dict(rich=True, en=[
     "In 1952 the Pembrokeshire Coast became the fifth national park in the United Kingdom, and it takes in the upper reaches of the Milford Haven Waterway as well as the coast path, the islands and the Preseli Hills.[[cite:g84-cnp-pembs]] So the haven that carried Brynach, the French army of Owain Glyndŵr and Harri Tudur is still both a great working port and one of the loveliest waters in Wales, and the two swords of the Cleddau still run down into it, as T. Morgan said, side by side.",
     "-> story-william-davies-evans-gambit.html | Captain Evans and the Evans Gambit",
     "-> story-wales-new-zealand.html | The Cymry in New Zealand",
+    "-> story-sea-empress-oil-spill-1996.html | The Sea Empress oil spill, 1996",
 ], cy=[
     "Mae Aberdaugleddau yn dref a gynlluniwyd yn y 1790au, wedi’i gosod ar grid o strydoedd ar lan ogleddol dyfrffordd fawr yr aber.[[cite:g03-heneb-milford]]",
     "|| Deddf sefydlu’r porthladd | 1790[[cite:g03-heneb-milford]]",
@@ -1453,6 +1462,7 @@ LONG["town-milford-haven"] = dict(rich=True, en=[
     "Yn 1952 daeth Arfordir Penfro yn bumed parc cenedlaethol y Deyrnas Unedig, ac mae’n cynnwys rhannau uchaf Dyfrffordd Aberdaugleddau yn ogystal â llwybr yr arfordir, yr ynysoedd a Mynyddoedd y Preseli.[[cite:g84-cnp-pembs]] Felly mae’r aber a gludodd Frynach, byddin Ffrengig Owain Glyndŵr a Harri Tudur yn dal yn borthladd gwaith mawr ac yn un o ddyfroedd harddaf Cymru, ac mae dau gleddyf y Cleddau yn dal i redeg i lawr iddi, fel y dywedodd T. Morgan, ochr yn ochr.",
     "-> story-william-davies-evans-gambit.html | Capten Evans a Gambit Evans",
     "-> story-wales-new-zealand.html | Y Cymry yn Seland Newydd",
+    "-> story-sea-empress-oil-spill-1996.html | Olew y Sea Empress, 1996",
 ])
 LONG["town-newport-pembrokeshire"] = dict(rich=True, en=[
     "Newport, Trefdraeth, lies at the foot of Carn Ingli on the north coast of Pembrokeshire, in country lived in since the Middle Stone Age, with Pentre Ifan and other ancient tombs around it.[[cite:g03-coflein-newport-town,g03-coflein-pentreifan]]",
