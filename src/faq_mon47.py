@@ -26,6 +26,6 @@ FAQ = {
         ("Why was a Roman-period coin found at Pen-y-Wyrlod?",
          "A coin of Crispus, of AD 317–326, lay about a foot and a half below the surface in the main chamber, near the spot where A. F. Gwynne of Glasbury found dozens of small blue glass beads. The beads were judged not earlier than the second century AD. They show that the chamber was opened again long after its builders’ time.",
          "Pam y cafwyd darn arian o’r cyfnod Rhufeinig ym Mhen-y-wyrlod?",
-         "Gorweddai darn arian o gyfnod Crispus, o 317–326 OC, tua troedfedd a hanner dan yr wyneb yn y brif siambr, ger y fan lle cafodd A. F. Gwynne o’r Clas-ar-Wy ddwsinau o leiniau gwydr bach glas. Barnwyd nad oedd y gleiniau yn gynharach na’r ail ganrif OC. Maent yn dangos bod y siambr wedi’i hagor eto ymhell ar ôl oes ei hadeiladwyr."),
+         "Gorweddai darn arian o gyfnod Crispus, o 317–326 OC, tua throedfedd a hanner dan yr wyneb yn y brif siambr, ger y fan lle cafodd A. F. Gwynne o’r Clas-ar-Wy ddwsinau o leiniau gwydr bach glas. Barnwyd nad oedd y gleiniau yn gynharach na’r ail ganrif OC. Maent yn dangos bod y siambr wedi’i hagor eto ymhell ar ôl oes ei hadeiladwyr."),
     ],
 }

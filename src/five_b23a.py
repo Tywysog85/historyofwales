@@ -1245,7 +1245,7 @@ ADD["battle:minden1759"] = dict(
         "## O flaen Wesel",
         "Yr hydref hwnnw aeth y 23ain gyda naw bataliwn Prydeinig arall i warchae Wesel, canolfan byddin Ffrainc ar y Rhein. "
         "Ar nos 15 Hydref gorymdeithiodd y Tywysog Etifeddol i synnu’r llu Ffrengig a ddeuai i achub y dref, a oedd yn "
-        "gwersylla y tu ôl i mynachlog Campen ger Rheinberg. Rhoes y saethu rybudd, ac o bump y bore tan hanner dydd ceisiodd "
+        "gwersylla y tu ôl i fynachlog Campen ger Rheinberg. Rhoes y saethu rybudd, ac o bump y bore tan hanner dydd ceisiodd "
         "ei wŷr yn ofer yrru’r Ffrancod o goedwig, nes i’r milwyr traed wario’u holl ffrwydron a chilio.[[cite:f23a-cary1-minden]]",
         "Collodd y 23ain ddau ringyll a phedwar ar bymtheg o ddynion yn farw a mwy na chant wedi’u clwyfo, a chymerwyd yr "
         "Is-gyrnol Pole, a arweiniodd y gatrawd ym Minden, yn garcharor.[[cite:f23a-cary1-minden]]",

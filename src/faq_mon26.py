@@ -36,7 +36,7 @@ FAQ = {
         ("Why do some stones at Heston Brake have holes in them?",
          "Two of the larger stones, nearly opposite each other, are pierced diagonally with holes about a foot across, which Bagnall-Oakeley called the most remarkable feature of the tomb. Cadw records one stone on the south side with a hole right through it and one on the north side with a hole almost through it.",
          "Pam mae tyllau mewn rhai o gerrig Heston Brake?",
-         "Mae tyllau tua troedfedd ar draws wedi’u gwneud yn lletraws drwy ddau o’r cerrig mwyaf, bron gyferbyn â’i gilydd, a alwodd Bagnall-Oakeley yn nodwedd fwyaf hynod y beddrod. Mae Cadw yn cofnodi un maen ar yr ochr ddeheuol â thwll yn syth drwyddo ac un ar yr ochr ogleddol â thwll bron drwyddo."),
+         "Mae tyllau tua throedfedd ar draws wedi’u gwneud yn lletraws drwy ddau o’r cerrig mwyaf, bron gyferbyn â’i gilydd, a alwodd Bagnall-Oakeley yn nodwedd fwyaf hynod y beddrod. Mae Cadw yn cofnodi un maen ar yr ochr ddeheuol â thwll yn syth drwyddo ac un ar yr ochr ogleddol â thwll bron drwyddo."),
         ("What was found at Thornwell?",
          "Part-excavation found a dry-stone revetment and one large and two small stone chambers, one with a porthole, holding human bones, pottery and flint. Cadw describes it as collective burial focused on the ancestors.",
          "Beth a gafwyd yn Thornwell?",
