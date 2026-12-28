@@ -2139,3 +2139,10 @@ EXTRA.update({
 })
 PAGE["place-beddgelert-priory.html"] = "c:Beddgelert from Mynydd Sygun.jpg"
 PAGE["place-ynys-seiriol.html"] = "c:Puffin Island (Ynys Seiriol), Anglesey.JPG"
+
+# Abbeys night 6 (28 Dec 2026): St Mary's Priory, Abergavenny (src/place_long_cathedral_abergavenny_priory.py)
+EXTRA.update({
+    "Abergavenny, St. Mary's Priory Church, Sir William ap Thomas (d.1446) and his wife, Gwladys memorial - geograph.org.uk - 7056808.jpg": ("Michael Garlick", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "Sir William ap Thomas and Gwladys ferch Dafydd Gam, the star of Abergavenny, on their tomb in St Mary’s Priory Church", "Syr Wiliam ap Thomas a Gwladys ferch Dafydd Gam, seren y Fenni, ar eu bedd yn Eglwys Priordy’r Santes Fair"),
+})
+PAGE["place-abergavenny-priory.html"] = "c:Abergavenny, St. Mary's Priory Church, Sir William ap Thomas (d.1446) and his wife, Gwladys memorial - geograph.org.uk - 7056808.jpg"

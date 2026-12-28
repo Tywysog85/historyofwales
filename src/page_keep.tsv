@@ -1335,6 +1335,7 @@ cy/lleoedd/aberfan	7154	39	0	0	7	423	14	1	51	50
 cy/lleoedd/aberffraw	9173	42	2	0	7	417	27	1	32	65
 cy/lleoedd/abergavenny-academy	7246	29	1	0	4	384	9	1	38	55
 cy/lleoedd/abergavenny-castle	7575	35	0	0	10	421	10	1	59	47
+cy/lleoedd/abergavenny-priory	7700	35	0	0	10	490	8	1	69	56
 cy/lleoedd/aberglasney	5196	36	0	0	4	274	10	1	46	26
 cy/lleoedd/aberlleiniog-castle	8747	31	0	0	7	427	10	1	62	47
 cy/lleoedd/aberyscir-castle	4584	24	0	0	10	245	9	1	38	25
@@ -1711,7 +1712,7 @@ cy/lleoedd/llanmelin	6924	40	0	0	7	307	13	1	43	33
 cy/lleoedd/llanrhaeadr	7596	32	0	0	4	398	19	1	51	47
 cy/lleoedd/llansteffan-castle	7161	35	0	0	10	356	12	1	61	31
 cy/lleoedd/llantarnam-abbey	8778	35	0	0	10	565	10	1	61	75
-cy/lleoedd/llanthony	4987	33	1	0	10	214	13	1	24	27
+cy/lleoedd/llanthony	9808	41	2	0	10	631	13	1	73	83
 cy/lleoedd/llantrisant-castle	7063	33	0	0	10	378	10	1	63	36
 cy/lleoedd/llanymddyfri	9335	41	2	0	9	554	9	1	74	65
 cy/lleoedd/llanymynech-hill	5703	32	0	0	7	308	10	1	58	26
@@ -2564,7 +2565,7 @@ cy/oesoedd/britons	7212	66	0	0	7	19	167	1	1	3
 cy/oesoedd/glyndwr	16919	104	0	0	9	565	113	1	46	79
 cy/oesoedd/industrial	14893	220	0	0	6	132	260	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
-cy/oesoedd/medieval	10236	115	0	0	10	9	296	1	1	1
+cy/oesoedd/medieval	10263	115	0	0	10	9	297	1	1	1
 cy/oesoedd/modern	14399	254	0	0	7	9	288	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
@@ -4356,7 +4357,7 @@ en/ages/britons	7681	66	0	0	7	19	167	1	1	3
 en/ages/glyndwr	18174	104	0	0	9	574	113	1	47	80
 en/ages/industrial	15125	220	0	0	6	132	260	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
-en/ages/medieval	10741	115	0	0	10	9	296	1	1	1
+en/ages/medieval	10765	115	0	0	10	9	297	1	1	1
 en/ages/modern	14327	254	0	0	7	9	288	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
@@ -7187,6 +7188,7 @@ en/places/aberfan	7347	39	0	0	7	423	14	1	51	50
 en/places/aberffraw	9970	42	2	0	7	417	27	1	32	65
 en/places/abergavenny-academy	7438	29	1	0	4	384	9	1	38	55
 en/places/abergavenny-castle	8076	35	0	0	10	421	10	1	59	47
+en/places/abergavenny-priory	9081	35	0	0	10	490	8	1	69	56
 en/places/aberglasney	5502	36	0	0	4	274	10	1	46	26
 en/places/aberlleiniog-castle	9364	31	0	0	7	427	10	1	62	47
 en/places/aberyscir-castle	4813	24	0	0	10	245	9	1	38	25
@@ -7563,7 +7565,7 @@ en/places/llanmelin	7277	40	0	0	7	307	13	1	43	33
 en/places/llanrhaeadr	8029	32	0	0	4	398	19	1	51	47
 en/places/llansteffan-castle	7536	35	0	0	10	356	12	1	61	31
 en/places/llantarnam-abbey	9808	35	0	0	10	565	10	1	61	75
-en/places/llanthony	5109	33	1	0	10	214	13	1	24	27
+en/places/llanthony	10261	41	2	0	10	631	13	1	73	83
 en/places/llantrisant-castle	7477	33	0	0	10	378	10	1	63	36
 en/places/llanymddyfri	9908	41	2	0	9	554	9	1	74	65
 en/places/llanymynech-hill	5843	32	0	0	7	308	10	1	58	26

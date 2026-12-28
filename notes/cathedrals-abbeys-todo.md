@@ -42,10 +42,10 @@ Before writing, measure the live page (src/short_reads.words): some were grown t
 - [x] Ynys Seiriol, Puffin Island (new, own page) — 25 Dec, place-ynys-seiriol
 
 ## Priories: 3 on the site, about 15 to add
-- [ ] Ewenny (places/ewenny-priory, 1,369)
-- [ ] Llanthony (places/llanthony, 860)
-- [ ] Penmon (places/penmon, 839)
-- [ ] Brecon Priory (with Brecon Cathedral), Abergavenny, Monmouth, Usk, Chepstow, Goldcliff, Malpas,
+- [x] Ewenny (places/ewenny-priory): already 10+ min with In Brief and FAQ (28 Dec)
+- [x] Llanthony (places/llanthony): rebuilt, 10+ min, 28 Dec
+- [x] Penmon (places/penmon): already 10+ min with In Brief and FAQ (28 Dec)
+- [ ] Brecon Priory (with Brecon Cathedral), Abergavenny (done 28 Dec, place-abergavenny-priory), Monmouth, Usk, Chepstow, Goldcliff, Malpas,
       Kidwelly, Carmarthen, Pembroke (Monkton), Pill, Haverfordwest, St Clears (town page has it), Cardigan, Llangenydd (new)
 - [ ] The friaries, perhaps one page: Llanfaes, Bangor, Rhuddlan, Denbigh, Carmarthen, Cardiff, Brecon, Haverfordwest, Newport
 
