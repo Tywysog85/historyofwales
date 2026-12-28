@@ -1357,6 +1357,7 @@ cy/lleoedd/blaenavon	p7c102560 s0ee29ea7 s23e0c955 s26366449 s2879fa25 s2a6f3437
 cy/lleoedd/blaenllyfni-castle	p82b1eb55 s1e7624f8 s38c49163 s4b18ea69 s5b85b03d s5e5d8b26 s60391637 s7c6b284f s96d89c75 s9e871c37 sbfa14d44 sd8925dc2 sdcd42ee2 sdebaf945 sf3634059 sfef59766
 cy/lleoedd/bleddfa-castle	pccb1aa9a s368a26f7 s3811f0fa s80250647 sb379e708 sc5bef2fe sd2e6b3e8 sd7f97a0d see4abfbd sfa41759c
 cy/lleoedd/bodelwyddan-castle	pf2d095c3 s08ecb3ea s1d35666f s2a4ebcda s2f586d9b s44c91d8f s49eec51b s640b6745 s7375de4d s92e2288d saac6068a se627839a sf1b3615c
+cy/lleoedd/bodnant	pd2f727eb s004ccb56 s43e681f8 sb94c113f sdb14ca92
 cy/lleoedd/bodowyr-chambered-tomb	pa7efc342 s1883cbd9 s29071fe3 s2c713a46 s2cfcaf92 s3ac2c69d s5061b3ab s6bdd8e93 s72d3b8b1 s769afb45 s803c6966 s85feca75 s8a12949e saa1ff803 sac709502 sad739934 sb05cfa87 sb10a7cdf sb72ea215 se322c8ae sfc5b2fb0
 cy/lleoedd/botanic	p747bd81f s0390e77f s104f0aa5 s12c95e59 s21a21642 s3dcbac22 s40f13ff2 s46926c78 s63d002a7 s65fe5d2e s698597ef s7f5b6a09 s8b006472 sb69a1d47 sb6bb0f32 sc5ea957f sde2453d7 se4d61f80 se90d999d sf352de85 sfebf48e1
 cy/lleoedd/braich-y-dinas	s36258b1a s51b70c8a s584df8f8 s5ad3edd9 s6591ced4 s6c443464 s6ebbcccf sa6a622dd scd511813 scd7d07c6 sd58b4472 seecdb901 sf3c99d81
@@ -1825,6 +1826,7 @@ cy/lleoedd/plasmawr	p019b6155 pa5c28269 s0aedd74c s16da8c17 s21335ec9 s418c2dbd 
 cy/lleoedd/pontcysyllte	p05a755ca p22e7f2a2 p674eb4de p8f387c72 pcc380622 pcccf61e4 s16386f26 s175ff28d s1ea684d9 s1f58c6be s2f2470fa s4a35c1a3 s5137ea19 s590d0984 s5ad28e10 s5c3c2853 s6df1cb9d s810b8280 s9aecfbde sa2b19ec9 sa54f3b7b sa879e2f7 saa8ca346 sbaf73160 sd2d499ed se479dec1 se8e60046 sfc0d51a3 sfca50483
 cy/lleoedd/pontnewydd	p23e6fc01 p38ee7103 pd8369ed8 pe203e91f s023584b2 s11203103 s11ac7873 s179e7af7 s26233543 s339644c4 s426e5d4b s45c8dd5e s475b40bf s577c751d s58f942b7 s5984b3b2 s6290f8da s676f456c s6834c651 s6ddddedd s6ef971a5 s9ad980fc sae440d6e sb666bf04 sb8028e5c sbdafa659 sbf18802b sca72ef08 sd6af0364 sdba08d5c sdcd276f5 se6e3618d see829add sf4669e48 sf8d6423b
 cy/lleoedd/pontypridd-old-bridge	p060f8e1f p37cf149e p555bb04f s05daa5d9 s1fc558b6 s272ded1d s3df72a43 s460d589a s49000833 s497a7ec1 s54393535 s5aa99313 s6c04e444 s7152531e s739de940 s75cbd592 s81e0b912 sa9f6b7be saf0ffa02 sb4220080 scbb5b1a1 sd5a278a5 se984a810
+cy/lleoedd/portmeirion	pec4b988c s036f3812 s3a2b37bb s46b0d806 s65f89784 s911e3fc4 s9437d521 sad5f9a5a se06be1e1 se362402c sf0335a7c
 cy/lleoedd/portskewett	s0d03be10 s0fcc7e04 s47e557a7 s57a995bd s60d0b481 s6a90705c s6c06bfa7 s8884d523 s9c357584 sa05474a4 sb8a68b98 se2fbcae8 se59e6c5a sfe75cdba
 cy/lleoedd/powis	p4d8a52cc pcd877d1c s225bcd34 s2a28a8e5 s3ca669ae s4db6445f s50b08b1f s57eeab2e s64b38a5f s6a5bfe62 s939fc0dd s94179ef6 s97a3cd43 s9ac46e15 s9d72a11c sba919ba8 sbb4054c3 sf885772e sfc52738c
 cy/lleoedd/presaddfed-chambered-tomb	p16f1a420 pd17a9276 pf8783a50 s03e460e6 s1883cbd9 s1ff75dad s29071fe3 s3727cb12 s43640c65 s4434c4fd s4a3c9274 s4c801994 s5987864f s5c3465eb s66c49940 s6bdd8e93 s6cdfee82 s6e27a835 s72ebea39 s769afb45 s7bef2ef9 s803c6966 s8f0a0d7b s9a788a82 sa256e25f sb05cfa87 sb10a7cdf sb72ea215
@@ -2352,6 +2354,7 @@ cy/pobl/eileen-beasley	p340dbca9 s1579a786 s2166c9f5 s2a34c893 s344a496b s3d5e82
 cy/pobl/eilian	p1075a92f pb8b472f9 pcf9d1ae1 s30b2770b s463f8eb9 s4ba3c677 s5e5af6b9 s695cc696 s6c19814d s733daa41 sa2724743 saeb41739 sb992d4c1 sbef9b95c
 cy/pobl/einion-ap-gwalchmai	pebda57bc s011b6740 s1678705f s210e2a12 s432a4384 s7c432553 s81789b42 s8a4abb00 s95eb1bdd sa3889f0e saf1472a4 sce09595d sebf330c2 sf15a0ff8
 cy/pobl/einion-frenin	p14217923 p2c229a8f p398665ca s0a93cd83 s183294dc s4ab844a7 s655b150b s74312c80 s81aad6c2 s93fbbac5 sa713db8d sd43e274a se3d2108a se44dc6d6
+cy/pobl/einion-offeiriad	p79c098a0 s1597d0af s207ea71e s45969078 s58364590 s5c683a7d s6798e257 s765ced86 sab6d4616 sb7879fea sc0eb4c9b se74984f5 sf2575c75 sfd986b1b
 cy/pobl/elaeth	p09d0b4e1 p1075a92f p8dcebee0 s029f04ad s1072b151 s120ac69e s31620228 s3d0bea33 s41a4c454 s4445aa9e s45fa942d s578571ff s599f913f s6621b503 s6b8d3975 s733daa41 s8200d991 s87a16f0e s905ba211 sa2e1d9e3 sba9d7da2 sc37ea52b sc7b6c9f3 sdac85948 se5a78a74 sfe83f746
 cy/pobl/elaine-morgan	p6c1deb66 paf95ef5b pe83e5383 s2a48f11d s36b0ecf2 s5ef6f390 s65038770 s6e2f1f90
 cy/pobl/eleanor-de-montfort	p52af27ee p8e9fcead pe6d035a4 pe7765ee7 s134dd709 s5751dea6 s58a00055 s77fa907e s7860cb04 s8780ce53 s8b2820b4 s8dd8b88a s8e934b18 saf0e6ac2 sdb9cb691
@@ -2427,6 +2430,7 @@ cy/pobl/gofan	p12e46e83 p9c0a899e pe0b691a9 s0d46e6da s1996648f s32be0d6a s404fe
 cy/pobl/gofor	p572fd628 pee799f6d s004456d0 s15819dbb s38e3b476 s6d607a4b saa501054 sba282de2 sd2890b7b sf45fc91b sff5e4b99
 cy/pobl/gogfran-gawr	p55bb4191 p79c098a0 p90e806f3 s172cd21b s197a54ca s3c9a4022 s4cbf1503 s5e3ad0d6 s7a13ed69 sa97e2a57 se6cbcb0d sf042c295
 cy/pobl/gormant	p0ade56a3 p5efb4a5e pef0775d7 s0ad190a0 s1e244dff s83afc127 s94a7a53a sa1bea360 sa5456b29 sc2ee9bbd se1cff817 sf71c69a4
+cy/pobl/goronwy-ab-ednyfed	p0b7f6d7c s0ba0340e s1986f7e8 s1d86fcf8 s1ff3f5b1 s432a4384 s5c8999da s60cdc9ac s68989a4d s779ff660 s9d2d1c53 sad363a32 sb7879fea sb84df9bf sc5e3f398 sdb7a77f9 se84b2e5e
 cy/pobl/goronwy-owen	p1b89e570 p3c387eca pafaef594 s02909abb s5264daac sbd2f23c9 sded2e2b8 sf8a6617c
 cy/pobl/goscombe-john	p044388c7 p38ee7103 p8539f07d pe62d4118 s051e8d29 s07130a5e s07802fbd s295b7bfd s333a0b66 s33f12198 s44fcdc05 s4967b772 s4b750e44 s50cd102a s540ddff0 s5bc49fb7 s5cbcfa0c s672a0088 s90866ea8 sa9fd4b45 sb34dcd57 sc002d71d sc394dcd3 sc8460d25 sd1ef6f51 sd4267396 sf69c9b30 sfaab2d56
 cy/pobl/grace-williams	p407a6791 pc20fb569 pccc7dd0f s1b7d7a74 s354a87cd s437e7aa6 s4e4bfe38 s5a54a691 sa8f1c2ec saaad0d50 sbac2f69e sbe92bbd5 sc0d7598f sead41b69 sfc473efe
@@ -2610,6 +2614,7 @@ cy/pobl/john-hughes-yuzovka	p102545a2 p33118c86 s1008a5b3 s3df1adfa s40b1c376 s5
 cy/pobl/john-jones-seryddwr	p6f8c4948 s03790686 s1d002426 s20126dd5 s417b93c7 s50cd102a s60668ccf s85fd07d2 s94483fd6 sa32cf4bf se0ed8ed9 sf6d49fdf sf846b4bc
 cy/pobl/john-meurig-thomas	p78e3dc35 s047fab64 s0642d640 s08786d16 s10e935b2 s3454ba5e s36dcbe75 s37be9d86 s4c491e52 s582297c8 s5c1723c1 s8874c27e sa2b758ed sb77f1a99
 cy/pobl/john-morris-jones	p517eee27 p89b0b627 pea24e1eb s0bc9d73e s169754e5 s21dff8ff s2e695891 s5264daac scd3ac968 sfacecb98
+cy/pobl/john-of-wales	p57c5bda7 s19969c05 s32355f8e s491d24bf s5751dea6 s5c2859a2 s7005d484 s8780ce53 sab2284f5 saf0e6ac2 sbfd553fe se41f1ead sf90d1e76
 cy/pobl/john-penry	pecfbf079 s198dc42b s414fd3b3 s72fb36af sb8dbae1e sd53fbfa1 see0cf1a0 sf0dcae5c sfaace7a5
 cy/pobl/john-poyer	p717917f4 s0dfaaf63 s1635cfbc s1b20220e s211c15f5 s2c12f133 s4a84dd28 s50e43a72 s54bafd90 s70a3945e s7197bf58 s7bd125b0 s876b3bf7 s8a5ca71f s9c927ba9 s9ce1a6e9 saf2c4d8d sb4783d83 sde2c9938 sebdda15d sf7dbb74f
 cy/pobl/john-price	p231a1eec p72ee8431 p7a5e124a s04b8fd20 s06acc0e2 s0820681c s0c41fa6d s15e0fe47 s1f9799f5 s35bc9b8a s4ca3d342 s578571ff s63385bed s67a17dec s7c719036 s7db90c37 s8581aec6 s9aa20bfa s9ae7c52c sa01a7015 sa2cbe797 sb0198214 sc494a914 scdf8c0b2 sdf0347fe se9643858 sf15dfe11 sf7193f61 sf9c3f7c7
@@ -2759,6 +2764,7 @@ cy/pobl/mordaf-hael	p0bb34ad5 p3826a1c6 p95087ee0 s01fae044 s106b0fc4 s19b0471d 
 cy/pobl/mordeyrn	s143762d0 s722a2862 s9659fa52 sa097c288 sa3889f0e scdea9cfc sdcca9faf
 cy/pobl/morfydd-owen	pe70601fb s05e9d427 s117fb4ef s26a48eff s4106f487 s5371eb47 s65a930dc s9fddf3ca scf53edab sddc50e1b
 cy/pobl/morgan-ab-owain	p00815e0c p797b79aa s16a45f24 s17afca8c s1e094d17 s28bac02e s2a3dffe9 s3008ec09 s40324b35 s43979a19 s5253dd9e s535da3e2 s564416ef s57a995bd s5c30dfe8 s5c960e79 s62403081 s6fadb85a s723d9e31 s7c0a8fd5 s80ecd470 s872904ef s8b9dacd3 s99903066 s9c16478d sbd1a2f9f sc13b2f9f sc96d7fd1 sd7df034e sf123a0f9
+cy/pobl/morgan-ap-maredudd	p1fe1fd98 s0418dc23 s133088b8 s1b20be26 s208b7fd6 s228d8bbe s3a47185b s6e0f1e2a s78e4649c s7d83ed58 s7ee92bab s87affa19 sc8dfaa26 sddf3d112 se8b62d3a seabeaf88
 cy/pobl/morgan-hen	p5388239c p572fd628 s10b7982c s1766b570 s243b7b90 s432348aa s514764e2 s7af1a652 s8676c766 s8b960487 s9818d843 s9d1da2ef sa7e2b480 saf86e9f6 sbfcfd853 se45c9127 sf3c51b15
 cy/pobl/morgan-john-rhys	pc74e1aac s627f0890 s74d7818d sf7ae3be5
 cy/pobl/morgan-llwyd	pd6ca4abd s068db7c4 s3bd566d3 s3ee101b2 s433514a5 sc872546a sfa41549e
@@ -5488,6 +5494,7 @@ en/people/eileen-beasley	p340dbca9 s1579a786 s2166c9f5 s2a34c893 s344a496b s3d5e
 en/people/eilian	p1075a92f pb8b472f9 pcf9d1ae1 s30b2770b s463f8eb9 s4ba3c677 s5e5af6b9 s695cc696 s6c19814d s733daa41 sa2724743 saeb41739 sb992d4c1 sbef9b95c
 en/people/einion-ap-gwalchmai	pebda57bc s011b6740 s1678705f s210e2a12 s432a4384 s7c432553 s81789b42 s8a4abb00 s95eb1bdd sa3889f0e saf1472a4 sce09595d sebf330c2 sf15a0ff8
 en/people/einion-frenin	p14217923 p2c229a8f p398665ca s0a93cd83 s183294dc s4ab844a7 s655b150b s74312c80 s81aad6c2 s93fbbac5 sa713db8d sd43e274a se3d2108a se44dc6d6
+en/people/einion-offeiriad	p79c098a0 s1597d0af s207ea71e s45969078 s58364590 s5c683a7d s6798e257 s765ced86 sab6d4616 sb7879fea sc0eb4c9b se74984f5 sf2575c75 sfd986b1b
 en/people/elaeth	p09d0b4e1 p1075a92f p8dcebee0 s029f04ad s1072b151 s120ac69e s31620228 s3d0bea33 s41a4c454 s4445aa9e s45fa942d s578571ff s599f913f s6621b503 s6b8d3975 s733daa41 s8200d991 s87a16f0e s905ba211 sa2e1d9e3 sba9d7da2 sc37ea52b sc7b6c9f3 sdac85948 se5a78a74 sfe83f746
 en/people/elaine-morgan	p6c1deb66 paf95ef5b pe83e5383 s2a48f11d s36b0ecf2 s5ef6f390 s65038770 s6e2f1f90
 en/people/eleanor-de-montfort	p52af27ee p8e9fcead pe6d035a4 pe7765ee7 s134dd709 s5751dea6 s58a00055 s77fa907e s7860cb04 s8780ce53 s8b2820b4 s8dd8b88a s8e934b18 saf0e6ac2 sdb9cb691
@@ -5563,6 +5570,7 @@ en/people/gofan	p12e46e83 p9c0a899e pe0b691a9 s0d46e6da s1996648f s32be0d6a s404
 en/people/gofor	p572fd628 pee799f6d s004456d0 s15819dbb s38e3b476 s6d607a4b saa501054 sba282de2 sd2890b7b sf45fc91b sff5e4b99
 en/people/gogfran-gawr	p55bb4191 p79c098a0 p90e806f3 s172cd21b s197a54ca s3c9a4022 s4cbf1503 s5e3ad0d6 s7a13ed69 sa97e2a57 se6cbcb0d sf042c295
 en/people/gormant	p0ade56a3 p5efb4a5e pef0775d7 s0ad190a0 s1e244dff s83afc127 s94a7a53a sa1bea360 sa5456b29 sc2ee9bbd se1cff817 sf71c69a4
+en/people/goronwy-ab-ednyfed	p0b7f6d7c s0ba0340e s1986f7e8 s1d86fcf8 s1ff3f5b1 s432a4384 s5c8999da s60cdc9ac s68989a4d s779ff660 s9d2d1c53 sad363a32 sb7879fea sb84df9bf sc5e3f398 sdb7a77f9 se84b2e5e
 en/people/goronwy-owen	p1b89e570 p3c387eca pafaef594 s02909abb s5264daac sbd2f23c9 sded2e2b8 sf8a6617c
 en/people/goscombe-john	p044388c7 p38ee7103 p8539f07d pe62d4118 s051e8d29 s07130a5e s07802fbd s295b7bfd s333a0b66 s33f12198 s44fcdc05 s4967b772 s4b750e44 s50cd102a s540ddff0 s5bc49fb7 s5cbcfa0c s672a0088 s90866ea8 sa9fd4b45 sb34dcd57 sc002d71d sc394dcd3 sc8460d25 sd1ef6f51 sd4267396 sf69c9b30 sfaab2d56
 en/people/grace-williams	p407a6791 pc20fb569 pccc7dd0f s1b7d7a74 s354a87cd s437e7aa6 s4e4bfe38 s5a54a691 sa8f1c2ec saaad0d50 sbac2f69e sbe92bbd5 sc0d7598f sead41b69 sfc473efe
@@ -5746,6 +5754,7 @@ en/people/john-hughes-yuzovka	p102545a2 p33118c86 s1008a5b3 s3df1adfa s40b1c376 
 en/people/john-jones-seryddwr	p6f8c4948 s03790686 s1d002426 s20126dd5 s417b93c7 s50cd102a s60668ccf s85fd07d2 s94483fd6 sa32cf4bf se0ed8ed9 sf6d49fdf sf846b4bc
 en/people/john-meurig-thomas	p78e3dc35 s047fab64 s0642d640 s08786d16 s10e935b2 s3454ba5e s36dcbe75 s37be9d86 s4c491e52 s582297c8 s5c1723c1 s8874c27e sa2b758ed sb77f1a99
 en/people/john-morris-jones	p517eee27 p89b0b627 pea24e1eb s0bc9d73e s169754e5 s21dff8ff s2e695891 s5264daac scd3ac968 sfacecb98
+en/people/john-of-wales	p57c5bda7 s19969c05 s32355f8e s491d24bf s5751dea6 s5c2859a2 s7005d484 s8780ce53 sab2284f5 saf0e6ac2 sbfd553fe se41f1ead sf90d1e76
 en/people/john-penry	pecfbf079 s198dc42b s414fd3b3 s72fb36af sb8dbae1e sd53fbfa1 see0cf1a0 sf0dcae5c sfaace7a5
 en/people/john-poyer	p717917f4 s0dfaaf63 s1635cfbc s1b20220e s211c15f5 s2c12f133 s4a84dd28 s50e43a72 s54bafd90 s70a3945e s7197bf58 s7bd125b0 s876b3bf7 s8a5ca71f s9c927ba9 s9ce1a6e9 saf2c4d8d sb4783d83 sde2c9938 sebdda15d sf7dbb74f
 en/people/john-price	p231a1eec p72ee8431 p7a5e124a s04b8fd20 s06acc0e2 s0820681c s0c41fa6d s15e0fe47 s1f9799f5 s35bc9b8a s4ca3d342 s578571ff s63385bed s67a17dec s7c719036 s7db90c37 s8581aec6 s9aa20bfa s9ae7c52c sa01a7015 sa2cbe797 sb0198214 sc494a914 scdf8c0b2 sdf0347fe se9643858 sf15dfe11 sf7193f61 sf9c3f7c7
@@ -5895,6 +5904,7 @@ en/people/mordaf-hael	p0bb34ad5 p3826a1c6 p95087ee0 s01fae044 s106b0fc4 s19b0471
 en/people/mordeyrn	s143762d0 s722a2862 s9659fa52 sa097c288 sa3889f0e scdea9cfc sdcca9faf
 en/people/morfydd-owen	pe70601fb s05e9d427 s117fb4ef s26a48eff s4106f487 s5371eb47 s65a930dc s9fddf3ca scf53edab sddc50e1b
 en/people/morgan-ab-owain	p00815e0c p797b79aa s16a45f24 s17afca8c s1e094d17 s28bac02e s2a3dffe9 s3008ec09 s40324b35 s43979a19 s5253dd9e s535da3e2 s564416ef s57a995bd s5c30dfe8 s5c960e79 s62403081 s6fadb85a s723d9e31 s7c0a8fd5 s80ecd470 s872904ef s8b9dacd3 s99903066 s9c16478d sbd1a2f9f sc13b2f9f sc96d7fd1 sd7df034e sf123a0f9
+en/people/morgan-ap-maredudd	p1fe1fd98 s0418dc23 s133088b8 s1b20be26 s208b7fd6 s228d8bbe s3a47185b s6e0f1e2a s78e4649c s7d83ed58 s7ee92bab s87affa19 sc8dfaa26 sddf3d112 se8b62d3a seabeaf88
 en/people/morgan-hen	p5388239c p572fd628 s10b7982c s1766b570 s243b7b90 s432348aa s514764e2 s7af1a652 s8676c766 s8b960487 s9818d843 s9d1da2ef sa7e2b480 saf86e9f6 sbfcfd853 se45c9127 sf3c51b15
 en/people/morgan-john-rhys	pc74e1aac s627f0890 s74d7818d sf7ae3be5
 en/people/morgan-llwyd	pd6ca4abd s068db7c4 s3bd566d3 s3ee101b2 s433514a5 sc872546a sfa41549e
@@ -6233,6 +6243,7 @@ en/places/blaenavon	p7c102560 s0ee29ea7 s23e0c955 s26366449 s2879fa25 s2a6f3437 
 en/places/blaenllyfni-castle	p82b1eb55 s1e7624f8 s38c49163 s4b18ea69 s5b85b03d s5e5d8b26 s60391637 s7c6b284f s96d89c75 s9e871c37 sbfa14d44 sd8925dc2 sdcd42ee2 sdebaf945 sf3634059 sfef59766
 en/places/bleddfa-castle	pccb1aa9a s368a26f7 s3811f0fa s80250647 sb379e708 sc5bef2fe sd2e6b3e8 sd7f97a0d see4abfbd sfa41759c
 en/places/bodelwyddan-castle	pf2d095c3 s08ecb3ea s1d35666f s2a4ebcda s2f586d9b s44c91d8f s49eec51b s640b6745 s7375de4d s92e2288d saac6068a se627839a sf1b3615c
+en/places/bodnant	pd2f727eb s004ccb56 s43e681f8 sb94c113f sdb14ca92
 en/places/bodowyr-chambered-tomb	pa7efc342 s1883cbd9 s29071fe3 s2c713a46 s2cfcaf92 s3ac2c69d s5061b3ab s6bdd8e93 s72d3b8b1 s769afb45 s803c6966 s85feca75 s8a12949e saa1ff803 sac709502 sad739934 sb05cfa87 sb10a7cdf sb72ea215 se322c8ae sfc5b2fb0
 en/places/botanic	p747bd81f s0390e77f s104f0aa5 s12c95e59 s21a21642 s3dcbac22 s40f13ff2 s46926c78 s63d002a7 s65fe5d2e s698597ef s7f5b6a09 s8b006472 sb69a1d47 sb6bb0f32 sc5ea957f sde2453d7 se4d61f80 se90d999d sf352de85 sfebf48e1
 en/places/braich-y-dinas	s36258b1a s51b70c8a s584df8f8 s5ad3edd9 s6591ced4 s6c443464 s6ebbcccf sa6a622dd scd511813 scd7d07c6 sd58b4472 seecdb901 sf3c99d81
@@ -6701,6 +6712,7 @@ en/places/plasmawr	p019b6155 pa5c28269 s0aedd74c s16da8c17 s21335ec9 s418c2dbd s
 en/places/pontcysyllte	p05a755ca p22e7f2a2 p674eb4de p8f387c72 pcc380622 pcccf61e4 s16386f26 s175ff28d s1ea684d9 s1f58c6be s2f2470fa s4a35c1a3 s5137ea19 s590d0984 s5ad28e10 s5c3c2853 s6df1cb9d s810b8280 s9aecfbde sa2b19ec9 sa54f3b7b sa879e2f7 saa8ca346 sbaf73160 sd2d499ed se479dec1 se8e60046 sfc0d51a3 sfca50483
 en/places/pontnewydd	p23e6fc01 p38ee7103 pd8369ed8 pe203e91f s023584b2 s11203103 s11ac7873 s179e7af7 s26233543 s339644c4 s426e5d4b s45c8dd5e s475b40bf s577c751d s58f942b7 s5984b3b2 s6290f8da s676f456c s6834c651 s6ddddedd s6ef971a5 s9ad980fc sae440d6e sb666bf04 sb8028e5c sbdafa659 sbf18802b sca72ef08 sd6af0364 sdba08d5c sdcd276f5 se6e3618d see829add sf4669e48 sf8d6423b
 en/places/pontypridd-old-bridge	p060f8e1f p37cf149e p555bb04f s05daa5d9 s1fc558b6 s272ded1d s3df72a43 s460d589a s49000833 s497a7ec1 s54393535 s5aa99313 s6c04e444 s7152531e s739de940 s75cbd592 s81e0b912 sa9f6b7be saf0ffa02 sb4220080 scbb5b1a1 sd5a278a5 se984a810
+en/places/portmeirion	pec4b988c s036f3812 s3a2b37bb s46b0d806 s65f89784 s911e3fc4 s9437d521 sad5f9a5a se06be1e1 se362402c sf0335a7c
 en/places/portskewett	s0d03be10 s0fcc7e04 s47e557a7 s57a995bd s60d0b481 s6a90705c s6c06bfa7 s8884d523 s9c357584 sa05474a4 sb8a68b98 se2fbcae8 se59e6c5a sfe75cdba
 en/places/powis	p4d8a52cc pcd877d1c s225bcd34 s2a28a8e5 s3ca669ae s4db6445f s50b08b1f s57eeab2e s64b38a5f s6a5bfe62 s939fc0dd s94179ef6 s97a3cd43 s9ac46e15 s9d72a11c sba919ba8 sbb4054c3 sf885772e sfc52738c
 en/places/presaddfed-chambered-tomb	p16f1a420 pd17a9276 pf8783a50 s03e460e6 s1883cbd9 s1ff75dad s29071fe3 s3727cb12 s43640c65 s4434c4fd s4a3c9274 s4c801994 s5987864f s5c3465eb s66c49940 s6bdd8e93 s6cdfee82 s6e27a835 s72ebea39 s769afb45 s7bef2ef9 s803c6966 s8f0a0d7b s9a788a82 sa256e25f sb05cfa87 sb10a7cdf sb72ea215
