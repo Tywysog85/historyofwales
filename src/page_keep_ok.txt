@@ -254,3 +254,5 @@ en/long-reads/william-jones-monmouth-almshouses | pictures 5->4 | 2026-12-28 | o
 cy/erthyglau/william-jones-elusendai-trefynwy | pictures 5->4 | 2026-12-28 | outside audit, 27 Dec 2026, J31: the card of William Jones the Chartist, a namesake, removed
 en/people/gwyn-thomas | pictures 18->17 | 2026-12-28 | outside audit, 27 Dec 2026, J34: Cwmorthin names another Gwyn Thomas, so its card left this page
 cy/pobl/gwyn-thomas | pictures 18->17 | 2026-12-28 | outside audit, 27 Dec 2026, J34: Cwmorthin names another Gwyn Thomas, so its card left this page
+en/ages/glyndwr | pictures 116->115 | 2026-12-28 | Goronwy ab Ednyfed (died 1268) moved to the Age of Princes, his card with him
+cy/oesoedd/glyndwr | pictures 116->115 | 2026-12-28 | Goronwy ab Ednyfed (died 1268) moved to the Age of Princes, his card with him
