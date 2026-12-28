@@ -417,7 +417,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
                         '<link rel="alternate" type="application/atom+xml" title="Hanes Cymru: beth sy’n newydd a’r dydd hwn (yn Gymraeg)" href="' + base_url + 'feed-cy.xml">\n'
                         '<link rel="alternate" type="application/atom+xml" title="History of Wales: what’s new (in English)" href="' + base_url + 'feed.xml">', 1)
         cy = cy.replace('<a class="btn" href="feed.xml">', '<a class="btn" href="feed-cy.xml" hreflang="cy" type="application/atom+xml">')
-        cy = _cite_cy(cy, name, base_url, h1)
+        cy = _share_cy(_cite_cy(cy, name, base_url, h1), name)
         # Every Cymraeg edition of an old text or a Library chapter now keeps its own address in search, with language
         # links both ways and its own sitemap line (outside audits, 10 and 11 Dec 2026: the 30 Nov rule pointed them to
         # the English page; OWN_WELSH above was the first step, and the second 11 Dec audit asked for all of them).
@@ -426,6 +426,34 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         out["cy/" + name] = cy
     _unique_titles(out, tidy_title)
     return out
+
+
+_PEOPLE_WORDS = re.compile(r"\b(?:the Welsh|the Cymry|Welsh|Cymry|Cymraeg)\b")
+
+
+def _cite_en(en):
+    """The citation names the page as its own heading does when the search title differs only by "Welsh" for "Cymry" or
+    "Cymraeg"; data-keep tells site.js to leave it (outside audit, 27 Dec 2026, J72)."""
+    h1, m = _first(en, r"<h1\b[^>]*>(.*?)</h1>"), re.search(r'<span class="ct-t">([^<]*)</span>', en)
+    title = (_first(en, r"<title>(.*?)</title>") or "").split(" · ")[0].strip()
+    plain = lambda s: _PEOPLE_WORDS.sub("~", re.sub(r"\s+", " ", _html.unescape(s))).casefold()
+    if not (h1 and m) or _html.unescape(h1) == _html.unescape(title) or plain(h1) != plain(title):
+        return en
+    t = _html.escape(_html.unescape(h1), quote=False)
+    return re.sub(r'<span class="ct-t">[^<]*</span>', lambda _: f'<span class="ct-t" data-keep>{t}</span>', en)
+
+
+def cite_en(pages):
+    """Run after the Cymraeg / Cymry rule, which gives the headings their final words."""
+    return {n: _cite_en(t) if isinstance(t, str) and n.endswith(".html") and not n.startswith("cy/") else t for n, t in pages.items()}
+
+
+def _share_cy(cy, name):
+    """The Facebook share link on a Cymraeg page carries the Cymraeg address with no script needed (outside audit, 27 Dec 2026, J20)."""
+    import routes
+    from urllib.parse import quote
+    en, own = (quote(routes.url_for(n), safe="") for n in (name, "cy/" + name))
+    return re.sub(r'(sharer\.php\?u=https%3A%2F%2F[\w.-]+)' + re.escape(en) + '"', lambda m: m.group(1) + own + '"', cy)
 
 
 def _cite_cy(cy, name, base_url, h1):

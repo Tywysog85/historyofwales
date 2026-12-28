@@ -18,9 +18,9 @@ FAQ = {
          "Sut y cafwyd gwybod pwy oedd Glyndwr Michael?",
          "Cafodd Roger Morgan hyd i’w enw yn ffeiliau’r llywodraeth, newydd eu hagor, yn Kew yn 1996. Yn ddiweddarach cafodd yr Athro Denis Smyth femorandwm cyfrinachol gan Ewen Montagu sy’n gweddu i Glyndwr Michael ac nid i forwr a foddodd. Yna ychwanegwyd ei enw at y bedd yn Huelva."),
         ("Where is Glyndwr Michael remembered?",
-         "On a plaque on the war memorial gates at Aberbargoed, put up in 1997, on a bench in Alexandra Gardens in Cardiff, unveiled in 2026, and at his grave in the cemetery of La Soledad in Huelva, where a ceremony is held every April.",
+         "On a plaque added in November 1997 to the war memorial gates at Aberbargoed, on a bench in Alexandra Gardens in Cardiff, unveiled in 2026, and at his grave in the cemetery of La Soledad in Huelva, where a ceremony is held every April.",
          "Ble y cofir am Glyndwr Michael?",
-         "Ar blac ar byrth y gofeb ryfel yn Aberbargod, a osodwyd yn 1997, ar fainc yng Ngerddi Alexandra yng Nghaerdydd, a ddadorchuddiwyd yn 2026, ac wrth ei fedd ym mynwent La Soledad yn Huelva, lle cynhelir seremoni bob mis Ebrill."),
+         "Ar blac a osodwyd ym mis Tachwedd 1997 ar byrth y gofeb ryfel yn Aberbargod, ar fainc yng Ngerddi Alexandra yng Nghaerdydd, a ddadorchuddiwyd yn 2026, ac wrth ei fedd ym mynwent La Soledad yn Huelva, lle cynhelir seremoni bob mis Ebrill."),
     ],
     "story-richard-davies-actor-dowlais.html": [
         ("Who played Mr Price in Please Sir!?",

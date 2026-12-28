@@ -1476,12 +1476,10 @@ CITES["g09-gerald-llanthony"] = dict(
 CITES["g09-guardian-capel"] = dict(
     short=("The Guardian", "The Guardian"), t="A spiritual journey",
     by=("Ben Mallalieu, The Guardian, 3 May 2006", "Ben Mallalieu, The Guardian, 3 Mai 2006"),
-    note=("The monastery and chapel at Capel-y-ffin were built in 1870 by Joseph Leycester Lyne, Father Ignatius; every "
-          "August a pilgrimage, the only Marian pilgrimage in the Anglican calendar, follows the route of the vision seen there "
-          "by three boys; in 1924 the monastery was sold to a religious community led by the artist, stonemason and writer "
+    note=("The monastery and chapel at Capel-y-ffin were built in 1870 by Joseph Leycester Lyne, Father Ignatius; a yearly "
+          "pilgrimage recalls the vision seen there by three boys; in 1924 the monastery was sold to a religious community led by the artist, stonemason and writer "
           "Eric Gill.",
-          "Codwyd y fynachlog a’r capel yng Nghapel-y-ffin yn 1870 gan Joseph Leycester Lyne, y Tad Ignatius; bob mis Awst mae "
-          "pererindod, yr unig bererindod Fair yng nghalendr yr Eglwys Anglicanaidd, yn dilyn llwybr y weledigaeth a welodd "
-          "tri bachgen yno; yn 1924 gwerthwyd y fynachlog i gymuned grefyddol dan arweiniad yr artist, y saer maen a’r awdur "
+          "Codwyd y fynachlog a’r capel yng Nghapel-y-ffin yn 1870 gan Joseph Leycester Lyne, y Tad Ignatius; mae "
+          "pererindod flynyddol yn cofio’r weledigaeth a welodd tri bachgen yno; yn 1924 gwerthwyd y fynachlog i gymuned grefyddol dan arweiniad yr artist, y saer maen a’r awdur "
           "Eric Gill."),
     url="https://www.theguardian.com/travel/2006/may/03/unitedkingdom.onlocationfilminspiredtravel.culturaltrips", lang="en")

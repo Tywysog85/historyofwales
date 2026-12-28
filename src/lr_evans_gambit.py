@@ -68,7 +68,7 @@ P_EN = _own([
     "## How to Give a Man Away",
     "Chess is a battle between two armies of sixteen. In front stand eight pawns, the foot soldiers. Behind them are the pieces, and the game is won by trapping the enemy’s king so that he cannot escape. That is checkmate.",
     "At the start the pieces are shut in behind their own pawns. The first few moves go on letting them out, and every move is precious. The word gambit is from Italian wrestling, and means tripping your man up. In chess it is the offer of a pawn, early on, to gain time.[[blue]]",
-    "The captain’s idea begins as thousands of games did. Each side moves the pawn before the king two squares forward. Each brings out a knight, and then a bishop. After three moves the two armies stand like a man and his reflection in a mirror.[[blue]]",
+    "The captain’s idea begins as thousands of games did. Each side moves the pawn before the king two squares forward. White brings out the knight on the king’s side, and Black brings out the knight on the queen’s side. Then each brings out a bishop.[[blue]]",
     "Then White does something that looks like a mistake. He pushes a pawn from the far side of the board and sets it down right beside Black’s bishop, with nothing to guard it. The bishop can take it for nothing.[[blue]]",
     "If it does, the trap begins to close. White moves the next pawn up one square, and it attacks the bishop. The bishop has to move again. Now White’s pawns go marching into the middle of the board, the king is tucked safely into his corner, and lines are open for the queen and both bishops. White is a pawn short, but the whole of his army is awake and half of Black’s is still in bed.[[blue]]",
     "## Twice Against McDonnell",
@@ -125,7 +125,7 @@ P_CY = _own([
     "## Sut i Roi Dyn i Ffwrdd",
     "Brwydr rhwng dwy fyddin o un ar bymtheg yw gwyddbwyll. Yn y blaen saif wyth gwerinwr, y milwyr traed. Y tu ôl iddynt mae’r darnau mawr, ac enillir y gêm drwy ddal brenin y gelyn fel na all ddianc. Siachmat yw hynny.",
     "Ar y dechrau mae’r darnau wedi eu cau i mewn y tu ôl i’w gwerinwyr eu hunain. Ar eu gollwng allan y treulir y symudiadau cyntaf, ac mae pob symudiad yn werthfawr. O fyd ymaflyd codwm yn yr Eidal y daw’r gair gambit, a’i ystyr yw baglu’ch gwrthwynebydd. Mewn gwyddbwyll, cynnig gwerinwr yn gynnar ydyw, er mwyn ennill amser.[[blue]]",
-    "Mae syniad y capten yn dechrau fel y gwnâi miloedd o gemau. Mae’r ddwy ochr yn symud y gwerinwr o flaen y brenin ddau sgwâr ymlaen. Daw’r ddwy â marchog allan, ac yna esgob. Ar ôl tri symudiad saif y ddwy fyddin fel dyn a’i lun mewn drych.[[blue]]",
+    "Mae syniad y capten yn dechrau fel y gwnâi miloedd o gemau. Mae’r ddwy ochr yn symud y gwerinwr o flaen y brenin ddau sgwâr ymlaen. Daw Gwyn â’r marchog ar ochr y brenin allan, a daw Du â’r marchog ar ochr y frenhines allan. Yna daw’r ddwy ochr ag esgob allan.[[blue]]",
     "Yna mae Gwyn yn gwneud rhywbeth sy’n edrych fel camgymeriad. Mae’n gwthio gwerinwr o ochr bellaf y bwrdd a’i roi i lawr yn union wrth ymyl esgob Du, heb ddim i’w warchod. Gall yr esgob ei gymryd am ddim.[[blue]]",
     "Os gwna, mae’r fagl yn dechrau cau. Mae Gwyn yn symud y gwerinwr nesaf i fyny un sgwâr, ac mae hwnnw’n ymosod ar yr esgob. Rhaid i’r esgob symud eto. Yn awr mae gwerinwyr Gwyn yn gorymdeithio i ganol y bwrdd, y brenin wedi ei swatio’n ddiogel yn ei gornel, a’r llinellau’n agored i’r frenhines a’r ddau esgob. Mae Gwyn werinwr yn brin, ond mae ei fyddin gyfan ar ddihun a hanner byddin Du yn dal yn y gwely.[[blue]]",
     "## Dwywaith yn Erbyn McDonnell",
@@ -159,7 +159,7 @@ P_CY = _own([
     "-> town-milford-haven.html | Aberdaugleddau a’i hanes",
 ])
 
-STORY = dict(id="william-davies-evans-gambit", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
+STORY = dict(id="william-davies-evans-gambit", era="industrial", art="book", mins=11, figs=FIGS, people=[], places=[],
   links=[("town-milford-haven.html", "Milford Haven", "Aberdaugleddau"), ("place-garn-turne-and-the-tombs-of-wolfscastle.html", "Wolfscastle", "Cas-blaidd")],
   en=TITLE, cy=TITLE_CY,
   sumEn="William Davies Evans, born on a Pembrokeshire farm on 27 January 1790, was captain of the mail steamer to Ireland when he thought of the Evans Gambit. The story of the opening that Kasparov and Carlsen still play, told in plain words, and of the coloured lights for ships named on his gravestone.",

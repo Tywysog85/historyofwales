@@ -24,9 +24,9 @@ FAQ = {
          "Pryd y caewyd Priordy Llanddewi Nant Hodni?",
          "Ildiodd y Prior David Kempe ef ar 10 Mawrth 1538, ynghyd â Llanthony Secunda; pedwar canon oedd ar ôl. Aeth ei diroedd i Nicholas Arnold, a daeth yr adeilad y credir mai ei glafdy ydoedd yn eglwys blwyf Dewi Sant."),
         ("What can be seen at Llanthony today?",
-         "The nave arcades, part of the crossing tower and the west front of the great church of about 1175–1220, in Cadw’s care since 1963; the church of St David beside it; and the Abbey Hotel, which keeps the prior’s lodging and the south-west tower.",
+         "The nave arcades, part of the crossing tower and the west front of the great church of about 1175–1220, in state guardianship since 1963 and now in Cadw’s care; the church of St David beside it; and the Abbey Hotel, which keeps the prior’s lodging and the south-west tower.",
          "Beth sydd i’w weld yn Llanddewi Nant Hodni heddiw?",
-         "Arcedau corff yr eglwys, rhan o’r tŵr canol a thalcen gorllewinol yr eglwys fawr o tua 1175–1220, yng ngofal Cadw ers 1963; eglwys Dewi Sant gerllaw; a Gwesty’r Abaty, sy’n cadw llety’r prior a’r tŵr de-orllewinol."),
+         "Arcedau corff yr eglwys, rhan o’r tŵr canol a thalcen gorllewinol yr eglwys fawr o tua 1175–1220, yng ngwarchodaeth y wladwriaeth ers 1963 ac yng ngofal Cadw bellach; eglwys Dewi Sant gerllaw; a Gwesty’r Abaty, sy’n cadw llety’r prior a’r tŵr de-orllewinol."),
     ],
     "place-abergavenny-priory.html": [
         ("Who founded St Mary’s Priory, Abergavenny?",
