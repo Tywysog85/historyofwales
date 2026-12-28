@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-28", "Two reservoirs: Ystradfellte and Lluest-wen", "Dwy gronfa: Ystradfellte a Lluest-wen",
+     "Two new ten-minute pages in English and Cymraeg: the Ystradfellte Reservoir in Fforest Fawr, built by the Neath Rural District Council from 1907 to 1914 with its own railway from Penderyn, and Lluest-wen above Maerdy at the head of the Rhondda Fach, whose dam was saved in the emergency of 1969–1970 when the whole valley pulled together.",
+     "Dwy dudalen deg munud newydd yn Saesneg a Chymraeg: Cronfa Ystradfellte yn Fforest Fawr, a godwyd gan Gyngor Dosbarth Gwledig Castell-nedd rhwng 1907 a 1914 gyda’i rheilffordd ei hun o Benderyn, a Lluest-wen uwchben Maerdy ym mhen y Rhondda Fach, yr achubwyd ei hargae yn argyfwng 1969–1970 pan dynnodd y cwm cyfan at ei gilydd.",
+     "place-ystradfellte-reservoir.html"),
 ("2026-12-28", "Castell y Blaidd: the Page Has Grown", "Castell y Blaidd: Mae’r Dudalen wedi Tyfu", "The page on Castell y Blaidd has grown: the wolf’s castle on the hills of Maelienydd, the line of Blaidd, and Cadwallon ap Madog, cousin of the Lord Rhys, who ruled these uplands when Abbey Cwmhir was refounded in 1176.", "Mae’r dudalen ar Gastell y Blaidd wedi tyfu: castell y blaidd ar fryniau Maelienydd, llinach Blaidd, a Chadwallon ap Madog, cefnder yr Arglwydd Rhys, a reolai’r ucheldir hwn pan ailsefydlwyd Cwm Hir yn 1176.", "place-castell-y-blaidd.html"),
 ("2026-12-28", "Castell Prysor: the Page Has Grown", "Castell Prysor: Mae’r Dudalen wedi Tyfu", "The page on Castell Prysor has grown: a rare castle mound of stone in Cwm Prysor, thought to be a court of the princes of Gwynedd and the home of the chief forester of the Forest of Snowdon.", "Mae’r dudalen ar Gastell Prysor wedi tyfu: tomen gastell brin o gerrig yng Nghwm Prysor, y credir ei bod yn llys i dywysogion Gwynedd ac yn gartref i brif fforestwr Fforest Eryri.", "place-castell-prysor.html"),
 ("2026-12-28", "Castell Pistog: the Page Has Grown", "Castell Pistog: Mae’r Dudalen wedi Tyfu", "The page on Castell Pistog has grown: the mound by the church of St David at Bangor Teifi, in Gwinionydd, on the river the Lord Rhys won back, which his son Maelgwn received at Aberdyfi in 1216.", "Mae’r dudalen ar Gastell Pistog wedi tyfu: y domen wrth eglwys Dewi Sant ym Mangor Teifi, yng Ngwinionydd, ar yr afon a enillodd yr Arglwydd Rhys yn ôl, cwmwd a gafodd ei fab Maelgwn yn Aberdyfi yn 1216.", "place-castell-pistog.html"),
@@ -6134,6 +6138,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-28|place-ystradfellte-reservoir.html": ['places/ystradfellte-reservoir', 'places/lluest-wen'],
     "story-origins-of-hay.html": ['long-reads/origins-of-hay', 'long-reads/penderyn-rectors'],
     "2026-12-27|person-llywelyn-ap-gruffudd.html|Twelve Medieval Pages: New Finds from the Old Records": ['people/llywelyn-ap-gruffudd', 'people/gruffudd-llwyd', 'people/owain-glyndwr', 'people/llywelyn-bren', 'people/rhys-ap-maredudd', 'people/eleanor-de-montfort', 'long-reads/welsh-in-flanders-1297', 'events/madog-ap-llywelyns-revolt', 'battles/castell-y-bere', 'places/harlech', 'places/cantref-maelienydd', 'towns/gresford'],
     "2026-12-26|person-saints-of-cardiff-and-gwent.html": ['people/saints-of-cardiff-and-gwent', 'people/saints-of-brycheiniog', 'people/saints-of-anglesey', 'people/saints-of-gower-and-glamorgan', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],

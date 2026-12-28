@@ -1,0 +1,12 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for the dams and reservoirs written on 28 December 2026."""
+BRIEF = {
+  "place-ystradfellte-reservoir.html": dict(
+      en="The Ystradfellte Reservoir lies at the head of the Afon Dringarth on the moor of Fforest Fawr, above the village of Ystradfellte. The Ystradfellte Water Act received the Royal Assent on 8 August 1902, and the Neath Rural District Council built the reservoir between 1907 and 1914. Seven miles of railway were laid from Penderyn, crossing the Hepste on a wooden viaduct 50 feet high. The earth dam is 920 feet long and 114 feet high. Today the reservoir is part of Dŵr Cymru’s supply.",
+      cy="Mae Cronfa Ystradfellte ym mhen afon Dringarth ar rostir Fforest Fawr, uwchben pentref Ystradfellte. Cafodd Deddf Dŵr Ystradfellte y Cydsyniad Brenhinol ar 8 Awst 1902, a chododd Cyngor Dosbarth Gwledig Castell-nedd y gronfa rhwng 1907 a 1914. Gosodwyd saith milltir o reilffordd o Benderyn, gan groesi Hepste ar draphont bren 50 troedfedd o uchder. Mae’r argae pridd yn 920 troedfedd o hyd a 114 troedfedd o uchder. Heddiw mae’r gronfa’n rhan o gyflenwad Dŵr Cymru.",
+      about=dict(events=[("Ystradfellte Water Act receives the Royal Assent", "1902", "Westminster"), ("Ystradfellte Reservoir finished", "1914", "Ystradfellte")], homeLocation=["Ystradfellte"])),
+  "place-lluest-wen.html": dict(
+      en="Lluest-wen is a reservoir at the head of the Rhondda Fach above Maerdy, built in the 1890s behind an earth dam about 25 m high and holding about 242 million gallons. On 23 December 1969 a hole opened in the top of the dam under a horse and rider. About 350 vulnerable people were moved and seven schools closed while the water was lowered 9.1 m in twenty days; the all-clear came on 25 January 1970. Dŵr Cymru gave it a new £9 million spillway in 2020–2022.",
+      cy="Cronfa ym mhen y Rhondda Fach uwchben Maerdy yw Lluest-wen, a godwyd yn yr 1890au y tu ôl i argae pridd tua 25 m o uchder sy’n dal tua 242 miliwn galwyn. Ar 23 Rhagfyr 1969 agorodd twll ym mhen yr argae dan geffyl a’i farchog. Symudwyd tua 350 o bobl fregus a chaewyd saith ysgol tra gostyngwyd y dŵr 9.1 m mewn ugain diwrnod; daeth y neges fod y perygl drosodd ar 25 Ionawr 1970. Rhoddodd Dŵr Cymru orlifan newydd £9 miliwn iddi yn 2020–2022.",
+      about=dict(events=[("The Lluest-wen dam emergency", "1970", "Maerdy"), ("New spillway built", "2022", "Maerdy")], homeLocation=["Maerdy"])),
+}
