@@ -136,6 +136,8 @@ import people2rf as _RF
 ALL = ALL + _RF.PEOPLE  # Rhirid Flaidd, lord in Penllyn, patron of Cynddelw, 23 December 2026 (src/people2rf.py)
 import people2gr as _GR
 ALL = ALL + _GR.PEOPLE  # Gwenllian ferch Rhys, wife of Ednyfed Fychan, 23 December 2026 (src/people2gr.py)
+import people2md as _MD
+ALL = ALL + _MD.PEOPLE  # Mared ferch Gruffudd, sister of Llywelyn ap Gruffudd, 28 December 2026 (src/people2md.py)
 import people2z as _Z
 ALL = ALL + _Z.PEOPLE  # Thomas Stephens, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews, David Jones, Dictionary research of 7 December 2026 (src/people2z.py)
 import people2t as _T

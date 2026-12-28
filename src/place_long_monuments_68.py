@@ -322,6 +322,8 @@ LONG["carreg-bica-and-the-standing-stones-of-neath-and-margam"] = _page([
      "-> place-maen-llia-standing-stone.html | Maen Hir Maen Llia"),
     ("-> story-stones.html | The Standing Stones of Wales",
      "-> story-stones.html | Meini Hirion Cymru"),
+    ("-> place-carved-stones-of-court-herbert-llanmihangel-and-tarren-deusant.html | Carved Stones of Court Herbert, Llanmihangel and Tarren Deusant",
+     "-> place-carved-stones-of-court-herbert-llanmihangel-and-tarren-deusant.html | Cerrig Cerfiedig Court Herbert, Llanfihangel a Tharren Deusant"),
 ])
 
 PLACES = [
