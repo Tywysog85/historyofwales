@@ -72,6 +72,7 @@ LONG["madog-ap-llywelyn"] = dict(
         "Madog’s own words survive in one letter, and his name in the records of a lordship court and the king’s pay rolls. But they are enough to show a prince of the line of Aberffraw who, twelve years after Cilmeri, called himself Prince of Wales and lord of Snowdonia, took the king’s new capital in the north, and held a whole winter against Edward I himself.[[cite:g46-hnn-penmachno,ca-morris,pg-madog-dwb]]",
         "Walk Caernarfon’s town walls today and you walk the walls rebuilt in haste after his rising. Drive west from Welshpool and you pass the farms that still bear the name of Moydog, where his army made its stand.[[cite:g23-cadw-caernarfon-walls,bt3-coflein-moydog]]",
         "-> battle-caernarfon-taken.html | Caernarfon taken, 1294",
+        "-> person-morgan-ap-maredudd.html | Morgan ap Maredudd, who led the rising in Glamorgan",
         "-> place-caernarfon.html | The whole story of Castell Caernarfon",
     ],
     cy=[
@@ -137,6 +138,7 @@ LONG["madog-ap-llywelyn"] = dict(
         "Mae geiriau Madog ei hun wedi goroesi mewn un llythyr, a’i enw yng nghofnodion llys arglwyddiaeth ac yn rholiau cyflog y brenin. Ond maent yn ddigon i ddangos tywysog o linach Aberffraw a alwodd ei hun, ddeuddeng mlynedd wedi Cilmeri, yn Dywysog Cymru ac yn arglwydd Eryri, a gipiodd brifddinas newydd y brenin yn y gogledd, ac a ddaliodd aeaf cyfan yn erbyn Edward I ei hun.[[cite:g46-hnn-penmachno,ca-morris,pg-madog-dwb]]",
         "Cerddwch furiau tref Caernarfon heddiw ac rydych yn cerdded y muriau a ailgodwyd ar frys wedi ei wrthryfel. Teithiwch i’r gorllewin o’r Trallwng ac rydych yn mynd heibio i’r ffermydd sy’n dal i ddwyn enw Moydog, lle safodd ei fyddin.[[cite:g23-cadw-caernarfon-walls,bt3-coflein-moydog]]",
         "-> battle-caernarfon-taken.html | Cipio Caernarfon, 1294",
+        "-> person-morgan-ap-maredudd.html | Morgan ap Maredudd, a arweiniodd y gwrthryfel ym Morgannwg",
         "-> place-caernarfon.html | Hanes llawn Castell Caernarfon",
     ],
 )

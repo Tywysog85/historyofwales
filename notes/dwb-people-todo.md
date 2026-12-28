@@ -24,10 +24,10 @@ Done entries (with live addresses) moved word for word to `notes/archive/dwb-peo
 
 ## Tier 2: important
 
-- [ ] Goronwy ab Ednyfed (d. 1268): seneschal of Llywelyn ap Gruffudd
-- [ ] Morgan ap Maredudd (fl. 1294): leader in Glamorgan in 1294
-- [ ] John of Wales (Johannes Wallensis) (d. c. 1285): Franciscan scholar
-- [ ] Einion Offeiriad (d. 1349): author of the bardic grammar
+- [x] Goronwy ab Ednyfed (d. 1268): seneschal of Llywelyn ap Gruffudd (/en/people/goronwy-ab-ednyfed, 28 Dec)
+- [x] Morgan ap Maredudd (fl. 1294): leader in Glamorgan in 1294 (/en/people/morgan-ap-maredudd, 28 Dec)
+- [x] John of Wales (Johannes Wallensis) (d. c. 1285): Franciscan scholar (/en/people/john-of-wales, 28 Dec)
+- [x] Einion Offeiriad (d. 1349): author of the bardic grammar (/en/people/einion-offeiriad, 28 Dec)
 - [ ] Dafydd Ddu Hiraddug (d. 1371): poet and grammarian
 - [ ] Gruffudd Gryg (fl. 1340–1380): poet
 - [ ] Llywelyn Goch ap Meurig Hen (fl. 1350–1390): poet

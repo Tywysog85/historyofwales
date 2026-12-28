@@ -268,3 +268,5 @@ en/people/thomas-jones-pencerrig | pictures 17->16 | 2026-12-28 | outside audit,
 cy/pobl/thomas-jones-pencerrig | pictures 17->16 | 2026-12-28 | outside audit, 27 Dec 2026, J78: the timeline card of Twm Siôn Cati, a namesake, removed
 en/people/lewis-jones-rugby | source g33-dp-lewisjones, source g33-pcw-lewisjones, source g41-gov-fmpatagonia, source pi-ljp-dwb, source wl-dwb-edwyn, source wl-merco-2005 | 2026-12-28 | outside audit, 27 Dec 2026, J78: the sources of those five cards, all on Lewis Jones of Patagonia
 cy/pobl/lewis-jones-rugby | source g33-dp-lewisjones, source g33-pcw-lewisjones, source g41-gov-fmpatagonia, source pi-ljp-dwb, source wl-dwb-edwyn, source wl-merco-2005 | 2026-12-28 | outside audit, 27 Dec 2026, J78: the sources of those five cards, all on Lewis Jones of Patagonia
+en/ages/glyndwr | pictures 116->115 | 2026-12-28 | Goronwy ab Ednyfed (died 1268) moved to the Age of Princes, his card with him
+cy/oesoedd/glyndwr | pictures 116->115 | 2026-12-28 | Goronwy ab Ednyfed (died 1268) moved to the Age of Princes, his card with him
