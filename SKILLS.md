@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Cadw scheduled monuments and Gazette text from the cloud** (28 Dec 2026, dams): monument reports open at `https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=<Cadw id>` (listed buildings use `reports/listedbuilding/`); London Gazette `data.pdf` pages have a text layer, so `pdftotext` reads them (two columns interleave; render with `pdftoppm -r 150 -png` to check).
 
 - **Short site-name titles are not weak (27 Dec 2026).** `src/seo.py` `tidy_title` adds " · History of Wales" and drops it only past 60 characters, so a short sharp title keeps the ending by design. When auditing titles, count only bare names as weak; a list of visited pages with real gaps is in `/mnt/project-files/searched-pages/visited-gaps.txt`.
 - **Woven page lost old sources** (27 Dec): a grown page must carry every fact of its old `five_*.py` `ADD["place:<id>"]` top-up (grep `src/five_*.py` first), or keep-info stops the build ("source f26c-… gone"); weave those lines in EN+CY (Clynnog, PR to follow), never allow-list them
