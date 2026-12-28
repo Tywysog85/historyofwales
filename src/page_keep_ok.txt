@@ -254,3 +254,17 @@ en/long-reads/william-jones-monmouth-almshouses | pictures 5->4 | 2026-12-28 | o
 cy/erthyglau/william-jones-elusendai-trefynwy | pictures 5->4 | 2026-12-28 | outside audit, 27 Dec 2026, J31: the card of William Jones the Chartist, a namesake, removed
 en/people/gwyn-thomas | pictures 18->17 | 2026-12-28 | outside audit, 27 Dec 2026, J34: Cwmorthin names another Gwyn Thomas, so its card left this page
 cy/pobl/gwyn-thomas | pictures 18->17 | 2026-12-28 | outside audit, 27 Dec 2026, J34: Cwmorthin names another Gwyn Thomas, so its card left this page
+en/people/lewis-jones-rugby | words 9499->8225 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
+en/people/lewis-jones-rugby | citations 844->786 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
+en/people/lewis-jones-rugby | pictures 22->17 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
+en/people/lewis-jones-rugby | claims 116->111 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
+en/people/lewis-jones-rugby | sources 100->92 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
+cy/pobl/lewis-jones-rugby | words 9233->7987 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
+cy/pobl/lewis-jones-rugby | citations 844->786 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
+cy/pobl/lewis-jones-rugby | pictures 22->17 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
+cy/pobl/lewis-jones-rugby | claims 116->111 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
+cy/pobl/lewis-jones-rugby | sources 100->92 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
+en/people/thomas-jones-pencerrig | pictures 17->16 | 2026-12-28 | outside audit, 27 Dec 2026, J78: the timeline card of Twm Siôn Cati, a namesake, removed
+cy/pobl/thomas-jones-pencerrig | pictures 17->16 | 2026-12-28 | outside audit, 27 Dec 2026, J78: the timeline card of Twm Siôn Cati, a namesake, removed
+en/people/lewis-jones-rugby | source g33-dp-lewisjones, source g33-pcw-lewisjones, source g41-gov-fmpatagonia, source pi-ljp-dwb, source wl-dwb-edwyn, source wl-merco-2005 | 2026-12-28 | outside audit, 27 Dec 2026, J78: the sources of those five cards, all on Lewis Jones of Patagonia
+cy/pobl/lewis-jones-rugby | source g33-dp-lewisjones, source g33-pcw-lewisjones, source g41-gov-fmpatagonia, source pi-ljp-dwb, source wl-dwb-edwyn, source wl-merco-2005 | 2026-12-28 | outside audit, 27 Dec 2026, J78: the sources of those five cards, all on Lewis Jones of Patagonia
