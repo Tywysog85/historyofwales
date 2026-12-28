@@ -293,6 +293,7 @@ SEE = {
     "arthur-prince-of-wales": ["harri-tudur", "john-wynn-gwydir"],
     "harri-tudur": ["arthur-prince-of-wales"],
     "gwladus-ddu": ["llywelyn-fawr", "gruffudd-ap-llywelyn-fawr"],
+    "mared-ferch-gruffudd": ["llywelyn-ap-gruffudd", "gruffudd-ap-llywelyn-fawr", "gruffudd-ap-madog", "dafydd-ap-gruffudd", "gwenllian-ferch-llywelyn"],   # src/people2md.py (28 Dec 2026)
     "llywelyn-fawr": ["gwladus-ddu"],
     "john-wynn-gwydir": ["william-morgan", "arthur-prince-of-wales"],
     "gareth-jones": ["paul-robeson", "lloyd-george"],

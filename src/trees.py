@@ -89,6 +89,10 @@ GWYNEDD = T("Merfyn Frych", "d. 844", ("King of Gwynedd", "Brenin Gwynedd"),
                 ("Only child of the last prince. She was taken as a baby to the priory of Sempringham in Lincolnshire, and lived there all her life. Wales remembers her today.",
                  "Unig blentyn y tywysog olaf. Fe’i cymerwyd yn faban i briordy Sempringham yn Swydd Lincoln, a bu fyw yno weddill ei hoes. Mae Cymru’n ei chofio heddiw."),
                 id="gwenllian-ferch-llywelyn")]),
+             T("Mared ferch Gruffudd", "d. c. 1298", ("Lady of Bromfield", "Arglwyddes Maelor Gymraeg"),
+               ("Married Madog ap Gruffudd of Powys Fadog. She defended her sons’ inheritance and her own lands before the courts of the king and of the prince.",
+                "Priododd Fadog ap Gruffudd o Bowys Fadog. Amddiffynnodd etifeddiaeth ei meibion a’i thiroedd ei hun gerbron llysoedd y brenin a’r tywysog."),
+               P("mared-ferch-gruffudd"), id="mared-ferch-gruffudd", goto=("madog-ap-gruffudd-maelor-gymraeg", "Her husband, in the Powys tree", "Ei gŵr, yng nghoeden Powys")),
              T("Rhodri ap Gruffudd", "d. c. 1315", kids=[
               T("Tomas ap Rhodri", "d. 1363", kids=[
                T("Owain Lawgoch", "c. 1330–1378", ("Rightful Prince of Wales", "Tywysog Cymru drwy hawl"),
@@ -187,7 +191,9 @@ POWYS = T("Bleddyn ap Cynfyn", "d. 1075", ("King of Gwynedd and Powys", "Brenin 
     T("Madog ap Gruffudd Maelor", "d. 1236", ("Prince of Powys Fadog", "Tywysog Powys Fadog"),
       ("Founded the Cistercian abbey of Glyn y Groes (Valle Crucis) near Llangollen in 1201.", "Sefydlodd abaty Sistersaidd Glyn y Groes ger Llangollen yn 1201."), crown=True, kids=[
      T("Gruffudd ap Madog", "d. 1269", ("Prince of Powys Fadog", "Tywysog Powys Fadog"), ("Built the castle of Dinas Brân above Llangollen.", "Cododd gastell Dinas Brân uwchben Llangollen."), crown=True, kids=[
-      T("Madog ap Gruffudd", "d. 1277", ("Prince of Powys Fadog", "Tywysog Powys Fadog"), crown=True),
+      T("Madog ap Gruffudd", "d. 1277", ("Prince of Powys Fadog", "Tywysog Powys Fadog"),
+        ("Married Mared, sister of Llywelyn ap Gruffudd.", "Gŵr Mared, chwaer Llywelyn ap Gruffudd."), crown=True,
+        id="madog-ap-gruffudd-maelor-gymraeg", goto=("mared-ferch-gruffudd", "Mared, in the Gwynedd tree", "Mared, yng nghoeden Gwynedd")),
       T("Gruffudd Fychan", "d. 1289", ("Lord of Glyndyfrdwy", "Arglwydd Glyndyfrdwy"), crown=True, kids=[
        T(("Two generations", "Dwy genhedlaeth"), note=("Madog Crypl and Gruffudd of Rhuddallt, lords of Glyndyfrdwy.", "Madog Crypl a Gruffudd o Ruddallt, arglwyddi Glyndyfrdwy."), gap=True, id="glyndyfrdwy", kids=[
         T("Gruffudd Fychan ap Gruffudd", "d. c. 1370", ("Lord of Glyndyfrdwy and Cynllaith", "Arglwydd Glyndyfrdwy a Chynllaith"),
