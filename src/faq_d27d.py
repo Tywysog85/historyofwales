@@ -15,7 +15,7 @@ FAQ = {
         ("What did he build at Hankow?",
          "From 1861 Hankow, now part of Wuhan, was his base. He baptized his first convert there in 1862 and opened the first chapel in 1863, the first school in 1864 and the first hospital in 1866, and helped to found Wuhan’s Union Hospital, which marked its 150th anniversary in 2016.",
          "Beth a adeiladodd yn Hankow?",
-         "O 1861 Hankow, sydd bellach yn rhan o Wuhan, oedd ei gartref. Bedyddiodd y cyntaf o’i ddychweledigion yno yn 1862 ac agorodd y capel cyntaf yn 1863, yr ysgol gyntaf yn 1864 a’r ysbyty cyntaf yn 1866, a helpodd i sefydlu Ysbyty Undeb Wuhan, a ddathlodd ei 150 mlwyddiant yn 2016."),
+         "O 1861 Hankow, sydd bellach yn rhan o Wuhan, oedd ei gartref. Bedyddiodd y cyntaf o’i ddychweledigion yno yn 1862 ac agorodd y capel cyntaf yn 1863, yr ysgol gyntaf yn 1864 a’r ysbyty cyntaf yn 1866, a helpodd i sefydlu Ysbyty Undeb Wuhan, a ddathlodd ei ben-blwydd yn 150 oed yn 2016."),
         ("How is Griffith John remembered?",
          "He was buried at Sketty after a funeral at Ebenezer attended by more than 2,000 people. Swansea Museum keeps his bust, a blue plaque marks Ebenezer chapel, and his statue stands outside Wuhan’s Union Hospital.",
          "Sut y cofir Griffith John?",

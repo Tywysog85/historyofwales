@@ -260,7 +260,7 @@ EVENTS = [
   0, "penfro", ""),
  ("tudor", 1650, 0, 1653, "02-22", "The Propagation Act", "Y Ddeddf Taenu’r Efengyl",
   "Parliament passes the Act for the better Propagation and Preaching of the Gospel in Wales. Morgan Llwyd and Vavasor Powell are among the approvers, and travelling preachers go out across Wales.",
-  "Mae’r Senedd yn pasio’r Ddeddf er Taenu a Phregethu’r Efengyl yn well yng Nghymru. Mae Morgan Llwyd a Vavasor Powell ymhlith y profwyr, ac mae pregethwyr teithiol yn mynd allan ar draws Cymru.",
+  "Mae’r Senedd yn pasio’r Ddeddf er Taenu a Phregethu’r Efengyl yn well yng Nghymru. Mae Morgan Llwyd a Vavasor Powell ymhlith y cymeradwywyr, ac mae pregethwyr teithiol yn mynd allan ar draws Cymru.",
   0, "", ""),
  ("tudor", 1662, 0, 0, "08-24", "The Act of Uniformity", "Deddf Unffurfiaeth",
   "Ministers who will not accept the Book of Common Prayer by St Bartholomew’s Day lose their livings. From the Puritans put out of the churches of Wales come the meeting houses and, in time, the chapels.",

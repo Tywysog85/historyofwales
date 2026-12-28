@@ -48,7 +48,7 @@ FAQ = {
         ("Was Guto’r Glyn a soldier?",
          "Yes. In 1441 ‘Gitto Glyn’ was mustered as an archer in the army that Richard, duke of York, took to Normandy, and his poems tell of an earlier campaign there in 1436. All his life he thought of himself as a soldier-poet.",
          "Oedd Guto’r Glyn yn filwr?",
-         "Oedd. Yn 1441 mwstrwyd ‘Gitto Glyn’ yn saethwr yn y fyddin a aeth Richard, dug Iorc, i Normandi, ac mae ei gerddi’n sôn am ymgyrch gynharach yno yn 1436. Drwy ei oes ystyriai ei hun yn filwr-fardd."),
+         "Oedd. Yn 1441 mwstrwyd ‘Gitto Glyn’ yn saethwr yn y fyddin a aeth i Normandi dan arweiniad Richard, dug Iorc, ac mae ei gerddi’n sôn am ymgyrch gynharach yno yn 1436. Drwy ei oes ystyriai ei hun yn filwr-fardd."),
         ("What did he ask of William Herbert?",
          "After Herbert took Harlech in 1468, Guto begged him to be merciful to the men of Gwynedd, not to give their offices to Englishmen, and to bring all Wales together: ‘Dwg Forgannwg a Gwynedd, / Gwna’n un o Gonwy i Nedd’.",
          "Beth a ofynnodd i Wiliam Herbert?",

@@ -23,6 +23,7 @@ The Welsh is printed in the spelling of the old edition it comes from, mending o
 import glob
 import importlib.util
 import os
+import re
 
 import welshtexts_full as _FULL
 from poembox import full
@@ -65,7 +66,7 @@ for _f in sorted(glob.glob(os.path.join(_DIR, "pp_*.py"))):
                       sumEn=p["sumEn"], sumCy=p["sumCy"], kept=p["kept"], pic=p["pic"]))
     if p.get("button"):   # a page whose boxes are parts of one poem says so (outside audit, 28 Dec 2026, J84)
         _FULL.BUTTON[_id] = tuple(p["button"])
-    nl = sum(1 for q in p["poems"] for x in q["welsh"] if x)
+    nl = sum(1 for q in p["poems"] for x in q["welsh"] if x and not re.fullmatch(r"[IVXLC]+\.?", x.strip()))   # part numbers are not lines (outside audit, 28 Dec 2026, J229)
     _eng = bool(p["poems"]) and all(q.get("olang") == "en" for q in p["poems"])
     if p["poems"]:
         pen = [f"|| Poet | {p['poetEn']}", f"|| Poems | {len(p['poems'])} poems, {nl} lines in {"English" if _eng else "Welsh"}"]

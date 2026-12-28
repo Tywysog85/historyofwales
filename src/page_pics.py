@@ -134,7 +134,7 @@ PICS = {
              'Muriau cerrig Tre’r Ceiri ar yr Eifl, gan edrych tua Nefyn, tynnwyd 2023', 6000, 4000)),
     ],
     "battle-the-vyrnwy.html": [
-        ("though Edward Charlton and his garrison held the castle", "Gwelodd y Trallwng ef eto yr haf hwnnw.",
+        ("Edward Charlton and his garrison held Powis Castle", "Gwelodd y Trallwng ef eto yr haf hwnnw.",
          fig('Powis Castle, Welshpool - geograph.org.uk - 5814481.jpg', 'Brian Deegan', SA2,
              'Powis Castle at Welshpool, the castle Edward Charlton held in 1401, photographed 2018',
              'Castell Powys yn y Trallwng, y castell a ddaliodd Edward Charlton yn 1401, tynnwyd 2018', 1500, 1000)),

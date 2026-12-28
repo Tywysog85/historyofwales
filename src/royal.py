@@ -329,7 +329,7 @@ REALMS = [
    R(500, "fl. c. 500", "Gwynllyw", "King and saint, father of Saint Cadog. Gwynllŵg and the cathedral of Newport, St Woolos, bear his name.", "Brenin a sant, tad Sant Cadog. Mae Gwynllŵg ac eglwys gadeiriol Casnewydd, Sant Gwynllyw, yn dwyn ei enw."),
    R(530, "c. 497–c. 580", "Cadog", "Prince of Glywysing who chose the church. He founded the great school at Llancarfan and is honoured as a saint.", "Tywysog Glywysing a ddewisodd yr eglwys. Sefydlodd yr ysgol fawr yn Llancarfan ac fe’i hanrhydeddir yn sant.", P("cadog")),
    H("The line of Tewdrig", "Llinach Tewdrig"),
-   R(600, "fl. c. 600", "Tewdrig ap Llywarch", "Saint and king, who died defending Gwent at the ford on the Wye.", "Sant a brenin, a fu farw’n amddiffyn Gwent wrth y rhyd ar afon Gwy."),
+   R(600, "fl. c. 600", "Tewdrig ap Llywarch", "Saint and king, mortally wounded defending Gwent at the ford on the Wye. He died at Mathern.", "Sant a brenin a glwyfwyd yn angheuol wrth amddiffyn Gwent wrth y rhyd ar afon Gwy. Bu farw ym Matharn."),
    R(625, "fl. c. 625", "Meurig ap Tewdrig", MEURIG_EN, MEURIG_CY),
    R(540, "c. 503–579", "Athrwys ap Meurig (Arthur)", ATHRWYS_EN, ATHRWYS_CY, P("arthur")),
    R(665, "fl. c. 665–710", "Morgan Mwynfawr ab Athrwys", MORGAN_EN, MORGAN_CY),

@@ -35,8 +35,8 @@ FAQ = {
          "Beth oedd ei gân enwocaf?",
          "If I Ruled the World, a ganodd yn y sioe gerdd Pickwick yn 1963. Bu’n llwyddiant recordio ar unwaith, a rhedodd y sioe am ddwy flynedd yn y West End a mynd i Broadway."),
         ("How is Harry Secombe remembered in Swansea?",
-         "On 27 March 2004 his brother Fred and his widow Lady Myra unveiled a blue plaque to him at St Thomas parish church in Swansea, where he had sung as a chorister, the first of its kind in Wales. His family also gave his archive to the National Library of Wales.",
+         "On 27 March 2004 his brother Fred and his widow Lady Myra unveiled a blue plaque to him at St Thomas parish church in Swansea, where he had sung as a chorister, the Heritage Foundation’s first blue plaque in Wales. His family also gave his archive to the National Library of Wales.",
          "Sut y cofir Harry Secombe yn Abertawe?",
-         "Ar 27 Mawrth 2004 dadorchuddiodd ei frawd Fred a’i weddw y Fonesig Myra blac glas iddo yn eglwys blwyf St Thomas yn Abertawe, lle bu’n gôr-fachgen, y cyntaf o’i fath yng Nghymru. Rhoddodd ei deulu hefyd ei archif i Lyfrgell Genedlaethol Cymru."),
+         "Ar 27 Mawrth 2004 dadorchuddiodd ei frawd Fred a’i weddw y Fonesig Myra blac glas iddo yn eglwys blwyf St Thomas yn Abertawe, lle bu’n gôr-fachgen, plac glas cyntaf y Heritage Foundation yng Nghymru. Rhoddodd ei deulu hefyd ei archif i Lyfrgell Genedlaethol Cymru."),
     ],
 }

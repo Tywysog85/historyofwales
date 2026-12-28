@@ -411,7 +411,7 @@ LONG["llwchwr"] = dict(
         "So the men of Brycheiniog who won on New Year’s Day 1136 opened a struggle that the next generation carried on, until the house of Gruffudd ap Rhys was master of the south once more.[[cite:pm-rhys-dwb]]",
     ],
     cy=[
-        "Ar Ddydd Calan 1136 daeth Cymry Brycheiniog, dan arweiniad Hywel ap Maredudd, i lawr ar wastadeddau Gŵyr a threchu’r gwladychwyr Normanaidd a Saesneg rywle rhwng Casllwchwr ac Abertawe. Syrthiodd tua phum cant o’r gelyn. Hon oedd buddugoliaeth Gymreig gyntaf y Gwrthryfel Mawr, a rhoddodd y de cyfan ar dân.[[cite:b3f-lloyd-1136,b3f-barbier-1136,b3f-gerald-lochor]]",
+        "Ar Ddydd Calan 1136 daeth Cymry Brycheiniog, dan arweiniad Hywel ap Maredudd, i lawr ar wastadeddau Gŵyr a threchu’r gwladychwyr Normanaidd a Seisnig rywle rhwng Casllwchwr ac Abertawe. Syrthiodd tua phum cant o’r gelyn. Hon oedd buddugoliaeth Gymreig gyntaf y Gwrthryfel Mawr, a rhoddodd y de cyfan ar dân.[[cite:b3f-lloyd-1136,b3f-barbier-1136,b3f-gerald-lochor]]",
         "## Marw brenin",
         "Bu farw Harri I yn Normandi ar 1 Rhagfyr 1135. Geilw’r Brut ef yn frenin Lloegr a Chymru a’r holl ynys hefyd. Cymerodd ei nai Steffan o Blois y goron.[[cite:b3f-brut-1136]]",
         "Yng Nghymru, medd Lloyd, roedd y newid yn syth. Ym mhobman taflwyd yr iau estron a herio’r gwladychwyr newydd yn hy, a lledodd y gwrthryfel o ben i ben Cymru cyn i neb gael profi deunydd y brenin newydd.[[cite:b3f-lloyd-1136]]",

@@ -88,13 +88,13 @@ LONG["dolaucothi"] = dict(
         "## Aur cyn Rhufain",
         "Mae cloddio am aur yn Nolaucothi yn mynd yn ôl o leiaf ddwy fil o flynyddoedd, a gall rhai o’r gweithfeydd fod yn hŷn na Rhufain: edrychodd astudiaeth Ffrengig-Brydeinig yn 2000 ar olion cloddio cynhanesyddol yma. Daeth y rhan fwyaf o aur Cymru, yr aur brenhinol yn eu plith, o’r mwynfeydd o gwmpas Dolgellau, ymhell i’r gogledd.[[cite:g43-nt-dolaucothi,g03-coflein-ogofau-early]]",
         "## Dŵr yn erbyn y bryn",
-        "Cododd y Rhufeiniaid gaer ym Mhumsaint, a alwent yn Luentinum, ac aethant ati ar lethr y bryn. Daethant â dŵr ar hyd pum traphont ddŵr, y hiraf bron i saith milltir o hyd, a’i storio mewn tanciau mawr. Sgubai’r dŵr yr uwchbridd ymaith i ddangos y graig aur oddi tano, a golchai’r mwyn mâl. Yna dilynwyd y gwythiennau mewn pyllau agored mawr ac mewn twneli a dorrwyd â cheibiau a morthwylion, y mae eu holion i’w gweld o hyd.[[cite:g43-nt-dolaucothi,g03-oxrep-dolau,lp-dolaucothi-coflein,g72-rb-demetae]]",
+        "Cododd y Rhufeiniaid gaer ym Mhumsaint, a alwent yn Luentinum, ac aethant ati ar lethr y bryn. Daethant â dŵr ar hyd pum dyfrffos, y hiraf bron i saith milltir o hyd, a’i storio mewn tanciau mawr. Sgubai’r dŵr yr uwchbridd ymaith i ddangos y graig aur oddi tano, a golchai’r mwyn mâl. Yna dilynwyd y gwythiennau mewn pyllau agored mawr ac mewn twneli a dorrwyd â cheibiau a morthwylion, y mae eu holion i’w gweld o hyd.[[cite:g43-nt-dolaucothi,g03-oxrep-dolau,lp-dolaucothi-coflein,g72-rb-demetae]]",
         "## Carreg y pum sant",
         "Wrth ochr y ffordd saif Carreg Pumsaint, talp o garreg yn llawn pantiau, a gysylltwyd â malu’r mwyn. Gweithiwyd y mwynfeydd o’r ganrif gyntaf hyd y drydedd, â baddondy a gweithdai gerllaw.[[cite:g03-coflein-ogofau-early,g03-oxrep-dolau]]",
         "## Aur yn yr Amgueddfa Brydeinig",
         "Yn 1797 cafodd ffermwr a oedd yn aredig ger y mwynfeydd gelc o addurniadau aur, yn eu plith ran o freichled Rufeinig â phen sarff, ac maent bellach yn yr Amgueddfa Brydeinig.[[cite:g43-nt-dolaucothi,g03-imperial-dolau]]",
         "## Y mwynwyr olaf",
-        "Ailddechreuodd y cloddio ar raddfa fach tua 1853, gyda blynyddoedd prysur o 1888 hyd 1912 a menter olaf yn y 1930au, pan dorrodd y mwynwyr i mewn i’r gweithfeydd Rhufeinig a chael ysgolion pren, sgaffaldiau ac olwyn bren i sychu’r dŵr. Daeth y cloddio i ben yn 1938, ac yn fuan wedyn rhoddwyd y mwynfeydd i’r Ymddiriedolaeth Genedlaethol.[[cite:lp-dolaucothi-coflein,g37-nt-dolaucothi,g03-imperial-dolau]]",
+        "Ailddechreuodd y cloddio ar raddfa fach tua 1853, gyda blynyddoedd prysur o 1888 hyd 1912 a menter olaf yn y 1930au, pan dorrodd y mwynwyr i mewn i’r gweithfeydd Rhufeinig a chael ysgolion pren, sgaffaldiau ac olwyn bren i godi dŵr o’r gweithfeydd. Daeth y cloddio i ben yn 1938, ac yn fuan wedyn rhoddwyd y mwynfeydd i’r Ymddiriedolaeth Genedlaethol.[[cite:lp-dolaucothi-coflein,g37-nt-dolaucothi,g03-imperial-dolau]]",
     ],
 )
 

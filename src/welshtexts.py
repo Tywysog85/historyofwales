@@ -186,7 +186,7 @@ GROUPS = [
                 ("Arthur and Caledfwlch", "Arthur a Chaledfwlch", T("caledfwlch")),
                 ("The grave of Arthur", "Bedd Arthur", T("burial")),
                 ("The Holy Oil", "Yr Olew Bendigaid", T("oil")),
-                ("The Tale of Taliesin", "Hanes Taliesin", "mabinogi-taliesin"),
+                ("Hanes Taliesin", "Hanes Taliesin", "mabinogi-taliesin"),
                 ("King March’s ears", "Clustiau March", T("march")),
                 ("Trystan and Esyllt", "Trystan ac Esyllt", T("trystan")),
                 ("Urien and Modron", "Urien a Modron", T("modron")),

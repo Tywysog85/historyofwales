@@ -63,7 +63,7 @@ GROW["eliseg"] = dict(en=[
 
 GROW["maenachwyfan"] = dict(en=[
     "## Chwitffordd",
-    "The cross stands in the parish of Chwitffordd, Whitford, near Holywell, a little over five miles south-east of Prestatyn. The parish is an old one: its church first appears in writing as Widford, in the Domesday Book of 1086.[[cite:g72-cpat-whitford]]",
+    "The cross stands in the parish of Chwitffordd, Whitford, near Holywell, a little over five miles south-east of Prestatyn. The parish is an old one. The Domesday Book of 1086 records a church in the manor of Mertyn, Calcot and part of Widford, probably at Whitford.[[cite:g72-cpat-whitford]]",
     "## Beuno’s church",
     "The parish church of St Mary and St Beuno is believed to have been founded by Beuno himself in the seventh century. Two great families of Flintshire are closely tied to it: the Mostyns have their chapel and vault in its north aisle, and Edward Mostyn and Lady Emma Pennant paid for its tower in 1842–43.[[cite:g72-cpat-whitford]]",
     "## Thomas Pennant of Downing",
@@ -72,7 +72,7 @@ GROW["maenachwyfan"] = dict(en=[
     "The first volume of his Tours in Wales came out in 1778 and the second in 1781, its first part as A Journey to Snowdon. John Lloyd, rector of Caerwys, went with him on all his Welsh travels, and Moses Griffith of Bryncroes in Llŷn, his faithful servant and a self-taught artist, drew what they saw. In the Tours he tells of Marged ferch Ifan of Llanberis, the harpist and fiddler who built her own boats, shod her own horses and at seventy could throw any wrestler.[[cite:pv-pennant-dwb,pv-marged-dwb]]",
 ], cy=[
     "## Chwitffordd",
-    "Saif y groes ym mhlwyf Chwitffordd, ger Treffynnon, ychydig dros bum milltir i’r de-ddwyrain o Brestatyn. Mae’n hen blwyf: ymddengys ei eglwys gyntaf mewn ysgrifen fel Widford, yn Llyfr Domesday 1086.[[cite:g72-cpat-whitford]]",
+    "Saif y groes ym mhlwyf Chwitffordd, ger Treffynnon, ychydig dros bum milltir i’r de-ddwyrain o Brestatyn. Mae’n hen blwyf. Mae Llyfr Domesday 1086 yn cofnodi eglwys ym maenor Mertyn, Calcot a rhan o Widford, yng Nghwitffordd yn ôl pob tebyg.[[cite:g72-cpat-whitford]]",
     "## Eglwys Beuno",
     "Credir mai Beuno ei hun a sefydlodd eglwys blwyf y Santes Fair a Beuno yn y seithfed ganrif. Mae cysylltiad agos rhwng dau o deuluoedd mawr Sir y Fflint a hi: mae capel a chladdgell teulu Mostyn yn ei heil ogleddol, a thalodd Edward Mostyn a’r Arglwyddes Emma Pennant am ei thŵr yn 1842–43.[[cite:g72-cpat-whitford]]",
     "## Thomas Pennant o Downing",
@@ -122,7 +122,7 @@ GROW["hendygwyn"] = dict(en=[
     "## Yr abaty a’i ferched",
     "Hendy-gwyn oedd y tŷ Sistersaidd cyntaf yng ngorllewin Cymru, a sefydlwyd gan Bernard, esgob Tyddewi, gyda mynaich a ddaeth yn syth o Clairvaux yn Ffrainc. Oddi yma yr aeth y mynaich a sefydlodd Ystrad Fflur yn 1164 a’r tŷ ger y Trallwng a ddaeth yn Ystrad Marchell, ac ailsefydlwyd Cwm Hir oddi yma yn 1176.[[cite:lp-hendygwyn-coflein,g07-monastic-strata,g70-cadw-lb-vallecrucis,g05-cadw-cwmhir]]",
     "## Tŷ Cymreig hyd y diwedd",
-    "Daeth yr abaty yn ganolfan dysg: pregethodd John, ei abad, y groesgad yn Llanbedr ochr yn ochr â’r archesgob yn 1188, ac ymddengys i fersiwn o annalau Cymru, y Cronica de Wallia, gael ei hysgrifennu yma ddiwedd y drydedd ganrif ar ddeg. Gelwir yr adfeilion o hyd yn fam-dŷ Sistersiaid Cymru.[[cite:g02-gerald-pontstephen,g10-mw-whitland,g03-discover-whitland]]",
+    "Daeth yr abaty yn ganolfan dysg: pregethodd John, ei abad, y groesgad yn Llanbedr Pont Steffan ochr yn ochr â’r archesgob yn 1188, ac ymddengys i fersiwn o annalau Cymru, y Cronica de Wallia, gael ei hysgrifennu yma ddiwedd y drydedd ganrif ar ddeg. Gelwir yr adfeilion o hyd yn fam-dŷ Sistersiaid Cymru.[[cite:g02-gerald-pontstephen,g10-mw-whitland,g03-discover-whitland]]",
 ])
 
 GROW["margam"] = dict(en=[

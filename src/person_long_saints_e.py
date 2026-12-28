@@ -45,7 +45,7 @@ LONG["riothamus"] = dict(
         "|| Byddin | Deuddeng mil o wŷr",
         "|| Ymladdodd yn | Berry, o gwmpas Bourges",
         "## Y Brenhinolaf",
-        "Efallai nad Riothamus oedd ei enw o gwbl. Darganfu Geoffrey Ashe, ac ar yr un pryd yr hanesydd Ffrengig Fleuriot, mai teitl ydyw: y ffurf Ladin ar Rigotamus Brythoneg, yn golygu’r goruchaf frenin, yr uchel frenin. Beth bynnag oedd ei enw bedydd, mae’r teitl ei hun yn dweud sut y gwelai’r Brythoniaid ef.[[cite:g65-ashe-riothamus,g65-wcd-riothamus]]",
+        "Efallai nad Riothamus oedd ei enw o gwbl. Darganfu Geoffrey Ashe, ac ar yr un pryd yr hanesydd Ffrengig Fleuriot, mai teitl ydyw: y ffurf Ladin ar Rigotamus Brythoneg, yn golygu’r goruchaf frenin, yr uchel frenin. Beth bynnag oedd yr enw a roddwyd iddo adeg ei eni, mae’r teitl ei hun yn dweud sut y gwelai’r Brythoniaid ef.[[cite:g65-ashe-riothamus,g65-wcd-riothamus]]",
         "## Yr alwad o Rufain",
         "Yn y 460au roedd yr Ymerodraeth Orllewinol yn gwanhau. Gwelodd Euric, brenin y Fisigothiaid, ei gwendid a mynd ati i ehangu ei deyrnas yng Ngâl, a throdd yr ymerawdwr Anthemius at y Brythoniaid am gymorth. Mae Jordanes, a ysgrifennodd hanes y Gothiaid tua 551, yn adrodd yr hyn a ddigwyddodd: ‘Daeth eu Brenin Riotimus gyda deuddeng mil o wŷr i wlad y Bituriges ar hyd y Cefnfor, a’i dderbyn wrth iddo lanio o’i longau.’ Felly daeth y Brythoniaid dros y môr i Berry, y wlad o gwmpas Bourges, ym mherfedd Gâl.[[cite:jordanes-mierow,g65-wiseman-riothamus]]",
         "## Y Brythoniaid y tu hwnt i’r Loire",

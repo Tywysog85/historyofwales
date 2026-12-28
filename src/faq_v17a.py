@@ -85,7 +85,7 @@ FAQ = {
          "Beth oedd Poetry Wales?",
          "Y cylchgrawn a lansiodd Meic Stephens yn 1965 o’i Wasg Triskel yng Ngarth Newydd, Merthyr Tudful, ddwywaith y flwyddyn, i roi lle i genhedlaeth newydd o feirdd Cymru gael eu darllen. Talodd am yr argraffu ei hun."),
         ("What did he do at the Welsh Arts Council?",
-         "He was its literature director for twenty-three years, from 1967 to 1990, helping writers, magazines and publishers in both Welsh and English across Wales.",
+         "He was its literature director for twenty-three years, from 1967 to 1990, helping writers, magazines and publishers in both Cymraeg and English across Wales.",
          "Beth a wnaeth yng Nghyngor Celfyddydau Cymru?",
          "Bu’n gyfarwyddwr llenyddiaeth am dair blynedd ar hugain, o 1967 hyd 1990, yn cynorthwyo awduron, cylchgronau a chyhoeddwyr yn Gymraeg ac yn Saesneg ledled Cymru."),
         ("What is The Oxford Companion to the Literature of Wales?",

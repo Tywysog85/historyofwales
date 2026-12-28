@@ -87,6 +87,7 @@ TITLES = {
     "text-pb-maredudd-fragment.html": "Y Prydydd Bychan to Maredudd ab Owain: a fragment",
 }
 DESCS = {   # hand-written search descriptions for the same pages (under 160 characters)
+    "battle-the-second-battle-of-badon.html": "The Welsh Annals for AD 665 record the Saxons’ first Easter, the second battle of Badon and the death of Morgan.",
     "event-tonypandy-riots.html": "In November 1910 striking miners of the Rhondda clashed with police at Tonypandy, and troops were sent into the valleys. The story of the riots.",
     "town-port-eynon.html": "Port Eynon on the south coast of Gower: a village of oyster fishermen, mariners and quarrymen, near Paviland Cave and the Red Lady of Paviland.",
     "town-bridgend.html": "Bridgend, Pen-y-bont ar Ogwr, the end of the bridge on the Ogmore: a market town since the sixteenth century, between the castles of Newcastle and Coity.",

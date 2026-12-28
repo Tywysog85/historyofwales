@@ -329,7 +329,7 @@ LONG["castell-deudraeth"] = dict(
         "## The House Called Castell Deudraeth",
         "The name passed to a house as well. About a mile and a quarter north-east of Portmeirion village stands a mansion called Castell Deudraeth, named after the lost castle of the late twelfth century.[[cite:g23-cadw-castelldeudraeth]] It began as an older house, enlarged early in the nineteenth century and then called Bron Eryri.[[cite:g23-cadw-castelldeudraeth]]",
         "In 1841 it was bought by David Williams (1799–1869), a lawyer and landowner who became the first Liberal Member of Parliament for Merioneth. He enlarged it in the 1840s and 1850s, gave it battlements and towers, and renamed it Castell Deudraeth.[[cite:g23-cadw-castelldeudraeth]]",
-        "Clough Williams-Ellis bought the house and its parkland after 1931, from the trustees of his uncle, Sir Osmond Williams. He hoped to make it part of Portmeirion, and after years of neglect it was restored and reopened in 2001, the seventy-fifth year of the village.[[cite:g23-cadw-castelldeudraeth]] In its entrance hall a carved stone fireplace has a knight on one side and a bard on the other.[[cite:g23-cadw-castelldeudraeth]]",
+        "Clough Williams-Ellis bought the house and its parkland after 1931, from the trustees of his uncle, Sir Osmond Williams. He hoped to make it part of Portmeirion, and after years of neglect it was restored and opened as a hotel and restaurant in 2001, seventy-five years after Hotel Portmeirion opened.[[cite:g23-cadw-castelldeudraeth]] In its entrance hall a carved stone fireplace has a knight on one side and a bard on the other.[[cite:g23-cadw-castelldeudraeth]]",
         "## What Deudraeth Tells Us",
         "So the name of one of the first stone castles of the Welsh princes has come down through eight centuries. Gerald saw it new in 1188, Lewis heard of it in 1849, and Portmeirion keeps its memory in stone and in a name.[[cite:cb25-gerald-deudraeth,cb25-lewis-traethau,cb25-gh-aberia]]",
         "## More to Read",
@@ -372,7 +372,7 @@ LONG["castell-deudraeth"] = dict(
         "## Y Tŷ o’r Enw Castell Deudraeth",
         "Aeth yr enw i dŷ hefyd. Tua milltir a chwarter i’r gogledd-ddwyrain o bentref Portmeirion saif plasty o’r enw Castell Deudraeth, a enwyd ar ôl y castell coll o ddiwedd y ddeuddegfed ganrif.[[cite:g23-cadw-castelldeudraeth]] Dechreuodd fel tŷ hŷn, a helaethwyd ar ddechrau’r bedwaredd ganrif ar bymtheg ac a elwid bryd hynny’n Bron Eryri.[[cite:g23-cadw-castelldeudraeth]]",
         "Yn 1841 fe’i prynwyd gan David Williams (1799–1869), cyfreithiwr a thirfeddiannwr a ddaeth yn Aelod Seneddol Rhyddfrydol cyntaf Meirionnydd. Helaethodd ef yn y 1840au a’r 1850au, rhoi bylchfuriau a thyrau iddo, a’i ailenwi’n Gastell Deudraeth.[[cite:g23-cadw-castelldeudraeth]]",
-        "Prynodd Clough Williams-Ellis y tŷ a’i barcdir wedi 1931, gan ymddiriedolwyr ei ewythr, Syr Osmond Williams. Gobeithiai ei wneud yn rhan o Bortmeirion, ac wedi blynyddoedd o esgeulustod fe’i hadferwyd a’i ailagor yn 2001, pymthegfed flwyddyn a thrigain y pentref.[[cite:g23-cadw-castelldeudraeth]] Yn ei gyntedd mae lle tân carreg cerfiedig, gyda marchog ar un ochr a bardd ar y llall.[[cite:g23-cadw-castelldeudraeth]]",
+        "Prynodd Clough Williams-Ellis y tŷ a’i barcdir wedi 1931, gan ymddiriedolwyr ei ewythr, Syr Osmond Williams. Gobeithiai ei wneud yn rhan o Bortmeirion, ac wedi blynyddoedd o esgeulustod fe’i hadferwyd a’i agor yn westy a bwyty yn 2001, 75 mlynedd ar ôl agor Gwesty Portmeirion.[[cite:g23-cadw-castelldeudraeth]] Yn ei gyntedd mae lle tân carreg cerfiedig, gyda marchog ar un ochr a bardd ar y llall.[[cite:g23-cadw-castelldeudraeth]]",
         "## Yr Hyn a Ddywed Deudraeth Wrthym",
         "Felly mae enw un o gestyll carreg cyntaf tywysogion Cymru wedi dod i lawr drwy wyth canrif. Gwelodd Gerallt ef yn newydd yn 1188, clywodd Lewis amdano yn 1849, ac mae Portmeirion yn cadw’r cof amdano mewn carreg ac mewn enw.[[cite:cb25-gerald-deudraeth,cb25-lewis-traethau,cb25-gh-aberia]]",
         "## Rhagor i’w Ddarllen",
@@ -484,7 +484,7 @@ LONG["castell-du-sennybridge"] = dict(
         "## The Black Castle of the Forest",
         "In 1849 Samuel Lewis told a different story of the place. He wrote that ‘on the banks of the river Senni was anciently a small castle, from which the farm whereon it stood is still called Castell Dû, or “the Black Castle”’.[[cite:cb25-lewis-devynock]] In his time it was believed to have been the house of the constable of the forest, and a prison for men who broke the forest laws.[[cite:cb25-lewis-devynock]]",
         "Lewis also recorded that during the rising of Owain Glyndŵr, King Henry IV ‘is said to have stayed for some time at the castle’, and that a proclamation of pardon was signed at Defynnog on 15 September 1403.[[cite:cb25-lewis-devynock]]",
-        "Theophilus Jones believed that the ‘little fortress of Rhyd-y-briw’ was built later still, in the fourteenth century, to protect travellers on the road through the forest.[[cite:cb25-jones-rhydybriw]] The Cadw report, with the records of the thirteenth century, gives the castle to Llywelyn.[[cite:cb25-cadw-du]]",
+        "Theophilus Jones believed that the ‘little fortress of Rhyd-y-briw’ was built later still, in the fourteenth century, to protect travellers on the road through the forest.[[cite:cb25-jones-rhydybriw]] The Cadw report, with the records of the thirteenth century, links the castle on this spot to Llywelyn, about 1262.[[cite:cb25-cadw-du]]",
         "-> person-owain-glyndwr.html | Owain Glyndŵr, Prince of Wales",
         "## Wharf, Tramroad and Pillbox",
         "The castle gave its name to the busy wharf of the Brecon Forest Tramroad. In 1823 John Christie made a horse-drawn tramway from the Drum colliery, past the limestone at Penwyllt, to ‘Castle Dhu Wharf at Senny bridge’.[[cite:cb25-jlloyd-forest]] When the road was let in 1828, the lease named the line ‘between the Drim Colliery and Castell Du Wharf’ and the limesheds at Castell Du.[[cite:cb25-jlloyd-forest]]",
@@ -529,7 +529,7 @@ LONG["castell-du-sennybridge"] = dict(
         "## Castell Du y Fforest",
         "Yn 1849 adroddodd Samuel Lewis stori wahanol am y lle. Ysgrifennodd fod castell bach gynt ar lan afon Senni, ac mai oddi wrtho y gelwir y fferm lle safai yn Gastell Du hyd heddiw.[[cite:cb25-lewis-devynock]] Yn ei amser ef credid mai cartref cwnstabl y fforest ydoedd, a charchar i wŷr a dorrai gyfreithiau’r fforest.[[cite:cb25-lewis-devynock]]",
         "Cofnododd Lewis hefyd i’r Brenin Harri IV, yn ystod gwrthryfel Owain Glyndŵr, aros yn y castell am beth amser yn ôl y sôn, ac i gyhoeddiad o bardwn gael ei arwyddo yn Nefynnog ar 15 Medi 1403.[[cite:cb25-lewis-devynock]]",
-        "Credai Theophilus Jones i ‘gaer fach Rhyd-y-briw’ gael ei chodi’n ddiweddarach fyth, yn y bedwaredd ganrif ar ddeg, i amddiffyn teithwyr ar y ffordd drwy’r fforest.[[cite:cb25-jones-rhydybriw]] Mae adroddiad Cadw, gyda chofnodion y drydedd ganrif ar ddeg, yn rhoi’r castell i Lywelyn.[[cite:cb25-cadw-du]]",
+        "Credai Theophilus Jones i ‘gaer fach Rhyd-y-briw’ gael ei chodi’n ddiweddarach fyth, yn y bedwaredd ganrif ar ddeg, i amddiffyn teithwyr ar y ffordd drwy’r fforest.[[cite:cb25-jones-rhydybriw]] Mae adroddiad Cadw, gyda chofnodion y drydedd ganrif ar ddeg, yn cysylltu’r castell ar y safle hwn â Llywelyn, tua 1262.[[cite:cb25-cadw-du]]",
         "-> person-owain-glyndwr.html | Owain Glyndŵr, Tywysog Cymru",
         "## Glanfa, Tramffordd a Bocs Pils",
         "Rhoddodd y castell ei enw i lanfa brysur Tramffordd Fforest Brycheiniog. Yn 1823 gwnaeth John Christie dramffordd geffylau o lofa’r Drum, heibio i’r calchfaen ym Mhenwyllt, i Lanfa Castell Du ym Mhontsenni.[[cite:cb25-jlloyd-forest]] Pan osodwyd y ffordd ar brydles yn 1828, enwai’r brydles y llinell rhwng glofa’r Drum a Glanfa Castell Du, a’r siediau calch yng Nghastell Du.[[cite:cb25-jlloyd-forest]]",
@@ -545,12 +545,12 @@ LONG["castell-du-sennybridge"] = dict(
 
 # ---------- Castell Gronw ----------
 _s("cb25-cadw-gronw", "Cadw, Castell Gronw", "Cadw, Castell Gronw", "Castell Gronw Castle Mound (scheduled monument ME067)", *_CADW,
-   "A motte in the garden of Pen y Bont cottage, community of Llangywer: 23 m in diameter at the base, 4–4.5 m high and 10 m "
+   "A motte in the private garden of Pen y Bont cottage, community of Llangywer: 23 m in diameter at the base, 4–4.5 m high and 10 m "
    "across the top; retaining walls over 1 m high on the north and east; a concrete pad 2.5 m by 2 m on the top; a wooded area "
    "to the west, bounded by a stream in a gully 2 m deep, is thought to be the bailey; a slight scarp or ditch runs south-west "
    "from the motte; ‘The castle was located to control movement along the Dee Valley and in particular the crossing of the "
    "river at the north-east end of Llyn Tegid’, with views north-west along and across the Dee valley.",
-   "Mwnt yng ngardd bwthyn Pen y Bont, cymuned Llangywer: 23 m ar draws wrth ei waelod, 4–4.5 m o uchder a 10 m ar draws ei ben; "
+   "Mwnt yng ngardd breifat bwthyn Pen y Bont, cymuned Llangywer: 23 m ar draws wrth ei waelod, 4–4.5 m o uchder a 10 m ar draws ei ben; "
    "waliau cynnal dros 1 m o uchder ar y gogledd a’r dwyrain; llawr concrit 2.5 m wrth 2 m ar y pen; credir mai coedlan i’r "
    "gorllewin, a nant mewn ceunant 2 m o ddyfnder yn ffin iddi, yw’r beili; mae llethr neu ffos fach yn rhedeg i’r de-orllewin "
    "o’r mwnt; codwyd y castell i reoli’r ffordd ar hyd Dyffryn Dyfrdwy, yn enwedig y groesfan dros yr afon ym mhen gogledd-"
@@ -623,7 +623,7 @@ _s("cb25-lloyd-ednyfed", "Lloyd, History of Wales", "Lloyd, History of Wales", "
 LONG["castell-gronw"] = dict(
     en=[
         "Castell Gronw is a castle mound on the south bank of the river Dee, just where it leaves Llyn Tegid (Bala Lake), across the river from the town of Bala.[[cite:cb25-gh-gronw,cb25-cadw-gronw]] It was raised to watch the road along the Dee valley and the crossing of the river at the head of the lake.[[cite:cb25-cadw-gronw]] Its name has been linked with two men called Gronw: Gronw Pebr, lord of Penllyn in the Mabinogi, and Goronwy ab Ednyfed, the steward of Llywelyn ap Gruffudd.[[cite:cb25-lewis-llangower,cb25-gh-gronw]]",
-        "|| Stands | In the garden of Pen y Bont cottage, community of Llangywer[[cite:cb25-cadw-gronw]]",
+        "|| Stands | In the private garden of Pen y Bont cottage, community of Llangywer[[cite:cb25-cadw-gronw]]",
         "|| Guards | The crossing of the Dee at the north-east end of Llyn Tegid[[cite:cb25-cadw-gronw]]",
         "|| Cantref | Penllyn[[cite:cb25-lloyd-penllyn,cb25-lewis-llangower]]",
         "|| Name linked to | Goronwy ab Ednyfed, died 17 October 1268[[cite:cb25-gh-gronw,cb25-lloyd-goronwy]]",
@@ -644,7 +644,7 @@ LONG["castell-gronw"] = dict(
         "Coflein’s record says that the main castle of Penllyn was this one across the river at Bala.[[cite:cb25-gh-gronw]] Castell Gronw stood on the other bank, at the crossing just below the lake.[[cite:cb25-gh-gronw,cb25-cadw-gronw]]",
         "-> person-llywelyn-fawr.html | Llywelyn Fawr",
         "## Goronwy ab Ednyfed, Steward of Gwynedd",
-        "Coflein’s record links the name of the castle with another Gronw: Goronwy ab Ednyfed Fychan, steward to Llywelyn ap Gruffudd, who died in 1268.[[cite:cb25-gh-gronw]] He was a son of Ednyfed Fychan, chief among the ministers of the princes of Gwynedd.[[cite:cb25-lloyd-ednyfed]]",
+        "Coflein’s record links the name of the castle with another Gronw: Goronwy ab Ednyfed Fychan, steward to Llywelyn ap Gruffudd. Goronwy died in 1268.[[cite:cb25-gh-gronw]] He was a son of Ednyfed Fychan, chief among the ministers of the princes of Gwynedd.[[cite:cb25-lloyd-ednyfed]]",
         "His father, Ednyfed Fychan, became distain, or steward, to Llywelyn ab Iorwerth about 1215, and from then on he took the first place among the prince’s counsellors and envoys until his death in 1246.[[cite:cb25-lloyd-ednyfed]] He first appears at the Peace of Worcester in 1218, and from 1229 he was constantly busy in the prince’s affairs.[[cite:cb25-lloyd-ednyfed]] His wife Gwenllian was a daughter of the Lord Rhys, and from Ednyfed, Lloyd wrote, ‘sprang, by direct male descent, the puissant House of Tudor’.[[cite:cb25-lloyd-ednyfed]]",
         "Goronwy was the elder of Ednyfed’s two sons who served the younger Llywelyn. He followed his father as distain of Gwynedd and was constantly with the prince.[[cite:cb25-lloyd-goronwy]] His name stands as a witness on the great agreements of Llywelyn’s reign: the agreement with the Scots, the compact with Gruffudd ap Gwenwynwyn, the Treaty of Pipton and the Peace of Montgomery.[[cite:cb25-lloyd-goronwy]]",
         "-> person-ednyfed-fychan.html | Ednyfed Fychan, Llywelyn’s distain",
@@ -656,7 +656,7 @@ LONG["castell-gronw"] = dict(
         "Two court poets, Bleddyn Fardd and the Little Poet, mourned him as ‘the buttress of Gwynedd’. His loss made all men sad, and one of them wrote, ‘Hard it is to learn to be without him’.[[cite:cb25-lloyd-goronwy]] His brother Tudur took his place, as ‘steward of Wales’.[[cite:cb25-lloyd-goronwy]] Tudur was the prince’s chief adviser in the stormy year 1277. Lloyd judged that both brothers worthily upheld the traditions of their office, which made them the guardians of the dignity of the court when their lord was away.[[cite:cb25-lloyd-goronwy]]",
         "-> person-llywelyn-ap-gruffudd.html | Llywelyn ap Gruffudd, Prince of Wales",
         "## The Mound by the Bridge",
-        "The mound is about 23 metres across at the base and 4 to 4.5 metres high, with a flat top about 10 metres across.[[cite:cb25-cadw-gronw]] A tower of timber would once have stood on that top. Today the mound is in the garden of Pen y Bont cottage. Its north and east sides are held by walls more than a metre high, and it is planted with shrubs and grass.[[cite:cb25-cadw-gronw]]",
+        "The mound is about 23 metres across at the base and 4 to 4.5 metres high, with a flat top about 10 metres across.[[cite:cb25-cadw-gronw]] A tower of timber would once have stood on that top. Today the mound is in the private garden of Pen y Bont cottage. Its north and east sides are held by walls more than a metre high, and it is planted with shrubs and grass.[[cite:cb25-cadw-gronw]]",
         "West of the mound is a wood thought to be the site of the bailey, the court where the stables and service buildings stood. A stream in a gully 2 metres deep bounds it on the west and south.[[cite:cb25-cadw-gronw]] A slight bank or ditch runs south-west from the mound, but turns south before it reaches the gully, and Coflein traced a curving boundary ditch that may mark a court some 25 to 35 metres deep.[[cite:cb25-cadw-gronw,cb25-gh-gronw]] Coflein’s record notes that no other castle mound in Merioneth has been found with a bailey beside it, which makes Castell Gronw unusual in its county.[[cite:cb25-gh-gronw]]",
         "The views from the top run north-west along and across the Dee valley.[[cite:cb25-cadw-gronw]] Whoever held it could see every traveller who came down the valley or crossed the river below the lake.",
         "## The Parish of Llangywer",
@@ -668,7 +668,7 @@ LONG["castell-gronw"] = dict(
     ],
     cy=[
         "Twmpath castell ar lan ddeheuol afon Dyfrdwy yw Castell Gronw, yn union lle mae’n gadael Llyn Tegid, yr ochr draw i’r afon o dref y Bala.[[cite:cb25-gh-gronw,cb25-cadw-gronw]] Fe’i codwyd i wylio’r ffordd ar hyd Dyffryn Dyfrdwy a’r groesfan dros yr afon ym mhen y llyn.[[cite:cb25-cadw-gronw]] Cysylltwyd ei enw â dau ŵr o’r enw Gronw: Gronw Pebr, arglwydd Penllyn yn y Mabinogi, a Goronwy ab Ednyfed, distain Llywelyn ap Gruffudd.[[cite:cb25-lewis-llangower,cb25-gh-gronw]]",
-        "|| Saif | Yng ngardd bwthyn Pen y Bont, cymuned Llangywer[[cite:cb25-cadw-gronw]]",
+        "|| Saif | Yng ngardd breifat bwthyn Pen y Bont, cymuned Llangywer[[cite:cb25-cadw-gronw]]",
         "|| Gwarchod | Y groesfan dros y Ddyfrdwy ym mhen gogledd-ddwyreiniol Llyn Tegid[[cite:cb25-cadw-gronw]]",
         "|| Cantref | Penllyn[[cite:cb25-lloyd-penllyn,cb25-lewis-llangower]]",
         "|| Cysylltir yr enw â | Goronwy ab Ednyfed, bu farw 17 Hydref 1268[[cite:cb25-gh-gronw,cb25-lloyd-goronwy]]",
@@ -689,7 +689,7 @@ LONG["castell-gronw"] = dict(
         "Dywed cofnod Coflein mai hwn, yr ochr draw i’r afon yn y Bala, oedd prif gastell Penllyn.[[cite:cb25-gh-gronw]] Safai Castell Gronw ar y lan arall, wrth y groesfan ychydig islaw’r llyn.[[cite:cb25-gh-gronw,cb25-cadw-gronw]]",
         "-> person-llywelyn-fawr.html | Llywelyn Fawr",
         "## Goronwy ab Ednyfed, Distain Gwynedd",
-        "Mae cofnod Coflein yn cysylltu enw’r castell â Gronw arall: Goronwy ab Ednyfed Fychan, distain Llywelyn ap Gruffudd, a fu farw yn 1268.[[cite:cb25-gh-gronw]] Roedd yn fab i Ednyfed Fychan, pennaf gweinidogion tywysogion Gwynedd.[[cite:cb25-lloyd-ednyfed]]",
+        "Mae cofnod Coflein yn cysylltu enw’r castell â Gronw arall: Goronwy ab Ednyfed Fychan, distain Llywelyn ap Gruffudd. Bu farw Goronwy yn 1268.[[cite:cb25-gh-gronw]] Roedd yn fab i Ednyfed Fychan, pennaf gweinidogion tywysogion Gwynedd.[[cite:cb25-lloyd-ednyfed]]",
         "Daeth ei dad, Ednyfed Fychan, yn ddistain i Lywelyn ab Iorwerth tua 1215, ac o hynny ymlaen ef oedd y blaenaf o gynghorwyr a chenhadon y tywysog hyd ei farw yn 1246.[[cite:cb25-lloyd-ednyfed]] Mae’n ymddangos gyntaf adeg Heddwch Caerwrangon yn 1218, ac o 1229 ymlaen roedd yn brysur gyda gwaith y tywysog yn gyson.[[cite:cb25-lloyd-ednyfed]] Merch i’r Arglwydd Rhys oedd ei wraig Gwenllian, ac o Ednyfed, ysgrifennodd Lloyd, y daeth tŷ nerthol y Tuduriaid mewn llinach wrywaidd uniongyrchol.[[cite:cb25-lloyd-ednyfed]]",
         "Goronwy oedd yr hynaf o ddau fab Ednyfed a wasanaethodd y Llywelyn iau. Olynodd ei dad yn ddistain Gwynedd ac roedd gyda’r tywysog yn gyson.[[cite:cb25-lloyd-goronwy]] Mae ei enw’n dyst ar gytundebau mawr teyrnasiad Llywelyn: y cytundeb â’r Albanwyr, y cytundeb â Gruffudd ap Gwenwynwyn, Cytundeb Pipton a Heddwch Trefaldwyn.[[cite:cb25-lloyd-goronwy]]",
         "-> person-ednyfed-fychan.html | Ednyfed Fychan, distain Llywelyn",
@@ -701,7 +701,7 @@ LONG["castell-gronw"] = dict(
         "Galarodd dau o feirdd y llys, Bleddyn Fardd a’r Prydydd Bychan, amdano fel ‘ateg Gwynedd’. Roedd ei golled yn tristáu pawb, ac meddai un ohonynt, anodd yw dysgu byw hebddo.[[cite:cb25-lloyd-goronwy]] Cymerodd ei frawd Tudur ei le, yn ‘ddistain Cymru’.[[cite:cb25-lloyd-goronwy]] Tudur oedd prif gynghorwr y tywysog ym mlwyddyn dymhestlog 1277. Barnai Lloyd i’r ddau frawd gynnal traddodiadau eu swydd yn deilwng, swydd a’u gwnâi’n warcheidwaid urddas y llys pan fyddai eu harglwydd i ffwrdd.[[cite:cb25-lloyd-goronwy]]",
         "-> person-llywelyn-ap-gruffudd.html | Llywelyn ap Gruffudd, Tywysog Cymru",
         "## Y Twmpath Wrth y Bont",
-        "Mae’r twmpath tua 23 metr ar draws wrth ei waelod a 4 i 4.5 metr o uchder, gyda phen gwastad tua 10 metr ar draws.[[cite:cb25-cadw-gronw]] Byddai tŵr pren wedi sefyll ar y pen hwnnw gynt. Heddiw mae’r twmpath yng ngardd bwthyn Pen y Bont. Cynhelir ei ochrau gogleddol a dwyreiniol gan furiau dros fetr o uchder, ac mae llwyni a glaswellt arno.[[cite:cb25-cadw-gronw]]",
+        "Mae’r twmpath tua 23 metr ar draws wrth ei waelod a 4 i 4.5 metr o uchder, gyda phen gwastad tua 10 metr ar draws.[[cite:cb25-cadw-gronw]] Byddai tŵr pren wedi sefyll ar y pen hwnnw gynt. Heddiw mae’r twmpath yng ngardd breifat bwthyn Pen y Bont. Cynhelir ei ochrau gogleddol a dwyreiniol gan furiau dros fetr o uchder, ac mae llwyni a glaswellt arno.[[cite:cb25-cadw-gronw]]",
         "I’r gorllewin o’r twmpath mae coedlan y credir mai hi yw safle’r beili, y cwrt lle safai’r stablau a’r adeiladau gwasanaeth. Mae nant mewn ceunant 2 fetr o ddyfnder yn ffin iddi ar y gorllewin a’r de.[[cite:cb25-cadw-gronw]] Mae clawdd neu ffos fach yn rhedeg i’r de-orllewin o’r twmpath, ond mae’n troi tua’r de cyn cyrraedd y ceunant, a dilynodd Coflein ffos derfyn grom a all nodi cwrt rhyw 25 i 35 metr o ddyfnder.[[cite:cb25-cadw-gronw,cb25-gh-gronw]] Noda cofnod Coflein na chafwyd hyd i dwmpath castell arall ym Meirionnydd â beili wrth ei ymyl, sy’n gwneud Castell Gronw yn anarferol yn ei sir.[[cite:cb25-gh-gronw]]",
         "Mae’r golygfeydd o’r pen yn ymestyn i’r gogledd-orllewin ar hyd ac ar draws Dyffryn Dyfrdwy.[[cite:cb25-cadw-gronw]] Gallai pwy bynnag a’i daliai weld pob teithiwr a ddeuai i lawr y dyffryn neu a groesai’r afon islaw’r llyn.",
         "## Plwyf Llangywer",

@@ -8,7 +8,7 @@ FAQ = {
         ("When and where was Nantlais born?",
          "He was born on 30 December 1874 at Llawr-cwrt, Gwyddgrug, near Pencader in Carmarthenshire, the youngest of the ten children of Daniel and Mari Williams. At twelve he was apprenticed to his brothers as a weaver. He died on 18 June 1959 and is buried in front of Bethany chapel.",
          "Pryd a ble y ganed Nantlais?",
-         "Fe’i ganed ar 30 Rhagfyr 1874 yn Llawr-cwrt, Gwyddgrug, ger Pencader yn Sir Gaerfyrddin, yr ieuengaf o ddeg plentyn Daniel a Mari Williams. Yn ddeuddeg oed fe’i prentisiwyd yn wehydd gyda’i frodyr. Bu farw ar 18 Mehefin 1959 ac mae’n gorwedd o flaen capel Bethany."),
+         "Fe’i ganed ar 30 Rhagfyr 1874 yn Llawr-cwrt, Gwyddgrug, ger Pencader yn Sir Gaerfyrddin, yr ieuengaf o ddeg plentyn Daniel a Mari Williams. Yn ddeuddeg oed daeth yn brentis i’w frodyr i ddysgu’r grefft o wehyddu. Bu farw ar 18 Mehefin 1959 ac mae’n gorwedd o flaen capel Bethany."),
         ("What happened at Bethany, Ammanford, in the Revival of 1904?",
          "Joseph Jenkins of New Quay preached at Bethany on the first Sunday of November 1904, after a week of prayer meetings. The chapel overflowed, a deacon led the people into a hymn, and on the following Tuesday night a prayer meeting with no one leading it went on until half past two in the morning. Nantlais told the story himself in Y Drysorfa in 1954.",
          "Beth ddigwyddodd ym Methany, Rhydaman, yn Niwygiad 1904?",

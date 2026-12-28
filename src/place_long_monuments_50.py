@@ -284,5 +284,5 @@ PLACES = [
 ]
 
 PHOTOS = {
- "meini-gwyr-castell-garw-and-ffynnon-newydd": ("Cylch Cerrig Meini Gwyr - Meini Gwyr Stone Circle - geograph.org.uk - 7893016.jpg", "The two standing stones of Meini Gwyr on the east side of the ring, near Llanglydwen", "Dwy faen hir Meini Gwŷr ar ochr ddwyreiniol y cylch, ger Llanglydwen", "Alan Richards, CC BY-SA 2.0"),
+ "meini-gwyr-castell-garw-and-ffynnon-newydd": ("Cylch Cerrig Meini Gwyr - Meini Gwyr Stone Circle - geograph.org.uk - 7893016.jpg", "The two standing stones of Meini Gwyr on the east side of the ring, near Llanglydwen", "Dau faen hir Meini Gwŷr ar ochr ddwyreiniol y cylch, ger Llanglydwen", "Alan Richards, CC BY-SA 2.0"),
 }

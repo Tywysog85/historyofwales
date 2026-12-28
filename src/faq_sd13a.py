@@ -29,7 +29,7 @@ FAQ = {
         ("Where was Charles Edwards from?",
          "He was the son of Robert Edwards of Rhyd-y-croesau, in the township of Lledrod in the parish of Llansilin, on the border hills west of Oswestry, born in 1628. Owain Glyndŵr’s home, Sycharth, lies in the same parish.",
          "O ble yr oedd Charles Edwards yn dod?",
-         "Roedd yn fab i Robert Edwards o Ryd-y-croesau, yn nhreddegwm Lledrod ym mhlwyf Llansilin, ar fryniau’r goror i’r gorllewin o Groesoswallt, a aned yn 1628. Mae cartref Owain Glyndŵr, Sycharth, yn yr un plwyf."),
+         "Ganed Charles Edwards yn 1628. Roedd yn fab i Robert Edwards o Ryd-y-croesau, yn nhreddegwm Lledrod ym mhlwyf Llansilin, ar fryniau’r goror i’r gorllewin o Groesoswallt. Mae cartref Owain Glyndŵr, Sycharth, yn yr un plwyf."),
         ("What did Charles Edwards do for the Welsh Trust?",
          "From the mid-1670s until 1684 he worked in London as the Trust’s editor, seeing Welsh books through the press to be given free to the poor. In 1677 he and Stephen Hughes saw eight thousand copies of the Welsh Bible printed, a thousand of them given free to the poor.",
          "Beth a wnaeth Charles Edwards dros yr Ymddiriedolaeth Gymreig?",

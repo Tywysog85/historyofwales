@@ -132,9 +132,9 @@ FAQ = {
     ],
     "person-william-herbert-earl-of-pembroke.html": [
         ("Who was William Herbert, Earl of Pembroke (c. 1501–1570)?",
-         "He was the grandson of the great earl of Raglan, and he made the name of Herbert great a second time. He rose at the court of Henry VIII, was governor of the boy king Edward VI, kept the trust of Mary and of Elizabeth, and became lord of Cardiff Castle.",
+         "He was the grandson of the great William Herbert of Raglan, Earl of Pembroke before him, and he made the name of Herbert great a second time. He rose at the court of Henry VIII, was governor of the boy king Edward VI, kept the trust of Mary and of Elizabeth, and became lord of Cardiff Castle.",
          "Pwy oedd William Herbert, Iarll Penfro (tua 1501–1570)?",
-         "Roedd yn ŵyr i iarll mawr Rhaglan, a gwnaeth enw Herbert yn fawr am yr eildro. Cododd yn llys Harri VIII, bu’n warcheidwad y brenin ifanc Edward VI, cadwodd ymddiriedaeth Mari ac Elisabeth, a daeth yn arglwydd Castell Caerdydd."),
+         "Roedd yn ŵyr i William Herbert o Raglan, Iarll Penfro o’i flaen, a gwnaeth enw Herbert yn fawr am yr eildro. Cododd yn llys Harri VIII, bu’n warcheidwad y brenin ifanc Edward VI, cadwodd ymddiriedaeth Mari ac Elisabeth, a daeth yn arglwydd Castell Caerdydd."),
         ("When did he become Earl of Pembroke?",
          "In October 1551 he was made Baron Herbert of Cardiff and Earl of Pembroke, and he was given Cardiff Castle with Caerphilly and Castell Coch. He had become president of the Council at Ludlow on 8 April 1550.",
          "Pryd y daeth yn Iarll Penfro?",

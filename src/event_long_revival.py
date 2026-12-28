@@ -740,7 +740,7 @@ LONG["Charts of the Welsh coast"] = dict(
         'fleuron': fig('Plans of harbours, bars, bays and roads in St Fleuron T197519-2.png', 'Lewis Morris', PD, 'An ornament from Plans of Harbours, Bars, Bays and Roads in St George’s Channel, 1748', 'Addurn o Plans of Harbours, Bars, Bays and Roads in St George’s Channel, 1748', 854, 932),
     },
     en=[
-        "In 1748 Lewis Morris of Anglesey published his Plans of Harbours, Bays and Roads in St George’s and the Bristol Channels, charts of the harbours and bays of the Welsh coast.[[cite:pt-lmorris-dwb,g12-dwb-lmorris]]",
+        "In 1748 Lewis Morris of Anglesey published his Plans of Harbours, Bars, Bays and Roads in St George’s Channel, charts of the harbours and bays of the Welsh coast.[[cite:pt-lmorris-dwb,g12-dwb-lmorris]]",
         "|| Published | 1748",
         "|| Surveyor | Lewis Morris, Llewelyn Ddu o Fôn",
         "|| Survey begun | 1737",
@@ -752,7 +752,7 @@ LONG["Charts of the Welsh coast"] = dict(
         "He was a poet too, as Llewelyn Ddu o Fôn, and when his brother Richard founded the Cymmrodorion in 1751, Lewis dreamt of making it an academy for Wales. In later life he worked in the lead mines of Cardiganshire. He died on 11 April 1765 and lies at Llanbadarn Fawr.[[cite:pt-lmorris-dwb,g12-dwb-lmorris]]",
     ],
     cy=[
-        "Yn 1748 cyhoeddodd Lewis Morris o Fôn ei Plans of Harbours, Bays and Roads in St George’s and the Bristol Channels, siartiau o harbyrau a baeau arfordir Cymru.[[cite:pt-lmorris-dwb,g12-dwb-lmorris]]",
+        "Yn 1748 cyhoeddodd Lewis Morris o Fôn ei Plans of Harbours, Bars, Bays and Roads in St George’s Channel, siartiau o harbyrau a baeau arfordir Cymru.[[cite:pt-lmorris-dwb,g12-dwb-lmorris]]",
         "|| Cyhoeddwyd | 1748",
         "|| Arolygwr | Lewis Morris, Llewelyn Ddu o Fôn",
         "|| Dechrau’r arolwg | 1737",

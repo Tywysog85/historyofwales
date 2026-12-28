@@ -23,7 +23,7 @@ FAQ = {
         ("What else is there to see at Dixton?",
          "St Peter’s church, listed Grade II*, has herringbone masonry that may go back to about 1080, a Norman nave and tower with a fourteenth-century broach spire, the royal arms of 1711 and bells said to date from about 1420. A medieval cross with its original eight-sided shaft stands in the churchyard.",
          "Beth arall sydd i’w weld yn Llandidiwg?",
-         "Mae gan eglwys Sant Pedr, ar Radd II*, waith maen asgwrn penwaig a all fynd yn ôl i tua 1080, corff a thŵr Normanaidd gyda meindwr brats o’r bedwaredd ganrif ar ddeg, arfau brenhinol 1711 a chlychau y dywedir eu bod o tua 1420. Saif croes ganoloesol gyda’i siafft wythochrog wreiddiol yn y fynwent."),
+         "Mae gan eglwys Sant Pedr, ar Radd II*, waith maen asgwrn penwaig a all fynd yn ôl i tua 1080, corff a thŵr Normanaidd gyda meindwr wythochrog o’r bedwaredd ganrif ar ddeg, arfau brenhinol 1711 a chlychau y dywedir eu bod o tua 1420. Saif croes ganoloesol gyda’i siafft wythochrog wreiddiol yn y fynwent."),
     ],
     "place-dinerth-castle.html": [
         ("Where is Dinerth Castle?",
@@ -41,7 +41,7 @@ FAQ = {
         ("What is left of the castle?",
          "A double bank and ditch closes the open east side of the ridge, with a straight entrance at its north end. Inside are two steep, flat-topped mounds, the motte about 8 metres high, and ledges to the south that were probably the sites of the hall and the buildings of the castle court.",
          "Beth sydd ar ôl o’r castell?",
-         "Mae clawdd a ffos ddwbl yn cau ochr ddwyreiniol agored y grib, gyda mynedfa syth yn ei phen gogleddol. Y tu mewn mae dau dwmpath serth pen-gwastad, y mwnt tua 8 metr o uchder, a silffoedd i’r de a oedd yn ôl pob tebyg yn safleoedd y neuadd ac adeiladau cwrt y castell."),
+         "Mae dau glawdd a ffos yn cau ochr ddwyreiniol agored y grib, gyda mynedfa syth yn ei phen gogleddol. Y tu mewn mae dau dwmpath serth pen-gwastad, y mwnt tua 8 metr o uchder, a silffoedd i’r de a oedd yn ôl pob tebyg yn safleoedd y neuadd ac adeiladau cwrt y castell."),
         ("Why does the chronicle date the burning to 1207?",
          "J. E. Lloyd showed that Brut y Tywysogion dropped a year at this point and runs a year behind until 1212, so the events it sets under 1207, when Maelgwn burned Dinerth and Llywelyn took Aberystwyth, belong to 1208.",
          "Pam mae’r cronicl yn dyddio’r llosgi i 1207?",

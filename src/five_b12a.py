@@ -400,7 +400,7 @@ ADD["person:gofan"] = dict(
         "tymestl taflai golofnau mawr o ewyn i fyny. Heb fod ymhell roedd Creigiau’r Stac yn llawn bob haf o adar y "
         "môr o bob math.[[cite:f12a-lewis-bosherston]]",
         "Uwchben y clogwyni roedd y plwyf yn fach ac yn dawel, gyda 225 o bobl yn 1841, y rhan fwyaf o’i dir yn cael "
-        "ei ffermio, a thwyni agored llydan ar hyd y môr. Roedd ei eglwys, eglwys Sant Mihangel, yn rhodd yr Iarll "
+        "ei ffermio, a thwyni agored llydan ar hyd y môr. Roedd rheithoriaeth eglwys Sant Mihangel dan nawdd Iarll "
         "Cawdor, ac âi plant y plwyf i ysgol ddyddiol yn Ystagbwll a dalai’r iarll amdani.[[cite:f12a-lewis-bosherston]]",
         "Felly gadawodd y meudwy a guddiodd rhag ei elynion yn y graig arfordir cyfan yn llawn o’i gof: y capel a’i "
         "gell, y ffynnon a’r lle dymuno, a’r pentir sy’n dal i ddwyn ei enw uwchben y môr.[[cite:g62-lbs-govan]]",

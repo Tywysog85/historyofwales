@@ -983,7 +983,7 @@ ADD["person:owain-tudur"] = dict(
         "at Llanfaes after the dissolution.[[cite:g23-cadw-penmynydd-church]]",
         "Lewis described the knight in armour and his lady, with angels at their heads and lions at their feet, and noted "
         "that Queen Victoria gave £50 for the Tudor chapel.[[cite:f14b-lewis-penm]] Gronw was the uncle of Owain Tudur, and so a great-great-uncle of Henry "
-        "VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] The chapel window, of the early fifteenth century, shows a Tudor rose with a motto "
+        "VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] The chapel window opening dates from the early fifteenth century. Its later stained glass, remade around 2007, shows a Tudor rose with a motto "
         "that plays on the family name: ‘Undeb fel rhosyn yw ar lan afonydd ac fel tŷ dur ar ben y mynydd’, union is like a "
         "rose on a river bank and like a house of steel on a mountain top.[[cite:g23-cadw-penmynydd-church]]",
         "## The Poets and the Red Dragon",
@@ -1021,7 +1021,7 @@ ADD["person:owain-tudur"] = dict(
         "ôl y diddymu.[[cite:g23-cadw-penmynydd-church]]",
         "Disgrifiodd Lewis y marchog mewn arfwisg a’i arglwyddes, gydag angylion wrth eu pennau a llewod wrth eu traed, a nododd "
         "i’r Frenhines Victoria roi £50 i gapel y Tuduriaid.[[cite:f14b-lewis-penm]] Roedd Gronw’n ewythr i Owain Tudur, ac felly’n hen hen ewythr i Harri "
-        "VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] Mae ffenestr y capel, o ddechrau’r bymthegfed ganrif, yn dangos rhosyn Tuduraidd gydag "
+        "VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] Mae agoriad ffenestr y capel yn dyddio o ddechrau’r bymthegfed ganrif. Mae’r gwydr lliw diweddarach, a ailwnaed tua 2007, yn dangos rhosyn Tuduraidd gydag "
         "arwyddair sy’n chwarae ar enw’r teulu: ‘Undeb fel rhosyn yw ar lan afonydd ac fel tŷ dur ar ben y mynydd’.[[cite:g23-cadw-penmynydd-church]]",
         "## Y beirdd a’r ddraig goch",
         "Roedd Tuduriaid Penmynydd yn noddwyr i feirdd mwyaf Cymru. Canodd Iolo Goch farwnad i Dudur Fychan, a fu farw yn 1367, "

@@ -1213,7 +1213,7 @@ LONG["The faith of Christ reaches Britain"] = dict(
     ],
     cy=[
         "Roedd y Brythoniaid ymhlith y bobloedd cyntaf ar y ddaear i glywed am Grist. Mae Gildas, hanesydd cyntaf y Brythoniaid, a ysgrifennai yn y chweched ganrif, yn dweud wrthym pryd: yn rhan olaf teyrnasiad yr Ymerawdwr Tiberius, a fu farw yn 37 OC. Mae hynny o fewn ychydig flynyddoedd i’r Croeshoeliad ei hun, tra oedd yr apostolion yn dal i bregethu yn Jerwsalem.[[cite:gildas-8]]",
-        "> Yn y cyfamser derbyniodd yr ynysoedd hyn, yn stiff gan oerfel a rhew, mewn rhan bell o’r byd ymhell o’r haul gweladwy, belydrau’r goleuni, sef praeseptau sanctaidd Crist, yr Haul gwir … yn rhan olaf teyrnasiad Tiberius Cesar, fel y gwyddom. | Gildas, Dinistr Prydain, pennod 8",
+        "> Yn y cyfamser derbyniodd yr ynysoedd hyn, yn anystwyth gan oerfel a rhew, mewn rhan bell o’r byd ymhell o’r haul gweladwy, belydrau’r goleuni, sef praeseptau sanctaidd Crist, yr Haul gwir … yn rhan olaf teyrnasiad Tiberius Cesar, fel y gwyddom. | Gildas, Dinistr Prydain, pennod 8",
         "|| Pryd | Cyn 37 OC, ym mlynyddoedd olaf Tiberius",
         "|| Pwy sy’n dweud | Gildas, Dinistr Prydain, pennod 8, tua’r 540au",
         "|| Sut y dywed | ‘Fel y gwyddom’",

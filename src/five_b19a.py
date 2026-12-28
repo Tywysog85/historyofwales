@@ -872,7 +872,7 @@ ADD["place:cyfarthfa-castle"] = dict(
         "William Pamplin’s view of about 1800 shows four furnaces and a waterwheel forty-eight feet across.[[cite:tc10-heneb-cyfarthfa]] Steel was made there from 1884 under Crawshay Brothers, the firm of the sons of Robert Thompson Crawshay, until Guest, Keen and Nettlefolds took it over in 1902.[[cite:tc10-heneb-cyfarthfa,g12-dwb-crawshay]]",
         "The remains of seven blast furnaces still stand on the west side of the Taf, with the charging area, engine house, calcining kilns and melt house. In the modernising of the 1880s one furnace was replaced by a great stone arch to carry a ramp for the Bessemer furnaces, and the whole was scheduled in 1981 as a monument of national importance.[[cite:g49-cadw-cyfarthfa-sam]]",
         "## Pont-y-Cafnau",
-        "One more relic of the works stands close by. Pont-y-Cafnau, the bridge of the troughs, carried a tramroad and an aqueduct together, bringing limestone and water into the works. It replaced a wooden one that J. M. W. Turner sketched in 1797, and the painter Penry Williams painted it about 1819–20.[[cite:tc10-heneb-cyfarthfa]]",
+        "One more relic of the works stands close by. Pont-y-Cafnau, the bridge of the troughs, carried a tramroad and an aqueduct together, bringing limestone and water into the works. The cast-iron bridge replaced a timber predecessor about 1793. J. M. W. Turner sketched the elevated wooden aqueduct in 1797, and Penry Williams painted the iron bridge about 1819–20.[[cite:tc10-heneb-cyfarthfa]]",
         "So from the park of the Iron King’s castle a visitor can still look across the Taf valley to the place where the furnaces stood, and inside, in the rooms built for the ironmaster, the town keeps the story of the people who worked them.[[cite:g70-cadw-cyfarthfa]]",
     ],
     cy=[
@@ -887,7 +887,7 @@ ADD["place:cyfarthfa-castle"] = dict(
         "Mae llun William Pamplin o tua 1800 yn dangos pedair ffwrnais ac olwyn ddŵr wyth troedfedd a deugain ar ei thraws.[[cite:tc10-heneb-cyfarthfa]] Gwnaed dur yno o 1884 dan Crawshay Brothers, cwmni meibion Robert Thompson Crawshay, nes i Guest, Keen and Nettlefolds ei gymryd drosodd yn 1902.[[cite:tc10-heneb-cyfarthfa,g12-dwb-crawshay]]",
         "Mae olion saith ffwrnais chwyth yn sefyll o hyd ar ochr orllewinol afon Taf, gyda’r man llwytho, tŷ’r injan, odynau calchynnu a’r tŷ toddi. Wrth foderneiddio yn yr 1880au rhoddwyd bwa carreg mawr yn lle un ffwrnais i gario ramp i’r ffwrneisi Bessemer, a chofrestrwyd y cyfan yn 1981 yn heneb o bwys cenedlaethol.[[cite:g49-cadw-cyfarthfa-sam]]",
         "## Pont-y-Cafnau",
-        "Saif un crair arall o’r gwaith gerllaw. Cariai Pont-y-Cafnau dramffordd a dyfrbont gyda’i gilydd, gan ddod â chalchfaen a dŵr i’r gwaith. Daeth yn lle un bren a frasluniodd J. M. W. Turner yn 1797, a pheintiodd yr arlunydd Penry Williams hi tua 1819–20.[[cite:tc10-heneb-cyfarthfa]]",
+        "Saif un crair arall o’r gwaith gerllaw. Cariai Pont-y-Cafnau dramffordd a dyfrbont gyda’i gilydd, gan ddod â chalchfaen a dŵr i’r gwaith. Daeth y bont haearn bwrw yn lle pont bren tua 1793. Brasluniodd J. M. W. Turner y ddyfrbont bren uchel yn 1797, a pheintiodd Penry Williams y bont haearn tua 1819–20.[[cite:tc10-heneb-cyfarthfa]]",
         "Felly o barc castell Brenin yr Haearn gall ymwelydd edrych o hyd ar draws dyffryn Taf i’r fan lle safai’r ffwrneisi, a’r tu mewn, yn yr ystafelloedd a godwyd i’r meistr haearn, mae’r dref yn cadw hanes y bobl a weithiai ynddynt.[[cite:g70-cadw-cyfarthfa]]",
     ],
 )

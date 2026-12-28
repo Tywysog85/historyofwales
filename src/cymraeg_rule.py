@@ -82,7 +82,7 @@ RULES = [   # (name, pattern, replacement); order matters
     ("2,600 Welsh", re.compile(r"\b(\d[\d,]*) Welsh(?= (?:of|were|had|who|in|under|from|fought|died|fell|marched|came)\b|\s*[.,;])"), r"\1 Cymry"),
     ("Old/Middle Welsh", re.compile(r"(?:(?<=[a-z,] )|(?<=^))(Old|Middle|Modern) Welsh(?=\s*[.,;:!?)’”]|\s*$| [a-z])"), r"\1 Cymraeg"),
     # a boxer's or a runner's "Welsh title" is won, not written (outside audit, 22 Dec 2026, F019)
-    ("Welsh + language noun", re.compile(r"\bWelsh (?=(?:" + LANG_NOUNS + r")\b)(?!title(?: (?:from|in (?:18|19|20)\d\d|at \d|by beating|fight|holder|belt)\b))(?!(?<=first Welsh )title\b)"), "Cymraeg "),
+    ("Welsh + language noun", re.compile(r"\bWelsh (?=(?:" + LANG_NOUNS + r")\b)(?!title(?: (?:from|in (?:18|19|20)\d\d|at \d|by beating|fight|holder|belt)\b))(?!(?<=first Welsh )title\b)(?!(?<=won the Welsh )title\b)(?!(?<=now held the Welsh )title\b)"), "Cymraeg "),
     ("Welsh name", re.compile(r"\b(the|The|its|Its|their|his|her|a|own|old|modern) Welsh name\b(?!s)"), r"\1 Cymraeg name"),
     ("Welsh name for", re.compile(r"\bWelsh names? for\b"), lambda m: m.group(0).replace("Welsh", "Cymraeg")),
     ("Welsh for", re.compile(r"\b(is|was|are|were|the|The|in|means|meaning|’s|old|Old|modern|plain|simply|just|literally) Welsh for\b"), r"\1 Cymraeg for"),

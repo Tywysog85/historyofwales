@@ -2505,8 +2505,11 @@ def prose(pars, cls="prose", figs=None, hids=None, cy=False):
         else:
             out += f"<p>{e(a)}</p>"
     if links:
-        out += '<p class="l-links book-links">' + " ".join(
-            f'<a class="btn" href="{e(h.strip())}">{e(t.strip())} →</a>' for h, _, t in (a[3:].partition(" | ") for a in links)) + "</p>"
+        once = {}   # one button for each page, with its fullest name (outside audit, 28 Dec 2026, J156)
+        for h, _, t in (a[3:].partition(" | ") for a in links):
+            h, t = h.strip(), t.strip()
+            once[h] = t if len(t) > len(once.get(h, "")) else once[h]
+        out += '<p class="l-links book-links">' + " ".join(f'<a class="btn" href="{e(h)}">{e(t)} →</a>' for h, t in once.items()) + "</p>"
     return out
 
 
@@ -3117,7 +3120,7 @@ _NOT_THIS_PERSON = {
     "old-churches": ("william-salesbury",), "newport-ship": ("dewi-sant",),
     "welsh-copper-chile": ("robert-owen",), "amlwch-riots-1817": ("david-jones-artist",),
     "william-jones-monmouth-almshouses": ("william-jones-chartist", "william-jones"), "william-davies-evans-gambit": ("john-evans-waunfawr",),
-    "cwmorthin-lost-quarry-village": ("gwyn-thomas",),
+    "cwmorthin-lost-quarry-village": ("gwyn-thomas",), "operation-julie": ("dai-rees",),
 }
 
 
@@ -3267,7 +3270,9 @@ def read_next(path, era, main_html):
         if f'story-{x["id"]}.html' in main_html:
             s += 3
         return s + (0.4 if x["era"] == era else 0)
-    picks = sorted(F.STORIES, key=score, reverse=True)[:4 if (own or era not in ERA) else 3]
+    # a long read that already has its card under "The full story" is not shown a second time (outside audit, 28 Dec 2026, J258)
+    shown = set(re.findall(r'<a class="s-card rv lead" href="story-([^"]+)\.html"', main_html))
+    picks = sorted((x for x in F.STORIES if x["id"] not in shown), key=score, reverse=True)[:4 if (own or era not in ERA) else 3]
     if not picks or score(picks[-1]) < 0.3:
         return ""
     cards = "".join(story_card(y, why=("A long read on this subject", "Erthygl ar y pwnc hwn")) for y in picks) + (era_card(era) if len(picks) == 3 else "")

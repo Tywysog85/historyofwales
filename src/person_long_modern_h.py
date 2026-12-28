@@ -551,7 +551,7 @@ LONG["gwyn-alf-williams"] = dict(
         "He turned to television, writing and presenting several brilliant series with the director Colin Thomas. The most memorable was The Dragon Has Two Tongues (1985), a history of Wales in thirteen parts, which he presented with Wynford Vaughan-Thomas. His pieces to camera often drew long applause from the film crews themselves.[[cite:pm-gaw-dwb]]",
         "Known to all as Gwyn Alf, he rejoiced in his name as the people’s historian. In his hands, says the Dictionary of Welsh Biography, Welsh history on the screen became a powerful tool that people could use.[[cite:pm-gaw-dwb]]",
         "## Remembered",
-        "His last programme, Gwyn Alf: The People’s Remembrancer, was shown on S4C in 1995, his wit and his mind as sharp as ever. He died at his home in Dre-fach Felindre on 16 November 1995, and people from all walks of life came to honour this extraordinarily gifted and influential historian.[[cite:pm-gaw-dwb]]",
+        "He died at his home in Dre-fach Felindre on 16 November 1995, and people from all walks of life came to honour this extraordinarily gifted and influential historian.[[cite:pm-gaw-dwb]]",
     ],
     cy=[
         "Daeth Gwyn Alf Williams, y bachgen bach o Ddowlais, yn hanesydd y bobl yng Nghymru. Yn ddarlithydd disglair a dynnai dyrfaoedd i’w ddosbarthiadau, ysgrifennodd The Merthyr Rising a When Was Wales?, ac yn The Dragon Has Two Tongues dygodd hanes Cymru i sgriniau teledu’r genedl.[[cite:pm-gaw-dwb]]",
@@ -578,7 +578,7 @@ LONG["gwyn-alf-williams"] = dict(
         "Trodd at y teledu, gan ysgrifennu a chyflwyno sawl cyfres wych gyda’r cyfarwyddwr Colin Thomas. Y fwyaf cofiadwy oedd The Dragon Has Two Tongues (1985), hanes Cymru mewn tair rhan ar ddeg, a gyflwynodd gyda Wynford Vaughan-Thomas. Câi ei ddarnau i gamera yn aml gymeradwyaeth hir gan y criwiau ffilmio eu hunain.[[cite:pm-gaw-dwb]]",
         "Yn cael ei adnabod gan bawb fel Gwyn Alf, llawenhâi yn ei enw fel hanesydd y bobl. Yn ei ddwylo ef, medd y Bywgraffiadur Cymreig, daeth hanes Cymru ar y sgrin yn arf grymus y gallai pobl ei ddefnyddio.[[cite:pm-gaw-dwb]]",
         "## Ei gofio",
-        "Dangoswyd ei raglen olaf, Gwyn Alf: The People’s Remembrancer, ar S4C yn 1995, a’i ffraethineb a’i feddwl mor finiog ag erioed. Bu farw yn ei gartref yn Nre-fach Felindre ar 16 Tachwedd 1995, a daeth pobl o bob cefndir i anrhydeddu’r hanesydd hynod ddawnus a dylanwadol hwn.[[cite:pm-gaw-dwb]]",
+        "Bu farw yn ei gartref yn Nre-fach Felindre ar 16 Tachwedd 1995, a daeth pobl o bob cefndir i anrhydeddu’r hanesydd hynod ddawnus a dylanwadol hwn.[[cite:pm-gaw-dwb]]",
     ],
     refs=[ENCYC],
 )

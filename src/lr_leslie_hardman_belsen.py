@@ -231,7 +231,7 @@ P_CY = _own([
     "Gadawsant rai enwau mawr i Gymru. O blith Iddewon Caerdydd y daeth y brodyr Abse, Dannie’r bardd, a Leo, a fu’n Aelod Seneddol dros Bont-y-pŵl.[[cite:lh-wa,g56-guardian-abse]]",
     "-> person-dannie-abse.html | Dannie Abse, y bardd o blith Iddewon Caerdydd",
     "Mae’r synagog ym Merthyr yn dal i sefyll. Prynodd y Foundation for Jewish Heritage hi yn 2019, i’w gwneud yn amgueddfa Iddewon Cymru.[[jt]] Aeth eraill o gwmpas â recordyddion a chofnodi atgofion deuddeg a thrigain o bobl, cyn iddi fynd yn rhy hwyr.[[ha]] Ac mae llais Leslie Hardman ei hun, yn sôn am byrth Belsen, yn cael ei gadw ymhlith trysorau Cymru, yng Nghasgliad y Werin.[[pc]]",
-    "Roedd yn rhy ifanc i gofio Glyn-nedd pan adawodd. Roedd ei fam a’i dad wedi croesi Ewrop i gyrraedd yno, a deng mlynedd ar hugain yn ddiweddarach aeth yntau’n ôl ar ei thraws mewn lifrai Prydeinig, a seren ar ei gôt. Safodd wrth y beddau yn Belsen a dweud y weddi y mae teulu’n ei dweud dros ei eiddo ei hun. Yna arhosodd am wythnosau, i helpu’r byw.[[jp,vo,sv]]",
+    "Roedd yn rhy ifanc i gofio Glyn-nedd pan adawodd. Roedd ei fam a’i dad wedi croesi Ewrop i gyrraedd yno, a deng mlynedd ar hugain yn ddiweddarach aeth yntau’n ôl ar ei thraws mewn lifrai Prydeinig, a seren ar ei gôt. Safodd wrth y beddau yn Belsen a dweud y weddi y mae teulu’n ei dweud dros ei feirw ei hun. Yna arhosodd am wythnosau, i helpu’r byw.[[jp,vo,sv]]",
 ])
 
 STORY = dict(id="leslie-hardman-belsen", era="modern", art="book", mins=12, figs=FIGS, people=[], places=[],

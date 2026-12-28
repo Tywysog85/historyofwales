@@ -101,7 +101,7 @@ LONG["llechwedd"] = dict(
         "## A Welsh town",
         "In 2021 three in every four people of Bro Ffestiniog spoke Welsh. In the Second World War the National Gallery hid its paintings in the Manod slate mine near the town, and the poet Gwyn Thomas, National Poet of Wales in 2006, grew up in Blaenau and wrote of the town that “grew on a slate”.[[cite:g23-gwynedd-census2021,g23-nationalgallery-manod,g76-lsw-gwynthomas,g76-llechi-ffestiniog]]",
         "## Visiting",
-        "Today the old chambers hold Bounce Below, giant trampolines deep underground, and Zip World Caverns, the world’s largest fully underground zip line course. In 2019 S4C filmed Y Siambr at Bounce Below, the world’s first underground game show.[[cite:g76-indy-caverns,g76-dp-siambr]]",
+        "Today the old chambers hold Bounce Below, giant bouncing nets in an underground cavern, and Zip World Caverns, the world’s largest fully underground zip line course. In 2019 S4C filmed Y Siambr at Bounce Below, the world’s first underground game show.[[cite:g76-indy-caverns,g76-dp-siambr]]",
     ],
     cy=[
         "Saif Llechwedd ar gyrion Blaenau Ffestiniog, a ddisgrifiwyd yn 1873 fel “dinas y llechi”. Mae ei mwyngloddiau llechi’n dal yn eiddo i J. W. Greaves a’i Feibion, unig gynhyrchydd llechi mawr Blaenau heddiw a’r unig un yn y Deyrnas Unedig sy’n gwneud llechi glas-llwyd, ac mae ei hen siambrau bellach ar agor i ymwelwyr.[[cite:g76-llechi-ffestiniog,g76-dp-llechhydro,g76-indy-caverns]]",
@@ -121,5 +121,5 @@ LONG["llechwedd"] = dict(
         "## Tref Gymraeg",
         "Yn 2021 roedd tri o bob pedwar o bobl Bro Ffestiniog yn siarad Cymraeg. Yn yr Ail Ryfel Byd cuddiodd yr Oriel Genedlaethol ei lluniau yn chwarel lechi Manod ger y dref, a magwyd y bardd Gwyn Thomas, Bardd Cenedlaethol Cymru yn 2006, ym Mlaenau, ac ysgrifennodd am y dref a dyfodd “ar y llechen”.[[cite:g23-gwynedd-census2021,g23-nationalgallery-manod,g76-lsw-gwynthomas,g76-llechi-ffestiniog]]",
         "## Ymweld",
-        "Heddiw mae’r hen siambrau’n dal Bounce Below, trampolinau anferth ymhell dan ddaear, a Zip World Caverns, cwrs gwifrau sip cwbl danddaearol mwyaf y byd. Yn 2019 ffilmiodd S4C Y Siambr yn Bounce Below, sioe gemau danddaearol gyntaf y byd.[[cite:g76-indy-caverns,g76-dp-siambr]]",
+        "Heddiw mae’r hen siambrau’n dal Bounce Below, rhwydi neidio anferth mewn ceudwll tanddaearol, a Zip World Caverns, cwrs gwifrau sip cwbl danddaearol mwyaf y byd. Yn 2019 ffilmiodd S4C Y Siambr yn Bounce Below, sioe gemau danddaearol gyntaf y byd.[[cite:g76-indy-caverns,g76-dp-siambr]]",
     ])

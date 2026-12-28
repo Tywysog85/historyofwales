@@ -227,8 +227,7 @@ ADD["person:gronw-pebr"] = dict(
         "Castell Tomen y Mur. Its roads to north and south both bear the old name of Sarn Helen, Helen’s Causeway, the northern "
         "one running over the hills between Dolwyddelan and Ffestiniog.[[cite:g25-lloyd1-tomen]]",
         "The fort was already old when the Fourth Branch was written. It was probably built by the governor Agricola in about "
-        "AD 78, rebuilt with a stone wall in about AD 120 under Hadrian, and given up in about AD 140, never to be held "
-        "again.[[cite:g73-rb-tomenymur]] Yet its name lived on as a place of power. When William Rufus came against Gwynedd, the "
+        "AD 78, rebuilt with a stone wall in about AD 120 under Hadrian, and abandoned by the Romans in about AD 140. A motte was raised within its defences in the Middle Ages.[[cite:g73-rb-tomenymur]] Yet its name lived on as a place of power. When William Rufus came against Gwynedd, the "
         "History of Gruffudd ap Cynan says, he pitched his tents first at Mur Castell, before Gruffudd’s men drove him back "
         "through the mountains with nothing gained.[[cite:b3e-hgc-9]]",
         "## A Hunt That Echoes the First Branch",
@@ -256,8 +255,7 @@ ADD["person:gronw-pebr"] = dict(
         "y Mur. Mae ei ffyrdd i’r gogledd ac i’r de ill dwy’n dwyn yr hen enw Sarn Helen, a’r un ogleddol yn rhedeg dros y "
         "bryniau rhwng Dolwyddelan a Ffestiniog.[[cite:g25-lloyd1-tomen]]",
         "Roedd y gaer eisoes yn hen pan ysgrifennwyd y Bedwaredd Gainc. Mae’n debyg i’r llywodraethwr Agricola ei chodi tua 78 "
-        "OC, iddi gael ei hailgodi â mur cerrig tua 120 OC dan Hadrian, a’i gadael tua 140 OC, heb ei dal byth "
-        "wedyn.[[cite:g73-rb-tomenymur]] Eto i gyd parhaodd ei henw’n lle o rym. Pan ddaeth Gwilym Goch yn erbyn Gwynedd, medd "
+        "OC, iddi gael ei hailgodi â mur cerrig tua 120 OC dan Hadrian, a’i gadael gan y Rhufeiniaid tua 140 OC. Codwyd tomen o fewn ei hamddiffynfeydd yn yr Oesoedd Canol.[[cite:g73-rb-tomenymur]] Eto i gyd parhaodd ei henw’n lle o rym. Pan ddaeth Gwilym Goch yn erbyn Gwynedd, medd "
         "Hanes Gruffudd ap Cynan, gosododd ei bebyll gyntaf ym Mur Castell, cyn i wŷr Gruffudd ei yrru’n ôl drwy’r mynyddoedd heb "
         "ennill dim.[[cite:b3e-hgc-9]]",
         "## Hela sy’n adleisio’r Gainc Gyntaf",
@@ -698,8 +696,8 @@ ADD["event:Welsh made official"] = dict(
         "## A Million Speakers",
         "Official status was a beginning, not an end, and the Welsh Government set itself a far larger goal. Cymraeg 2050: A "
         "Million Welsh Speakers was launched on 11 July 2017 by the First Minister, Carwyn Jones, and the minister for the "
-        "language, Alun Davies. It aims for a million speakers by 2050, and for the share who speak Cymraeg every day to rise "
-        "from 10 to 20 per cent. Education in Cymraeg was to grow from 22 per cent of each year group to 30 per cent by 2031 "
+        "language, Alun Davies. It aims for a million speakers by 2050, and for the share of the population who speak Cymraeg every day and can speak more than a few words to rise "
+        "from 10 per cent in 2013–15 to 20 per cent by 2050. Education in Cymraeg was to grow from 22 per cent of each year group to 30 per cent by 2031 "
         "and 40 per cent by 2050, with 150 more nursery groups over ten years.[[cite:tb-c2050-gov]] By 2050, too, at least 70 "
         "per cent of learners should be able to say that they can speak Cymraeg when they leave school.[[cite:tx-c2050b-gov]]",
         "## From the Nursery to the Classroom",
@@ -729,7 +727,7 @@ ADD["event:Welsh made official"] = dict(
         "## Miliwn o siaradwyr",
         "Dechrau oedd statws swyddogol, nid diwedd, a gosododd Llywodraeth Cymru nod llawer mwy iddi’i hun. Lansiwyd Cymraeg 2050: "
         "Miliwn o Siaradwyr ar 11 Gorffennaf 2017 gan y Prif Weinidog, Carwyn Jones, a gweinidog yr iaith, Alun Davies. Mae’n "
-        "anelu at filiwn o siaradwyr erbyn 2050, ac at godi cyfran y rhai sy’n siarad Cymraeg bob dydd o 10 i 20 y cant. Roedd "
+        "anelu at filiwn o siaradwyr erbyn 2050, ac at godi cyfran y boblogaeth sy’n siarad Cymraeg bob dydd ac sy’n gallu siarad mwy nag ychydig eiriau o Gymraeg, o 10 y cant yn 2013–15 i 20 y cant erbyn 2050. Roedd "
         "addysg cyfrwng Cymraeg i dyfu o 22 y cant o bob grŵp blwyddyn i 30 y cant erbyn 2031 a 40 y cant erbyn 2050, gyda 150 o "
         "grwpiau meithrin ychwanegol dros ddeng mlynedd.[[cite:tb-c2050-gov]] Erbyn 2050, hefyd, dylai o leiaf 70 y cant o "
         "ddysgwyr allu dweud eu bod yn medru siarad Cymraeg pan fyddant yn gadael yr ysgol.[[cite:tx-c2050b-gov]]",

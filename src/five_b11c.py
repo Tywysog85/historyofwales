@@ -1588,7 +1588,7 @@ _c("f11c-lewis-merthyr", ("Lewis 1849", "Lewis 1849"), "Merthyr-Tydvil (Merthyr-
     "yn yr annalau Cymreig am Gastell Morlais yn unig, a godwyd gan Gilbert, arglwydd Morgannwg; yn nheyrnasiad Harri I "
     "dywedir i Ifor Bach, arglwydd brodorol Senghennydd Uchaf, ddal y gaer, ac iddo gipio Robert, iarll Caerloyw, a’i "
     "wraig o Gastell Caerdydd a’u cadw nes iddynt gytuno i gadw hen arferion y wlad ac adfer cyfreithiau Hywel Dda; mae "
-    "eglwys Sant Tudful, a ailgodwyd yn llwyr yn ddiweddar, yn adeilad eang yn y dull Seisnig diweddarach â thŵr uchel, "
+    "eglwys Santes Tudful, a ailgodwyd yn llwyr yn ddiweddar, yn adeilad eang yn y dull Seisnig diweddarach â thŵr uchel, "
     "a 344 o seddau ychwanegol; yn 1846 dechreuwyd eglwys newydd Dewi Sant ym Merthyr."),
    "https://www.british-history.ac.uk/topographical-dict/wales/pp196-213")
 _c("f11c-cadw-sttydfil", ("Cadw", "Cadw"), "St Tydfil’s Church, Merthyr Tydfil (11449)", _CADW,
@@ -1666,7 +1666,7 @@ ADD["person:tudful"] = dict(
         "Cymreig Senghennydd Uchaf, a ddaliai’r gaer yno, ac iddo ddisgyn ar Gastell Caerdydd, cipio Robert, iarll "
         "Caerloyw, a’i wraig, a’u cadw nes iddynt gytuno i gadw hen arferion y wlad ac adfer cyfreithiau Hywel "
         "Dda.[[cite:f11c-lewis-merthyr]]",
-        "## Eglwys Sant Tudful",
+        "## Eglwys Santes Tudful",
         "Ailgodwyd ei heglwys fwy nag unwaith ar yr un tir. Yn nyddiau Lewis roedd wedi’i hailgodi’n llwyr yn ddiweddar, "
         "eglwys eang â thŵr uchel, a deuai cymaint o bobl erbyn hynny nes ychwanegu 344 o seddau.[[cite:f11c-lewis-merthyr]] "
         "Hanner can mlynedd yn ddiweddarach adeiladodd y dref eto. Rhwng 1895 ac 1901 ailgodwyd yr eglwys gyfan i gynlluniau "

@@ -568,7 +568,7 @@ ADD["person:lucy-thomas"] = dict(
         "Gwrthododd hi ef. Gallai eisoes werthu’r holl lo a godai, ac ofnai, pe bai’n cloddio mwy, y byddai’r wythïen yn darfod yn fuan.[[cite:f14c-nevill]] Dyna ateb perchennog glo a fynnai i’w busnes bara, ac a gadwai ei chyngor ei hun hyd yn oed gyda gwŷr newydd y fasnach.",
         "## Ei chofio ym Merthyr",
         "Nid anghofiodd Merthyr hi. Ym 1888 rhoes hanesydd y dref, Charles Wilkins, hanes clodwiw o’i bywyd, gan ei disgrifio’n wraig fusnes ffraeth a chlyfar.[[cite:f14c-wen-lucy]] Pan fu farw ym 1847 gadawodd bron i hanner cant o dai a bythynnod, rhydd-ddaliad a lesddaliad, i’w phlant.[[cite:f14c-wen-lucy]]",
-        "Aeth ei mab William â gwaith y teulu i Aberdâr, ac agor Cwm Aberdâr yn y 1840au a wnaeth Gaerdydd yn borthladd glo stêm mawr. Roedd eraill eisoes yn dilyn lle’r arweiniodd hi: anfonai Cwmni Glo Aberdâr lwythi bach o lo stêm i Lundain o ddiwedd 1837.[[cite:f14c-nevill]] Daeth y fasnach a ddechreuodd ag un llwyth bach o Waunwyllt yn fasnach a yrrai longau’r byd, ac mae’r ffynnon wrth fynwent Sant Tudful yn cadw enwau’r ddau a’i dechreuodd.",
+        "Aeth ei mab William â gwaith y teulu i Aberdâr, ac agor Cwm Aberdâr yn y 1840au a wnaeth Gaerdydd yn borthladd glo stêm mawr. Roedd eraill eisoes yn dilyn lle’r arweiniodd hi: anfonai Cwmni Glo Aberdâr lwythi bach o lo stêm i Lundain o ddiwedd 1837.[[cite:f14c-nevill]] Daeth y fasnach a ddechreuodd ag un llwyth bach o Waunwyllt yn fasnach a yrrai longau’r byd, ac mae’r ffynnon wrth fynwent Eglwys Santes Tudful yn cadw enwau’r ddau a’i dechreuodd.",
     ],
 )
 
