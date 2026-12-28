@@ -49,7 +49,7 @@ from person_long_common import src as _src
 _B, _W = "b", "w"  # same as refs.B, W
 
 STORY = dict(id="cwmorthin-lost-quarry-village", era="industrial", art="terrace", mins=13, figs={},
-  people=["gwyn-thomas", "mered"],
+  people=["mered"],
   places=["ffestiniog-stwlan"],
   links=[("story-slate-roofing-the-world.html", "Slate: Roofing the World", "Llechi: Toi’r Byd"),
          ("town-blaenau-ffestiniog.html", "Blaenau Ffestiniog", "Blaenau Ffestiniog"),

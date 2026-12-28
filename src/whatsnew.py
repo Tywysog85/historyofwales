@@ -485,8 +485,8 @@ NEWS = [
      "Erthygl hir newydd: y masnachwr y mae ei enw ar borth America, y Crynwr o Gymro a fu’n berchen ar yr ynys o’i flaen, a’r 52,848 o Gymry a adawyd i mewn.",
      "story-samuel-ellis-ellis-island.html"),
     ("2026-12-26", "William the Conqueror and Wales", "Gwilym Goncwerwr a Chymru",
-     "A new long read: crowned on Christmas Day 1066, he had England in five years. The Welsh kings who fought him, the army that would not march on Chester, and what Domesday Book wrote down at the edge of Wales.",
-     "Erthygl hir newydd: coronwyd ef ar Ddydd Nadolig 1066, ac ef oedd biau Lloegr mewn pum mlynedd. Y brenhinoedd Cymreig a ymladdodd ag ef, y fyddin na fynnai fynd i Gaer, a’r hyn a ysgrifennodd Llyfr Domesday ar ymyl Cymru.",
+     "A new long read: crowned on Christmas Day 1066, he had England in five years. The Welsh kings who fought him, the army that was reluctant to march on Chester, and what Domesday Book wrote down at the edge of Wales.",
+     "Erthygl hir newydd: coronwyd ef ar Ddydd Nadolig 1066, ac ef oedd biau Lloegr mewn pum mlynedd. Y brenhinoedd Cymreig a ymladdodd ag ef, y fyddin a fu’n gyndyn o fynd i Gaer, a’r hyn a ysgrifennodd Llyfr Domesday ar ymyl Cymru.",
      "story-william-the-conqueror-and-wales.html"),
     ("2026-12-26", "Ted Lewis of Machynlleth, Baseball Pitcher", "Ted Lewis o Fachynlleth, Taflwr Pêl-fas",
      "A new long read: born in Machynlleth on Christmas Day 1872, Ted Lewis won 94 games in America’s major leagues, never played on a Sunday, became a university president, and taught Robert Frost to throw a curveball.",
@@ -6191,6 +6191,8 @@ if WAITING:
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
     '2026-12-28|person-morgan-ap-maredudd.html': ['people/goronwy-ab-ednyfed', 'people/morgan-ap-maredudd', 'people/john-of-wales', 'people/einion-offeiriad', 'places/portmeirion', 'places/bodnant'],
+    "2026-12-28|text-hedd-wyn-war.html": ['texts/hedd-wyn-war', 'texts/hedd-wyn-englynion', 'texts/hedd-wyn-trawsfynydd', 'texts/hedd-wyn-yr-arwr', 'texts/t-gwynn-jones-gwlad', 'texts/t-gwynn-jones-love-brittany', 'texts/john-morris-jones-cymru-heine', 'texts/john-morris-jones-omar'],
+    "2026-12-28|place-llandough-pillar-cross-and-the-penarth-cross.html": ['places/carved-stones-of-court-herbert-llanmihangel-and-tarren-deusant', 'places/llandough-pillar-cross-and-the-penarth-cross', 'places/holy-wells-of-strata-florida-and-ystrad-meurig'],
     "2026-12-28|place-ystradfellte-reservoir.html": ['places/ystradfellte-reservoir', 'places/lluest-wen'],
     "story-origins-of-hay.html": ['long-reads/origins-of-hay', 'long-reads/penderyn-rectors'],
     "2026-12-27|person-llywelyn-ap-gruffudd.html|Twelve Medieval Pages: New Finds from the Old Records": ['people/llywelyn-ap-gruffudd', 'people/gruffudd-llwyd', 'people/owain-glyndwr', 'people/llywelyn-bren', 'people/rhys-ap-maredudd', 'people/eleanor-de-montfort', 'long-reads/welsh-in-flanders-1297', 'events/madog-ap-llywelyns-revolt', 'battles/castell-y-bere', 'places/harlech', 'places/cantref-maelienydd', 'towns/gresford'],

@@ -6483,3 +6483,11 @@ DMD = {"person-mared-ferch-gruffudd.html": "Mared ferch Gruffudd, Margaret of Br
 DCMD = {"person-mared-ferch-gruffudd.html": "Mared ferch Gruffudd, chwaer Llywelyn ein Llyw Olaf: y gorchymyn i’w chipio yn 1258, ei phriodas ym Mhowys Fadog a’i brwydr hir dros ei thir."}
 assert all(len(v) <= 65 for v in list(TMD.values()) + list(TCMD.values()))
 T.update(TMD); TC.update(TCMD); D.update(DMD); DC.update(DCMD)
+
+# Weekly Monday run, 28 Dec 2026 (shown but not clicked / plain title on a shown page)
+T58W = {"battle-abergavenny.html": "The Abergavenny Massacre of 1175 and Gwent’s Revenge in 1182",
+        "book-llandeilo.html": "The Llandeilo Gospels: St Chad’s Book and the Oldest Welsh Prose"}
+D58W = {"battle-abergavenny.html": "The Abergavenny massacre of Christmas 1175, when William de Braose had Seisyll ap Dyfnwal and the men of Gwent killed, and how Gwent took the castle in 1182.",
+        "book-llandeilo.html": "The Latin gospel book of about AD 730 that belonged to Teilo’s church at Llandeilo Fawr, whose margins hold the oldest Welsh prose, the Surexit memorandum."}
+assert all(len(v) <= 65 for v in T58W.values()) and all(len(v) <= 160 for v in D58W.values())
+T.update(T58W); D.update(D58W)

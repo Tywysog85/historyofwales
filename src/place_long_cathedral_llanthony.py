@@ -36,6 +36,15 @@ CITES["lth-mw-site"] = src(
     "orllewinol yn westy; eiddo Cadw, mynediad i’r cyhoedd, gwesty ar y safle.",
     url=_MW + "site/45")
 
+CITES["lth-fi-pilgrimage"] = src(
+    "Father Ignatius Memorial Trust", "Ymddiriedolaeth Goffa’r Tad Ignatius", "The Pilgrimage",
+    "Father Ignatius Memorial Trust", "Ymddiriedolaeth Goffa’r Tad Ignatius",
+    "The yearly pilgrimage walks about 3½ miles along the eastern side of the valley from St David’s Church, Llanthony, to "
+    "Capel-y-ffin, with a service there and a procession to the monastery; the Trust gives the date each year.",
+    "Mae’r bererindod flynyddol yn cerdded tua 3½ milltir ar hyd ochr ddwyreiniol y cwm o Eglwys Dewi Sant, Llanddewi Nant "
+    "Hodni, i Gapel-y-ffin, gyda gwasanaeth yno a gorymdaith i’r fynachlog; mae’r Ymddiriedolaeth yn rhoi’r dyddiad bob blwyddyn.",
+    url="https://fatherignatius.org.uk/the-pilgrimage/")
+
 CITES["lth-mw-found"] = src(
     "Monastic Wales: the foundation", "Monastic Wales: y sefydlu", "Event detail for site: Llanthony Prima, 1108x1118: Foundation; with event 339 (1108x35: Reputation)",
     _MW_BY[0], _MW_BY[1],
@@ -382,8 +391,9 @@ LONG["llanthony"] = dict(
         "Father Ignatius, Joseph Leycester Lyne, built a monastery and chapel at Capel-y-ffin in 1870, four miles north of "
         "the priory, hoping to bring the monastic life back into the Anglican church.[[cite:g73-guardian-capel,g78-procter-llanthony]] "
         "One August morning, soon after the monks moved in, three boys saw a bright light in the form of a woman, taken to "
-        "be the Virgin Mary, and every August a pilgrimage follows her route, the only Marian pilgrimage in the Anglican "
-        "calendar.[[cite:g73-guardian-capel]]",
+        "be the Virgin Mary.[[cite:g73-guardian-capel]] Pilgrims still come every year, at the end of the summer, and walk the "
+        "three and a half miles up the valley from Llanthony to Capel-y-ffin; the Father Ignatius Memorial Trust gives the "
+        "date.[[cite:lth-fi-pilgrimage]]",
         "In 1924 the monastery was sold to a religious community led by the artist, stonemason and writer Eric Gill, which "
         "stayed four years before moving on to Pigotts, near High Wycombe. The painter and poet David Jones, who was with "
         "them, painted The Orchard, Capel-y-ffin, in those years.[[cite:g73-guardian-capel]] So Father Ignatius and later "
@@ -558,8 +568,9 @@ LONG["llanthony"] = dict(
         "Cododd y Tad Ignatius, Joseph Leycester Lyne, fynachlog a chapel yng Nghapel-y-ffin yn 1870, bedair milltir i’r "
         "gogledd o’r priordy, gan obeithio dod â’r bywyd mynachaidd yn ôl i’r eglwys Anglicanaidd.[[cite:g73-guardian-capel,g78-procter-llanthony]] "
         "Un bore ym mis Awst, yn fuan wedi i’r mynachod symud i mewn, gwelodd tri bachgen olau llachar ar ffurf gwraig, y "
-        "credid mai’r Forwyn Fair oedd hi, a phob mis Awst mae pererindod yn dilyn ei llwybr, yr unig bererindod Fair yn y "
-        "calendr Anglicanaidd.[[cite:g73-guardian-capel]]",
+        "credid mai’r Forwyn Fair oedd hi.[[cite:g73-guardian-capel]] Daw pererinion o hyd bob blwyddyn, ddiwedd yr haf, a "
+        "cherdded y tair milltir a hanner i fyny’r cwm o Landdewi Nant Hodni i Gapel-y-ffin; Ymddiriedolaeth Goffa’r Tad "
+        "Ignatius sy’n rhoi’r dyddiad.[[cite:lth-fi-pilgrimage]]",
         "Yn 1924 gwerthwyd y fynachlog i gymuned grefyddol dan arweiniad yr arlunydd, y saer maen a’r awdur Eric Gill, a "
         "arhosodd bedair blynedd cyn symud ymlaen i Pigotts, ger High Wycombe. Peintiodd yr arlunydd a’r bardd David Jones, a "
         "oedd gyda hwy, The Orchard, Capel-y-ffin, yn y blynyddoedd hynny.[[cite:g73-guardian-capel]] Felly gwnaeth y Tad "

@@ -42,6 +42,6 @@ FAQ = {
         ("When was the promenade rebuilt?",
          "Work began in 1938. A gale on 23 November broke into the coffer-dam in front of Victoria Terrace, and the new defences were finished two years after the storm, in 1940.",
          "Pryd yr ailgodwyd y promenâd?",
-         "Dechreuodd y gwaith yn 1938. Torrodd gwynt mawr 23 Tachwedd i mewn i’r argae o flaen Victoria Terrace, a gorffennwyd yr amddiffynfeydd newydd ddwy flynedd wedi’r storm, yn 1940."),
+         "Dechreuodd y gwaith yn 1938. Torrodd gwynt mawr ar 23 Tachwedd i mewn i’r argae o flaen Victoria Terrace, a gorffennwyd yr amddiffynfeydd newydd ddwy flynedd wedi’r storm, yn 1940."),
     ],
 }

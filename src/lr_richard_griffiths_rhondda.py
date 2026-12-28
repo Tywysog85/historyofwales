@@ -23,7 +23,7 @@ FIGS = {
         "Afon Rhondda’n llifo i afon Taf ym Mhontypridd. Oddi yma y cychwynnodd Malkin yn 1803, ac i lawr yr un cwm y daeth y dramffordd chwe blynedd wedyn", 1024, 785),
     "drg-canal": fig("Glamorganshire Canal, Whitchurch, Cardiff - geograph.org.uk - 2691371.jpg", "Gareth James", SA2,
         "A stretch of the Glamorganshire Canal that still holds water, at Whitchurch. The Doctor’s coal came this way to Cardiff",
-        "Darn o Gamlas Morgannwg sy’n dal i gadw dŵr, yn yr Eglwys Newydd. Ffordd hyn y deuai glo’r Doctor i Gaerdydd", 4000, 3000),
+        "Darn o Gamlas Morgannwg sy’n dal i gadw dŵr, yn yr Eglwys Newydd. Ar hyd y gamlas hon y deuai glo’r Doctor i Gaerdydd", 4000, 3000),
 }
 
 _DWB = "https://biography.wales/article/s-GRIF-RIC-1756"

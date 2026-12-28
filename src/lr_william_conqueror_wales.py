@@ -1,7 +1,7 @@
 """William the Conqueror and Wales, told from the Welsh side: a long read (story-william-the-conqueror-and-wales.html). For 25 December (crowned 25 December 1066).
 
 The people and battles have their own pages (Bleddyn, Rhys ap Tewdwr, Gruffudd ap Cynan, Shrewsbury, Mechain, Mynydd Carn, William at St Davids): linked, not retold.
-New here, from the sources themselves: Orderic Vitalis on the coronation, Bleddyn's council and the army that would not march on Chester; Domesday Book on the Welsh.
+New here, from the sources themselves: Orderic Vitalis on the coronation, Bleddyn's council and the army that was reluctant to march on Chester; Domesday Book on the Welsh.
 Read for this page (no Wikipedia): Orderic Vitalis, books III, IV and VIII (Forester, 1853-54); the Anglo-Saxon Chronicle (Avalon); the Domesday texts for Herefordshire (VCH, 1908)
 and Cheshire (Tait, 1916); J. E. Lloyd, History of Wales, vol. II, pp. 371-399; and pages already cited on the site.
 Dates: the Brut runs about two years behind. Mechain is '1069 or 1070', as on its own page. The Brut's 'building of Cardiff' (1080, for 1081 or 1082): Lloyd doubted that the Normans had reached
@@ -144,7 +144,7 @@ P_CY = _own([
     "Llinell neu ddwy a roddodd y Brut i’r frwydr fawr. Roedd Harold wedi trechu brenin Denmarc, meddai, ac yna dygodd Gwilym, dug Normandi, ei deyrnas a’i fywyd oddi arno.[[cite:b3d-brut-1066]]",
     "## Y Brodyr o Bowys",
     "Ni fu’r brenhinoedd Cymreig flwyddyn gron cyn dechrau. Yn haf 1067 gofynnodd tirfeddiannwr o Swydd Amwythig a Swydd Henffordd o’r enw Eadric, un na lwyddasai’r Normaniaid i’w ddofi, am gymorth, a daeth Bleddyn a Rhiwallon dros y ffin â’u byddin. Diffeithiasant y tir hyd afon Llugwy.[[cite:g11-dwb-bleddyn]] Aflonydd oedd Eadric a’r Brythoniaid y flwyddyn honno, medd y cronicl Saesneg, a buont yn ymladd â gwŷr y castell yn Henffordd ac yn gwneud llawer o niwed iddynt.[[asc]]",
-    "Mynach yn Normandi oedd Orderic Vitalis, ond ger Amwythig y ganed ef ychydig flynyddoedd wedi hyn oll, ac adwaenai’r ffin. Dywed i Fleddyn, brenin Cymru, ddod at yr ieirll Seisnig Edwin a Morcar ar ben llu mawr o Frythoniaid. Cyfarfu gwŷr pennaf y Saeson a’r Cymry mewn un cynulliad. Cafwyd cwynion gan bawb am yr hyn a wnaethai’r Normaniaid, ac aeth negeswyr allan i bob rhan o’r ynys i ddeffro’r bobl, er mwyn ennill eu hen ryddid yn ôl.[[ord]] Peth na chofir yn aml am 1068 yw i’r Saeson na fynnent Wilym eistedd mewn cyngor gyda brenin y Cymry.",
+    "Mynach yn Normandi oedd Orderic Vitalis, ond ger Amwythig y ganed ef ychydig flynyddoedd wedi hyn oll, ac adwaenai’r ffin. Dywed i Fleddyn, brenin Cymru, ddod at yr ieirll Seisnig Edwin a Morcar ar ben llu mawr o Frythoniaid. Cyfarfu gwŷr pennaf y Saeson a’r Cymry mewn un cynulliad. Cafwyd cwynion gan bawb am yr hyn a wnaethai’r Normaniaid, ac aeth negeswyr allan i bob rhan o’r ynys i ddeffro’r bobl, er mwyn ennill eu hen ryddid yn ôl.[[ord]] Peth na chofir yn aml am 1068 yw i’r Saeson, na fynnent Wilym, eistedd mewn cyngor gyda brenin y Cymry.",
     "Yn 1069 ymosododd y ddwy genedl gyda’i gilydd ar gastell newydd y brenin yn Amwythig.[[ord,ll]] Llosgasant y dref. Daliodd y castell, ac roeddent wedi mynd cyn i ddau iarll y brenin ddod i’w helpu.",
     "-> battle-shrewsbury.html | Amwythig, 1069",
     "Roedd Gwilym wedi treulio’r gaeaf hwnnw yn dinistrio gogledd Lloegr, ac yn awr dywedodd wrth ei fyddin eu bod am fynd ymlaen i Gaer, yn erbyn gwŷr Swydd Gaer a’r Cymry. Nid oedd y fyddin am fynd. Ofnai’r milwyr y bryniau, y gaeaf, y newyn, a ffyrnigrwydd ofnadwy’r gelyn. Gofynnodd gwŷr Anjou, Llydaw a Maine am gael eu rhyddhau. Roedd y peth y tu hwnt i bob rheswm, meddent, ac ni allent wasanaethu arglwydd a roddai’r fath orchmynion. Ni wnaeth ymbil arnynt nac addo dim newydd iddynt. Aeth yn ei flaen, a dod â’i holl lu dros y bryniau i Gaer.[[ord]] Cododd gastell yno, a chryfhau Amwythig. Gwnaeth Eadric ei heddwch, ac o hynny ymlaen roedd y Cymry ar eu pennau eu hunain.[[ll]]",
@@ -194,8 +194,8 @@ STORY = dict(id="william-the-conqueror-and-wales", era="kings", art="book", mins
          ("battle-mynydd-carn.html", "Mynydd Carn", "Mynydd Carn"),
          ("story-unconquered.html", "Unconquered", "Heb ei Choncro")],
   en=TITLE, cy=TITLE_CY,
-  sumEn="William was crowned on Christmas Day 1066, and England was his in five years. Wales was not. The Welsh kings who fought him, the army that would not march on Chester, the journey to St Davids, and what Domesday Book wrote down at the edge of Wales.",
-  sumCy="Coronwyd Gwilym ar Ddydd Nadolig 1066, ac ef oedd biau Lloegr mewn pum mlynedd. Nid felly Gymru. Y brenhinoedd Cymreig a ymladdodd ag ef, y fyddin na fynnai fynd i Gaer, y daith i Dyddewi, a’r hyn a ysgrifennodd Llyfr Domesday ar ymyl Cymru.",
+  sumEn="William was crowned on Christmas Day 1066, and England was his in five years. Wales was not. The Welsh kings who fought him, the army that was reluctant to march on Chester, the journey to St Davids, and what Domesday Book wrote down at the edge of Wales.",
+  sumCy="Coronwyd Gwilym ar Ddydd Nadolig 1066, ac ef oedd biau Lloegr mewn pum mlynedd. Nid felly Gymru. Y brenhinoedd Cymreig a ymladdodd ag ef, y fyddin a fu’n gyndyn o fynd i Gaer, y daith i Dyddewi, a’r hyn a ysgrifennodd Llyfr Domesday ar ymyl Cymru.",
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {"william-the-conqueror-and-wales": dict(cy_slug="gwilym-goncwerwr-a-chymru", picture="c:Bayeux Tapestry William.jpg",

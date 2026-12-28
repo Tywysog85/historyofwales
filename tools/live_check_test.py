@@ -99,5 +99,27 @@ expect(lc.today_pictures() == [], f"good pages pass, got {lc.today_pictures()}")
 LIVE[L + "/en/today"] = LIVE[L + "/en/today"].replace('href="/share/today-en', 'href="/share/other-en')
 expect(any("does not match" in n for _, _, n in lc.today_pictures()), "download link to another file must be reported")
 
+# Photos, links, sources, titles, share pictures and structured data (Ifan's list, number 3, 28 Dec 2026)
+def pg(photo="photos/a-1.webp", link="/en/b", src="https://biography.wales/x", title="P", img="https://historyofwales.cymru/og.png", ld='{"@type":"Person","name":"A","dateModified":"1"}'):
+    return (f'<html lang="en"><head><title>{title}</title><meta property="og:image" content="{img}"><script type="application/ld+json">{ld}</script></head>'
+            f'<main><img src="{photo}"><a class="x" href="{link}">b</a><a href="{src}">s</a><ul class="yn-list"><li><a href="https://news/{title}">n</a></li></ul></main>')
+CARD = lc.CARD_SITE + "cards/person-a.jpg?v=12345678"
+same_page = pg(photo=lc.PHOTO_SITE + "a-1.webp", link="https://historyofwales.cymru/en/b", img=CARD, ld='{"name":"A","@type":"Person","dateModified":"2"}')
+expect(lc.part_problems("/en/a", pg(), same_page) == [], f"photos on their own site, a full address and a new change date are the same page, got {lc.part_problems('/en/a', pg(), same_page)}")
+for part, change in (("photos", dict(photo="photos/b-2.webp")), ("links", dict(link="/en/c")), ("source links", dict(src="https://biography.wales/y")),
+                     ("title and description", dict(title="Q")), ("structured data", dict(ld='{"@type":"Person","name":"B"}')), ("structured data", dict(ld='{"broken'))):
+    got = [k for k, _ in lc.part_problems("/en/a", pg(), pg(**change))]
+    expect(got == ["different " + part], f"a changed {part} must be reported, got {got}")
+expect(lc.part_problems("/en/a", pg(src="http://biography.wales/x"), pg()) == [], "an http link that Cloudflare turned into https is the same link")
+expect(lc.together([(f"/en/{i}", "different links", "lost 1") for i in range(9)]) == [("/en/0", "different links", "on 9 pages: lost 1")], "one fault on many pages is one line")
+kinds3 = lambda a, img: [k for k, _ in lc.part_problems(a, pg(), pg(img=img))]
+expect(kinds3("/cy/a", CARD) == ["wrong share picture"], "a Cymraeg page with the English share picture")
+expect(kinds3("/en/a", "") == ["wrong share picture"], "a page with no share picture")
+lc.SHARE.clear(); lc.SHARE.update({CARD.split("?")[0]: {"/en/a", "/en/b"}, lc.CARD_SITE + "cards/c.jpg": {"/en/c"}})
+expect([a for a, *_ in lc.shared_pictures()] == ["/en/a"], "one share picture on two pages")
+lc.PHOTOS.clear(); lc.PHOTOS.update({"gone.webp", "good.webp"}); lc.SHARE.clear()
+LIVE[lc.PHOTO_SITE + "gone.webp"] = http(404); LIVE[lc.PHOTO_SITE + "good.webp"] = ("image/webp", b"x")
+expect([(a.split("/")[-1], k) for a, k, _ in lc.sample_pictures("2026-12-28")] == [("gone.webp", "picture does not open")], "a photo that is not there")
+
 print("live_check tests: " + ("all passed" if not fails else "FAILED\n  " + "\n  ".join(fails)))
 sys.exit(1 if fails else 0)
