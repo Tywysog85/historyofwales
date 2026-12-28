@@ -224,6 +224,8 @@ LONG["crosses-of-llangan-and-st-brides-major"] = _page([
      "-> story-inscribed.html | Meini Arysgrifedig Cynnar Cymru"),
     ("-> place-early-crosses-of-llangennith-llanmadoc-and-llangyfelach.html | Early Crosses of Llangennith, Llanmadoc and Llangyfelach",
      "-> place-early-crosses-of-llangennith-llanmadoc-and-llangyfelach.html | Croesau Cynnar Llangynydd, Llanmadog a Llangyfelach"),
+    ("-> place-llandough-pillar-cross-and-the-penarth-cross.html | The Llandough Pillar-Cross and the Penarth Cross",
+     "-> place-llandough-pillar-cross-and-the-penarth-cross.html | Croes Biler Llandochau a Chroes Penarth"),
 ])
 
 

@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Gallery pictures past the first** (28 Dec 2026): the monuments screenshot script shoots only the top picture and the first gallery figure; shoot the rest with Playwright by `img[src*="<gallery id>"]` → its `figure`, scrolled into view, 2.5 s wait, before merging.
 - **London Gazette text from the cloud** (28 Dec 2026, dams): Gazette `data.pdf` pages have a text layer, so `pdftotext` reads them (two columns interleave; render with `pdftoppm -r 150 -png` to check).
 
 - **Scans held only on Wikimedia Commons (28 Dec 2026).** Cerddi’r Bugail (1918) is on archive.org only as a modern lending reprint; the free 1918 scan is a Commons .djvu with a proofread cy.wikisource transcription. Cite and link the Commons scan (not Wikipedia), read the text from the transcription, and check doubtful lines on the scan. Ymadawiad Arthur (1910) is not online at all: describe it, quote short lines from other old books. Wikisource rate-limits the cloud (429): one `index.php?title=<composite text>&action=render` fetch gets a whole proofread book.

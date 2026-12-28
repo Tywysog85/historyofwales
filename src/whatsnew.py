@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-28", "Carved Stones, Crosses and Holy Wells of Glamorgan and Ceredigion", "Cerrig Cerfiedig, Croesau a Ffynhonnau Sanctaidd Morgannwg a Cheredigion",
+     "More Monuments of Wales: the cross-carved pillar of Court Herbert by Neath Abbey, the cross-slab in the wall of Llanmihangel, the grange of Margam, and the carved faces on the rock of Tarren Deusant, the rock of the two saints; the interlaced Irbic pillar-cross of St Dochdwy's, Llandough, and the carved cross of Penarth in St Augustine's Church; and the holy wells of Glasffrwd by Strata Florida Abbey and of St Ffraed at Cynhawdre, birthplace of Ieuan Fardd.",
+     "Rhagor o Henebion Cymru: piler â chroesau Court Herbert ger Abaty Nedd, y llech groes ym mur Llanfihangel, maenor Margam, a’r wynebau cerfiedig ar graig Tarren Deusant; croes biler blethog Irbic yn eglwys Sant Dochdwy, Llandochau, a chroes gerfiedig Penarth yn Eglwys Sant Awstin; a ffynhonnau sanctaidd Glasffrwd ger Abaty Ystrad Fflur a Santes Ffraid yng Nghynhawdre, man geni Ieuan Fardd.",
+     "place-llandough-pillar-cross-and-the-penarth-cross.html"),
     ("2026-12-28", "Llanthony Priory Has Grown", "Mae Priordy Llanddewi Nant Hodni wedi Tyfu",
      "The page on Llanthony Priory has grown into a full story: William the hermit in the Vale of Ewyas, the first Augustinian canons in Wales, Gerald of Wales's cloister of mountains, the church that still stands and the surrender of 1538.",
      "Mae’r dudalen am Briordy Llanddewi Nant Hodni wedi tyfu’n stori lawn: Wiliam y meudwy yn Nyffryn Ewias, y canoniaid Awstinaidd cyntaf yng Nghymru, cloestr mynyddoedd Gerallt Gymro, yr eglwys sy’n sefyll o hyd a’r ildio yn 1538.",
