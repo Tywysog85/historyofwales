@@ -342,7 +342,7 @@ def hours(pid, who, entry):
     return h
 
 
-LIKE = {"paths": "open", "permissive": "open", "plaque": "outside"}   # entries planned like another (src/visit.py; audit 21 Dec 2026, D04/D05)
+LIKE = {"daylight": "free", "paths": "open", "permissive": "open", "plaque": "outside"}   # entries planned like another (src/visit.py; audit 21 Dec 2026, D04/D05)
 
 
 def _hours(pid, who, entry):
@@ -704,7 +704,7 @@ def towns():
 
 
 # ---------- a day, laid out (the same rows as render() in src/static/visitplan.js) ----------
-ENTRY = {"free": ("Free entry", "Mynediad am ddim"), "ticket": ("Paid entry", "Tâl mynediad"), "open": ("Open land, free", "Tir agored, am ddim"), "paths": ("Free on public paths", "Am ddim ar lwybrau cyhoeddus"), "check": ("Check local access arrangements", "Gwiriwch y trefniadau mynediad lleol"),
+ENTRY = {"free": ("Free entry", "Mynediad am ddim"), "daylight": ("Free entry in daylight; steep path from the car park", "Mynediad am ddim yng ngolau dydd; llwybr serth o’r maes parcio"), "ticket": ("Paid entry", "Tâl mynediad"), "open": ("Open land, free", "Tir agored, am ddim"), "paths": ("Free on public paths", "Am ddim ar lwybrau cyhoeddus"), "check": ("Check local access arrangements", "Gwiriwch y trefniadau mynediad lleol"),
          "outside": ("Seen from the road or path", "I’w weld o’r ffordd neu’r llwybr"),
          "permissive": ("Permissive access", "Mynediad drwy ganiatâd"), "plaque": ("View the plaque from the road", "Gwelwch y plac o’r ffordd"), "partfree": ("Grounds free, some parts paid", "Y tir am ddim, tâl am rai rhannau"),
          "estate": ("Wider estate free. Admission required for the castle and garden", "Yr ystâd ehangach am ddim. Tâl mynediad i’r castell a’r ardd"),

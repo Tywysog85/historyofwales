@@ -25,8 +25,8 @@ from person_long_common import src
 CITES, LONG = {}, {}
 
 OWEN_PEMBS = (P, "George Owen of Henllys", "The Description of Penbrokshire", "edited by Henry Owen, Cymmrodorion Record Series, 1892",
-              "Owen’s own history of his county, finished in 1603, with the knappan, the cromlechs and the harbour of Milford.",
-              "Hanes Owen ei hun am ei sir, a orffennwyd yn 1603, gyda’r cnapan, y cromlechi a harbwr Aberdaugleddau.",
+              "Owen’s own history of his county, the First Book finished in 1603, with the knappan, the cromlechs and the harbour of Milford.",
+              "Hanes Owen ei hun am ei sir, y Llyfr Cyntaf wedi’i orffen yn 1603, gyda’r cnapan, y cromlechi a harbwr Aberdaugleddau.",
               "https://archive.org/download/11481237bsb/11481237bsb_djvu.txt")
 HISTORIE = (P, "Humphrey Llwyd and David Powel", "The Historie of Cambria, now called Wales", "Rafe Newberie and Henrie Denham, London, 1584",
             "The history of the Welsh princes from Cadwaladr to 1282, Englished by Llwyd and corrected, augmented and continued by Powel.",
@@ -63,7 +63,7 @@ CITES["d3b-owen-dwb"] = _dwb(
 LONG["george-owen-henllys"] = dict(
     refs=[OWEN_PEMBS, GLANMOR, JOHN_DAVIES],
     en=[
-        "George Owen of Henllys was the great historian of Pembrokeshire. He was lord of Cemais and squire of Henllys, near Nevern, and he wrote The Description of Penbrokshire, a full portrait of his county, finished in 1603. He drew a map of his county that William Camden printed in the Britannia, and he kept open house for the Welsh poets of his day.[[cite:d3b-owen-dwb]]",
+        "George Owen of Henllys was the great historian of Pembrokeshire. He was lord of Cemais and squire of Henllys, near Nevern, and he wrote The Description of Penbrokshire, a portrait of his county, its First Book finished in 1603. He drew a map of his county that William Camden printed in the Britannia, and he kept open house for the Welsh poets of his day.[[cite:d3b-owen-dwb]]",
         "|| Name | George Owen of Henllys[[cite:d3b-owen-dwb]]",
         "|| Lived | about 1552 to 1613[[cite:d3b-owen-dwb]]",
         "|| Home | Henllys, in the parish of Nevern, north Pembrokeshire[[cite:d3b-owen-dwb]]",
@@ -111,7 +111,7 @@ LONG["george-owen-henllys"] = dict(
         "His works waited a long time for print. Henry Owen edited them for the Honourable Society of Cymmrodorion in its Record Series, from 1892, and published nearly all of them there.[[cite:d3b-owen-dwb,te2711b-owen-cnapan]] More than two centuries after his death Samuel Lewis still described Henllys as the home of the antiquary George Owen.[[cite:f24b-lewis-nevern]] He gave Pembrokeshire a full and loving account of itself, written by one of its own.",
     ],
     cy=[
-        "George Owen o Henllys oedd hanesydd mawr Sir Benfro. Roedd yn arglwydd Cemais ac yn ysgwïer Henllys, ger Nanhyfer, ac ef a ysgrifennodd The Description of Penbrokshire, portread llawn o’i sir, a orffennwyd yn 1603. Lluniodd fap o’i sir a argraffodd William Camden yn y Britannia, a chadwai dŷ agored i feirdd Cymraeg ei ddydd.[[cite:d3b-owen-dwb]]",
+        "George Owen o Henllys oedd hanesydd mawr Sir Benfro. Roedd yn arglwydd Cemais ac yn ysgwïer Henllys, ger Nanhyfer, ac ef a ysgrifennodd The Description of Penbrokshire, portread o’i sir, a’i Lyfr Cyntaf wedi’i orffen yn 1603. Lluniodd fap o’i sir a argraffodd William Camden yn y Britannia, a chadwai dŷ agored i feirdd Cymraeg ei ddydd.[[cite:d3b-owen-dwb]]",
         "|| Enw | George Owen o Henllys[[cite:d3b-owen-dwb]]",
         "|| Oes | tua 1552 hyd 1613[[cite:d3b-owen-dwb]]",
         "|| Cartref | Henllys, plwyf Nanhyfer, gogledd Sir Benfro[[cite:d3b-owen-dwb]]",
@@ -362,7 +362,7 @@ LONG["robert-vaughan-hengwrt"] = dict(
         "## From Hengwrt to Aberystwyth",
         "The library stayed at Hengwrt for almost two hundred years. In 1859 it passed by the will of Sir Robert Williames Vaughan to W. W. E. Wynne of Peniarth.[[cite:d3b-vaughan-dwb]] Wynne was its careful keeper. He catalogued the manuscripts in Archaeologia Cambrensis and was generous in opening them to trusted scholars.[[cite:bk3-wynne-dwb]] One of them, Robert Williams, published Selections from the Hengwrt Manuscripts from 1876 to 1892.[[cite:t29a-dwb-robert-williams,wt-hengwrt]] Among them was Y Seint Greal, the Welsh telling of the quest for the Holy Grail, printed in Cymraeg and English side by side.[[cite:wt-hengwrt]]",
         "Not every book stayed safe. The Hendregadredd Manuscript was borrowed from Hengwrt in the eighteenth century and vanished. It was found again only in 1910, it was said in an old bachelor’s wardrobe in a disused bedroom at Hendregadredd, near Porthmadog.[[cite:td2611p-huws-found]]",
-        "In the early 1900s Sir John Williams secured the Hengwrt–Peniarth manuscripts for a national library in Aberystwyth, and that was one of the deciding reasons why the National Library of Wales was set up there.[[cite:d3b-vaughan-dwb,rv8-nlw-peniarth]] The Library received its charter in 1907 and opened to the public on Laura Place in 1909, and its reading rooms at Penglais opened in 1916.[[cite:g39-walescom-nlw,rv8-nlw-building]] Its treasures are shown today in a room named the Hengwrt room, among them the Hengwrt Chaucer.[[cite:mu2-walescom]] The books that one squire of Merioneth saved now belong to the whole nation.",
+        "In the early 1900s Sir John Williams secured the Hengwrt–Peniarth manuscripts for a national library in Aberystwyth, and that was one of the deciding reasons why the National Library of Wales was set up there.[[cite:d3b-vaughan-dwb,rv8-nlw-peniarth]] The Library received its charter in 1907 and opened to the public on Laura Place in 1909, and its reading rooms at Penglais opened in 1916.[[cite:g39-walescom-nlw,rv8-nlw-building]] The Hengwrt Exhibition Room shows a selection of the Library’s manuscripts. The Hengwrt Chaucer can be viewed online.[[cite:g80-nlw-hengwrt]] The books that one squire of Merioneth saved now belong to the whole nation.",
         "-> person-sir-john-williams.html | Sir John Williams",
         "-> book-peniarth.html | The Peniarth manuscripts",
         "-> event-national-library-and-museum.html | The National Library of Wales",
@@ -421,7 +421,7 @@ LONG["robert-vaughan-hengwrt"] = dict(
         "## O Hengwrt i Aberystwyth",
         "Arhosodd y llyfrgell yn Hengwrt am bron i ddau gan mlynedd. Yn 1859 aeth drwy ewyllys Syr Robert Williames Vaughan i W. W. E. Wynne o Beniarth.[[cite:d3b-vaughan-dwb]] Bu Wynne yn geidwad gofalus arni. Catalogiodd y llawysgrifau yn Archaeologia Cambrensis a bu’n hael yn eu hagor i ysgolheigion y gallai ymddiried ynddynt.[[cite:bk3-wynne-dwb]] Un ohonynt, Robert Williams, a gyhoeddodd Selections from the Hengwrt Manuscripts o 1876 hyd 1892.[[cite:t29a-dwb-robert-williams,wt-hengwrt]] Yn eu plith roedd Y Seint Greal, yr hanes Cymraeg am yr ymchwil am y Greal Sanctaidd, wedi’i argraffu yn Gymraeg a Saesneg ochr yn ochr.[[cite:wt-hengwrt]]",
         "Nid arhosodd pob llyfr yn ddiogel. Benthyciwyd Llawysgrif Hendregadredd o Hengwrt yn y ddeunawfed ganrif a diflannodd. Ni chafwyd hyd iddi eto tan 1910, meddid mewn cwpwrdd dillad hen lanc mewn ystafell wely segur yn Hendregadredd, ger Porthmadog.[[cite:td2611p-huws-found]]",
-        "Ar ddechrau’r 1900au sicrhaodd Syr John Williams lawysgrifau Hengwrt–Peniarth i lyfrgell genedlaethol yn Aberystwyth, a dyna un o’r prif resymau dros sefydlu Llyfrgell Genedlaethol Cymru yno.[[cite:d3b-vaughan-dwb,rv8-nlw-peniarth]] Cafodd y Llyfrgell ei siarter yn 1907 ac agorodd i’r cyhoedd yn Laura Place yn 1909, ac agorodd ei hystafelloedd darllen ar Benglais yn 1916.[[cite:g39-walescom-nlw,rv8-nlw-building]] Dangosir ei thrysorau heddiw mewn ystafell a elwir Ystafell Hengwrt, yn eu plith Chaucer Hengwrt.[[cite:mu2-walescom]] Mae’r llyfrau a achubodd un ysgwïer o Feirionnydd bellach yn eiddo i’r genedl gyfan.",
+        "Ar ddechrau’r 1900au sicrhaodd Syr John Williams lawysgrifau Hengwrt–Peniarth i lyfrgell genedlaethol yn Aberystwyth, a dyna un o’r prif resymau dros sefydlu Llyfrgell Genedlaethol Cymru yno.[[cite:d3b-vaughan-dwb,rv8-nlw-peniarth]] Cafodd y Llyfrgell ei siarter yn 1907 ac agorodd i’r cyhoedd yn Laura Place yn 1909, ac agorodd ei hystafelloedd darllen ar Benglais yn 1916.[[cite:g39-walescom-nlw,rv8-nlw-building]] Dangosir detholiad o lawysgrifau’r Llyfrgell yn Ystafell Arddangos Hengwrt. Gellir gweld Chaucer Hengwrt ar-lein.[[cite:g80-nlw-hengwrt]] Mae’r llyfrau a achubodd un ysgwïer o Feirionnydd bellach yn eiddo i’r genedl gyfan.",
         "-> person-sir-john-williams.html | Syr John Williams",
         "-> book-peniarth.html | Llawysgrifau Peniarth",
         "-> event-national-library-and-museum.html | Llyfrgell Genedlaethol Cymru",
@@ -452,7 +452,7 @@ LONG["charles-edwards"] = dict(
         "-> place-sycharth.html | Sycharth, Owain Glyndŵr’s home",
         "In Charles Edwards’s own day Llansilin was a parish of Welsh learning. The poet Huw Morys, Eos Ceiriog, lived most of his long life at Pontymeibion in the parish, from about 1647.[[cite:g72-dwb-huwmorys]] William Maurice of Cefn-y-braich, also of Llansilin, gathered Welsh manuscripts there.[[cite:g44-dwb-maurice]]",
         "## Oxford in the Years of War",
-        "In 1644, in the middle of the Civil War, he was elected Bible Clerk at All Souls College, Oxford. In 1648 visitors came to the university to ask the members of every college whether they would submit to the authority of Parliament, and his answer did not satisfy them, so he lost his place.[[cite:d3b-edwards-dwb]]",
+        "In 1644, in the middle of the Civil War, he was elected Bible Clerk at All Souls College, Oxford. In 1648 Parliamentary commissioners came to the university to ask the members of every college whether they would submit to the authority of Parliament, and his answer did not satisfy them, so he lost his place.[[cite:d3b-edwards-dwb]]",
         "In October 1648 he won a scholarship at Jesus College, and he took his degree in 1649.[[cite:d3b-edwards-dwb]] Jesus was the Welsh college of Oxford, and by 1600 its students were almost all Cymry.[[cite:g39-jesus-welsh]]",
         "## A Preacher on the Roads of Wales",
         "On 22 February 1650 Parliament passed an Act for the better Propagation and Preaching of the Gospel in Wales. It named commissioners for Wales and ‘approvers’, who were to try and approve godly preachers.[[cite:cw-act-1650]] From that year Charles Edwards served as one of its itinerant preachers, travelling from place to place, and he probably did that work until 1652 or 1653.[[cite:d3b-edwards-dwb]]",
@@ -503,7 +503,7 @@ LONG["charles-edwards"] = dict(
         "-> place-sycharth.html | Sycharth, cartref Owain Glyndŵr",
         "Yn nyddiau Charles Edwards ei hun roedd Llansilin yn blwyf dysg Gymraeg. Treuliodd y bardd Huw Morys, Eos Ceiriog, y rhan fwyaf o’i oes hir ym Mhontymeibion yn y plwyf, o tua 1647.[[cite:g72-dwb-huwmorys]] Casglai William Maurice o Gefn-y-braich, yntau o Lansilin, lawysgrifau Cymraeg yno.[[cite:g44-dwb-maurice]]",
         "## Rhydychen ym Mlynyddoedd y Rhyfel",
-        "Yn 1644, ynghanol y Rhyfel Cartref, fe’i hetholwyd yn ‘Bible Clerk’ yng Ngholeg All Souls, Rhydychen. Yn 1648 daeth ymwelwyr i’r brifysgol i ofyn i aelodau pob coleg a fyddent yn ymostwng i awdurdod y Senedd, ac ni foddhaodd ei ateb hwy, felly collodd ei le.[[cite:d3b-edwards-dwb]]",
+        "Yn 1644, ynghanol y Rhyfel Cartref, fe’i hetholwyd yn ‘Bible Clerk’ yng Ngholeg All Souls, Rhydychen. Yn 1648 daeth comisiynwyr y Senedd i’r brifysgol i ofyn i aelodau pob coleg a fyddent yn ymostwng i awdurdod y Senedd, ac ni foddhaodd ei ateb hwy, felly collodd ei le.[[cite:d3b-edwards-dwb]]",
         "Ym mis Hydref 1648 enillodd ysgoloriaeth yng Ngholeg Iesu, a chymerodd ei radd yn 1649.[[cite:d3b-edwards-dwb]] Coleg Iesu oedd coleg Cymreig Rhydychen, ac erbyn 1600 roedd ei fyfyrwyr bron i gyd yn Gymry.[[cite:g39-jesus-welsh]]",
         "## Pregethwr ar Ffyrdd Cymru",
         "Ar 22 Chwefror 1650 pasiodd y Senedd Ddeddf er Gwell Lledaenu a Phregethu’r Efengyl yng Nghymru. Enwai gomisiynwyr dros Gymru a ‘chymeradwywyr’, a oedd i brofi a chymeradwyo pregethwyr duwiol.[[cite:cw-act-1650]] O’r flwyddyn honno bu Charles Edwards yn un o’i phregethwyr teithiol, yn teithio o fan i fan, ac mae’n debyg iddo wneud y gwaith hwnnw hyd 1652 neu 1653.[[cite:d3b-edwards-dwb]]",

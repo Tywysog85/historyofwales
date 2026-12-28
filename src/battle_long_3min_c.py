@@ -1121,7 +1121,7 @@ LONG["hirbarth"] = dict(
     people=["idwal-foel", "maredudd-ab-owain"],
     refs=REFS,
     en=[
-        "In 980 Custennin, son of Iago ab Idwal, came to Gwynedd with Godfrey son of Harold and his Norsemen, and they laid waste Llŷn and Môn. Hywel ab Ieuaf, the new king, met them, and Custennin fell in the battle the Welsh called gweith Hirbarth. Hywel was left master of Gwynedd.[[cite:b3c-brut-976,b3c-wcd-custennin,b3c-lloyd-searovers]]",
+        "In 980 Custennin, son of Iago ab Idwal, came to Gwynedd with Godfrey (Gothfrith) son of Harold and his Norsemen, and they laid waste Llŷn and Môn. Hywel ab Ieuaf, the new king, met them, and Custennin fell in the battle the Welsh called gweith Hirbarth. Hywel was left master of Gwynedd.[[cite:b3c-brut-976,b3c-wcd-custennin,b3c-lloyd-searovers]]",
         "> A gwedi hynny y lias Custenhin uab Iago y gan Howel uab Ieuaf yn y vrwydyr a elwir gweith Hirbarth. | Brut y Tywysogion, the year 979: ‘And after that Constantine, son of Iago, was killed by Howel, son of Ieuav, in the battle called the action of Hirbarth’",
         "## Two cousins",
         "Hywel and Custennin were first cousins, grandsons of Idwal Foel. Hywel was the son of Ieuaf, Custennin the son of Iago, the two brothers who had won back Gwynedd at Carno thirty years before. In 979 Hywel had taken his uncle Iago and won his kingdom. Custennin, Iago’s son, came the next year to win it back.[[cite:b3c-wcd-iago,b3c-wcd-custennin,b3c-lloyd-maredudd]]",
@@ -1139,7 +1139,7 @@ LONG["hirbarth"] = dict(
         "Godfrey did not give up. In 982 he laid waste Dyfed and St Davids, and in 987 he came back to Anglesey and carried off two thousand captives. It fell to Maredudd to ransom his people at a penny a head. The struggle that began at Hirbarth was a struggle for Môn itself.[[cite:b3c-brut-976,b3c-lloyd-searovers]]",
     ],
     cy=[
-        "Yn 980 daeth Custennin, mab Iago ab Idwal, i Wynedd gyda Godfrey fab Harold a’i Lychlynwyr, ac anrheithio Llŷn a Môn. Cyfarfu Hywel ab Ieuaf, y brenin newydd, â hwy, a syrthiodd Custennin yn y frwydr a alwai’r Cymry yn weith Hirbarth. Gadawyd Hywel yn feistr ar Wynedd.[[cite:b3c-brut-976,b3c-wcd-custennin,b3c-lloyd-searovers]]",
+        "Yn 980 daeth Custennin, mab Iago ab Idwal, i Wynedd gyda Godfrey (Gothfrith) fab Harold a’i Lychlynwyr, ac anrheithio Llŷn a Môn. Cyfarfu Hywel ab Ieuaf, y brenin newydd, â hwy, a syrthiodd Custennin yn y frwydr a alwai’r Cymry yn weith Hirbarth. Gadawyd Hywel yn feistr ar Wynedd.[[cite:b3c-brut-976,b3c-wcd-custennin,b3c-lloyd-searovers]]",
         "> A gwedi hynny y lias Custenhin uab Iago y gan Howel uab Ieuaf yn y vrwydyr a elwir gweith Hirbarth. | Brut y Tywysogion, y flwyddyn 979, Llyfr Coch Hergest",
         "## Dau gefnder",
         "Roedd Hywel a Chustennin yn gefndryd, yn wyrion i Idwal Foel. Mab Ieuaf oedd Hywel, mab Iago oedd Custennin, y ddau frawd a enillodd Wynedd yn ôl yng Ngharno ddeng mlynedd ar hugain ynghynt. Yn 979 roedd Hywel wedi dal ei ewythr Iago ac ennill ei deyrnas. Daeth Custennin, mab Iago, y flwyddyn wedyn i’w hennill yn ôl.[[cite:b3c-wcd-iago,b3c-wcd-custennin,b3c-lloyd-maredudd]]",

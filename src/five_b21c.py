@@ -1245,8 +1245,7 @@ _c("f21c-nam-wg", ("National Army Museum", "Amgueddfa Genedlaethol y Fyddin"), "
     "re-enter Brussels in September 1944; after 1945 the 1st Battalion served in Palestine, Germany, Egypt, Aden and "
     "Cyprus; in 1982 the regiment arrived in the Falklands on board RFA Sir Galahad, which was attacked at Bluff Cove on 8 "
     "June, and 32 Welsh Guardsmen were killed; the unit went on to play a full part in retaking the islands; later service "
-    "in Bosnia, Iraq and Afghanistan, and in May 2010 it was the first British unit to march through Moscow, at the "
-    "parade for the 65th anniversary of VE Day.",
+    "in Bosnia, Iraq and Afghanistan, and in May 2010 it marched in Moscow at the parade for the 65th anniversary of VE Day.",
     "Ffurfiwyd ym mis Chwefror 1915 ar orchymyn yr Arglwydd Kitchener a thrwy Warant Frenhinol, yr olaf o bum catrawd y "
     "Gwarchodlu Troed i ddod i fod; ar 1 Mawrth 1915, Dydd Gŵyl Dewi, gwarchododd Balas Buckingham am y tro cyntaf, ac "
     "yna hwylio i Ffrainc, a bu yn y frwydr gyntaf yn Loos ym mis Medi 1915; yn yr Ail Ryfel Byd ymladdodd ei bataliynau "
@@ -1254,8 +1253,8 @@ _c("f21c-nam-wg", ("National Army Museum", "Amgueddfa Genedlaethol y Fyddin"), "
     "cyntaf i ailfynd i mewn i Frwsel ym mis Medi 1944; wedi 1945 gwasanaethodd y Bataliwn 1af ym Mhalesteina, yr Almaen, "
     "yr Aifft, Aden a Chyprus; yn 1982 cyrhaeddodd y gatrawd y Falklands ar fwrdd RFA Sir Galahad, yr ymosodwyd arni ym "
     "Mae Bluff ar 8 Mehefin, a lladdwyd 32 o Warchodwyr Cymreig; aeth yr uned ymlaen i chwarae rhan lawn yn adennill yr "
-    "ynysoedd; gwasanaeth diweddarach yn Bosnia, Irac ac Affganistan, ac ym mis Mai 2010 hi oedd yr uned Brydeinig gyntaf "
-    "i orymdeithio drwy Moscow, yng ngorymdaith 65 mlynedd Diwrnod VE."),
+    "ynysoedd; gwasanaeth diweddarach yn Bosnia, Irac ac Affganistan, ac ym mis Mai 2010 gorymdeithiodd ym Moscow yn yr "
+    "orymdaith i nodi 65 mlynedd ers Diwrnod VE."),
    "https://www.nam.ac.uk/explore/welsh-guards")
 
 ADD["battle:falklands"] = dict(
@@ -1279,8 +1278,7 @@ ADD["battle:falklands"] = dict(
         "## Back into the Fight",
         "The loss at Fitzroy did not end the regiment’s part in the war. The National Army Museum records that, after "
         "the attack, the Welsh Guards went on to play a full part in retaking the islands.[[cite:f21c-nam-wg]] In the years since, the "
-        "regiment has served in Bosnia, Iraq and Afghanistan, and in May 2010 it became the first British unit to march "
-        "through Moscow, at the parade for the 65th anniversary of VE Day.[[cite:f21c-nam-wg]]",
+        "regiment has served in Bosnia, Iraq and Afghanistan, and in May 2010 its No. 2 Company became the first British military unit to take part in Russia’s Victory Parade, marching in Moscow’s Red Square on the 65th anniversary of victory in Europe.[[cite:g80-mod-moscow]]",
         "The wounded were cared for with great skill. Simon Weston was flown to Ajax Bay, and on the hospital ship "
         "Uganda the surgeons saved his sight. He came home by way of Montevideo and Ascension Island, and at RAF Lyneham "
         "his mother and grandmother were waiting for him. In the years since he has gone back to the Falklands five "
@@ -1310,12 +1308,13 @@ ADD["battle:falklands"] = dict(
         "Buckingham am y tro cyntaf cyn hwylio i Ffrainc.[[cite:f21c-nam-wg]]",
         "Ymladdodd ei gwŷr yn Loos y mis Medi hwnnw, ac yn yr Ail Ryfel Byd yn Boulogne ac Arras, yng Ngogledd Affrica ac "
         "yn yr Eidal. Ym mis Medi 1944 Gwarchodlu Cymreig yr Adran Arfog Gwarchodlu oedd y milwyr cyntaf i fynd i mewn i "
-        "Frwsel eto, wedi symud ymlaen gan milltir mewn un diwrnod.[[cite:f21c-nam-wg,b3m-wg-history]]",
+        "Frwsel eto, wedi symud ymlaen 100 milltir mewn un diwrnod.[[cite:f21c-nam-wg,b3m-wg-history]]",
         "## Yn ôl i’r frwydr",
         "Ni ddaeth y golled yn Fitzroy â rhan y gatrawd yn y rhyfel i ben. Mae Amgueddfa Genedlaethol y Fyddin yn cofnodi "
         "i’r Gwarchodlu Cymreig, wedi’r ymosodiad, fynd ymlaen i chwarae rhan lawn yn adennill yr ynysoedd.[[cite:f21c-nam-wg]] Yn y blynyddoedd ers hynny mae’r "
-        "gatrawd wedi gwasanaethu yn Bosnia, Irac ac Affganistan, ac ym mis Mai 2010 hi oedd yr uned Brydeinig gyntaf i "
-        "orymdeithio drwy Moscow, yng ngorymdaith 65 mlynedd Diwrnod VE.[[cite:f21c-nam-wg]]",
+        "gatrawd wedi gwasanaethu yn Bosnia, Irac ac Affganistan, ac ym mis Mai 2010 ei Chwmni Rhif 2 oedd yr uned filwrol "
+        "Brydeinig gyntaf i gymryd rhan yng Ngorymdaith Fuddugoliaeth Rwsia, gan orymdeithio yn y Sgwâr Coch ym Moscow i nodi "
+        "65 mlynedd ers y fuddugoliaeth yn Ewrop.[[cite:g80-mod-moscow]]",
         "Gofalwyd am y clwyfedigion yn fedrus iawn. Hedfanwyd Simon Weston i Ajax Bay, ac ar y llong ysbyty Uganda "
         "achubodd y llawfeddygon ei olwg. Daeth adref drwy Montevideo ac Ynys Ascension, ac yn RAF Lyneham roedd ei fam "
         "a’i nain yn aros amdano. Yn y blynyddoedd ers hynny mae wedi mynd yn ôl i’r Falklands bum gwaith.[[cite:f16a-ashcroft-weston]]",

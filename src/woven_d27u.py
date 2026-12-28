@@ -293,7 +293,7 @@ WOVEN["person:owain-tudur"] = dict(
  'Yn 1455 priododd Edmwnd yr Arglwyddes Margaret Beaufort, merch John Beaufort, Dug Somerset, ac yn 1456 daeth i '
  'Benfro i ennill de Cymru i’r brenin. Bu farw yng Nghaerfyrddin ar 3 Tachwedd 1456 a’i gladdu gyda’r Brodyr '
  'Llwydion yno; adeg y Diddymu cludwyd ei weddillion i Eglwys Gadeiriol Tyddewi. Canodd Lewys Glyn Cothi a Dafydd '
- 'Nanmor farwnadau iddo. Ganed ei fab, Harri, ŵyr Owain, wedi’i farw, yng Nghastell Penfro, ar 28 Ionawr '
+ 'Nanmor farwnadau iddo. Ar ôl marw Edmwnd, ganed ei fab Harri, ŵyr Owain, yng Nghastell Penfro ar 28 Ionawr '
  '1457.[[cite:g20-dwb-edmund,pt-harri-dwb,g20-evans-1461]]',
  '!! place-penfro',
  'Ymgymerodd Siasbar â gorchwyl ei frawd. Gwnaeth ei gartref ym Mhenfro, cododd sylfaen gadarn i blaid Lancaster yn '
@@ -928,7 +928,7 @@ WOVEN["person:pryce-pryce-jones"] = dict(
  'gynharach. Adeilad tal o frics coch ydyw, pum llawr a chroglofft, a’r dyddiad 1895 ar un o’i dalcenni ac, uwch '
  'drws y gornel, banel o ddreigiau’n cynnal arfau Gwynedd. Croesai pont y ffordd ar y trydydd llawr gan ei chysylltu '
  'ag adain 1901 y warws, gan gysylltu’r man lle gwnaed y nwyddau â’r man yr anfonid hwy ohono. Yn yr Ail Ryfel Byd '
- 'bu’r hen ffatri’n ganolfan cyflenwi bwyd i’r Morlys, ac yn ddiweddarach daeth yn gartref i’r Pwyllgor Gweithredol Amaethyddol '
+ 'bu’r hen ffatri’n ganolfan gyflenwi bwyd i’r Morlys, ac yn ddiweddarach daeth yn gartref i’r Pwyllgor Gweithredol Amaethyddol '
  'ac wedyn i ADAS, cynghorwyr ffermio’r llywodraeth.[[cite:f24c-cadw-aghouse]] Saif y ddau adeilad ochr yn ochr yn y '
  'Drenewydd o hyd, ffatri a warws y bachgen o siop ddillad a anfonodd wlanen y Drenewydd o amgylch y byd.',
  'Rhestrodd Cadw’r warws ar Radd II ar 9 Mai 1988, ar yr un diwrnod â’r hen ffatri dros y ffordd, a chofnododd Cadw ei fod yn dal i gael ei ddefnyddio fel siop adrannol, fwy na chanrif wedi i’r parseli cyntaf ei adael am bob cwr o’r byd.[[cite:f24c-cadw-rww,f24c-cadw-aghouse]]',
@@ -1100,8 +1100,8 @@ WOVEN["person:llywelyn-sion"] = dict(
  'Morganwg was one of his pupils.[[cite:lr-gjg-bra,ls-barddas-memoir]]',
  'In Iolo’s account the work went on after Llywelyn’s death: Edward Dafydd of Margam made a complete revision of the '
  'earlier collections, which received the sanction of a gorsedd held at Beaupré in 1681 under Sir Richard Basset. '
- 'Part of that collection, Cyfrinach Beirdd Ynys Prydain, the treatise on the old Welsh metres, was printed by Iolo '
- 'in 1829.[[cite:ls-barddas-preface]]',
+ 'Part of that collection, Cyfrinach Beirdd Ynys Prydain, the treatise on the old Welsh metres, was published by Iolo’s son '
+ 'Taliesin Williams in 1829.[[cite:ls-barddas-preface]]',
  'He lived in an age when the old manuscripts of Wales were being scattered and destroyed. His books give the '
  'fullest picture of the living literary world of Glamorgan in his time, and through his work many treasures of '
  'Welsh literature were kept safe.[[cite:ls-dwb]]',
@@ -1247,8 +1247,8 @@ WOVEN["person:llywelyn-sion"] = dict(
  'ddisgyblion.[[cite:lr-gjg-bra,ls-barddas-memoir]]',
  'Yn ôl hanes Iolo aeth y gwaith yn ei flaen wedi marw Llywelyn: gwnaeth Edward Dafydd o Fargam adolygiad llawn o’r '
  'casgliadau cynharach, a gafodd sêl gorsedd a gynhaliwyd yn y Bewpyr yn 1681 dan Syr Richard Basset. Argraffwyd '
- 'rhan o’r casgliad hwnnw, Cyfrinach Beirdd Ynys Prydain, y traethawd ar yr hen fesurau Cymraeg, gan Iolo yn '
- '1829.[[cite:ls-barddas-preface]]',
+ 'rhan o’r casgliad hwnnw, Cyfrinach Beirdd Ynys Prydain, y traethawd ar yr hen fesurau Cymraeg, gan Daliesin Williams, '
+ 'mab Iolo, yn 1829.[[cite:ls-barddas-preface]]',
  'Roedd yn byw mewn oes pan oedd hen lawysgrifau Cymru yn cael eu chwalu a’u dinistrio. Yn ei lyfrau ef y ceir y '
  'darlun cyflawnaf o fywyd llenyddol byw Morgannwg yn ei amser, a thrwy ei waith ef y cadwyd llawer o drysorau '
  'llenyddiaeth Gymraeg yn ddiogel.[[cite:ls-dwb]]',
@@ -1412,8 +1412,8 @@ WOVEN["person:john-elias"] = dict(
  'Oes, John Elias and his age, in 1911.[[cite:d5a-elias-dwb]] Portraits of him were made by William Roos, Hugh '
  'Hughes and Samuel Bellin.[[cite:d5a-elias-dwb]] His own books include a life of the preacher Robert Jones of '
  'Rhoslan, printed at Llanrwst in 1834 with a letter from Thomas Charles.[[cite:d5a-elias-dwb]]',
- 'His own book on Robert Jones of Rhoslan honoured an older preacher of Eifionydd who had died on 18 April 1829 in '
- 'the eighty-fourth year of his age and the sixtieth of his ministry, and it added a choice of his letters and '
+ 'His own book on Robert Jones of Rhoslan honoured an older preacher of Eifionydd who had died on 18 April 1829 '
+ 'aged eighty-four, in the sixtieth year of his ministry, and it added a choice of his letters and '
  'poems.[[cite:d5a-elias-dwb]] Other writers kept his memory too: David Owen wrote Eliasia, printed at Merthyr '
  'Tydfil in 1844, on his gifts as an orator; Owen Jones gave him a place in Some of the Great Preachers of Wales in '
  '1885; and Richard Parry, Gwalchmai, published his memories of him at Denbigh in 1903.[[cite:d5a-elias-dwb]]',
@@ -1425,7 +1425,7 @@ WOVEN["person:john-elias"] = dict(
  'So the boy christened at Abererch in 1774 became the voice of a whole generation. From Llanfechell and Fron he '
  'went out to the crowds of the north and the south and the Welsh of the English cities; he helped to give his '
  'church its ministers, its Confession and its college; and the chapel that bears the name of Moriah in the market '
- 'town of Anglesey still stands as his memorial, near the island where he made his home and the old holy ground of '
+ 'town of Anglesey still stands as his memorial, on the island where he made his home, not far from the old holy ground of '
  'Llanfaes where he lies.'],
     cy=['John Elias oedd pregethwr mwyaf ei oes yng Nghymru. Yn fachgen o Lŷn a wnaeth ei gartref ym Môn, pregethodd ar '
  'draws y gogledd a’r de ac yn ninasoedd Cymreig Lloegr, a lle bynnag y pregethai fe gyffroid y tyrfaoedd. Roedd yn '
@@ -1514,8 +1514,8 @@ WOVEN["person:john-elias"] = dict(
  'unig y bu Crist farw. Yn hyn safai yn erbyn gwŷr o syniadau ehangach, fel Thomas Jones o Ddinbych a John Jones, '
  'Tal-y-sarn.[[cite:d5a-elias-dwb]]',
  'Pregethwr o genhedlaeth newydd oedd John Jones. Fe’i ganed ar 1 Mawrth 1796 yn Nhan-y-castell, Dolwyddelan, a bu’n '
- 'gweithio ar y ffordd newydd rhwng Capel Curig a Llyn Ogwen ac yn chwarel Trefriw; dechreuodd bregethu yn 1821 a’i '
- 'ordeinio yn 1829, ac am wyth mlynedd ar hugain bu’n un o’r pregethwyr grymusaf a welodd Cymru erioed, gan '
+ 'gweithio ar y ffordd newydd rhwng Capel Curig a Llyn Ogwen ac yn chwarel Trefriw; dechreuodd bregethu yn 1821 ac fe’i '
+ 'hordeiniwyd yn 1829, ac am wyth mlynedd ar hugain bu’n un o’r pregethwyr grymusaf a welodd Cymru erioed, gan '
  'bwysleisio ochr ymarferol crefydd. Gwahaniaethai’r ddau ŵr yn eu dysgeidiaeth, ond rhoddodd y ddau eu bywydau i '
  'bulpudau Cymru.[[cite:g25-dwb-johnjones]]',
  '## Llais mewn Bywyd Cyhoeddus',
@@ -1574,8 +1574,8 @@ WOVEN["person:john-elias"] = dict(
  'a’i Oes yn 1911.[[cite:d5a-elias-dwb]] Gwnaed portreadau ohono gan William Roos, Hugh Hughes a Samuel '
  'Bellin.[[cite:d5a-elias-dwb]] Ymhlith ei lyfrau ei hun mae cofiant y pregethwr Robert Jones, Rhoslan, a argraffwyd '
  'yn Llanrwst yn 1834 gyda llythyr gan Thomas Charles.[[cite:d5a-elias-dwb]]',
- 'Anrhydeddai ei lyfr ei hun ar Robert Jones, Rhoslan, bregethwr hŷn o Eifionydd a fu farw ar 18 Ebrill 1829 yn ei '
- 'bedwaredd flwyddyn a phedwar ugain a’r chwedegfed o’i weinidogaeth, ac ychwanegai ddetholiad o’i lythyrau a’i '
+ 'Anrhydeddai ei lyfr ei hun ar Robert Jones, Rhoslan, bregethwr hŷn o Eifionydd a fu farw ar 18 Ebrill 1829 yn '
+ 'bedwar ugain a phedair oed ac yn y chwedegfed flwyddyn o’i weinidogaeth, ac ychwanegai ddetholiad o’i lythyrau a’i '
  'gerddi.[[cite:d5a-elias-dwb]] Cadwodd awduron eraill ei gof hefyd: ysgrifennodd David Owen Eliasia, a argraffwyd '
  'ym Merthyr Tudful yn 1844, ar ei ddoniau fel areithiwr; rhoddodd Owen Jones le iddo yn Some of the Great Preachers '
  'of Wales yn 1885; a chyhoeddodd Richard Parry, Gwalchmai, ei atgofion amdano yn Ninbych yn '

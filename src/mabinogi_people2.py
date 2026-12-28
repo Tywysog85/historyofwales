@@ -111,5 +111,5 @@ GROUPS = [
  ("Culhwch and Olwen", "Culhwch ac Olwen", ["culhwch", "olwen", "ysbaddaden", "cai", "bedwyr", "mabon", "arthur"]),
  ("Macsen, Lludd and Llefelys", "Macsen, Lludd a Llefelys", ["macsen-wledig", "elen-luyddog", "cynan-meiriadog", "beli-mawr", "lludd", "llefelys"]),
  ("Rhonabwy and the three romances", "Rhonabwy a’r tair rhamant", ["rhonabwy", "madog-ap-maredudd", "owain-ab-urien", "luned", "cynon-ap-clydno", "peredur", "geraint-fab-erbin", "enid"]),
- ("The Tale of Taliesin", "Hanes Taliesin", ["taliesin", "ceridwen", "elffin", "gwyddno-garanhir", "maelgwn-gwynedd"]),
+ ("Hanes Taliesin", "Hanes Taliesin", ["taliesin", "ceridwen", "elffin", "gwyddno-garanhir", "maelgwn-gwynedd"]),
 ]

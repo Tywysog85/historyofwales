@@ -282,9 +282,9 @@ LONG["vyrnwy1400"] = dict(
         "He marched as far as Anglesey, but he never saw the Welsh army. Owain and his men lay safe in the mountains of Snowdon, and bad weather and lack of supplies wore the English army down.[[cite:b3h-brad-grey1]] By 15 October Henry was back at Shrewsbury with little to show for his efforts.[[cite:b3h-ogs-1400]]",
         "## Lands taken, a cause kept",
         "On 8 November the king declared Owain’s lands forfeit and gave them to his half-brother John Beaufort.[[cite:b3h-ogs-1400]] Bradley remarks that the king little thought how many years would pass before any English lord could take possession of Sycharth or Glyndyfrdwy.[[cite:b3h-brad-grey1]]",
-        "On 20 November a general pardon was offered to all the Welsh who would come in, with Owain alone always left out of it.[[cite:g19-bradley-1400]]",
+        "On 20 November a general pardon was offered to all the Welsh who would come in, with Owain, Gruffudd Hanmer and one of the Pulestons excepted.[[cite:g19-bradley-1400]]",
         "The Vyrnwy was a setback, not an end. Owain slipped away into the hills. The next spring his cousins took Conwy, and in the summer of 1401 he won his first great victory at Hyddgen on Pumlumon.[[cite:b3h-ogs-1401]]",
-        "Welshpool saw him again that summer. He came down the Severn valley, burning Montgomery, and though Edward Charlton and his garrison held the castle, the suburbs of the town were burnt.[[cite:b3h-brad-hyddgen,b3h-wylie-1401]]",
+        "Welshpool saw him again that summer. He came down the Severn valley and burned Montgomery before reaching Welshpool. Edward Charlton and his garrison held Powis Castle, but the suburbs of Welshpool were burnt.[[cite:b3h-brad-hyddgen,b3h-wylie-1401]]",
         "Today Glyndŵr’s Way, a National Trail of 135 miles through the moors, farms and forests of mid Wales, ends at Welshpool, walking in Owain’s footsteps.[[cite:b3h-nt-glyndwrsway]]",
     ],
     cy=[
@@ -302,9 +302,9 @@ LONG["vyrnwy1400"] = dict(
         "Gorymdeithiodd cyn belled â Môn, ond ni welodd y fyddin Gymreig o gwbl. Roedd Owain a’i wŷr yn ddiogel ym mynyddoedd Eryri, a threuliodd tywydd garw a phrinder bwyd fyddin Lloegr.[[cite:b3h-brad-grey1]] Erbyn 15 Hydref roedd Harri yn ôl yn yr Amwythig heb fawr i’w ddangos am ei ymdrech.[[cite:b3h-ogs-1400]]",
         "## Colli tir, cadw’r achos",
         "Ar 8 Tachwedd cyhoeddodd y brenin fod tiroedd Owain wedi’u fforffedu a’u rhoi i’w hanner brawd John Beaufort.[[cite:b3h-ogs-1400]] Sylwa Bradley mai prin y meddyliai’r brenin faint o flynyddoedd a âi heibio cyn y gallai unrhyw arglwydd Seisnig feddiannu Sycharth na Glyndyfrdwy.[[cite:b3h-brad-grey1]]",
-        "Ar 20 Tachwedd cynigiwyd pardwn cyffredinol i’r holl Gymry a ddeuai i mewn, gydag Owain ei hun wedi’i adael allan bob amser.[[cite:g19-bradley-1400]]",
+        "Ar 20 Tachwedd cynigiwyd pardwn cyffredinol i’r holl Gymry a ddeuai i mewn, ac eithrio Owain, Gruffudd Hanmer ac un o’r Pulestoniaid.[[cite:g19-bradley-1400]]",
         "Atalfa oedd Efyrnwy, nid diwedd. Llithrodd Owain i’r bryniau. Y gwanwyn nesaf cipiodd ei gefndryd Gonwy, ac yn haf 1401 enillodd ei fuddugoliaeth fawr gyntaf yn Hyddgen ar Bumlumon.[[cite:b3h-ogs-1401]]",
-        "Gwelodd y Trallwng ef eto yr haf hwnnw. Daeth i lawr dyffryn Hafren, gan losgi Trefaldwyn, ac er i Edward Charlton a’i garsiwn ddal y castell, llosgwyd maestrefi’r dref.[[cite:b3h-brad-hyddgen,b3h-wylie-1401]]",
+        "Gwelodd y Trallwng ef eto yr haf hwnnw. Daeth i lawr dyffryn Hafren a llosgi Trefaldwyn cyn cyrraedd y Trallwng. Daliodd Edward Charlton a’i warchodlu Gastell Powys, ond llosgwyd maestrefi’r Trallwng.[[cite:b3h-brad-hyddgen,b3h-wylie-1401]]",
         "Heddiw mae Llwybr Glyndŵr, Llwybr Cenedlaethol 135 milltir drwy rostiroedd, ffermydd a choedwigoedd canolbarth Cymru, yn gorffen yn y Trallwng, gan ddilyn ôl troed Owain.[[cite:b3h-nt-glyndwrsway]]",
     ],
 )

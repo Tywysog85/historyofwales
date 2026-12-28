@@ -126,7 +126,7 @@ def box(slug, bi, e):
     libs = lib_buttons(slug, bi)
     word_en = "poem" if n == 1 else "poems"
     return (f'<div class="poet-poems" id="his-poems"><h2>{_head(slug, bi)}</h2>'
-            f'<p class="pp-intro">{bi(f"{n} {word_en} on this site. Each one opens the page that gives it.", f"{n} o gerddi ar y wefan hon. Mae pob un yn agor y dudalen sy’n ei rhoi.")}</p>'
+            f'<p class="pp-intro">{bi("Browse the entries below to read the poetry.", "Dewiswch gofnod isod i ddarllen y farddoniaeth.")}</p>'
             + (f'<p class="l-links">{" ".join(libs)}</p>' if libs else "")
             + "".join(parts) + "</div>")
 

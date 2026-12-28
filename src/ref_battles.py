@@ -1045,7 +1045,7 @@ R("gwent649", "Slaughter in Gwent", "Lladdfa yng Ngwent", 649, f"649 {AN} · reg
   "The men of Gwent, against an enemy the annal does not name", "Gwŷr Gwent, yn erbyn gelyn nad yw’r cofnod yn ei enwi",
   "The Welsh Annals say only: ‘Slaughter in Gwent.’", "Dywed Annales Cambriae yn unig: ‘Lladdfa yng Ngwent.’", "unknown", "l", ["kings-gwent.html"])
 R("badon665", "The second battle of Badon", "Ail frwydr Baddon", 665, f"665 {AN}", f"665 {ANC}", None, "saints",
-  "Britons, against an enemy the annal does not name", "Brythoniaid, yn erbyn gelyn nad yw’r cofnod yn ei enwi",
+  "The Welsh Annals record the battle without naming either side", "Mae Annales Cambriae yn cofnodi’r frwydr heb enwi’r naill ochr na’r llall",
   "The Welsh Annals record a second battle of Badon, in the same year as the first celebration of Easter among the Saxons. Nothing more is known of it.",
   "Mae Annales Cambriae yn cofnodi ail frwydr Baddon, yn yr un flwyddyn â dathlu’r Pasg cyntaf ymhlith y Saeson. Ni wyddys dim mwy amdani.", "unknown", "o", ["battles.html#b-badon"])
 R("carno728", "Mount Carno", "Mynydd Carno", 728, f"728 {AN}", f"728 {ANC}", None, "kings",
@@ -1245,7 +1245,7 @@ R("henry1114", "Henry I invades Gwynedd and Powys", "Harri I yn goresgyn Gwynedd
   "Henry I sent three armies into Gwynedd and Powys, one by way of Mur Castell. Owain ap Cadwgan drew back into Eryri, and the war ended without a battle when the princes made terms.",
   "Anfonodd Harri I dair byddin i Wynedd a Phowys, un drwy Fur Castell. Tynnodd Owain ap Cadwgan yn ôl i Eryri, a daeth y rhyfel i ben heb frwydr pan wnaeth y tywysogion delerau.", "english", "o", ["person-gruffudd-ap-cynan.html"])
 R("cymer1116", "Cymer castle burned", "Llosgi castell Cymer", 1116, "c. 1116", "tua 1116", (52.76, -3.88), "medieval",
-  "Welsh lords of Meirionnydd against each other", "Arglwyddi Cymreig Meirionnydd yn erbyn ei gilydd",
+  "Einion ap Cadwgan and Gruffudd ap Maredudd of Powys against Uchtryd ab Edwin’s garrison", "Einion ap Cadwgan a Gruffudd ap Maredudd o Bowys yn erbyn gwarchodlu Uchtryd ab Edwin",
   "The Brut records that the castle at Cymer in Meirionnydd was attacked and burned after part of its garrison had fled.",
   "Mae’r Brut yn cofnodi i’r castell yng Nghymer ym Meirionnydd gael ei ymosod arno a’i losgi wedi i ran o’i warchodlu ffoi.", "welsh", "o", ["kings-meirionnydd.html"])
 R("clwyd1118", "The Vale of Clwyd (Maes Maen Cymro)", "Dyffryn Clwyd (Maes Maen Cymro)", 1118, "c. 1118 · Vale of Clwyd", "tua 1118 · Dyffryn Clwyd", None, "medieval",

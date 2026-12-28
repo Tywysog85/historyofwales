@@ -100,8 +100,8 @@ ADD = {
  ],
  "Carmarthenshire": [
   T("Newcastle Emlyn", "Castellnewydd Emlyn", "the new castle in Emlyn, an old cantref", "y castell newydd yn Emlyn, hen gantref",
-    "Maredudd ap Rhys built the castle about 1240. The first permanent printing press in Wales was set up by Isaac Carter at Atpar, across the bridge, in 1718.",
-    "Cododd Maredudd ap Rhys y castell tua 1240. Sefydlwyd y wasg argraffu barhaol gyntaf yng Nghymru gan Isaac Carter yn Atpar, dros y bont, yn 1718.", ["person-isaac-carter.html"], (52.0390, -4.4650)),
+    "Maredudd ap Rhys built the castle about 1240. The first permanent printing press in Wales was set up by Isaac Carter at Adpar, across the bridge, in 1718.",
+    "Cododd Maredudd ap Rhys y castell tua 1240. Sefydlwyd y wasg argraffu barhaol gyntaf yng Nghymru gan Isaac Carter yn Adpar, dros y bont, yn 1718.", ["person-isaac-carter.html"], (52.0390, -4.4650)),
   T("St Clears", "Sanclêr", "named after Saint Clarus", "ar ôl Sant Clarus",
     "A Norman castle mound and priory stand by the river Taf. The Rebecca riots broke out again at the tollgates here in 1842.",
     "Saif twmpath castell a phriordy Normanaidd ger afon Taf. Torrodd helyntion Beca allan eto wrth y tollbyrth yma yn 1842.", ["a-z.html#az-rebecca-riots"], (51.8180, -4.4990)),

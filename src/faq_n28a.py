@@ -87,9 +87,9 @@ FAQ = {
          "Beth a ddywedodd hen ŵr Pencader?",
          "Cofnododd Gerallt Gymro i Harri II ofyn yn 1163 i hen ŵr o Bencader a allai ei bobl ddal eu tir. Atebodd na ellid byth oresgyn y genedl yn llwyr drwy lid dyn oni bai fod llid Duw yn cydsynio, ac na fyddai’r un genedl nac iaith arall yn ateb dros y gornel hon o’r ddaear."),
         ("What stands on the castle site today?",
-         "The mound survives beside the former village school, on part of the old bailey. It is scheduled monument CM070, and Cadw counts it well preserved and of national importance.",
+         "The mound survives beside the former village school, which covers much of the old bailey. It is scheduled monument CM070, and Cadw counts it well preserved and of national importance.",
          "Beth sydd ar safle’r castell heddiw?",
-         "Mae’r domen wedi goroesi wrth hen ysgol y pentref, sydd ar ran o’r hen feili. Heneb gofrestredig CM070 ydyw, ac mae Cadw yn ei chyfrif mewn cyflwr da ac o bwysigrwydd cenedlaethol."),
+         "Mae’r domen wedi goroesi wrth hen ysgol y pentref, sy’n gorchuddio llawer o’r hen feili. Heneb gofrestredig CM070 ydyw, ac mae Cadw yn ei chyfrif mewn cyflwr da ac o bwysigrwydd cenedlaethol."),
     ],
     "place-castell-nonni.html": [
         ("Where is Castell Nonni?",

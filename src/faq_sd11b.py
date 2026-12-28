@@ -11,7 +11,7 @@ FAQ = {
         ("How did Lieutenant Colonel Rupert Thorneloe die?",
          "On 1 July 2009 he left his headquarters with a supply convoy to visit his men. At twenty past three in the afternoon a bomb exploded under his Viking armoured vehicle on the Shamalan Canal, near Lashkar Gah, killing him and Trooper Joshua Hammond of the 2nd Royal Tank Regiment. He was thirty-nine, and the first British Army battalion commander killed in action since 1982.",
          "Sut y bu farw’r Is-gyrnol Rupert Thorneloe?",
-         "Ar 1 Gorffennaf 2009 gadawodd ei bencadlys gyda chonfoi cyflenwi i ymweld â’i ddynion. Am ugain munud wedi tri y prynhawn ffrwydrodd bom dan ei gerbyd arfog Viking ar Gamlas Shamalan, ger Lashkar Gah, gan ei ladd ef a’r Milwr Joshua Hammond o’r 2il Gatrawd Danciau Frenhinol. Roedd yn dri deg naw, a’r cadlywydd bataliwn cyntaf o’r Fyddin Brydeinig i’w ladd mewn brwydr ers 1982."),
+         "Ar 1 Gorffennaf 2009 gadawodd ei bencadlys gyda chonfoi cyflenwi i ymweld â’i ddynion. Am ugain munud wedi tri o’r gloch y prynhawn ffrwydrodd bom dan ei gerbyd arfog Viking ar Gamlas Shamalan, ger Lashkar Gah, gan ei ladd ef a’r Milwr Joshua Hammond o’r 2il Gatrawd Danciau Frenhinol. Roedd yn 39 oed, a’r cadlywydd bataliwn cyntaf o’r Fyddin Brydeinig i’w ladd mewn brwydr ers 1982."),
         ("What was IX Company?",
          "For the 2009 tour the battalion split its two rifle companies into three smaller ones. The new one was named IX Company, after the lead company of the 2nd Battalion Welsh Guards. Under Major Sean Birchall it drove the Taliban out of Basharan, about six miles north-west of Lashkar Gah, and then protected the village; he was killed there on 19 June 2009.",
          "Beth oedd Cwmni IX?",

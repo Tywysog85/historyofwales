@@ -94,6 +94,41 @@ CITES["g80-westdale"] = dict(short=("Visit Pembrokeshire, West Dale", "Visit Pem
     note=("A sandy beach enclosed by high cliffs and reached by very steep steps; beware of strong rips, submerged outcrops and unpredictable currents.",
           "Traeth tywodlyd rhwng clogwyni uchel, a grisiau serth iawn i lawr ato; gwyliwch rhag cerrynt rhwygo cryf, creigiau dan y dŵr a cheryntau anwadal."),
     url="https://www.visitpembrokeshire.com/explore-pembrokeshire/beaches/west-dale-beach", lang="en")
+CITES["g80-mod-moscow"] = dict(short=("Ministry of Defence, 2010", "Y Weinyddiaeth Amddiffyn, 2010"), t="VE Day marked in Moscow and London",
+    by=("Ministry of Defence, GOV.UK, May 2010", "Y Weinyddiaeth Amddiffyn, GOV.UK, Mai 2010"),
+    note=("Soldiers of No. 2 Company, 1st Battalion Welsh Guards, marched in Red Square in Russia’s Victory Parade for the 65th anniversary of victory in Europe, the first British presence in the parade.",
+          "Gorymdeithiodd milwyr Cwmni Rhif 2, Bataliwn 1af y Gwarchodlu Cymreig, yn y Sgwâr Coch yng Ngorymdaith Fuddugoliaeth Rwsia i nodi 65 mlynedd ers y fuddugoliaeth yn Ewrop, y tro cyntaf i Brydain gymryd rhan yn yr orymdaith."),
+    url="https://www.gov.uk/government/news/ve-day-marked-in-moscow-and-london", lang="en")
+CITES["g80-cadw-brynbella"] = dict(short=("Cadw, Brynbella", "Cadw, Brynbella"), t="Brynbella, listed building 1373",
+    by=("Cadw, full listing report", "Cadw, adroddiad rhestru llawn"),
+    note=("The house was built from 1792 to 1795.",
+          "Codwyd y tŷ rhwng 1792 a 1795."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1373&lang=en", lang="en")
+CITES["g80-heneb-nevern"] = dict(short=("Heneb, St Brynach, Nevern", "Heneb, Sant Brynach, Nanhyfer"), t="St Brynach, Nevern, Pembrokeshire (PRN 1604)",
+    by=("Heneb, Historic churches of south-west Wales", "Heneb, Eglwysi hanesyddol de-orllewin Cymru"),
+    note=("In 1377 Nicholas d’Audely gave the right to appoint the parish priest of Nevern to Bishop Adam de Houghton of St Davids, who assigned it to the College of St Mary there.",
+          "Yn 1377 rhoddodd Nicholas d’Audely yr hawl i benodi offeiriad plwyf Nanhyfer i’r Esgob Adam de Houghton o Dyddewi, a’i trosglwyddodd i Goleg y Santes Fair yno."),
+    url="https://heneb.org.uk/church/st-brynach-nevern-pembrokeshire-prn-1604/", lang="en")
+CITES["g80-rib363"] = dict(short=("Roman Inscriptions of Britain, RIB 363", "Roman Inscriptions of Britain, RIB 363"), t="RIB 363: funerary inscription for Julius Valens",
+    by=("Roman Inscriptions of Britain online", "Roman Inscriptions of Britain ar-lein"),
+    note=("Julius Valens, veteran of the Second Augustan Legion, lived 100 years; the stone was set up by his wife Julia Secundina and his son Julius Martinus.",
+          "Bu Julius Valens, cyn-filwr o’r Ail Leng Awgwstaidd, fyw am 100 mlynedd; codwyd y garreg gan ei wraig Julia Secundina a’i fab Julius Martinus."),
+    url="https://romaninscriptionsofbritain.org/inscriptions/363", lang="en")
+CITES["g80-nlw-hengwrt"] = dict(short=("National Library of Wales, Manuscripts", "Llyfrgell Genedlaethol Cymru, Llawysgrifau"), t="Manuscripts",
+    by=("National Library of Wales", "Llyfrgell Genedlaethol Cymru"),
+    note=("A selection of the Library’s manuscripts is shown in the Hengwrt Exhibition Room; the Hengwrt Chaucer can be viewed online on the Library’s site.",
+          "Dangosir detholiad o lawysgrifau’r Llyfrgell yn Ystafell Arddangos Hengwrt; gellir gweld Chaucer Hengwrt ar-lein ar wefan y Llyfrgell."),
+    url="https://www.library.wales/catalogues-searching/about-our-collections/manuscripts", lang="en")
+CITES["g80-coflein-llanbadarn"] = dict(short=("Coflein, Llanbadarn Fawr crosses", "Coflein, croesau Llanbadarn Fawr"), t="Early Medieval Crosses Preserved, St Padarn’s Church, Llanbadarn Fawr (NPRN 308695)",
+    by=("Royal Commission on the Ancient and Historical Monuments of Wales", "Comisiwn Brenhinol Henebion Cymru"),
+    note=("The two early medieval crosses are kept inside St Padarn’s Church, in the south transept; one is known as the Samson stone.",
+          "Cedwir y ddwy groes ganoloesol gynnar y tu mewn i Eglwys Sant Padarn, yn y transept deheuol; Carreg Samson yw’r enw ar un ohonynt."),
+    url="https://coflein.gov.uk/en/site/308695/", lang="en")
+CITES["g80-bevins-goedog"] = dict(short=("Bevins, Ixer and Pearce, 2014", "Bevins, Ixer a Pearce, 2014"), t="Carn Goedog is the likely major source of Stonehenge’s doleritic bluestones",
+    by=("Richard Bevins, Rob Ixer and Nick Pearce, Journal of Archaeological Science 42 (2014), pp. 179–193", "Richard Bevins, Rob Ixer a Nick Pearce, Journal of Archaeological Science 42 (2014), tt. 179–193"),
+    note=("The larger group of spotted dolerite pillars at Stonehenge matches Carn Goedog most closely.",
+          "Carn Goedog yw’r gyfatebiaeth agosaf i’r grŵp mwyaf o bileri dolerit smotiog yng Nghôr y Cewri."),
+    url="https://doi.org/10.1016/j.jas.2013.11.009", lang="en")
 CITES["g80-evans-prophecy"] = dict(short=("Evans, Wales and the Wars of the Roses", "Evans, Wales and the Wars of the Roses"), t="Wales and the Wars of the Roses, chapter I: The historical value of contemporary Welsh literature (pp. 6–11)",
     by=("H. T. Evans, Wales and the Wars of the Roses (Cambridge, 1915)", "H. T. Evans, Wales and the Wars of the Roses (Caergrawnt, 1915)"),
     note=("The fifteenth-century Welsh poets were the instruments of the leaders of the moment: ‘Prophecies there are in plenty, the pardonable effervescence of a seething nationalism’; there are copious references to Henry of Richmond’s coming invasion of 1485, and ‘the cherished belief of the medieval Welsh sage, that a Welshman would one day ascend the throne of Britain, found its fulfilment in the person of Henry Tudor’; after Herbert’s death in 1469 the poets centred their hopes on Jasper and his young nephew Henry, and in some poems ‘the prospective saviour of his country is designated “Owen the Deliverer”’.",

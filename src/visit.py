@@ -31,6 +31,7 @@ WHO = {
 ENTRY = {
     "free": ("Free entry", "Mynediad am ddim"),
     "ticket": ("Paid entry: see the official page for prices", "Tâl mynediad: gweler y dudalen swyddogol am brisiau"),
+    "daylight": ("Free entry during reasonable daylight hours. The steep path from the small car park can take up to 20 minutes on foot.", "Mynediad am ddim yn ystod oriau golau dydd rhesymol. Gall y daith gerdded i fyny’r llwybr serth o’r maes parcio bach gymryd hyd at 20 munud."),
     "open": ("Open land: free, at any reasonable time", "Tir agored: am ddim, ar unrhyw adeg resymol"),
     "paths": ("Free on public rights of way", "Am ddim ar hawliau tramwy cyhoeddus"),
     "check": ("Check local access arrangements before visiting.", "Gwiriwch y trefniadau mynediad lleol cyn ymweld."),
@@ -97,7 +98,7 @@ VISIT = {
                     note=("Start from the National Trust car park at Craflwyn; the path is steep and rough.", "Dechreuwch o faes parcio’r Ymddiriedolaeth Genedlaethol yng Nghraflwyn; mae’r llwybr yn serth ac yn arw.")),
     "cricieth": V("cadw", CADW + "castell-cricieth", "LL52 0DP", "ticket",
                   note=("From November to March the castle opens only from Friday to Sunday, 10 AM to 4 PM; from the end of March to the start of November it is closed on Tuesdays and Wednesdays. Check Cadw before travelling.", "O fis Tachwedd hyd fis Mawrth dim ond o ddydd Gwener i ddydd Sul y mae’r castell ar agor, 10 y bore hyd 4 y prynhawn; o ddiwedd mis Mawrth hyd ddechrau mis Tachwedd mae ar gau ar ddydd Mawrth a dydd Mercher. Gwiriwch gyda Cadw cyn teithio.")),   # Cadw, checked 14 Dec 2026 (audit)
-    "dolforwyn": V("cadw", CADW + "castell-dolforwyn", "", "free"),
+    "dolforwyn": V("cadw", CADW + "castell-dolforwyn", "", "daylight"),
     "dryslwyn": V("cadw", CADW + "castell-dryslwyn", "", "free"),
     "carregcennen": V("cadw", CADW + "castell-carreg-cennen", "SA19 6UA", "ticket",
                       note=("Tickets from Castell Farm at the foot of the hill, which runs the site with Cadw.", "Tocynnau o Fferm y Castell wrth droed y bryn, sy’n rhedeg y safle gyda Cadw.")),
