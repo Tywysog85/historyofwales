@@ -350,6 +350,8 @@ LONG["inscribed-stones-of-llanwnnws-llanllyr-and-llanilar"] = _page([
      "-> town-aberystwyth.html | Tref Aberystwyth"),
     ("-> story-inscribed.html | The Early Inscribed Stones of Wales",
      "-> story-inscribed.html | Meini Arysgrifedig Cynnar Cymru"),
+    ("-> place-holy-wells-of-strata-florida-and-ystrad-meurig.html | Holy Wells of Strata Florida and Ystrad Meurig",
+     "-> place-holy-wells-of-strata-florida-and-ystrad-meurig.html | Ffynhonnau Sanctaidd Ystrad Fflur ac Ystrad Meurig"),
 ])
 
 PLACES = [

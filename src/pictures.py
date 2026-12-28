@@ -594,6 +594,8 @@ EXTRA = {
            "The ruins of Usk Castle", "Adfeilion Castell Brynbuga"),
     "Brynmawr market square - geograph.org.uk - 688053.jpg": ("andy dolman", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "The market square, Brynmawr", "Sgwâr y farchnad, Bryn-mawr"),
+    "Margam Sands and Port Talbot Steelworks - geograph.org.uk - 2313915.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Margam Sands, Port Talbot", "Traeth Margam, Port Talbot"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -2146,3 +2148,10 @@ EXTRA.update({
 })
 PAGE["place-beddgelert-priory.html"] = "c:Beddgelert from Mynydd Sygun.jpg"
 PAGE["place-ynys-seiriol.html"] = "c:Puffin Island (Ynys Seiriol), Anglesey.JPG"
+
+# Abbeys night 6 (28 Dec 2026): St Mary's Priory, Abergavenny (src/place_long_cathedral_abergavenny_priory.py)
+EXTRA.update({
+    "Abergavenny, St. Mary's Priory Church, Sir William ap Thomas (d.1446) and his wife, Gwladys memorial - geograph.org.uk - 7056808.jpg": ("Michael Garlick", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "Sir William ap Thomas and Gwladys ferch Dafydd Gam, the star of Abergavenny, on their tomb in St Mary’s Priory Church", "Syr Wiliam ap Thomas a Gwladys ferch Dafydd Gam, seren y Fenni, ar eu bedd yn Eglwys Priordy’r Santes Fair"),
+})
+PAGE["place-abergavenny-priory.html"] = "c:Abergavenny, St. Mary's Priory Church, Sir William ap Thomas (d.1446) and his wife, Gwladys memorial - geograph.org.uk - 7056808.jpg"

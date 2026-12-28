@@ -108,24 +108,5 @@ GROW["neathabbey"] = dict(en=[
     "Sefydlwyd Undeb Rygbi Cymru gan un clwb ar ddeg mewn cyfarfod yng Ngwesty’r Castell yng Nghastell-nedd ar 12 Mawrth 1881, a dangosir placiau’r un clwb ar ddeg cyntaf o hyd yn yr ystafell lle cyfarfuont.[[cite:g21-wru-about,g08-castlehotel-wru]]",
 ])
 
-GROW["llanthony"] = dict(en=[
-    "## The great church",
-    "The great church was built mostly in the late twelfth and early thirteenth centuries, its east end and transepts about 1175 to 1200 with a grant from Henry II, and the nave and west front about 1200 to 1220 in the Early English style. Part of the old buildings is now the Abbey Hotel, which grew from the late-medieval lodgings of the prior and the priory’s south-west tower and was remodelled in the early nineteenth century, perhaps by the poet Walter Savage Landor, who bought Llanthony in 1809.[[cite:g73-cadw-llanthony,g73-cadw-abbeyhotel]]",
-    "## The chapel at the end",
-    "A few miles up the Honddu lies Capel-y-ffin, the Chapel at the End, which has a church, two chapels, one of them a ruin, and very few houses. The little church, with a lopsided belfry and ancient yews round it, is only 25 feet by 12, built for a congregation of no more than twenty, and its churchyard has a gravestone engraved by Eric Gill and two by his pupil Laurie Cribb. William and Dorothy Wordsworth walked this road, and so did the diarist Francis Kilvert.[[cite:g73-guardian-capel]]",
-    "## Father Ignatius",
-    "Father Ignatius, Joseph Leycester Lyne, built a monastery and chapel at Capel-y-ffin in 1870, hoping to bring the monastic life back into the Anglican church. One August morning, soon after the monks moved in, three boys saw a bright light in the form of a woman, taken to be the Virgin Mary, and every August a pilgrimage follows her route, the only Marian pilgrimage in the Anglican calendar.[[cite:g73-guardian-capel]]",
-    "## Eric Gill’s community",
-    "In 1924 the monastery was sold to a religious community led by the artist, stonemason and writer Eric Gill, which stayed four years before moving on to Pigotts, near High Wycombe. The painter and poet David Jones, who was with them, painted The Orchard, Capel-y-ffin, in those years.[[cite:g73-guardian-capel]]",
-], cy=[
-    "## Yr eglwys fawr",
-    "Codwyd yr eglwys fawr yn bennaf ddiwedd y ddeuddegfed ganrif a dechrau’r drydedd ganrif ar ddeg, ei phen dwyreiniol a’i thranseptau tua 1175 hyd 1200 â grant gan Harri II, a chorff yr eglwys a’r talcen gorllewinol tua 1200 hyd 1220 yn null y Seisnig Cynnar. Mae rhan o’r hen adeiladau bellach yn Westy’r Abaty, a dyfodd o lety’r prior o ddiwedd yr Oesoedd Canol ac o dŵr de-orllewinol y priordy, ac fe’i hailwampiwyd yn gynnar yn y bedwaredd ganrif ar bymtheg, gan y bardd Walter Savage Landor efallai, a brynodd Landdewi Nant Hodni yn 1809.[[cite:g73-cadw-llanthony,g73-cadw-abbeyhotel]]",
-    "## Capel y terfyn",
-    "Ychydig filltiroedd i fyny’r Honddu mae Capel-y-ffin, capel y terfyn, sydd ag eglwys, dau gapel, un ohonynt yn adfail, ac ychydig iawn o dai. Dim ond 25 troedfedd wrth 12 yw’r eglwys fach, â chlochdy cam ac ywen hynafol o’i hamgylch, wedi’i chodi i gynulleidfa o ddim mwy nag ugain, ac yn y fynwent mae carreg fedd a gerfiwyd gan Eric Gill a dwy gan ei ddisgybl Laurie Cribb. Cerddodd William a Dorothy Wordsworth y ffordd hon, a’r dyddiadurwr Francis Kilvert hefyd.[[cite:g73-guardian-capel]]",
-    "## Y Tad Ignatius",
-    "Cododd y Tad Ignatius, Joseph Leycester Lyne, fynachlog a chapel yng Nghapel-y-ffin yn 1870, gan obeithio dod â’r bywyd mynachaidd yn ôl i’r eglwys Anglicanaidd. Un bore ym mis Awst, yn fuan wedi i’r mynachod symud i mewn, gwelodd tri bachgen olau llachar ar ffurf gwraig, y credid mai’r Forwyn Fair oedd hi, a phob mis Awst mae pererindod yn dilyn ei llwybr, yr unig bererindod Fair yn y calendr Anglicanaidd.[[cite:g73-guardian-capel]]",
-    "## Cymuned Eric Gill",
-    "Yn 1924 gwerthwyd y fynachlog i gymuned grefyddol dan arweiniad yr arlunydd, y saer maen a’r awdur Eric Gill, a arhosodd bedair blynedd cyn symud ymlaen i Pigotts, ger High Wycombe. Peintiodd yr arlunydd a’r bardd David Jones, a oedd gyda hwy, The Orchard, Capel-y-ffin, yn y blynyddoedd hynny.[[cite:g73-guardian-capel]]",
-])
 
 

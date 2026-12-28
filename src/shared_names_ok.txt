@@ -141,3 +141,11 @@ en/people/abraham-matthews.html /en/people/lewis-jones-patagonia
 en/people/index.html /en/people/lewis-jones-patagonia
 en/people/index.html /en/people/lewis-jones-rugby
 en/welsh-overseas.html /en/people/lewis-jones-patagonia
+en/places/holy-wells-of-strata-florida-and-ystrad-meurig.html /en/people/ieuan-fardd
+cy/lleoedd/holy-wells-of-strata-florida-and-ystrad-meurig.html /cy/pobl/ieuan-fardd
+cy/lleoedd/llanthony.html /cy/pobl/david-jones-artist
+en/places/abergavenny-priory.html /en/people/william-herbert
+en/places/abergavenny-priory.html /en/people/william-herbert-earl-of-pembroke
+en/places/llanthony.html /en/people/david-jones-artist
+cy/lleoedd/ystradfellte-reservoir.html /cy/lleoedd/castell-coch-ystradfellte
+en/places/ystradfellte-reservoir.html /en/places/castell-coch-ystradfellte

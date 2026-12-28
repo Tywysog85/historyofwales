@@ -79,7 +79,10 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Gallery pictures past the first** (28 Dec 2026): the monuments screenshot script shoots only the top picture and the first gallery figure; shoot the rest with Playwright by `img[src*="<gallery id>"]` → its `figure`, scrolled into view, 2.5 s wait, before merging.
+- **London Gazette text from the cloud** (28 Dec 2026, dams): Gazette `data.pdf` pages have a text layer, so `pdftotext` reads them (two columns interleave; render with `pdftoppm -r 150 -png` to check).
 
+- **Scans held only on Wikimedia Commons (28 Dec 2026).** Cerddi’r Bugail (1918) is on archive.org only as a modern lending reprint; the free 1918 scan is a Commons .djvu with a proofread cy.wikisource transcription. Cite and link the Commons scan (not Wikipedia), read the text from the transcription, and check doubtful lines on the scan. Ymadawiad Arthur (1910) is not online at all: describe it, quote short lines from other old books. Wikisource rate-limits the cloud (429): one `index.php?title=<composite text>&action=render` fetch gets a whole proofread book.
 - **Night writers and a busy machine (28 Dec 2026).** With 15 helpers' page_lines runs at once a run takes 8–9 min and writers stop short; give each writer at most 3 living-source pages, or resume the same writer to finish. BBC, Guardian and web.archive.org can be blocked to WebFetch while plain curl reaches BBC.
 - **ancientmonuments.uk blocks the cloud** (28 Dec 2026): Cadw record pages there answer 403 from cloud sessions; use the Cadw API report URL (`cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=<n>`) or leave the check for the PC browser.
 - **"the Welsh" meaning a text** (28 Dec 2026): on English pages write "the Cymraeg text", never "the Welsh adds/gives": `src/cymraeg_rule.py` turns a bare "the Welsh" into "the Cymry". Test a paragraph with `cymraeg_rule.fix_text()` before the build.
@@ -125,3 +128,4 @@ The full wording of everything below: archive from line 3938 to its end ("New sk
 - **Cymraeg buttons in 3D (26–27 Dec):** the PC adds a model's own button when packing (`shared/cymraeg/add.mjs`, each model's `source/cymraeg.json`); `add_recon.py` then gives that button the site's words (`own_button`).
 - **3D:** newest viewers set a stop's view in `o(G)` after the jump (`fix_stops` handles it, 4 changes = all); `add_recon.py --cy <id>` refreshes wrappers only; quick stop test: archive "Cwmhir swap". Lost landscapes from laser surveys and old maps: `/mnt/project-files/3d-reviews/epynt-1940/plan-25dec/how/`.
 - **Links to battle pages** (27 Dec): use the page address (`battle-shrewsbury-1403.html`), not the `LONG[...]` key; before a build, look for each new link in the first column of `src/page_keep.tsv` (written `en/battles/shrewsbury-1403`), which saves a failed 25-minute build.
+- Death-year audit (28 Dec): "Gwladys, daughter of Dafydd Gam, who died in 1454" stops the build (`src/audit_checks.py` reads the death as Dafydd Gam's); put the date beside the person it belongs to.
