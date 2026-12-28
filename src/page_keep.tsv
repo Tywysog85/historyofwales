@@ -824,7 +824,7 @@ cy/digwyddiadau/welsh-in-the-census	5310	33	0	0	4	258	11	1	45	23
 cy/digwyddiadau/welsh-in-the-courts	4468	29	0	0	4	182	14	1	24	20
 cy/digwyddiadau/welsh-language-act	8226	30	0	0	4	510	15	1	61	64
 cy/digwyddiadau/welsh-language-act-1993	7159	39	0	0	2	355	13	1	41	44
-cy/digwyddiadau/welsh-made-official	4049	24	0	0	2	202	13	1	23	23
+cy/digwyddiadau/welsh-made-official	8197	33	0	0	2	483	14	1	57	57
 cy/digwyddiadau/welsh-slate-at-its-peak	4711	27	0	0	3	260	14	1	25	34
 cy/digwyddiadau/william-at-st-davids	7814	34	0	0	3	412	13	1	61	42
 cy/digwyddiadau/y-beibl-bach	6668	25	0	0	2	342	12	1	46	39
@@ -980,6 +980,7 @@ cy/erthyglau/david-powel-a-hanes-cambria	4864	26	0	0	0	171	5	1	32	14
 cy/erthyglau/david-samwell-llawfeddyg-cook	4511	24	1	0	0	155	8	1	35	9
 cy/erthyglau/dechreuad-y-gelli	7693	33	0	0	0	219	8	1	31	25
 cy/erthyglau/deddf-cenedlaethau-r-dyfodol-2015	6703	24	0	0	0	319	8	1	31	45
+cy/erthyglau/deddf-diddymu-cosbi-corfforol-2020	9761	31	0	0	0	558	6	1	50	84
 cy/erthyglau/deddf-llywodraeth-cymru-1998	6828	24	0	0	0	391	9	1	37	58
 cy/erthyglau/deddf-llywodraeth-cymru-2006	8542	26	0	0	0	409	6	1	39	59
 cy/erthyglau/deddf-rhoi-organau-2013	8194	27	0	0	0	412	6	1	41	58
@@ -1866,7 +1867,7 @@ cy/lleoedd/saith-maen-and-the-standing-stones-of-llanafanfawr	8058	33	0	0	7	500	
 cy/lleoedd/sampsons-jack-and-the-standing-stones-of-west-gower	8358	33	0	0	7	492	10	1	39	81
 cy/lleoedd/school-of-dewi-at-st-davids	7168	34	1	0	7	364	8	1	36	52
 cy/lleoedd/segontium	7144	54	0	0	5	282	25	1	31	38
-cy/lleoedd/senedd	9655	49	0	0	5	538	27	1	51	75
+cy/lleoedd/senedd	9786	50	0	0	5	538	28	1	51	75
 cy/lleoedd/senghennydd	7624	36	0	0	6	354	24	1	54	36
 cy/lleoedd/six-stones-the-fedw-and-y-capel-circles	9958	36	0	0	7	493	11	1	40	78
 cy/lleoedd/skenfrith-castle	6859	34	0	0	10	310	10	1	61	23
@@ -2699,7 +2700,7 @@ cy/pobl/caratacus	8781	56	1	0	5	287	99	1	42	31
 cy/pobl/carbery-pryse	5595	25	0	0	3	266	18	1	46	24
 cy/pobl/carnhuanawc	7267	38	0	0	4	184	79	1	35	14
 cy/pobl/carwyn-james	5772	30	2	0	1	291	18	1	41	33
-cy/pobl/carwyn-jones	7146	29	0	0	1	399	24	1	41	52
+cy/pobl/carwyn-jones	7273	30	0	0	1	399	25	1	41	52
 cy/pobl/caswallon	7960	48	1	0	5	279	78	1	38	31
 cy/pobl/cathan	3115	19	1	0	1	133	13	1	18	15
 cy/pobl/catherine-zeta-jones	8568	30	0	0	1	409	28	1	28	64
@@ -3238,7 +3239,7 @@ cy/pobl/margaret-price	3602	18	0	0	1	231	14	1	34	26
 cy/pobl/marged-ferch-ifan	3370	21	1	0	3	116	16	1	19	11
 cy/pobl/maria-jane-williams	5165	24	0	0	4	212	17	1	42	15
 cy/pobl/marina-diamandis	7422	29	2	0	5	505	19	1	59	66
-cy/pobl/mark-drakeford	6600	25	1	0	1	423	19	1	46	56
+cy/pobl/mark-drakeford	6721	26	1	0	1	423	20	1	46	56
 cy/pobl/mark-hughes	3937	21	0	0	1	210	24	1	22	29
 cy/pobl/mark-williams-snooker	6453	34	0	0	1	396	18	1	51	46
 cy/pobl/martin-evans	3654	19	0	0	1	192	26	1	22	25
@@ -5200,7 +5201,7 @@ en/events/welsh-in-the-census	5343	33	0	0	4	258	11	1	45	23
 en/events/welsh-in-the-courts	4697	29	0	0	4	182	14	1	24	20
 en/events/welsh-language-act	8594	30	0	0	4	510	15	1	61	64
 en/events/welsh-language-act-1993	7301	39	0	0	2	355	13	1	41	44
-en/events/welsh-made-official	4131	24	0	0	2	202	13	1	23	23
+en/events/welsh-made-official	8405	33	0	0	2	483	14	1	57	57
 en/events/welsh-slate-at-its-peak	4840	27	0	0	3	260	14	1	25	34
 en/events/william-at-st-davids	8449	34	0	0	3	412	13	1	61	42
 en/events/y-beibl-bach	7202	25	0	0	2	342	12	1	46	39
@@ -6130,6 +6131,7 @@ en/long-reads/sir-robert-mansell	6808	25	0	0	0	267	9	1	75	7
 en/long-reads/skenfrith-cope	6441	26	0	0	0	195	10	1	51	7
 en/long-reads/slate-roofing-the-world	18108	30	0	0	0	1049	17	1	99	143
 en/long-reads/slebech-commandery	7872	24	0	0	0	297	10	1	73	13
+en/long-reads/smacking-ban-act-2020	9912	31	0	0	0	558	6	1	50	84
 en/long-reads/smallpox-south-wales-1962	4879	21	0	0	0	391	6	1	67	35
 en/long-reads/smithett-lewis-joseph-glastonbury	4997	26	2	0	0	173	6	1	27	18
 en/long-reads/snowdonia-house	6608	27	0	0	0	201	8	1	34	18
@@ -6355,7 +6357,7 @@ en/people/caratacus	9427	56	1	0	5	287	99	1	42	31
 en/people/carbery-pryse	6385	25	0	0	3	266	18	1	46	24
 en/people/carnhuanawc	7917	38	0	0	4	184	79	1	35	14
 en/people/carwyn-james	5996	30	2	0	1	291	18	1	41	33
-en/people/carwyn-jones	7264	29	0	0	1	399	24	1	41	52
+en/people/carwyn-jones	7393	30	0	0	1	399	25	1	41	52
 en/people/caswallon	8459	48	1	0	5	279	78	1	38	31
 en/people/cathan	3331	19	1	0	1	133	13	1	18	15
 en/people/catherine-zeta-jones	8771	30	0	0	1	409	28	1	28	64
@@ -6894,7 +6896,7 @@ en/people/margaret-price	3876	18	0	0	1	231	14	1	34	26
 en/people/marged-ferch-ifan	3611	21	1	0	3	116	16	1	19	11
 en/people/maria-jane-williams	6081	24	0	0	4	212	17	1	42	15
 en/people/marina-diamandis	7450	29	2	0	5	505	19	1	59	66
-en/people/mark-drakeford	6787	25	1	0	1	423	19	1	46	56
+en/people/mark-drakeford	6906	26	1	0	1	423	20	1	46	56
 en/people/mark-hughes	3954	21	0	0	1	210	24	1	22	29
 en/people/mark-williams-snooker	6367	34	0	0	1	396	18	1	51	46
 en/people/martin-evans	3789	19	0	0	1	192	26	1	22	25
@@ -7756,7 +7758,7 @@ en/places/saith-maen-and-the-standing-stones-of-llanafanfawr	8241	33	0	0	7	500	1
 en/places/sampsons-jack-and-the-standing-stones-of-west-gower	8709	33	0	0	7	492	10	1	39	81
 en/places/school-of-dewi-at-st-davids	7775	34	1	0	7	364	8	1	36	52
 en/places/segontium	7532	54	0	0	5	282	25	1	31	38
-en/places/senedd	9836	49	0	0	5	538	27	1	51	75
+en/places/senedd	9963	50	0	0	5	538	28	1	51	75
 en/places/senghennydd	7963	36	0	0	6	354	24	1	54	36
 en/places/six-stones-the-fedw-and-y-capel-circles	10286	36	0	0	7	493	11	1	40	78
 en/places/skenfrith-castle	7006	34	0	0	10	310	10	1	61	23

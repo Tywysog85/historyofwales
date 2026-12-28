@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-28", "New Long Read: Wales Ends Physical Punishment of Children", "Erthygl Newydd: Cymru’n Rhoi Terfyn ar Gosbi Plant yn Gorfforol",
+     "The Children (Abolition of Defence of Reasonable Punishment) (Wales) Act 2020: the Assembly’s calls from 2004, the vote of 28 January 2020, Royal Assent on 20 March 2020 and the law in force from 21 March 2022.",
+     "Deddf Plant (Diddymu Amddiffyniad Cosb Resymol) (Cymru) 2020: galwadau’r Cynulliad o 2004, pleidlais 28 Ionawr 2020, Cydsyniad Brenhinol ar 20 Mawrth 2020 a’r gyfraith mewn grym o 21 Mawrth 2022.",
+     "story-smacking-ban-act-2020.html"),
+    ("2026-12-28", "Welsh Made Official, 2011: the Page Has Grown", "Statws Swyddogol i’r Gymraeg, 2011: Mae’r Dudalen wedi Tyfu",
+     "The page on the Welsh Language (Wales) Measure 2011 has grown: the long road from Tynged yr Iaith and the Acts of 1967 and 1993, the Measure passed on 7 December 2010, official status for Cymraeg, the Commissioner, the standards and the Tribunal.",
+     "Mae’r dudalen ar Fesur y Gymraeg (Cymru) 2011 wedi tyfu: y ffordd hir o Dynged yr Iaith a Deddfau 1967 a 1993, y Mesur a basiwyd ar 7 Rhagfyr 2010, statws swyddogol i’r Gymraeg, y Comisiynydd, y safonau a’r Tribiwnlys.",
+     "event-welsh-made-official.html"),
 ("2026-12-28", "Poems of Hedd Wyn, T. Gwynn Jones and John Morris-Jones", "Cerddi Hedd Wyn, T. Gwynn Jones a John Morris-Jones", "Eight new pages of whole poems with my own English: Hedd Wyn’s war poems, englynion, Trawsfynydd lyrics and the chaired awdl Yr Arwr from Cerddi’r Bugail (1918); T. Gwynn Jones’s Vale of Clwyd, Llywelyn and Breton songs from Gwlad y Gân (1902); and John Morris-Jones’s songs of Wales, his Heine and the Quatrains of Omar Khayyâm from Caniadau (1907).", "Wyth tudalen newydd o gerddi cyflawn gyda’m Saesneg fy hun: cerddi rhyfel Hedd Wyn, ei englynion, telynegion Trawsfynydd a’r awdl fuddugol Yr Arwr o Cerddi’r Bugail (1918); Dyffryn Clwyd, Llywelyn a chaneuon Llydaw T. Gwynn Jones o Gwlad y Gân (1902); a chaneuon Cymru John Morris-Jones, ei Heine a Phenillion Omar Khayyâm o Caniadau (1907).", "text-hedd-wyn-war.html"),
     ("2026-12-28", "Leslie Hardman of Glynneath, the Rabbi at the Gates of Belsen", "Leslie Hardman o Lyn-nedd, y Rabi wrth Byrth Belsen",
      "A new long read: born to a Jewish family in the Vale of Neath in 1913, he was the first Jewish chaplain into the camp in April 1945.",
