@@ -1120,6 +1120,7 @@ cy/erthyglau/llyr-a-i-ferched	5079	24	0	0	0	234	8	1	44	20
 cy/erthyglau/llythrennau-coll-y-gymraeg	5689	26	0	0	0	377	12	1	47	46
 cy/erthyglau/llythyr-pennal	6207	30	0	0	0	335	9	1	45	37
 cy/erthyglau/llywelyn-a-choncwest-edward	13962	34	2	0	0	665	12	1	80	80
+cy/erthyglau/loggerheads-ar-leete	7317	25	0	0	0	435	6	1	73	41
 cy/erthyglau/longbow	6797	25	0	0	0	256	5	1	36	25
 cy/erthyglau/lucius	5932	20	2	0	0	214	8	1	26	23
 cy/erthyglau/lucy-herbert-castell-powys-brugge	4489	20	0	0	0	284	4	1	49	27
@@ -1754,7 +1755,7 @@ cy/lleoedd/moel-arthur	6726	34	0	0	7	476	10	1	80	48
 cy/lleoedd/moel-hiraddug	6682	34	0	0	7	460	9	1	81	43
 cy/lleoedd/moel-y-gaer-llanbedr	5414	33	0	0	7	238	11	1	31	30
 cy/lleoedd/moel-y-gaer-rhosesmor	5371	34	0	0	7	281	10	1	59	19
-cy/lleoedd/mold	8235	36	0	0	7	451	21	1	44	63
+cy/lleoedd/mold	8354	37	0	0	7	451	22	1	44	63
 cy/lleoedd/mold-castle	6572	34	0	0	10	378	9	1	60	38
 cy/lleoedd/monmouth-castle	12393	35	1	0	10	713	9	1	91	84
 cy/lleoedd/montgomery-castle	11100	44	1	0	10	688	12	1	81	84
@@ -3366,7 +3367,7 @@ cy/pobl/richard-pennant	7468	29	0	0	2	336	21	1	25	52
 cy/pobl/richard-price	4007	29	1	0	4	202	22	1	23	28
 cy/pobl/richard-roberts-engineer	5776	38	0	0	3	229	17	1	48	16
 cy/pobl/richard-vaughan-carbery	6503	40	0	0	4	309	21	1	45	34
-cy/pobl/richard-wilson	3594	22	1	0	3	128	16	1	17	14
+cy/pobl/richard-wilson	3686	24	1	0	3	128	17	1	17	14
 cy/pobl/richey-edwards	6779	25	0	0	1	393	19	1	45	53
 cy/pobl/riothamus	5303	25	0	0	1	269	15	1	34	35
 cy/pobl/roald-dahl	6547	38	0	0	1	272	28	1	36	32
@@ -5956,6 +5957,7 @@ en/long-reads/llyr-and-his-daughters	5426	24	0	0	0	234	8	1	44	20
 en/long-reads/llywarch-hens-dyke	5600	24	2	0	0	213	12	1	48	12
 en/long-reads/llywel-stone	4319	21	0	0	0	144	10	1	34	7
 en/long-reads/llywelyn-and-the-conquest	15411	34	2	0	0	665	12	1	80	80
+en/long-reads/loggerheads-and-the-leete	7430	25	0	0	0	435	6	1	73	41
 en/long-reads/long-drove	6979	23	0	0	0	295	12	1	47	27
 en/long-reads/long-road-to-the-senedd	5438	24	0	0	0	211	8	1	42	16
 en/long-reads/longbow	7528	25	0	0	0	256	5	1	36	25
@@ -6996,7 +6998,7 @@ en/people/richard-pennant	7830	29	0	0	2	336	21	1	25	52
 en/people/richard-price	4159	29	1	0	4	202	22	1	23	28
 en/people/richard-roberts-engineer	6185	38	0	0	3	229	17	1	48	16
 en/people/richard-vaughan-carbery	6903	40	0	0	4	309	21	1	45	34
-en/people/richard-wilson	3775	22	1	0	3	128	16	1	17	14
+en/people/richard-wilson	3869	24	1	0	3	128	17	1	17	14
 en/people/richey-edwards	7163	25	0	0	1	393	19	1	45	53
 en/people/riothamus	5600	25	0	0	1	269	15	1	34	35
 en/people/roald-dahl	6594	38	0	0	1	272	28	1	36	32
@@ -7606,7 +7608,7 @@ en/places/moel-arthur	6974	34	0	0	7	476	10	1	80	48
 en/places/moel-hiraddug	6963	34	0	0	7	460	9	1	81	43
 en/places/moel-y-gaer-llanbedr	5592	33	0	0	7	238	11	1	31	30
 en/places/moel-y-gaer-rhosesmor	5352	34	0	0	7	281	10	1	59	19
-en/places/mold	8461	36	0	0	7	451	21	1	44	63
+en/places/mold	8581	37	0	0	7	451	22	1	44	63
 en/places/mold-castle	6846	34	0	0	10	378	9	1	60	38
 en/places/monmouth-castle	13324	35	1	0	10	713	9	1	91	84
 en/places/montgomery-castle	11931	44	1	0	10	688	12	1	81	84
