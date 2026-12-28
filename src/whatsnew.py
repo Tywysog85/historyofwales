@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-28", "Nantlais, the Revival Preacher and Hymn Writer of Ammanford", "Nantlais, Pregethwr y Diwygiad ac Emynydd Rhydaman",
+     "A new long read: born near Pencader on 30 December 1874, he saw the Revival of 1904 come to Bethany, Ammanford, and became the great hymn writer for the children of Wales.",
+     "Erthygl newydd: fe’i ganed ger Pencader ar 30 Rhagfyr 1874, gwelodd Ddiwygiad 1904 yn dod i Fethany, Rhydaman, a daeth yn emynydd mawr plant Cymru.",
+     "story-nantlais.html"),
     ("2026-12-28", "Carved Stones, Crosses and Holy Wells of Glamorgan and Ceredigion", "Cerrig Cerfiedig, Croesau a Ffynhonnau Sanctaidd Morgannwg a Cheredigion",
      "More Monuments of Wales: the cross-carved pillar of Court Herbert by Neath Abbey, the cross-slab in the wall of Llanmihangel, the grange of Margam, and the carved faces on the rock of Tarren Deusant, the rock of the two saints; the interlaced Irbic pillar-cross of St Dochdwy's, Llandough, and the carved cross of Penarth in St Augustine's Church; and the holy wells of Glasffrwd by Strata Florida Abbey and of St Ffraed at Cynhawdre, birthplace of Ieuan Fardd.",
      "Rhagor o Henebion Cymru: piler â chroesau Court Herbert ger Abaty Nedd, y llech groes ym mur Llanfihangel, maenor Margam, a’r wynebau cerfiedig ar graig Tarren Deusant; croes biler blethog Irbic yn eglwys Sant Dochdwy, Llandochau, a chroes gerfiedig Penarth yn Eglwys Sant Awstin; a ffynhonnau sanctaidd Glasffrwd ger Abaty Ystrad Fflur a Santes Ffraid yng Nghynhawdre, man geni Ieuan Fardd.",

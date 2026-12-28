@@ -1,0 +1,8 @@
+"""In Brief box for the 30 December own page (src/lr_nantlais.py)."""
+BRIEF = {
+    "story-nantlais.html": dict(
+        en="Nantlais, William Nantlais Williams, was born on 30 December 1874 at Llawr-cwrt, Gwyddgrug, near Pencader, and was apprenticed as a weaver at twelve. After winning a bardic chair at Ammanford in 1899 he became minister of Bethany chapel there, serving from 1900 to 1944. When the Revival reached Bethany in November 1904 he gave up competing for eisteddfod chairs and gave his life to the gospel. He edited Yr Efengylydd and Trysorfa’r Plant, wrote the children’s hymns of Moliant Plentyn and Clychau’r Gorlan, preached in Patagonia in 1938, and died on 18 June 1959.",
+        cy="Ganed Nantlais, William Nantlais Williams, ar 30 Rhagfyr 1874 yn Llawr-cwrt, Gwyddgrug, ger Pencader, ac fe’i prentisiwyd yn wehydd yn ddeuddeg oed. Wedi ennill cadair yn Rhydaman yn 1899 daeth yn weinidog capel Bethany yno, gan wasanaethu o 1900 hyd 1944. Pan ddaeth y Diwygiad i Fethany ym mis Tachwedd 1904 rhoddodd y gorau i gystadlu am gadeiriau eisteddfodol a chysegru ei fywyd i’r efengyl. Golygodd Yr Efengylydd a Thrysorfa’r Plant, ysgrifennodd emynau plant Moliant Plentyn a Clychau’r Gorlan, pregethodd ym Mhatagonia yn 1938, a bu farw ar 18 Mehefin 1959.",
+        about=dict(jobTitle="Minister, poet, editor and hymn writer", events=[("Nantlais is born at Llawr-cwrt, Gwyddgrug", "1874-12-30", "Gwyddgrug"), ("Nantlais becomes minister of Bethany, Ammanford", "1900", "Ammanford"), ("The Revival comes to Bethany, Ammanford", "1904-11", "Ammanford")],
+                   alternateName=["Nantlais", "William Nantlais Williams", "W. Nantlais Williams", "Nantlais Williams"], homeLocation="Ammanford")),
+}
