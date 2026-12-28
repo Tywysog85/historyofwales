@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-28", 'Loggerheads and the Leete', 'Loggerheads a’r Leete',
+     'Loggerheads and the Leete: how John Taylor’s Mold Mines cut a three-mile water course along the Alyn gorge in 1824, with Pentre Mill, the boundary stone of 1763 and Richard Wilson’s painted inn sign.',
+     'Loggerheads a’r Leete: sut y torrodd Mwynfeydd yr Wyddgrug dan John Taylor gwrs dŵr tair milltir ar hyd ceunant Alun yn 1824, gyda Melin y Pentre, carreg ffin 1763 ac arwydd tafarn Richard Wilson.',
+     "story-loggerheads-and-the-leete.html"),
     ("2026-12-28", "New Long Read: Sir William Ouseley of Crickhowell", "Erthygl Newydd: Syr William Ouseley o Grucywel",
      "The scholar of Persian who made his home at Crickhowell, travelled to Teheran with his brother’s embassy in 1810 and printed his travels in Brecon.",
      "Yr ysgolhaig Perseg a wnaeth ei gartref yng Nghrucywel, a deithiodd i Tehran gyda llysgenhadaeth ei frawd yn 1810 ac a argraffodd ei deithiau yn Aberhonddu.",
