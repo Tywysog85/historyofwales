@@ -37,7 +37,15 @@ jobs:
       - name: Check the links
         id: links
         continue-on-error: true
-        run: python3 tools/check_links.py
+        run: |
+          # Last week's report, so each broken link is marked "new" or "still broken" (audit 28 Dec 2026).
+          old="$RUNNER_TEMP/previous-link-report.md"
+          if git fetch -q --depth 1 origin link-report && git show FETCH_HEAD:notes/link-report.md > "$old"; then
+            python3 tools/check_links.py --previous "$old"
+          else
+            echo "The last report could not be read, so this one does not say which broken links are new." >> "$GITHUB_STEP_SUMMARY"
+            python3 tools/check_links.py
+          fi
       - name: Update the issue
         id: issue
         if: steps.links.outcome == 'success'   # a failed check never closes the issue as if nothing were broken
@@ -49,8 +57,9 @@ jobs:
           { echo "# Broken links to other websites"; echo
             echo "Made by the GitHub link check (check-links.yml), Mondays 10:00, on $(TZ=Europe/London date '+%-d %B %Y'). Broken: $(cat link-count.txt)."; echo
             cat link-report.md; } > full-report.md
+          failed=0
           tools/push_to_branch.sh link-report full-report.md notes/link-report.md "Link report $(date +%F)" \
-            || echo "**The report could not be saved to the link-report branch** (notes/link-report.md is the old one)." >> "$GITHUB_STEP_SUMMARY"
+            || { failed=1; echo "**The report could not be saved to the link-report branch** (notes/link-report.md is the old one)." >> "$GITHUB_STEP_SUMMARY"; }
           # An issue body holds at most 65,536 characters: keep the broken list, cut the long "could not check" part.
           python3 - <<'PY'
           s = open("link-report.md", encoding="utf-8").read()
@@ -61,13 +70,18 @@ jobs:
           cat link-report.md >> "$GITHUB_STEP_SUMMARY"
           title="Broken links to other websites"
           n=$(cat link-count.txt)
-          num=$(gh issue list --state all --search "in:title \"$title\"" --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -1)
-          if [ "$n" = "0" ]; then
-            [ -n "$num" ] && gh issue edit "$num" --body-file link-report.md && gh issue close "$num" || true
-            exit 0
+          # No "|| true" here: a gh command that fails stops this step, and the next step says so in the summary
+          # (audit 28 Dec 2026). The job still never fails, so no email.
+          found=$(gh issue list --state all --search "in:title \"$title\"" --json number,title,state --jq "[.[] | select(.title == \"$title\")][0] | select(. != null) | \"\(.number) \(.state)\"")
+          num=${found% *}; state=${found#* }
+          if [ -n "$num" ]; then
+            gh issue edit "$num" --body-file link-report.md
+            if [ "$n" = "0" ] && [ "$state" = OPEN ]; then gh issue close "$num"; fi
+            if [ "$n" != "0" ] && [ "$state" = CLOSED ]; then gh issue reopen "$num"; fi
+          elif [ "$n" != "0" ]; then
+            gh issue create --title "$title" --body-file link-report.md
           fi
-          if [ -n "$num" ]; then gh issue edit "$num" --body-file link-report.md && gh issue reopen "$num" || true
-          else gh issue create --title "$title" --body-file link-report.md; fi
+          exit $failed
       # Says plainly in the run's summary whether the check finished (audit 21 Dec 2026): a check that failed is not
       # "no broken links". Writes to the summary only, never an email or a failed run.
       - name: Say whether the check finished

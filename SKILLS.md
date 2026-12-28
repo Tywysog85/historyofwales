@@ -79,6 +79,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Weekly link check, what counts as broken** (28 Dec 2026): `tools/check_links.py` calls a website gone only when two look-ups both say "no such name"; the workflow passes last week's report (`--previous`), and a failed issue update now shows in the run's summary. Try workflow shell steps offline with a stub `gh` on the PATH. Tests `python3 tools/check_links_test.py`.
+- **Old .html names with two hops** (28 Dec 2026): add the exact rule to `src/static/_redirects` and the address to `RETIRED_HTML` in `src/routes.py`; the build then proves it takes one hop. Count hops with `curl -sIL`.
 - **Applying a long audit report safely** (28 Dec 2026, J15–J77): put each finding's current and replacement text in one script that writes nothing until every "current" text is found in `src/`; passages with `[[cite]]` marks inside need hand edits. Then grep the other pages for the same old claim: the pilgrimage fault stood on three more.
 - **Wrong namesake card or link** (28 Dec 2026): inline links in `STORY` (`src/mentions.py`), the person card in `_NOT_THIS_PERSON` (`build.py`). Share and citation lines per language are set in `src/welshpages.py` (`_share_cy`, `_cite_en`; `data-keep` stops `site.js` overwriting).
 - **Live site compared with the exact version published** (28 Dec 2026): `tools/live_check.py` (daily 9:30, `live-check.yml`) builds the commit in `/version.txt` and compares words, photos, links, source links, titles, share pictures and structured data; tests `python3 tools/live_check_test.py`. By hand: build a worktree of that commit with the workflow's settings, then `LIVE_COMMIT=<commit> python3 tools/live_check.py <worktree>/_site`.
