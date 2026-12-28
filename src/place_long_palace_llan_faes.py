@@ -344,6 +344,7 @@ LONG["llan-faes"] = dict(
         "-> person-eleanor-de-montfort.html | Eleanor de Montfort, Princess of Wales",
         "-> person-llywelyn-ap-gruffudd.html | Llywelyn ap Gruffudd, Prince of Wales",
         "-> person-gwenllian-ferch-llywelyn.html | Gwenllian, daughter of Llywelyn",
+        "-> person-john-of-wales.html | John of Wales, the Franciscan go-between of 1282",
         "## The Town Is Moved",
         "After the death of Llywelyn in 1282 Edward I took Gwynedd. In 1294 the Cymry rose again under Madog ap Llywelyn, "
         "and Anglesey was at the heart of the rising.[[cite:bm-lewis-beaumaris]] When it was over, Edward began a new castle at Beaumaris in 1295, only a "
@@ -525,6 +526,7 @@ LONG["llan-faes"] = dict(
         "-> person-eleanor-de-montfort.html | Elinor de Montfort, Tywysoges Cymru",
         "-> person-llywelyn-ap-gruffudd.html | Llywelyn ap Gruffudd, Tywysog Cymru",
         "-> person-gwenllian-ferch-llywelyn.html | Gwenllian ferch Llywelyn",
+        "-> person-john-of-wales.html | Siôn o Gymru, cyfryngwr Ffransisgaidd 1282",
         "## Symud y Dref",
         "Wedi marw Llywelyn yn 1282 cymerodd Edward I Wynedd. Yn 1294 cododd y Cymry eto dan Fadog ap Llywelyn, ac roedd Môn yng "
         "nghalon y gwrthryfel.[[cite:bm-lewis-beaumaris]] Pan ddaeth i ben, dechreuodd Edward gastell newydd ym Miwmares yn 1295, filltir yn unig o "

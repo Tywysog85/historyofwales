@@ -108,6 +108,8 @@ LONG["llywelyn-ap-gruffudd"] = dict(
         "-> person-llygad-gwr.html | Llygad Gŵr, who called him the true king of Wales",
         "-> person-bleddyn-fardd.html | Bleddyn Fardd, who sang his elegy",
         "-> person-anian-bishop-of-bangor.html | Anian, bishop of Bangor, his confessor",
+        "-> person-goronwy-ab-ednyfed.html | Goronwy ab Ednyfed, his steward",
+        "-> person-john-of-wales.html | John of Wales, the archbishop’s go-between in 1282",
     ],
     cy=[
         "Llywelyn ap Gruffudd yw Llywelyn ein Llyw Olaf. Ef yw’r unig dywysog o Gymro a gydnabuwyd erioed drwy gytundeb gan goron Lloegr yn Dywysog Cymru. Enillodd yn ôl diroedd ei daid Llywelyn Fawr, casglodd arglwyddi Cymru o dano, ac am gyfnod rheolodd Dywysogaeth Cymru a ymestynnai o Fôn hyd ymyl Gwent. Pan ddaeth Edward I â holl rym Lloegr, ni fynnai Llywelyn ildio’i bobl, a syrthiodd ger Cilmeri ar 11 Rhagfyr 1282. Mae Cymru wedi cofio’r diwrnod hwnnw byth wedyn.[[cite:g05-dwb-llew2,g05-lloyd-1267]]",
@@ -172,6 +174,8 @@ LONG["llywelyn-ap-gruffudd"] = dict(
         "-> person-llygad-gwr.html | Llygad Gŵr, a’i galwodd yn wir Frenin Cymru",
         "-> person-bleddyn-fardd.html | Bleddyn Fardd, a ganodd ei farwnad",
         "-> person-anian-bishop-of-bangor.html | Anian, esgob Bangor, ei gyffeswr",
+        "-> person-goronwy-ab-ednyfed.html | Goronwy ab Ednyfed, ei ddistain",
+        "-> person-john-of-wales.html | Siôn o Gymru, cyfryngwr yr archesgob yn 1282",
     ],
 )
 
