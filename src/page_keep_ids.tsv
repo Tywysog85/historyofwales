@@ -1471,18 +1471,18 @@ cy/lleoedd/castell-dinas-talgarth	p8e79ae2a s1e7624f8 s5269683e s5b85b03d s5e5d8
 cy/lleoedd/castell-du-sennybridge	pbffd1962 s1e60c001 s4e9f6889 s5702bfe2 s5efd073c s67c5e918 s6ba089e3 sc2833690 sc5e3f398
 cy/lleoedd/castell-glas	p9d593658 s1ccebe4a s1d32a6dc s43979a19 s74a914ae s865bd17c sa800f40a sc038392e
 cy/lleoedd/castell-gronw	p6fd522ad s051ce498 s05f8ff3b s0ba0340e s5c8999da s67c5e918 sb84df9bf sc0d87977 sc5e3f398 sea20b530
-cy/lleoedd/castell-gwallter	pa5ec34e4 s0c64e268 s674690e3 s7132a38b s73ac62fe s74a914ae s807a2d86 s94c153f5 saab779b1
-cy/lleoedd/castell-llanddeiniolen	p7ae944cc s17c71285 s40199a23 s45294619 s687a7628 s89cd0f35 s92b80a1d sa994192c
-cy/lleoedd/castell-llwyn-bedw	pc0d5bfcf s03654e4e s18f2c368 s30fe23a9 s3744cbf2 s5a6da36d s68f3b8c6 s936e9758 s9d28cb56 s9d537822 sa03d2250 sc50d9e42 sd0b1a0a7 se59dd30e
+cy/lleoedd/castell-gwallter	p15555219 p4238728a p8c8b1e7c pa5ec34e4 s0c64e268 s4e898f56 s5001679c s5011b214 s62c86bce s674690e3 s7132a38b s73ac62fe s74a914ae s807a2d86 s94c153f5 s96c36f98 sa7b951cf sa7d0610e saab779b1 sab6a3dc0 sb4bc6a1c sd445219e se1934228
+cy/lleoedd/castell-llanddeiniolen	p0c72b398 p7ae944cc p827106ae p8d74394a p97ff8c7a s0d840130 s16d62330 s17c71285 s24e1982d s40199a23 s45294619 s4b0260c7 s687a7628 s7c0c682c s7d93906c s89cd0f35 s92b80a1d s9b8c8d7d sa2d4cf56 sa994192c sc5824537 sdab3c263 se8586835
+cy/lleoedd/castell-llwyn-bedw	p1b902c9d p295ef22d p38451db7 pc0d5bfcf s03654e4e s18f2c368 s2a80cb67 s2da77e39 s30fe23a9 s3744cbf2 s5192d1ce s5597373c s5a6da36d s68f3b8c6 s936e9758 s9d28cb56 s9d537822 s9f3a60ab sa03d2250 sa7d0610e sb9482c13 sc50d9e42 sd0b1a0a7 se59dd30e se83b2c64 sf175c439
 cy/lleoedd/castell-machen	p6a652af2 s243b7b90 s2a3dffe9 s30a626a0 s6bf94b91 s6fadb85a s723d9e31 s9c16478d sdcd4baa2
-cy/lleoedd/castell-meurig	p10b79552 s1926b553 s1af13e33 s5f7562d5 s71f3229a s77141607 s7eb32f51 sae6fda5a sbafca9b1 scd1a27da se6b6ce7e
-cy/lleoedd/castell-nant-y-garan	p96ceb643 s1392a864 s27203be5 s2c208278 s4a717c87 s610d8cb0 s62c86bce s77141607 s7f4c8765 sa11cdc8e sbe90c007 sc4bc0d95 scdc1b6e7 sd20aa819 se6b6ce7e
-cy/lleoedd/castell-nonni	pe20c8cdd s118df639 s4bded7c8 s52c59a96 s62c86bce s641786e2 s7206aeb1 s77141607 s818f9748 s91364b44 sc4bc0d95 se6b6ce7e
+cy/lleoedd/castell-meurig	p10b79552 p20a4c376 pa940fa1a pd991de15 s0e6f1e85 s0f4ce3d0 s1926b553 s1af13e33 s1bda9282 s2ac76856 s2c6e3aa0 s5f7562d5 s71f3229a s77141607 s7eb32f51 sab6a3dc0 sae6fda5a sbafca9b1 scd1a27da sd2fc9f9e se6b6ce7e
+cy/lleoedd/castell-nant-y-garan	p38451db7 p6b4affe3 p96ceb643 pb035bd61 s1392a864 s27203be5 s2c208278 s2c6e3aa0 s35555d10 s4a717c87 s4e898f56 s5001679c s5011b214 s610d8cb0 s62c86bce s77141607 s7f4c8765 sa11cdc8e sa7b951cf sa7d0610e sbe90c007 sc4bc0d95 scdc1b6e7 sd20aa819 sd445219e sd57a9f5f se1934228 se6b6ce7e
+cy/lleoedd/castell-nonni	p38451db7 p8cf3b294 pe20c8cdd s118df639 s1c3c3f24 s312cb43d s4bded7c8 s52c59a96 s60c3d9f9 s62c86bce s641786e2 s7206aeb1 s77141607 s818f9748 s89521056 s91364b44 sc4bc0d95 sd4e77116 sde6c6c2b se6b6ce7e
 cy/lleoedd/castell-odo	s01a9dc1b s0c13bc59 s2eeba30d s70c703b1 s74bc19fc seaef1053
-cy/lleoedd/castell-pencader	pfc9b4a39 s118df639 s11bc7a58 s21997f2f s3f60fe40 s52c59a96 s641786e2 s67b489c9 s743fd17b s77141607 se57d6af1 se9ca55c1 sea859ead secade5e6 sfd642f8b
-cy/lleoedd/castell-pistog	pa1de95f7 s27203be5 s4a717c87 s610d8cb0 s62c86bce s6bef08b4 s77141607 s7f4c8765 sbe90c007 sc4bc0d95 scdc1b6e7 sd20aa819 se6b6ce7e
-cy/lleoedd/castell-prysor	p9041ee94 s14156410 s502119a9 s5ce9dd5a s63e0f65a s73b51345 s96939cc4 sa068b9f5 sa993b623 sdbb195e3 se453d6a1 sfc6f9195
-cy/lleoedd/castell-y-blaidd	pcbb09be9 s4e955a8e s69276c4c s6fa6c0d0 s743fd17b s99dd73a5 s9f08f00b sa2128c19 sdf3a4a11
+cy/lleoedd/castell-pencader	p1b902c9d p295ef22d p38451db7 pfc9b4a39 s118df639 s11bc7a58 s21997f2f s285743a7 s356eb90e s3f60fe40 s52c59a96 s60c3d9f9 s641786e2 s67b489c9 s743fd17b s77141607 se57d6af1 se6b6ce7e se9ca55c1 sea859ead secade5e6 sefac11bb sf09d517e sfd642f8b
+cy/lleoedd/castell-pistog	p38451db7 p6b4affe3 pa1de95f7 s27203be5 s2a3bd2b8 s2a694b79 s2ba68dd2 s312cb43d s3e63d1d6 s4a717c87 s4da62d9f s610d8cb0 s62c86bce s6b0d3270 s6bef08b4 s77141607 s7f4c8765 s9fc939b1 sbe90c007 sc4bc0d95 scdc1b6e7 sd11b6686 sd20aa819 sde6c6c2b se22462e9 se32a778f se6b6ce7e
+cy/lleoedd/castell-prysor	p9041ee94 pc152b8cf pd991de15 s14156410 s502119a9 s5330d0a3 s53418324 s5ce9dd5a s63e0f65a s65f0c1bd s73b51345 s96939cc4 s98a57d8f sa068b9f5 sa993b623 sbe108d4b sdbb195e3 se453d6a1 se793ef14 sfc6f9195
+cy/lleoedd/castell-y-blaidd	p38451db7 p79429d87 pcbb09be9 s3edd7dee s4e955a8e s69276c4c s6fa6c0d0 s7233513d s743fd17b s80250647 s8e634718 s99dd73a5 s9f08f00b sa2128c19 sbc144052 sd64916d5 sdf3a4a11 se22462e9 see4abfbd
 cy/lleoedd/castellhenllys	pc19e46b4 s0b92782b s16b787e8 s1dc8448e s227510a4 s2d71bbd4 s2dfd26e6 s368fc3a4 s3aaac900 s4795d3bb s4b08ad2b s507e2f3a s5662acb7 s60941494 s69bbdfa6 s6a4f9dd5 s6cf33268 s7cbb473a s84d6ef92 s897d026c s96f4719a sa93d28f8 sb28c126e sbe4ae569 sd27ee461 sd3faf255 se0bccded se2209e24 se645af8f
 cy/lleoedd/castle-nimble	p1454f3b2 p38451db7 pe0184208 s0bd80ad1 s0c24c91c s120e04b8 s1971bae3 s712236db s72f47a12 s8dbf7728 sa0c5b142 sca1b39a8 sd8639b92 sdc1ca67a sf2a93996
 cy/lleoedd/cefn-carnedd	s00dd5f25 s74ee157c s9684e269 sa4ddbd19 saff237a2 sc8145c4b sc88290a2 sd7ee8222 sd828405d sfb57ffb4
@@ -6324,18 +6324,18 @@ en/places/castell-dinas-talgarth	p8e79ae2a s1e7624f8 s5269683e s5b85b03d s5e5d8b
 en/places/castell-du-sennybridge	pbffd1962 s1e60c001 s4e9f6889 s5702bfe2 s5efd073c s67c5e918 s6ba089e3 sc2833690 sc5e3f398
 en/places/castell-glas	p9d593658 s1ccebe4a s1d32a6dc s43979a19 s74a914ae s865bd17c sa800f40a sc038392e
 en/places/castell-gronw	p6fd522ad s051ce498 s05f8ff3b s0ba0340e s5c8999da s67c5e918 sb84df9bf sc0d87977 sc5e3f398 sea20b530
-en/places/castell-gwallter	pa5ec34e4 s0c64e268 s674690e3 s7132a38b s73ac62fe s74a914ae s807a2d86 s94c153f5 saab779b1
-en/places/castell-llanddeiniolen	p7ae944cc s17c71285 s40199a23 s45294619 s687a7628 s89cd0f35 s92b80a1d sa994192c
-en/places/castell-llwyn-bedw	pc0d5bfcf s03654e4e s18f2c368 s30fe23a9 s3744cbf2 s5a6da36d s68f3b8c6 s936e9758 s9d28cb56 s9d537822 sa03d2250 sc50d9e42 sd0b1a0a7 se59dd30e
+en/places/castell-gwallter	p15555219 p4238728a p8c8b1e7c pa5ec34e4 s0c64e268 s4e898f56 s5001679c s5011b214 s62c86bce s674690e3 s7132a38b s73ac62fe s74a914ae s807a2d86 s94c153f5 s96c36f98 sa7b951cf sa7d0610e saab779b1 sab6a3dc0 sb4bc6a1c sd445219e se1934228
+en/places/castell-llanddeiniolen	p0c72b398 p7ae944cc p827106ae p8d74394a p97ff8c7a s0d840130 s16d62330 s17c71285 s24e1982d s40199a23 s45294619 s4b0260c7 s687a7628 s7c0c682c s7d93906c s89cd0f35 s92b80a1d s9b8c8d7d sa2d4cf56 sa994192c sc5824537 sdab3c263 se8586835
+en/places/castell-llwyn-bedw	p1b902c9d p295ef22d p38451db7 pc0d5bfcf s03654e4e s18f2c368 s2a80cb67 s2da77e39 s30fe23a9 s3744cbf2 s5192d1ce s5597373c s5a6da36d s68f3b8c6 s936e9758 s9d28cb56 s9d537822 s9f3a60ab sa03d2250 sa7d0610e sb9482c13 sc50d9e42 sd0b1a0a7 se59dd30e se83b2c64 sf175c439
 en/places/castell-machen	p6a652af2 s243b7b90 s2a3dffe9 s30a626a0 s6bf94b91 s6fadb85a s723d9e31 s9c16478d sdcd4baa2
-en/places/castell-meurig	p10b79552 s1926b553 s1af13e33 s5f7562d5 s71f3229a s77141607 s7eb32f51 sae6fda5a sbafca9b1 scd1a27da se6b6ce7e
-en/places/castell-nant-y-garan	p96ceb643 s1392a864 s27203be5 s2c208278 s4a717c87 s610d8cb0 s62c86bce s77141607 s7f4c8765 sa11cdc8e sbe90c007 sc4bc0d95 scdc1b6e7 sd20aa819 se6b6ce7e
-en/places/castell-nonni	pe20c8cdd s118df639 s4bded7c8 s52c59a96 s62c86bce s641786e2 s7206aeb1 s77141607 s818f9748 s91364b44 sc4bc0d95 se6b6ce7e
+en/places/castell-meurig	p10b79552 p20a4c376 pa940fa1a pd991de15 s0e6f1e85 s0f4ce3d0 s1926b553 s1af13e33 s1bda9282 s2ac76856 s2c6e3aa0 s5f7562d5 s71f3229a s77141607 s7eb32f51 sab6a3dc0 sae6fda5a sbafca9b1 scd1a27da sd2fc9f9e se6b6ce7e
+en/places/castell-nant-y-garan	p38451db7 p6b4affe3 p96ceb643 pb035bd61 s1392a864 s27203be5 s2c208278 s2c6e3aa0 s35555d10 s4a717c87 s4e898f56 s5001679c s5011b214 s610d8cb0 s62c86bce s77141607 s7f4c8765 sa11cdc8e sa7b951cf sa7d0610e sbe90c007 sc4bc0d95 scdc1b6e7 sd20aa819 sd445219e sd57a9f5f se1934228 se6b6ce7e
+en/places/castell-nonni	p38451db7 p8cf3b294 pe20c8cdd s118df639 s1c3c3f24 s312cb43d s4bded7c8 s52c59a96 s60c3d9f9 s62c86bce s641786e2 s7206aeb1 s77141607 s818f9748 s89521056 s91364b44 sc4bc0d95 sd4e77116 sde6c6c2b se6b6ce7e
 en/places/castell-odo	s01a9dc1b s0c13bc59 s2eeba30d s70c703b1 s74bc19fc seaef1053
-en/places/castell-pencader	pfc9b4a39 s118df639 s11bc7a58 s21997f2f s3f60fe40 s52c59a96 s641786e2 s67b489c9 s743fd17b s77141607 se57d6af1 se9ca55c1 sea859ead secade5e6 sfd642f8b
-en/places/castell-pistog	pa1de95f7 s27203be5 s4a717c87 s610d8cb0 s62c86bce s6bef08b4 s77141607 s7f4c8765 sbe90c007 sc4bc0d95 scdc1b6e7 sd20aa819 se6b6ce7e
-en/places/castell-prysor	p9041ee94 s14156410 s502119a9 s5ce9dd5a s63e0f65a s73b51345 s96939cc4 sa068b9f5 sa993b623 sdbb195e3 se453d6a1 sfc6f9195
-en/places/castell-y-blaidd	pcbb09be9 s4e955a8e s69276c4c s6fa6c0d0 s743fd17b s99dd73a5 s9f08f00b sa2128c19 sdf3a4a11
+en/places/castell-pencader	p1b902c9d p295ef22d p38451db7 pfc9b4a39 s118df639 s11bc7a58 s21997f2f s285743a7 s356eb90e s3f60fe40 s52c59a96 s60c3d9f9 s641786e2 s67b489c9 s743fd17b s77141607 se57d6af1 se6b6ce7e se9ca55c1 sea859ead secade5e6 sefac11bb sf09d517e sfd642f8b
+en/places/castell-pistog	p38451db7 p6b4affe3 pa1de95f7 s27203be5 s2a3bd2b8 s2a694b79 s2ba68dd2 s312cb43d s3e63d1d6 s4a717c87 s4da62d9f s610d8cb0 s62c86bce s6b0d3270 s6bef08b4 s77141607 s7f4c8765 s9fc939b1 sbe90c007 sc4bc0d95 scdc1b6e7 sd11b6686 sd20aa819 sde6c6c2b se22462e9 se32a778f se6b6ce7e
+en/places/castell-prysor	p9041ee94 pc152b8cf pd991de15 s14156410 s502119a9 s5330d0a3 s53418324 s5ce9dd5a s63e0f65a s65f0c1bd s73b51345 s96939cc4 s98a57d8f sa068b9f5 sa993b623 sbe108d4b sdbb195e3 se453d6a1 se793ef14 sfc6f9195
+en/places/castell-y-blaidd	p38451db7 p79429d87 pcbb09be9 s3edd7dee s4e955a8e s69276c4c s6fa6c0d0 s7233513d s743fd17b s80250647 s8e634718 s99dd73a5 s9f08f00b sa2128c19 sbc144052 sd64916d5 sdf3a4a11 se22462e9 see4abfbd
 en/places/castellhenllys	pc19e46b4 s0b92782b s16b787e8 s1dc8448e s227510a4 s2d71bbd4 s2dfd26e6 s368fc3a4 s3aaac900 s4795d3bb s4b08ad2b s507e2f3a s5662acb7 s60941494 s69bbdfa6 s6a4f9dd5 s6cf33268 s7cbb473a s84d6ef92 s897d026c s96f4719a sa93d28f8 sb28c126e sbe4ae569 sd27ee461 sd3faf255 se0bccded se2209e24 se645af8f
 en/places/castle-nimble	p1454f3b2 p38451db7 pe0184208 s0bd80ad1 s0c24c91c s120e04b8 s1971bae3 s712236db s72f47a12 s8dbf7728 sa0c5b142 sca1b39a8 sd8639b92 sdc1ca67a sf2a93996
 en/places/cefn-carnedd	s00dd5f25 s74ee157c s9684e269 sa4ddbd19 saff237a2 sc8145c4b sc88290a2 sd7ee8222 sd828405d sfb57ffb4
