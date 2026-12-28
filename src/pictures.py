@@ -1976,6 +1976,12 @@ PAGE["person-lewis-jones-rugby.html"] = "c:A4240 Alexandra Road, Gorseinon - geo
 EXTRA["Rodney Parade Newport 2020.jpg"] = ("COYB01", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
     "Rodney Parade, Newport, where Jamie Roberts watched rugby from the terraces as a boy and where he played for the Dragons from 2020", "Rodney Parade, Casnewydd, lle gwyliodd Jamie Roberts rygbi o’r terasau’n fachgen a lle chwaraeodd i’r Dreigiau o 2020")
 PAGE["person-jamie-roberts.html"] = "c:Rodney Parade Newport 2020.jpg@50% 50%"
+EXTRA["Wales v France rugby at the Principality Stadium - geograph.org.uk - 7726760.jpg"] = ("Peter Evans", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Wales at home in the national stadium in Cardiff, where Gethin Jenkins scored the try that began the 2005 Grand Slam and captained Wales to a 30–3 win over England in 2013", "Cymru gartref yn y stadiwm cenedlaethol yng Nghaerdydd, lle sgoriodd Gethin Jenkins y cais a ddechreuodd Gamp Lawn 2005 ac y bu’n gapten ar Gymru yn y fuddugoliaeth o 30–3 dros Loegr yn 2013")
+PAGE["person-gethin-jenkins.html"] = "c:Wales v France rugby at the Principality Stadium - geograph.org.uk - 7726760.jpg@50% 40%"
+EXTRA["Pen-clawdd - geograph.org.uk - 1417180.jpg"] = ("Colin Smith", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Penclawdd on Gower, the cockling village where Haydn Tanner was born in 1917", "Pen-clawdd ar Benrhyn Gŵyr, y pentref cocos lle ganed Haydn Tanner yn 1917")
+PAGE["person-haydn-tanner.html"] = "c:Pen-clawdd - geograph.org.uk - 1417180.jpg@50% 40%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
