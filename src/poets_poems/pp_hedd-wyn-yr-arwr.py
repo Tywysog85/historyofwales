@@ -9,6 +9,9 @@ def _where(title, pages):
             f"Cerddi’r Bugail: Cyfrol Goffa Hedd Wyn, gol. J. J. Williams, 1918, ‘{title}’, {pages.replace('pp.', 'tt.').replace('p.', 't.')}")
 
 
+_PART = ("The complete section: the Cymraeg, then my English translation", "Y rhan gyfan: y Gymraeg, yna fy nghyfieithiad Saesneg")
+
+
 def _cites(k, cb_note_en, cb_note_cy):
     return {
         k + "cb": src("Cerddi’r Bugail, 1918", "Cerddi’r Bugail, 1918",
@@ -51,6 +54,8 @@ P = dict(
     poetName="Hedd Wyn",
     poetEn="Ellis Humphrey Evans, Hedd Wyn, of Yr Ysgwrn, Trawsfynydd",
     poetCy="Ellis Humphrey Evans, Hedd Wyn, o’r Ysgwrn, Trawsfynydd",
+    whatEn="Three parts of Yr Arwr and Y Gwahodd", whatCy="Tair rhan o Yr Arwr, ac Y Gwahodd",
+    button=("Read three parts of Yr Arwr and Y Gwahodd", "Darllen tair rhan o’r awdl Yr Arwr a’r gerdd Y Gwahodd"),
     en="Hedd Wyn’s Yr Arwr, the Awdl of the Black Chair",
     cy="Yr Arwr gan Hedd Wyn, Awdl y Gadair Ddu",
     date="Written at Trawsfynydd and Litherland and posted from France, 1917; chaired at Birkenhead, 6 September 1917",
@@ -162,7 +167,7 @@ P = dict(
         "!!POEM3",
         "Daw llong o gwrel â hwyliau sidan at y lan, ac ar ei bwrdd mae gŵr â gwallt dryslyd, a’i henw hi ar ei fin. Fe’i cludir ymaith dros y dyfnder llwyd, heibio i hen adfeilion lle gorwedd gorthrymwyr a wanwyd gan y llanc ‘yn nydd mellt ei drinoedd mawr’, i wlad liw tonnau tes, lle saif teml ymhlith coedydd a thorf ddi-rif yn cerdded tuag ati.[[cite:" + _K + "cb]]",
         "Ar orsedd fel yr haul mae’n gweld eto ‘anwylyd fy mebyd maith’, wedi’i goroni â dail aur, ac yn syrthio wrth ei draed. Ei chyffes yw tro’r awdl gyfan: ‘Gwerthais a bradychais di’; ‘eithr er craith byw eilwaith wyt’.[[cite:" + _K + "cb]]",
-        "Mae yntau’n ateb iddo ei gwylio trwy ei holl stormydd, ymladd drosti a’i glwyfo drosti, ac na fyddai ei aberth yn werth dim hebddi. Nid oes trais na chwerwedd trin yn ei wlad ef; iddi gelwir ‘ysbrydion cynnydd’; yno cedwir pob cân anfarwol a brud hen ddiwygwyr bro, a datguddir pob gwae cudd yng ngwrid haf hir di-angau.[[cite:" + _K + "cb]]",
+        "Mae yntau’n ateb iddo ei gwylio trwy ei holl stormydd, ymladd drosti a chael ei glwyfo drosti, ac na fyddai ei aberth yn werth dim hebddi. Nid oes trais na chwerwedd trin yn ei wlad ef; iddi gelwir ‘ysbrydion cynnydd’; yno cedwir pob cân anfarwol a brud hen ddiwygwyr bro, a datguddir pob gwae cudd yng ngwrid haf hir di-angau.[[cite:" + _K + "cb]]",
         "Ar y diwedd mae’n enwi ei hun: ‘Er maith sen Prometheus wyf, / Awdur pob deffro ydwyf’, a’r oes well wrth wawrio sydd ar dân o’i fri dihenydd. Mae’r arwr a ddechreuodd fel yr Eneiniog yn gorffen fel dygwr y tân yn yr hen chwedl Roeg, yr un a roes dân i ddynolryw ac a ddioddefodd am hynny.[[cite:" + _K + "cb]]",
         "## Darllen yr Arwr",
         "Nid yw’r awdl yn dweud mewn geiriau plaen pwy yw’r arwr, ac mae hynny’n rhan o’i nerth. Mae fel Crist yn y pedwar teitl ac yn y groes, ac mae’n Brometheus yn ei eiriau olaf ei hun. Ef yw ysbryd pob deffro, yr un sy’n galw’r meirw i fywyd ac yn dwyn ‘oes well’. A darllenir Merch y Drycinoedd, sy’n ei golli, yn ei fradychu ac yn cael ei hachub ganddo, fel enaid y bobl mewn oes o stormydd.[[cite:" + _K + "cb]]",
@@ -181,7 +186,7 @@ P = dict(
                  "Cofiant gan William Morris, tt. ix–xv: cystadlodd ddwywaith am y gadair genedlaethol cyn ennill ag ‘Yr Arwr’; anfonai ei waith ar frys a thorrodd amodau cystadlu o’r herwydd; y rhan helaethaf o’r awdl wedi’i llunio ar ôl ymuno â’r fyddin, a’i phostio o Ffrainc fel ‘rhyw lun o awdl ar destun y Gadair’; dyfynnir ‘Yna holais y niwloedd, a hwythau, / Y creithiog fynyddoedd’ fel ei neges. Yr Arwr, tt. 114–134: I ‘Yr Eneiniog’, tt. 114–118; II ‘Y Gŵr Gofidus’, tt. 119–124; III ‘Y Merthyr’, tt. 125–129; IV ‘Y Dyrchafael’, tt. 130–134; ‘Y Gwahodd’, tt. 135–136."),
     refs=_refs(),
     poems=[
-        dict(en="Yr Arwr, Part I: Yr Eneiniog (The Anointed One)", cy="Yr Arwr, Rhan I: Yr Eneiniog", where=_where("Yr Arwr: I, Yr Eneiniog", "pp. 114–118"), url=_CB,
+        dict(key=_PART, en="Yr Arwr, Part I: Yr Eneiniog (The Anointed One)", cy="Yr Arwr, Rhan I: Yr Eneiniog", where=_where("Yr Arwr: I, Yr Eneiniog", "pp. 114–118"), url=_CB,
              welsh=[
                  'Wylo anniddig dwfn fy mlynyddoedd',
                  'A’m gwewyr glyw-wyd ar lwm greigleoedd',
@@ -464,7 +469,7 @@ P = dict(
                  "and a foaming ripple on the shore was singing",
                  "the glory of the longing of my raging breast.",
              ]),
-        dict(en="Yr Arwr, Part III: Y Merthyr (The Martyr)", cy="Yr Arwr, Rhan III: Y Merthyr", where=_where("Yr Arwr: III, Y Merthyr", "pp. 125–129"), url=_CB,
+        dict(key=_PART, en="Yr Arwr, Part III: Y Merthyr (The Martyr)", cy="Yr Arwr, Rhan III: Y Merthyr", where=_where("Yr Arwr: III, Y Merthyr", "pp. 125–129"), url=_CB,
              welsh=[
                  'Yng nghwm fy ngwyll a ’nghamwedd—oedais i',
                  'Ar rawd swrth amhuredd;',
@@ -757,7 +762,7 @@ P = dict(
                  "whether he was a god of enchantment in his time,",
                  "or some wild pretender?",
              ]),
-        dict(en="Yr Arwr, Part IV: Y Dyrchafael (The Ascension)", cy="Yr Arwr, Rhan IV: Y Dyrchafael", where=_where("Yr Arwr: IV, Y Dyrchafael", "pp. 130–134"), url=_CB,
+        dict(key=_PART, en="Yr Arwr, Part IV: Y Dyrchafael (The Ascension)", cy="Yr Arwr, Rhan IV: Y Dyrchafael", where=_where("Yr Arwr: IV, Y Dyrchafael", "pp. 130–134"), url=_CB,
              welsh=[
                  'A’r huan megis troell',
                  'O aur pur uwch y mÿr pell,',

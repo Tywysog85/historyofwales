@@ -24,6 +24,7 @@ import glob
 import importlib.util
 import os
 
+import welshtexts_full as _FULL
 from poembox import full
 
 _MINE = ("The whole poem: the Welsh, then my English translation", "Y gerdd gyfan: y Gymraeg, yna fy nghyfieithiad Saesneg")
@@ -62,11 +63,15 @@ for _f in sorted(glob.glob(os.path.join(_DIR, "pp_*.py"))):
     assert len(p["guideEn"]) == len(p["guideCy"]), f"welshtexts_pp: {_id} has different numbers of English and Welsh paragraphs"
     TEXTS.append(dict(id=_id, en=p["en"], cy=p["cy"], date=p["date"], dateCy=p["dateCy"], era=p.get("era", "glyndwr"),
                       sumEn=p["sumEn"], sumCy=p["sumCy"], kept=p["kept"], pic=p["pic"]))
+    if p.get("button"):   # a page whose boxes are parts of one poem says so (outside audit, 28 Dec 2026, J84)
+        _FULL.BUTTON[_id] = tuple(p["button"])
     nl = sum(1 for q in p["poems"] for x in q["welsh"] if x)
     _eng = bool(p["poems"]) and all(q.get("olang") == "en" for q in p["poems"])
     if p["poems"]:
         pen = [f"|| Poet | {p['poetEn']}", f"|| Poems | {len(p['poems'])} poems, {nl} lines in {"English" if _eng else "Welsh"}"]
         pcy = [f"|| Bardd | {p['poetCy']}", f"|| Cerddi | {len(p['poems'])} o gerddi, {nl} o linellau yn {"Saesneg" if _eng else "Gymraeg"}"]
+        if p.get("whatEn"):   # "Three parts of Yr Arwr and Y Gwahodd" instead of "4 poems"
+            pen[1], pcy[1] = f"|| Poems | {p['whatEn']}, {nl} lines in Welsh", f"|| Cerddi | {p['whatCy']}, {nl} o linellau yn Gymraeg"
     else:  # poems still in copyright: guide and short quotes only, the whole poems linked (noteEn/noteCy say where)
         pen = [f"|| Poet | {p['poetEn']}", f"|| Poems | {p['factEn']}"]
         pcy = [f"|| Bardd | {p['poetCy']}", f"|| Cerddi | {p['factCy']}"]

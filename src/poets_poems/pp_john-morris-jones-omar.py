@@ -11,6 +11,8 @@ def _where(nums, pages):
             f"Caniadau, John Morris Jones, Rhydychen, 1907, ‘Penillion Omar Khayyâm’, {nums}, {pages.replace('pp.', 'tt.').replace('p.', 't.')}")
 
 
+_VERSES = ("These quatrains: the Cymraeg, then my English translation", "Y penillion hyn: y Gymraeg, yna fy nghyfieithiad Saesneg")
+
 P = dict(
     id="john-morris-jones-omar",
     poet="john-morris-jones",
@@ -18,6 +20,8 @@ P = dict(
     poetEn="Sir John Morris-Jones, of Llanfair-pwll, Anglesey",
     poetCy="Syr John Morris-Jones, o Lanfair-pwll, Môn",
     people=["dafydd-ap-gwilym", "owain-cyfeiliog"],
+    whatEn="Quatrains I–XXVII", whatCy="Penillion I–XXVII",
+    button=("Read quatrains I–XXVII", "Darllen penillion I–XXVII"),
     en="John Morris-Jones: The Quatrains of Omar Khayyâm, the First Day",
     cy="John Morris-Jones: Penillion Omar Khayyâm, y Dydd Cyntaf",
     date="Printed at Oxford in 1907", dateCy="Argraffwyd yn Rhydychen yn 1907",
@@ -155,7 +159,7 @@ P = dict(
           (_PR, "John Morris Jones", "Caniadau (second scan)", "Fox, Jones and Co., Oxford, 1907",
            "A second scan of the same book, used to check the text.", "Ail sgan o’r un llyfr, a ddefnyddiwyd i wirio’r testun.", _CB)],
     poems=[
-        dict(en="Quatrains I–VII: The Dawn", cy="Penillion I–VII: Y Wawr", where=_where("I–VII", "pp. 161–162"), url=_CA,
+        dict(key=_VERSES, en="Quatrains I–VII: The Dawn", cy="Penillion I–VII: Y Wawr", where=_where("I–VII", "pp. 161–162"), url=_CA,
              welsh=[
                  "I",
                  "O’r gwindy gyda’r dydd y torrodd llef—",
@@ -242,7 +246,7 @@ P = dict(
                  "Of yesterday gone by it is not sweet to speak,—",
                  "Let us not speak of it, since today is a sweet day.",
              ]),
-        dict(en="Quatrains VIII–XIII: A Corner and a Crust", cy="Penillion VIII–XIII: Congl a Thamaid", where=_where("VIII–XIII", "pp. 162–163"), url=_CA,
+        dict(key=_VERSES, en="Quatrains VIII–XIII: A Corner and a Crust", cy="Penillion VIII–XIII: Congl a Thamaid", where=_where("VIII–XIII", "pp. 162–163"), url=_CA,
              welsh=[
                  "VIII",
                  "Gwell gennym gongl a thamaid na’r holl fyd;",
@@ -317,7 +321,7 @@ P = dict(
                  "Bring wine as rose-red as your fair cheeks,",
                  "I am as troubled as your fine-spun hair.",
              ]),
-        dict(en="Quatrains XIV–XVIII: Bring Wine", cy="Penillion XIV–XVIII: Dwg Win", where=_where("XIV–XVIII", "p. 164"), url=_CA,
+        dict(key=_VERSES, en="Quatrains XIV–XVIII: Bring Wine", cy="Penillion XIV–XVIII: Dwg Win", where=_where("XIV–XVIII", "p. 164"), url=_CA,
              welsh=[
                  "XIV",
                  "Mae’r rhos â chysgod cwmwl ar ei rudd,",
@@ -380,7 +384,7 @@ P = dict(
                  "I wonder at the sellers of wine,",
                  "What better they can buy than what they sell.",
              ]),
-        dict(en="Quatrains XIX–XXIV: The Whisper of the Cup", cy="Penillion XIX–XXIV: Sibrwd y Ffiol", where=_where("XIX–XXIV", "pp. 165–166"), url=_CA,
+        dict(key=_VERSES, en="Quatrains XIX–XXIV: The Whisper of the Cup", cy="Penillion XIX–XXIV: Sibrwd y Ffiol", where=_where("XIX–XXIV", "pp. 165–166"), url=_CA,
              welsh=[
                  "XIX",
                  "Fy min ar fin y ffiol a rois i,",
@@ -455,7 +459,7 @@ P = dict(
                  "Take your pay, and wait for nothing on credit,—",
                  "My brother, the roll of drums is lovely—from far off.",
              ]),
-        dict(en="Quatrains XXV–XXVII: Beyond the Veil", cy="Penillion XXV–XXVII: Tu Hwnt i’r Llen", where=_where("XXV–XXVII", "p. 166"), url=_CA,
+        dict(key=_VERSES, en="Quatrains XXV–XXVII: Beyond the Veil", cy="Penillion XXV–XXVII: Tu Hwnt i’r Llen", where=_where("XXV–XXVII", "p. 166"), url=_CA,
              welsh=[
                  "XXV",
                  "Dirgelion Tragwyddoldeb nis gwn i,",

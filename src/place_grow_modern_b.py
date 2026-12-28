@@ -31,7 +31,7 @@ GROW["llanystumdwy"] = dict(en=[
     "## Y bont dros y Ddwyfor",
     "Yn 1912, pan ddaeth Lloyd George i agor neuadd newydd y pentref, torrwyd ar ei draws gan weiddi ‘Votes for women’. Dyma’r digwyddiad mwyaf adnabyddus â’r swffragetiaid yng Nghymru, a bu bron i un wraig gael ei thaflu dros y bont i’r Ddwyfor.[[cite:g73-wo-tynewydd]]",
     "## Clough Williams-Ellis",
-    "Ail-luniodd y pensaer Clough Williams-Ellis, crëwr Portmeirion, Dŷ Newydd i David a Frances Lloyd George yn gartref i ymddeol iddo.[[cite:g51-cadw-tynewydd,pm-dlg-dwb]]",
+    "Ail-luniodd y pensaer Clough Williams-Ellis, crëwr Portmeirion, Dŷ Newydd i David a Frances Lloyd George yn gartref i’r ddau ar ôl ymddeol.[[cite:g51-cadw-tynewydd,pm-dlg-dwb]]",
     "## Tŷ Newydd",
     "Prynodd Lloyd George Dŷ Newydd, tŷ o’r unfed ganrif ar bymtheg, yn 1942. Dywedir iddo ofyn am symud ei wely at ffenestr yr ystafell sydd bellach yn llyfrgell, er mwyn edrych allan dros Fae Ceredigion, ac yno y bu farw ar 26 Mawrth 1945.[[cite:g73-wo-tynewydd,g51-cadw-tynewydd,pm-dlg-dwb]]",
     "Er Ebrill 1990 mae Tŷ Newydd yn ganolfan i awduron; y beirdd Gillian Clarke a Robert Minhinnick a arweiniodd ei chwrs cyntaf un. Mae’r tŷ yn rhestredig Gradd II*.[[cite:g73-wo-tynewydd,g51-cadw-tynewydd]]",

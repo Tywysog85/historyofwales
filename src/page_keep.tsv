@@ -994,7 +994,7 @@ cy/erthyglau/druids	8970	27	5	0	0	434	14	1	49	55
 cy/erthyglau/dull-y-cymry-o-ryfela	5886	24	0	0	0	138	7	1	20	13
 cy/erthyglau/dwnrhefn	8955	29	0	0	0	556	6	1	71	66
 cy/erthyglau/dwr-a-phwer-cymru	5884	26	0	0	0	217	8	1	37	19
-cy/erthyglau/dydd-miwsig-cymru	4809	20	0	0	0	504	6	1	77	51
+cy/erthyglau/dydd-miwsig-cymru	4821	20	0	0	0	513	6	1	78	52
 cy/erthyglau/e-o-gordon-llundain-gynhanesyddol	4156	26	0	0	0	171	6	1	26	17
 cy/erthyglau/ednywain-bendew	6934	25	0	0	0	337	9	1	83	15
 cy/erthyglau/efrog-gadarn	6164	23	0	0	0	323	7	1	55	32
@@ -1042,7 +1042,7 @@ cy/erthyglau/gorsafoedd-coll-cymru	6463	25	0	0	0	361	5	1	45	43
 cy/erthyglau/graham-sutton-tywydd	4523	21	0	0	0	282	4	1	54	21
 cy/erthyglau/griffith-park-griffith-j-griffith	5120	23	0	0	0	526	8	1	78	59
 cy/erthyglau/grindell-matthews-tor-clawdd	5182	22	0	0	0	470	7	1	68	52
-cy/erthyglau/gwaith-brics-porth-wen	6179	27	0	0	0	448	6	1	75	45
+cy/erthyglau/gwaith-brics-porth-wen	6223	27	0	0	0	457	6	1	75	47
 cy/erthyglau/gwaith-gwifrau-tyndyrn	8236	27	0	0	0	617	6	1	98	65
 cy/erthyglau/gwaith-haearn-clydach	6050	24	0	0	0	173	7	1	26	18
 cy/erthyglau/gweirydd	5114	25	0	0	0	150	8	1	34	8
@@ -1283,7 +1283,7 @@ cy/erthyglau/william-fuller-vc	5047	23	2	0	0	378	5	1	51	45
 cy/erthyglau/william-hall	6359	26	2	0	0	376	12	1	65	33
 cy/erthyglau/william-jones-elusendai-trefynwy	3822	22	0	0	0	259	4	1	48	22
 cy/erthyglau/william-marshal-a-i-bum-mab	6664	29	1	0	0	435	13	1	52	57
-cy/erthyglau/william-ouseley-crucywel	6742	29	0	0	0	218	8	1	26	27
+cy/erthyglau/william-ouseley-crucywel	6810	29	0	0	0	228	8	1	26	29
 cy/erthyglau/william-probert-cyfreithiau	4627	27	0	0	0	171	6	1	35	11
 cy/erthyglau/william-wallace-a-r-brythoniaid	4496	24	1	0	0	115	8	1	16	12
 cy/erthyglau/wilson-blackett	4902	24	0	0	0	123	6	1	17	12
@@ -1344,11 +1344,11 @@ cy/lleoedd/aberconwy-house	9129	36	0	0	9	488	10	1	72	50
 cy/lleoedd/aberdulais-tin-works	6704	27	1	0	6	402	9	1	62	40
 cy/lleoedd/aberdyfi-castle	8508	31	0	0	10	454	9	1	53	54
 cy/lleoedd/aberedw-castle	5446	22	0	0	9	316	9	1	45	34
-cy/lleoedd/aberfan	7154	39	0	0	7	423	14	1	51	50
+cy/lleoedd/aberfan	7191	39	0	0	7	429	14	1	51	51
 cy/lleoedd/aberffraw	9173	42	2	0	7	417	27	1	32	65
 cy/lleoedd/abergavenny-academy	7246	29	1	0	4	384	9	1	38	55
 cy/lleoedd/abergavenny-castle	7575	35	0	0	10	421	10	1	59	47
-cy/lleoedd/abergavenny-priory	7700	35	0	0	10	490	8	1	69	56
+cy/lleoedd/abergavenny-priory	7838	35	0	0	10	504	8	1	70	58
 cy/lleoedd/aberglasney	5196	36	0	0	4	274	10	1	46	26
 cy/lleoedd/aberlleiniog-castle	8747	31	0	0	7	427	10	1	62	47
 cy/lleoedd/aberyscir-castle	4584	24	0	0	10	245	9	1	38	25
@@ -1416,7 +1416,7 @@ cy/lleoedd/caerffili	9840	46	0	0	10	496	25	1	60	62
 cy/lleoedd/caergwrle-castle	7593	34	0	0	10	443	9	1	70	44
 cy/lleoedd/caergybi	4685	33	0	0	5	246	12	1	20	38
 cy/lleoedd/caerleon	7543	64	1	0	5	240	43	1	19	35
-cy/lleoedd/caerleon-castle	7882	30	0	0	10	381	12	1	61	37
+cy/lleoedd/caerleon-castle	7917	30	0	0	10	386	12	1	61	38
 cy/lleoedd/caerleon-training-college	6111	31	0	0	7	380	8	1	41	55
 cy/lleoedd/caernarfon	10511	50	0	0	9	559	29	1	53	78
 cy/lleoedd/caerseion	7835	33	1	0	7	421	9	1	65	44
@@ -1713,7 +1713,7 @@ cy/lleoedd/llanddewibrefi	5392	32	1	0	7	312	13	1	28	44
 cy/lleoedd/llanddowror	7398	32	0	0	4	440	9	1	52	57
 cy/lleoedd/llandegfedd	5389	32	0	0	7	357	9	1	74	25
 cy/lleoedd/llandough-castle	6157	29	0	0	9	328	11	1	51	33
-cy/lleoedd/llandough-pillar-cross-and-the-penarth-cross	9415	31	0	0	7	395	12	1	38	58
+cy/lleoedd/llandough-pillar-cross-and-the-penarth-cross	9480	31	0	0	7	404	12	1	39	59
 cy/lleoedd/llanelwy	7807	41	0	0	7	384	9	1	54	43
 cy/lleoedd/llanerchaeron	5940	30	0	0	4	359	11	1	63	33
 cy/lleoedd/llanfaches	3840	33	1	0	4	186	16	1	15	28
@@ -1741,7 +1741,7 @@ cy/lleoedd/llech-y-drybedd-nevern	8452	36	0	0	6	387	9	1	69	36
 cy/lleoedd/llechwedd	6666	31	0	0	6	395	12	1	49	49
 cy/lleoedd/lligwy-burial-chamber	6094	27	0	0	6	310	12	1	55	25
 cy/lleoedd/lliw-reservoirs	7173	32	0	0	6	477	9	1	61	57
-cy/lleoedd/lluest-wen	6653	34	0	0	6	394	9	1	73	32
+cy/lleoedd/lluest-wen	6714	34	0	0	6	404	9	1	73	34
 cy/lleoedd/llyn-fawr	6757	33	0	0	7	509	8	1	71	58
 cy/lleoedd/llys-gwenllian	6121	29	0	0	10	355	9	1	58	34
 cy/lleoedd/llys-nefyn	5612	32	0	0	10	234	9	1	37	23
@@ -3029,7 +3029,7 @@ cy/pobl/gwytherin	3446	17	2	0	1	133	5	1	24	11
 cy/pobl/gwythyr-ap-greidiol	8125	38	0	0	9	289	75	1	31	39
 cy/pobl/harri-tudur	8611	40	0	0	4	465	37	1	52	62
 cy/pobl/harry-secombe	6982	22	1	0	1	597	18	1	50	96
-cy/pobl/haydn-tanner	7485	30	6	0	7	610	19	1	103	61
+cy/pobl/haydn-tanner	7549	30	6	0	7	615	19	1	103	62
 cy/pobl/hedd-wyn	5810	31	1	0	1	345	30	1	41	46
 cy/pobl/heilin	3169	16	1	0	1	139	10	1	18	16
 cy/pobl/heledd	5981	34	3	0	1	251	12	1	35	28
@@ -3173,7 +3173,7 @@ cy/pobl/leoline-jenkins	4641	23	0	0	4	184	17	1	36	14
 cy/pobl/lewis-edwards	5183	22	0	0	3	252	16	1	44	22
 cy/pobl/lewis-evans-mapmaker	5285	19	0	0	3	203	15	1	34	17
 cy/pobl/lewis-jones-patagonia	8557	34	0	0	3	563	32	1	71	70
-cy/pobl/lewis-jones-rugby	9233	40	5	0	7	844	22	1	116	100
+cy/pobl/lewis-jones-rugby	7987	34	5	0	7	786	17	1	111	92
 cy/pobl/lewis-morris	4907	35	0	0	4	119	29	1	17	12
 cy/pobl/lewis-valentine	3287	25	0	0	1	132	18	1	22	13
 cy/pobl/lewsyn-yr-heliwr	4018	28	0	0	3	182	20	1	18	26
@@ -3506,7 +3506,7 @@ cy/pobl/thomas-gee	6866	30	0	0	3	320	23	1	32	46
 cy/pobl/thomas-johnes	5922	27	0	0	4	266	19	1	48	22
 cy/pobl/thomas-jones-ch	6344	33	0	0	3	383	15	1	76	29
 cy/pobl/thomas-jones-khasi	4773	20	3	0	6	310	13	1	50	32
-cy/pobl/thomas-jones-pencerrig	4183	26	0	0	3	162	17	1	20	19
+cy/pobl/thomas-jones-pencerrig	4110	24	0	0	3	162	16	1	20	19
 cy/pobl/thomas-lewis	5558	22	0	0	1	323	16	1	42	39
 cy/pobl/thomas-parry	6917	33	0	0	3	349	15	1	79	21
 cy/pobl/thomas-pennant	6946	47	1	0	3	181	27	1	27	18
@@ -4120,7 +4120,7 @@ cy/trefi/aberdare	7902	42	0	0	4	391	17	1	44	46
 cy/trefi/aberdaron	8933	30	0	0	4	444	16	1	52	53
 cy/trefi/aberdulais	6034	26	0	0	4	345	17	1	48	38
 cy/trefi/aberdyfi	6642	30	0	0	4	343	18	1	42	41
-cy/trefi/aberfan	6382	30	0	0	4	353	18	1	52	36
+cy/trefi/aberfan	6442	30	0	0	4	359	18	1	52	37
 cy/trefi/aberffraw	6252	32	0	0	4	319	23	1	45	34
 cy/trefi/abergavenny	5923	26	0	0	4	249	17	1	41	22
 cy/trefi/abergele	6063	37	0	0	4	220	17	1	42	16
@@ -6078,7 +6078,7 @@ en/long-reads/plague-at-haverfordwest	7031	29	0	0	0	247	8	1	60	12
 en/long-reads/poets-of-brycheiniog	6161	21	0	0	0	204	9	1	38	16
 en/long-reads/point-of-ayr-talacre	9223	30	0	0	0	642	6	1	107	64
 en/long-reads/pontypool-folly	6135	24	0	0	0	412	6	1	71	39
-en/long-reads/porth-wen-brickworks	6227	27	0	0	0	448	6	1	75	45
+en/long-reads/porth-wen-brickworks	6273	27	0	0	0	457	6	1	75	47
 en/long-reads/prisoners-of-war-in-wales	7725	28	0	0	0	347	6	1	47	38
 en/long-reads/protest	8497	19	0	0	0	408	6	1	47	50
 en/long-reads/pryces-of-gunley	5912	22	0	0	0	243	9	1	65	8
@@ -6210,7 +6210,7 @@ en/long-reads/welsh-copper-chile	4989	24	1	0	0	243	11	1	54	15
 en/long-reads/welsh-costume	4714	24	0	0	0	168	9	1	30	14
 en/long-reads/welsh-dictionaries	7919	28	0	0	0	276	14	1	30	34
 en/long-reads/welsh-in-flanders-1297	6671	26	0	0	0	165	7	1	25	15
-en/long-reads/welsh-language-music-day	5014	20	0	0	0	504	6	1	77	51
+en/long-reads/welsh-language-music-day	5027	20	0	0	0	513	6	1	78	52
 en/long-reads/welsh-longhouse	6959	25	0	0	0	357	11	1	47	41
 en/long-reads/welsh-manors-hay-pencelli	7207	26	0	0	0	222	7	1	33	23
 en/long-reads/welsh-medieval-towns	6291	24	0	0	0	168	8	1	24	16
@@ -6228,7 +6228,7 @@ en/long-reads/william-fuller-vc	4983	23	2	0	0	378	5	1	51	45
 en/long-reads/william-hall	6342	26	2	0	0	376	12	1	65	33
 en/long-reads/william-jones-monmouth-almshouses	4031	22	0	0	0	259	4	1	48	22
 en/long-reads/william-marshal-and-his-five-sons	6987	29	1	0	0	435	13	1	52	57
-en/long-reads/william-ouseley-crickhowell	6987	29	0	0	0	218	8	1	26	27
+en/long-reads/william-ouseley-crickhowell	7047	29	0	0	0	228	8	1	26	29
 en/long-reads/william-probert-ancient-laws	5150	27	0	0	0	171	6	1	35	11
 en/long-reads/william-the-conqueror-and-wales	7262	22	0	0	0	346	9	1	54	34
 en/long-reads/wilson-blackett	5148	24	0	0	0	123	6	1	17	12
@@ -6687,7 +6687,7 @@ en/people/gwytherin	3702	17	2	0	1	133	5	1	24	11
 en/people/gwythyr-ap-greidiol	9106	38	0	0	9	289	75	1	31	39
 en/people/harri-tudur	9229	40	0	0	4	465	37	1	52	62
 en/people/harry-secombe	7149	22	1	0	1	597	18	1	50	96
-en/people/haydn-tanner	7677	30	6	0	7	610	19	1	103	61
+en/people/haydn-tanner	7736	30	6	0	7	615	19	1	103	62
 en/people/hedd-wyn	6256	31	1	0	1	354	30	1	41	48
 en/people/heilin	3352	16	1	0	1	139	10	1	18	16
 en/people/heledd	6422	34	3	0	1	244	12	1	35	28
@@ -6831,7 +6831,7 @@ en/people/leoline-jenkins	5088	23	0	0	4	184	17	1	36	14
 en/people/lewis-edwards	5643	22	0	0	3	252	16	1	44	22
 en/people/lewis-evans-mapmaker	5577	19	0	0	3	203	15	1	34	17
 en/people/lewis-jones-patagonia	8962	34	0	0	3	563	32	1	71	70
-en/people/lewis-jones-rugby	9499	40	5	0	7	844	22	1	116	100
+en/people/lewis-jones-rugby	8225	34	5	0	7	786	17	1	111	92
 en/people/lewis-morris	5312	35	0	0	4	119	29	1	17	12
 en/people/lewis-valentine	3486	25	0	0	1	132	18	1	22	13
 en/people/lewsyn-yr-heliwr	4200	28	0	0	3	182	20	1	18	26
@@ -7164,7 +7164,7 @@ en/people/thomas-gee	7860	30	0	0	3	320	23	1	32	46
 en/people/thomas-johnes	6374	27	0	0	4	266	19	1	48	22
 en/people/thomas-jones-ch	6884	33	0	0	3	372	15	1	76	27
 en/people/thomas-jones-khasi	4960	20	3	0	6	310	13	1	50	32
-en/people/thomas-jones-pencerrig	4313	26	0	0	3	162	17	1	20	19
+en/people/thomas-jones-pencerrig	4241	24	0	0	3	162	16	1	20	19
 en/people/thomas-lewis	5784	22	0	0	1	323	16	1	42	39
 en/people/thomas-parry	8057	33	0	0	3	349	15	1	79	21
 en/people/thomas-pennant	7448	47	1	0	3	181	27	1	27	18
@@ -7242,11 +7242,11 @@ en/places/aberconwy-house	10058	36	0	0	9	488	10	1	72	50
 en/places/aberdulais-tin-works	6754	27	1	0	6	402	9	1	62	40
 en/places/aberdyfi-castle	9398	31	0	0	10	454	9	1	53	54
 en/places/aberedw-castle	5783	22	0	0	9	316	9	1	45	34
-en/places/aberfan	7347	39	0	0	7	423	14	1	51	50
+en/places/aberfan	7391	39	0	0	7	429	14	1	51	51
 en/places/aberffraw	9970	42	2	0	7	417	27	1	32	65
 en/places/abergavenny-academy	7438	29	1	0	4	384	9	1	38	55
 en/places/abergavenny-castle	8076	35	0	0	10	421	10	1	59	47
-en/places/abergavenny-priory	9081	35	0	0	10	490	8	1	69	56
+en/places/abergavenny-priory	9207	35	0	0	10	504	8	1	70	58
 en/places/aberglasney	5502	36	0	0	4	274	10	1	46	26
 en/places/aberlleiniog-castle	9364	31	0	0	7	427	10	1	62	47
 en/places/aberyscir-castle	4813	24	0	0	10	245	9	1	38	25
@@ -7314,7 +7314,7 @@ en/places/caerffili	10257	46	0	0	10	496	25	1	60	62
 en/places/caergwrle-castle	7925	34	0	0	10	443	9	1	70	44
 en/places/caergybi	4967	33	0	0	5	246	12	1	20	38
 en/places/caerleon	7944	64	1	0	5	240	43	1	19	35
-en/places/caerleon-castle	8430	30	0	0	10	381	12	1	61	37
+en/places/caerleon-castle	8466	30	0	0	10	386	12	1	61	38
 en/places/caerleon-training-college	6277	31	0	0	7	380	8	1	41	55
 en/places/caernarfon	11202	50	0	0	9	559	29	1	53	78
 en/places/caerseion	7962	33	1	0	7	421	9	1	65	44
@@ -7611,7 +7611,7 @@ en/places/llanddewibrefi	5792	32	1	0	7	312	13	1	28	44
 en/places/llanddowror	7658	32	0	0	4	440	9	1	52	57
 en/places/llandegfedd	5494	32	0	0	7	357	9	1	74	25
 en/places/llandough-castle	6586	29	0	0	9	328	11	1	51	33
-en/places/llandough-pillar-cross-and-the-penarth-cross	9649	31	0	0	7	395	12	1	38	58
+en/places/llandough-pillar-cross-and-the-penarth-cross	9715	31	0	0	7	404	12	1	39	59
 en/places/llanelwy	8161	41	0	0	7	384	9	1	54	43
 en/places/llanerchaeron	6168	30	0	0	4	359	11	1	63	33
 en/places/llanfaches	4126	33	1	0	4	186	16	1	15	28
@@ -7639,7 +7639,7 @@ en/places/llech-y-drybedd-nevern	8576	36	0	0	6	387	9	1	69	36
 en/places/llechwedd	6846	31	0	0	6	395	12	1	49	49
 en/places/lligwy-burial-chamber	6334	27	0	0	6	310	12	1	55	25
 en/places/lliw-reservoirs	7507	32	0	0	6	477	9	1	61	57
-en/places/lluest-wen	6709	34	0	0	6	394	9	1	73	32
+en/places/lluest-wen	6781	34	0	0	6	404	9	1	73	34
 en/places/llyn-fawr	6899	33	0	0	7	509	8	1	71	58
 en/places/llys-gwenllian	6622	29	0	0	10	355	9	1	58	34
 en/places/llys-nefyn	6005	32	0	0	10	234	9	1	37	23
@@ -8479,7 +8479,7 @@ en/towns/aberdare	8246	42	0	0	4	391	17	1	44	46
 en/towns/aberdaron	9475	30	0	0	4	444	16	1	52	53
 en/towns/aberdulais	6285	26	0	0	4	345	17	1	48	38
 en/towns/aberdyfi	7231	30	0	0	4	343	18	1	42	41
-en/towns/aberfan	6875	30	0	0	4	353	18	1	52	36
+en/towns/aberfan	6949	30	0	0	4	359	18	1	52	37
 en/towns/aberffraw	6913	32	0	0	4	319	23	1	45	34
 en/towns/abergavenny	6514	26	0	0	4	249	17	1	41	22
 en/towns/abergele	6393	37	0	0	4	220	17	1	42	16

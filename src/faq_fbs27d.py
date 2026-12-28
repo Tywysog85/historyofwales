@@ -30,7 +30,7 @@ FAQ = {
         ("Who were Mary Quant’s parents?",
          "Jack Quant and Mildred Jones. They came from mining families, won scholarships to the grammar school, took first-class degrees at Cardiff and went to London to teach.",
          "Pwy oedd rhieni Mary Quant?",
-         "Jack Quant a Mildred Jones. O deuluoedd glofaol y daethant. Enillasant ysgoloriaethau i’r ysgol ramadeg, cael graddau dosbarth cyntaf yng Nghaerdydd a mynd i Lundain i ddysgu."),
+         "Jack Quant a Mildred Jones. O deuluoedd glofaol y daethant. Enillasant ysgoloriaethau i’r ysgol ramadeg, cawsant raddau dosbarth cyntaf yng Nghaerdydd ac aethant i Lundain i ddysgu."),
         ("What did Mary Quant say about Pembrokeshire?",
          "Asked what sort of childhood she had there, she said, ‘Oh blissful, because I loved Pembrokeshire.’ She and her brother Tony ran free on the cliffs, and set up a small business helping visitors to sail their boats.",
          "Beth a ddywedodd Mary Quant am Sir Benfro?",

@@ -478,7 +478,7 @@ add("Q17741280", "norman", "The St Maur (Seymour) family", "Teulu St Maur (Seymo
 add("Q7595410", "norman", "The St Quintin family; Gilbert de Clare", "Teulu St Quintin; Gilbert de Clare", "12th century; c. 1312",
     "Gilbert de Clare began its great gatehouse before he fell at Bannockburn in 1314.",
     "Dechreuodd Gilbert de Clare ei borthdy mawr cyn iddo syrthio yn Bannockburn yn 1314.", ["place-st-quintins-castle.html", "town-cowbridge.html"])
-add("Q15790795", "norman", "The Normans; held by the Welsh lords of Caerleon", "Y Normaniaid; fe’i daliwyd gan arglwyddi Cymreig Caerllion", "1080s",
+add("Q15790795", "norman", "The Normans; held by the Welsh lords of Caerleon", "Y Normaniaid; fe’i daliwyd gan arglwyddi Cymreig Caerllion", "by 1086",
     "Morgan ab Owain and Hywel ab Iorwerth, Welsh lords of Caerleon, held it in the 1100s, in the town of the Roman legion.",
     "Daliodd Morgan ab Owain a Hywel ab Iorwerth, arglwyddi Cymreig Caerllion, ef yn yr 1100au, yn nhref y lleng Rufeinig.",
     ["place-caerleon-castle.html", "place-caerleon.html"])
