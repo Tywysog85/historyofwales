@@ -11,6 +11,8 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+("2026-12-28", "New Page: Gethin Jenkins", "Tudalen Newydd: Gethin Jenkins", "The loosehead prop from Llantwit Fardre who won 129 caps and three Grand Slams for Wales, scored the charge-down try against Ireland in 2005 and became the most-capped prop in rugby history.", "Y prop pen rhydd o Lanilltud Faerdref a enillodd 129 o gapiau a thair Camp Lawn i Gymru, a sgoriodd gais ar ôl atal cic yn erbyn Iwerddon yn 2005 ac a ddaeth yn brop â’r mwyaf o gapiau yn hanes rygbi.", "person-gethin-jenkins.html"),
+("2026-12-28", "New Page: Haydn Tanner", "Tudalen Newydd: Haydn Tanner", "The Penclawdd scrum-half who, as a Gowerton schoolboy, helped Swansea and then Wales beat the 1935 All Blacks, won 25 caps without ever being dropped and captained Wales, Cardiff and the Barbarians.", "Y mewnwr o Ben-clawdd a helpodd, yn fachgen ysgol yn Nhre-gŵyr, Abertawe ac yna Gymru i guro Crysau Duon 1935, a enillodd 25 cap heb ei ollwng erioed ac a fu’n gapten Cymru, Caerdydd a’r Barbariaid.", "person-haydn-tanner.html"),
     ("2026-12-28", 'Loggerheads and the Leete', 'Loggerheads a’r Leete',
      'Loggerheads and the Leete: how John Taylor’s Mold Mines cut a three-mile water course along the Alyn gorge in 1824, with Pentre Mill, the boundary stone of 1763 and Richard Wilson’s painted inn sign.',
      'Loggerheads a’r Leete: sut y torrodd Mwynfeydd yr Wyddgrug dan John Taylor gwrs dŵr tair milltir ar hyd ceunant Alun yn 1824, gyda Melin y Pentre, carreg ffin 1763 ac arwydd tafarn Richard Wilson.',
