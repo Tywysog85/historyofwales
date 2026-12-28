@@ -1,0 +1,10 @@
+{
+    "id":  "weekly-search-20261228",
+    "branch":  "claude/weekly-search-20261228",
+    "finished":  "2026-12-28T09:45:35",
+    "results":  {
+                    "stats":  "ok, pushed.       12  listen-epynt-en |  | Saved notes/goatcounter-latest.json",
+                    "search":  "ok, pushed. Devices:    desktop 111, mobile 81, tablet 1 |  | Saved notes/searchconsole-latest.json"
+                },
+    "log":  "_work\\jobs\\jobs.log on the PC"
+}
