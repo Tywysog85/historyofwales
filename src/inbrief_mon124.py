@@ -1,0 +1,10 @@
+"""In Brief for the monuments page, batch 51, part 124 (28 Dec 2026): the carved stones of Court Herbert, Llanmihangel
+and Tarren Deusant (text in place_long_monuments_124.py; every fact here is from that page and its Cadw, Westwood,
+Heneb, Cadw listed-building and Geiriadur Prifysgol Cymru sources)."""
+
+BRIEF = {
+    "place-carved-stones-of-court-herbert-llanmihangel-and-tarren-deusant.html": dict(
+        en="Three scheduled carved stones of Glamorgan. At Court Herbert, 0.2 mile from Neath Abbey, a natural pillar-stone 2.13 m high carries an incised cross on each face; J. O. Westwood described it with the carved effigy of an abbot lying at its foot. At Llanmihangel Farm near Pyle, on St Michael’s Grange of Margam Abbey, the upper half of a Pennant sandstone cross-slab is set into a farm wall, and Heneb dates its fragments to the tenth or eleventh century. Near Hopkinstown, Pontypridd, Tarren Deusant, the rock of the two saints, is carved with faces and a full-length human figure beside a spring, and Cadw says the style of its carvings may suggest an Iron Age or Roman date. They are scheduled monuments GM207, GM345 and GM406.",
+        cy="Tair carreg gerfiedig gofrestredig ym Morgannwg. Yn Court Herbert, 0.2 milltir o Abaty Nedd, mae maen piler naturiol 2.13 m o uchder a chroes wedi’i thorri ar bob wyneb; disgrifiodd J. O. Westwood ef gyda delw gerfiedig abad yn gorwedd wrth ei droed. Ar fferm Llanfihangel ger y Pîl, ar Faenor Sant Mihangel Abaty Margam, mae hanner uchaf croes lech o dywodfaen Pennant wedi’i osod mewn wal fferm, ac mae Heneb yn dyddio ei darnau i’r ddegfed neu’r unfed ganrif ar ddeg. Ger Trehopcyn, Pontypridd, mae Tarren Deusant, craig y ddau sant, wedi’i cherfio ag wynebau a ffigur dynol hyd llawn wrth ymyl ffynnon, ac mae Cadw yn dweud y gall arddull y cerfiadau awgrymu dyddiad o Oes yr Haearn neu o gyfnod y Rhufeiniaid. Henebion cofrestredig GM207, GM345 a GM406 ydynt.",
+        about=dict(jobTitle=None, events=[], alternateName=["Court Herbert Cross", "Llanmihangel cross-slab", "Tarren Deusant"], homeLocation=["Court Herbert", "Llanmihangel", "Hopkinstown"])),
+}

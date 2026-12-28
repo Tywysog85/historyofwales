@@ -141,3 +141,5 @@ en/people/abraham-matthews.html /en/people/lewis-jones-patagonia
 en/people/index.html /en/people/lewis-jones-patagonia
 en/people/index.html /en/people/lewis-jones-rugby
 en/welsh-overseas.html /en/people/lewis-jones-patagonia
+en/places/holy-wells-of-strata-florida-and-ystrad-meurig.html /en/people/ieuan-fardd
+cy/lleoedd/holy-wells-of-strata-florida-and-ystrad-meurig.html /cy/pobl/ieuan-fardd

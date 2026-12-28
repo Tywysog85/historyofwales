@@ -1480,6 +1480,7 @@ cy/lleoedd/carreg-lwyd-and-the-stone-rows-of-carno	9911	30	0	0	7	561	11	1	36	96
 cy/lleoedd/carregcennen	11529	42	2	0	10	582	12	1	46	91
 cy/lleoedd/carreghofa-castle	6073	29	0	0	10	305	13	1	52	29
 cy/lleoedd/carregsamson	5433	33	0	0	6	185	13	1	38	13
+cy/lleoedd/carved-stones-of-court-herbert-llanmihangel-and-tarren-deusant	8173	33	0	0	7	447	13	1	42	67
 cy/lleoedd/castell-arnallt	4039	23	0	0	10	205	10	1	35	19
 cy/lleoedd/castell-bryngwyn-prehistoric-enclosure	5725	24	0	0	6	296	9	1	49	27
 cy/lleoedd/castell-caer-wedros	3672	23	0	0	10	193	10	1	37	15
@@ -1664,6 +1665,7 @@ cy/lleoedd/henllan-chapel	5604	32	0	0	7	318	13	1	52	31
 cy/lleoedd/heston-brake-and-thornwell-long-barrows	7526	30	0	0	6	293	11	1	49	27
 cy/lleoedd/hirfaen-and-the-standing-stones-of-the-teifi	7406	32	0	0	7	461	10	1	47	65
 cy/lleoedd/holt-castle	7763	31	0	0	10	408	9	1	57	46
+cy/lleoedd/holy-wells-of-strata-florida-and-ystrad-meurig	7861	30	0	0	10	384	12	1	35	58
 cy/lleoedd/hwylfar-ceirw-and-the-great-orme	6854	30	0	0	7	371	11	1	54	43
 cy/lleoedd/hyddgen-stone-row-and-the-standing-stones-of-arwystli	8564	29	0	0	7	401	12	1	34	57
 cy/lleoedd/inscribed-stones-and-crosses-of-merthyr-mawr	8706	30	0	0	7	412	10	1	42	59
@@ -1696,6 +1698,7 @@ cy/lleoedd/llanddewibrefi	5392	32	1	0	7	312	13	1	28	44
 cy/lleoedd/llanddowror	7398	32	0	0	4	440	9	1	52	57
 cy/lleoedd/llandegfedd	5389	32	0	0	7	357	9	1	74	25
 cy/lleoedd/llandough-castle	6157	29	0	0	9	328	11	1	51	33
+cy/lleoedd/llandough-pillar-cross-and-the-penarth-cross	9415	31	0	0	7	395	12	1	38	58
 cy/lleoedd/llanelwy	7807	41	0	0	7	384	9	1	54	43
 cy/lleoedd/llanerchaeron	5940	30	0	0	4	359	11	1	63	33
 cy/lleoedd/llanfaches	3840	33	1	0	4	186	16	1	15	28
@@ -2564,11 +2567,11 @@ cy/oesoedd/britons	7212	66	0	0	7	19	167	1	1	3
 cy/oesoedd/glyndwr	16919	104	0	0	9	565	113	1	46	79
 cy/oesoedd/industrial	14893	220	0	0	6	132	260	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
-cy/oesoedd/medieval	10236	115	0	0	10	9	296	1	1	1
+cy/oesoedd/medieval	10250	115	0	0	10	9	297	1	1	1
 cy/oesoedd/modern	14399	254	0	0	7	9	288	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
-cy/oesoedd/saints	27386	392	0	0	7	0	426	1	0	0
+cy/oesoedd/saints	27426	392	0	0	7	0	428	1	0	0
 cy/oesoedd/today	8072	135	0	0	5	28	126	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
@@ -4356,11 +4359,11 @@ en/ages/britons	7681	66	0	0	7	19	167	1	1	3
 en/ages/glyndwr	18174	104	0	0	9	574	113	1	47	80
 en/ages/industrial	15125	220	0	0	6	132	260	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
-en/ages/medieval	10741	115	0	0	10	9	296	1	1	1
+en/ages/medieval	10757	115	0	0	10	9	297	1	1	1
 en/ages/modern	14327	254	0	0	7	9	288	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
-en/ages/saints	29605	392	0	0	7	0	426	1	0	0
+en/ages/saints	29648	392	0	0	7	0	428	1	0	0
 en/ages/today	7757	135	0	0	5	28	126	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
@@ -7332,6 +7335,7 @@ en/places/carreg-lwyd-and-the-stone-rows-of-carno	10202	30	0	0	7	561	11	1	36	96
 en/places/carregcennen	12323	42	2	0	10	582	12	1	46	91
 en/places/carreghofa-castle	6594	29	0	0	10	305	13	1	52	29
 en/places/carregsamson	5840	33	0	0	6	185	13	1	38	13
+en/places/carved-stones-of-court-herbert-llanmihangel-and-tarren-deusant	8373	33	0	0	7	447	13	1	42	67
 en/places/castell-arnallt	4288	23	0	0	10	205	10	1	35	19
 en/places/castell-bryngwyn-prehistoric-enclosure	5917	24	0	0	6	296	9	1	49	27
 en/places/castell-caer-wedros	3892	23	0	0	10	193	10	1	37	15
@@ -7516,6 +7520,7 @@ en/places/henllan-chapel	5822	32	0	0	7	318	13	1	52	31
 en/places/heston-brake-and-thornwell-long-barrows	7516	30	0	0	6	293	11	1	49	27
 en/places/hirfaen-and-the-standing-stones-of-the-teifi	7410	32	0	0	7	461	10	1	47	65
 en/places/holt-castle	8053	31	0	0	10	408	9	1	57	46
+en/places/holy-wells-of-strata-florida-and-ystrad-meurig	8379	30	0	0	10	384	12	1	35	58
 en/places/hwylfar-ceirw-and-the-great-orme	7021	30	0	0	7	371	11	1	54	43
 en/places/hyddgen-stone-row-and-the-standing-stones-of-arwystli	9032	29	0	0	7	401	12	1	34	57
 en/places/inscribed-stones-and-crosses-of-merthyr-mawr	8953	30	0	0	7	412	10	1	42	59
@@ -7548,6 +7553,7 @@ en/places/llanddewibrefi	5792	32	1	0	7	312	13	1	28	44
 en/places/llanddowror	7658	32	0	0	4	440	9	1	52	57
 en/places/llandegfedd	5494	32	0	0	7	357	9	1	74	25
 en/places/llandough-castle	6586	29	0	0	9	328	11	1	51	33
+en/places/llandough-pillar-cross-and-the-penarth-cross	9649	31	0	0	7	395	12	1	38	58
 en/places/llanelwy	8161	41	0	0	7	384	9	1	54	43
 en/places/llanerchaeron	6168	30	0	0	4	359	11	1	63	33
 en/places/llanfaches	4126	33	1	0	4	186	16	1	15	28
