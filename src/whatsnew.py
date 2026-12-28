@@ -11,6 +11,9 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-28", 'A Steward, a Rebel, a Friar and a Grammarian, and Two Great Gardens of the North', 'Distain, Gwrthryfelwr, Brawd a Gramadegydd, a Dwy Ardd Fawr yn y Gogledd',
+     'Four new lives from the last age of the princes: Goronwy ab Ednyfed, steward of Llywelyn ap Gruffudd; Morgan ap Maredudd, who led Glamorgan in the rising of 1294; John of Wales, the Franciscan go-between of 1282; and Einion Offeiriad, of the first grammar of the Welsh poets; and two great gardens of north Wales: Portmeirion, Clough Williams-Ellis’s village beside a castle of the princes of Gwynedd, and Bodnant Garden in the Conwy valley.',
+     'Pedwar bywyd newydd o oes olaf y tywysogion: Goronwy ab Ednyfed, distain Llywelyn ap Gruffudd; Morgan ap Maredudd, a arweiniodd Forgannwg yng ngwrthryfel 1294; Siôn o Gymru, y cyfryngwr Ffransisgaidd yn 1282; ac Einion Offeiriad, o ramadeg cyntaf beirdd Cymru; a dwy o erddi mawr gogledd Cymru: Portmeirion, pentref Clough Williams-Ellis wrth gastell tywysogion Gwynedd, a Gardd Bodnant yn nyffryn Conwy.', 'person-morgan-ap-maredudd.html'),
     ("2026-12-28", "Nantlais, the Revival Preacher and Hymn Writer of Ammanford", "Nantlais, Pregethwr y Diwygiad ac Emynydd Rhydaman",
      "A new long read: born near Pencader on 30 December 1874, he saw the Revival of 1904 come to Bethany, Ammanford, and became the great hymn writer for the children of Wales.",
      "Erthygl newydd: fe’i ganed ger Pencader ar 30 Rhagfyr 1874, gwelodd Ddiwygiad 1904 yn dod i Fethany, Rhydaman, a daeth yn emynydd mawr plant Cymru.",
@@ -6187,6 +6190,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    '2026-12-28|person-morgan-ap-maredudd.html': ['people/goronwy-ab-ednyfed', 'people/morgan-ap-maredudd', 'people/john-of-wales', 'people/einion-offeiriad', 'places/portmeirion', 'places/bodnant'],
     "2026-12-28|place-ystradfellte-reservoir.html": ['places/ystradfellte-reservoir', 'places/lluest-wen'],
     "story-origins-of-hay.html": ['long-reads/origins-of-hay', 'long-reads/penderyn-rectors'],
     "2026-12-27|person-llywelyn-ap-gruffudd.html|Twelve Medieval Pages: New Finds from the Old Records": ['people/llywelyn-ap-gruffudd', 'people/gruffudd-llwyd', 'people/owain-glyndwr', 'people/llywelyn-bren', 'people/rhys-ap-maredudd', 'people/eleanor-de-montfort', 'long-reads/welsh-in-flanders-1297', 'events/madog-ap-llywelyns-revolt', 'battles/castell-y-bere', 'places/harlech', 'places/cantref-maelienydd', 'towns/gresford'],

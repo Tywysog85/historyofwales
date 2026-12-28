@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **New page names auto-link elsewhere** (25–28 Dec 2026): a new person's name gets linked on older pages, and that card has no photo until the PC fetches it, so the PC photos build can stop on keep-info (`pictures 10->9`, job shows "FAILED, nothing"); add the exact `page | pictures N->M | date | why` line in `src/page_keep_ok.txt` before queuing photos.
 - **Medieval people in the royal rolls** (28 Dec 2026, Mared ferch Gruffudd): full texts on archive.org are Welsh Rolls `cu31924026113880`; Close Rolls 1272–79 `calendarofcloser01grea`, 1279–88 `cu31924096297969`, 1296–1302 `cu31924081297990`; Patent Rolls 1247–58 `patentrollsreig00unkngoog`, 1292–1301 `calendarofpatent03grea`. Check sums on the page image (OCR read 15l. as "lo/.") and turn feast days into dates from Easter. National Archives catalogue pages answer 403/503.
 - **Gallery pictures past the first** (28 Dec 2026): the monuments screenshot script shoots only the top picture and the first gallery figure; shoot the rest with Playwright by `img[src*="<gallery id>"]` → its `figure`, scrolled into view, 2.5 s wait, before merging.
 - **London Gazette text from the cloud** (28 Dec 2026, dams): Gazette `data.pdf` pages have a text layer, so `pdftotext` reads them (two columns interleave; render with `pdftoppm -r 150 -png` to check).
