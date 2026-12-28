@@ -126,6 +126,7 @@ LONG["dale"] = dict(
         "Dale lies in a sheltered valley with a beach at each end: West Dale faces the open Atlantic, while Dale beach is sheltered. Farming and fishing still go on here, and they have been joined by tourism.[[cite:g26-dalevillage,g80-dalevillage]]",
         "## Visiting",
         "The 186-mile Pembrokeshire Coast Path runs through the village, which is a centre for walkers and for those who explore the islands offshore. Its safe beaches are good for sailing, kayaking and windsurfing.[[cite:g80-dalevillage]]",
+    "-> story-sea-empress-oil-spill-1996.html | The Sea Empress oil spill, 1996",
     ],
     cy=[
         "Saif Dale ar y penrhyn wrth geg Aberdaugleddau. Ym Mill Bay, gerllaw, y daeth Harri Tudur adref i Gymru ar 7 Awst 1485, ac ymhen pymtheng niwrnod roedd ŵyr Owain Tudur, o Duduriaid Penmynydd ym Môn, yn Frenin Lloegr.[[cite:g03-pcnp-millbay,pt-harri-dwb,pm-ednyfed-dwb]]",
@@ -144,6 +145,7 @@ LONG["dale"] = dict(
         "Saif Dale mewn dyffryn cysgodol â thraeth ym mhob pen: mae West Dale yn wynebu’r Iwerydd agored, a thraeth Dale yn gysgodol. Mae ffermio a physgota’n parhau yma, a thwristiaeth wedi ymuno â hwy.[[cite:g26-dalevillage,g80-dalevillage]]",
         "## Ymweld",
         "Mae Llwybr Arfordir Penfro, 186 milltir o hyd, yn rhedeg drwy’r pentref, sy’n ganolfan i gerddwyr ac i’r rhai sy’n crwydro’r ynysoedd oddi ar y lan. Mae ei draethau diogel yn dda ar gyfer hwylio, caiacio a hwylfyrddio.[[cite:g80-dalevillage]]",
+    "-> story-sea-empress-oil-spill-1996.html | Olew y Sea Empress, 1996",
     ],
 )
 

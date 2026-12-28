@@ -594,6 +594,8 @@ EXTRA = {
            "The ruins of Usk Castle", "Adfeilion Castell Brynbuga"),
     "Brynmawr market square - geograph.org.uk - 688053.jpg": ("andy dolman", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "The market square, Brynmawr", "Sgwâr y farchnad, Bryn-mawr"),
+    "Margam Sands and Port Talbot Steelworks - geograph.org.uk - 2313915.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Margam Sands, Port Talbot", "Traeth Margam, Port Talbot"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",

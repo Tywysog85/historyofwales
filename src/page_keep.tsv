@@ -844,6 +844,7 @@ cy/erthyglau/ai-ffugiwr-oedd-iolo	8020	47	0	0	0	423	6	1	61	44
 cy/erthyglau/ailgodi-mawr-eglwysi-cymru	6317	22	0	0	0	162	9	1	20	17
 cy/erthyglau/alan-david-actor	5377	22	0	0	0	479	6	1	61	56
 cy/erthyglau/andragathius-arthur-cyntaf	5301	27	2	0	0	148	12	1	27	12
+cy/erthyglau/andy-powell-rygbi	6432	20	0	0	0	687	6	1	83	85
 cy/erthyglau/aneurin-owen-cyfreithiau	4597	26	1	0	0	186	6	1	34	15
 cy/erthyglau/anheddiad-rhufeinig-mancot	3929	21	0	0	0	171	10	1	42	8
 cy/erthyglau/annibyniaeth-y-cwestiynau-mawr	5873	26	0	0	0	204	8	1	33	19
@@ -1096,6 +1097,7 @@ cy/erthyglau/language	7303	23	0	0	0	384	7	1	46	42
 cy/erthyglau/learning	7395	23	0	0	0	354	6	1	42	39
 cy/erthyglau/leighton-rees-pencampwr-dartiau	4877	22	0	0	0	410	8	1	69	38
 cy/erthyglau/leslie-dilley-star-wars-oscars	4841	21	0	0	0	367	6	1	57	38
+cy/erthyglau/leslie-hardman-belsen	5999	22	0	0	0	586	7	1	79	71
 cy/erthyglau/leys	11694	36	3	0	0	284	41	1	34	33
 cy/erthyglau/linus-fab-caradog	5129	23	0	0	0	172	8	1	34	12
 cy/erthyglau/llais-dros-heddwch	5649	25	0	0	0	340	9	1	44	39
@@ -1179,6 +1181,7 @@ cy/erthyglau/offer-efydd-sir-faesyfed	5844	23	0	0	0	243	9	1	45	18
 cy/erthyglau/ogofau-dan-yr-ogof	4017	20	0	0	0	230	6	1	51	14
 cy/erthyglau/old-bill-williams-mountain-man	4875	23	0	0	0	305	5	1	61	22
 cy/erthyglau/olrhain-rhyfel-teulu	5558	30	0	0	0	288	7	1	37	31
+cy/erthyglau/operation-julie-tregaron	5095	25	0	0	0	441	8	1	74	42
 cy/erthyglau/owen-edwards-cyfarwyddwr-cyntaf-s4c	6016	22	0	0	0	403	6	1	78	32
 cy/erthyglau/pan-aeth-y-cymoedd-i-r-ffynhonnau	6486	26	0	0	0	405	6	1	66	38
 cy/erthyglau/pan-siaradai-maesyfed-gymraeg	4051	21	0	0	0	111	8	1	23	7
@@ -1245,6 +1248,7 @@ cy/erthyglau/tai-teras	4455	22	1	0	0	214	10	1	37	20
 cy/erthyglau/tanchwa-glofa-albion-cilfynydd-1894	7402	28	0	0	0	435	6	1	85	35
 cy/erthyglau/tanchwa-glofa-dinas-1879	4317	21	0	0	0	289	5	1	69	15
 cy/erthyglau/tanchwa-glofa-llanerch-1890	4793	25	0	0	0	414	5	1	81	33
+cy/erthyglau/tanchwa-glofa-morfa-1870	4685	23	0	0	0	311	7	1	66	21
 cy/erthyglau/ted-lewis-machynlleth-pel-fas	4495	24	0	0	0	296	5	1	62	20
 cy/erthyglau/temlau-wedi-eu-gosod-gan-y-ser	6409	23	0	0	0	189	8	1	24	23
 cy/erthyglau/terfysg-amlwch-1817	4863	23	0	0	0	390	8	1	70	34
@@ -1317,6 +1321,7 @@ cy/erthyglau/y-parlwr-du-a-thalacre	8959	30	0	0	0	642	6	1	107	64
 cy/erthyglau/y-pedair-cainc-o-newydd	5842	26	0	0	0	145	7	1	28	11
 cy/erthyglau/y-rhyfel-cartref	9471	24	0	0	0	477	8	1	49	61
 cy/erthyglau/y-rhyfel-yn-y-cymoedd	7272	24	0	0	0	346	8	1	55	32
+cy/erthyglau/y-sea-empress-1996	5065	22	0	0	0	400	8	1	72	36
 cy/erthyglau/y-system-dryc	6533	25	0	0	0	161	7	1	26	16
 cy/erthyglau/y-teirw-scotch	6892	29	0	0	0	276	5	1	44	26
 cy/erthyglau/y-ty-hir	6216	25	0	0	0	357	11	1	47	41
@@ -5728,6 +5733,7 @@ en/long-reads/alan-david-actor	5536	22	0	0	0	479	6	1	61	56
 en/long-reads/albion-colliery-cilfynydd-1894	7278	28	0	0	0	435	6	1	85	35
 en/long-reads/amlwch-riots-1817	5093	23	0	0	0	390	8	1	70	34
 en/long-reads/andragathius	5739	27	2	0	0	148	12	1	27	12
+en/long-reads/andy-powell-rugby	6581	20	0	0	0	687	6	1	83	85
 en/long-reads/aneurin-owen-ancient-laws	5139	26	1	0	0	186	6	1	34	15
 en/long-reads/anglesey-lifeboats-nafsiporos	7244	20	0	0	0	466	10	1	55	63
 en/long-reads/ann-francis	5196	22	0	0	0	199	11	1	27	23
@@ -5954,6 +5960,7 @@ en/long-reads/laws-in-wales-acts	8623	27	1	0	0	421	12	1	43	56
 en/long-reads/learning	8053	23	0	0	0	354	6	1	42	39
 en/long-reads/leighton-rees-darts-champion	4924	22	0	0	0	410	8	1	69	38
 en/long-reads/leslie-dilley-star-wars-oscars	4929	21	0	0	0	367	6	1	57	38
+en/long-reads/leslie-hardman-belsen	6198	22	0	0	0	586	7	1	79	71
 en/long-reads/leys	11890	36	3	0	0	284	41	1	34	33
 en/long-reads/lifeboat-rescues	7857	28	0	0	0	336	6	1	50	36
 en/long-reads/linus-son-of-caradog	5502	23	0	0	0	172	8	1	34	12
@@ -6011,6 +6018,7 @@ en/long-reads/minera-lead-mountain	7968	28	0	0	0	512	5	1	76	54
 en/long-reads/moated-manor-sites	6235	24	0	0	0	181	7	1	25	21
 en/long-reads/moel-famau-jubilee-tower	6861	27	0	0	0	444	6	1	78	40
 en/long-reads/monkton-priory-pembroke	8963	25	0	0	0	362	9	1	64	33
+en/long-reads/morfa-colliery-explosion-1870	4851	23	0	0	0	311	7	1	66	21
 en/long-reads/morgan-norman-era	5592	27	0	0	0	185	14	1	40	11
 en/long-reads/morgan-saxon-wars	5161	27	0	0	0	191	10	1	42	11
 en/long-reads/nansi-richards	6019	26	0	0	0	319	9	1	63	25
@@ -6030,6 +6038,7 @@ en/long-reads/old-churches	6104	23	0	0	0	355	13	1	61	32
 en/long-reads/old-fields-of-north-wales	6434	23	0	0	0	153	8	1	19	16
 en/long-reads/old-quay-house-penally	8446	28	0	0	0	369	11	1	76	24
 en/long-reads/old-radnor-church	8435	26	0	0	0	391	9	1	72	32
+en/long-reads/operation-julie	5191	25	0	0	0	441	8	1	74	42
 en/long-reads/organ-donation-act-2013	8129	27	0	0	0	412	6	1	41	58
 en/long-reads/origins-of-hay	7794	33	0	0	0	219	8	1	31	25
 en/long-reads/owain-glyndwr-arms-and-seals	6621	25	0	0	0	266	10	1	45	25
@@ -6102,6 +6111,7 @@ en/long-reads/saints-bells	7235	25	0	0	0	354	10	1	68	25
 en/long-reads/saints-of-arthurs-age	6541	27	0	0	0	200	10	1	26	23
 en/long-reads/samuel-ellis-ellis-island	5083	20	0	0	0	438	5	1	72	43
 en/long-reads/scotch-cattle	7396	29	0	0	0	276	5	1	44	26
+en/long-reads/sea-empress-oil-spill-1996	5110	22	0	0	0	400	8	1	72	36
 en/long-reads/second-war	10183	26	0	0	0	513	9	1	69	57
 en/long-reads/shipwrecks-wreckers-smugglers	6155	26	0	0	0	216	5	1	36	20
 en/long-reads/shoni-and-dai	7098	27	3	0	0	298	5	1	43	31

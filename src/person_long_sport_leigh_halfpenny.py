@@ -202,6 +202,7 @@ LONG["leigh-halfpenny"] = dict(
         "> There is a great group of players, who I enjoyed working with last season, and I believe I can add value to the group, while also helping the young players coming through. | Leigh Halfpenny, 2026[[cite:sp-leigh-halfpenny-wru-coach]]",
         "## The Kicker From Gorseinon",
         "Leigh Halfpenny’s story runs from the club field at Gorseinon to Marseille, Auckland, Sydney, Twickenham and Yokohama. He won the first European trophy ever taken by a Welsh side, the Grand Slam of 2012, the Player of the Championship award of 2013 and the European Cup with Toulon. In Sydney in 2013 he kicked the Lions to their first series win in sixteen years and set records that put his name beside those of Neil Jenkins and Gavin Hastings. Twice a serious knee injury took a year or more from him, and twice he came back, the second time to win his hundredth cap for Wales. He left the Test game with 101 caps and 801 points, third on the list of the men who have kicked for Wales, and he has stayed in the game to teach the next kickers. The boy who dreamed of playing for Wales while he played for Gorseinon became one of the finest full-backs and goal-kickers the game has known.[[cite:sp-leigh-halfpenny-wru,sp-leigh-halfpenny-sky-2010,sp-leigh-halfpenny-lions-2013,sp-leigh-halfpenny-sky-retire,sp-leigh-halfpenny-wru-coach]]",
+    "-> story-andy-powell-rugby.html | Andy Powell of Brecon, Wales and Lions number eight",
     ],
     cy=[
         "|| Ganed | 22 Rhagfyr 1988; magwyd yng Ngorseinon, ger Abertawe[[cite:sp-leigh-halfpenny-wru]]",
@@ -257,6 +258,7 @@ LONG["leigh-halfpenny"] = dict(
         "> There is a great group of players, who I enjoyed working with last season, and I believe I can add value to the group, while also helping the young players coming through. | Leigh Halfpenny, 2026[[cite:sp-leigh-halfpenny-wru-coach]]",
         "## Y Ciciwr o Orseinon",
         "Mae hanes Leigh Halfpenny yn rhedeg o gae’r clwb yng Ngorseinon i Marseille, Auckland, Sydney, Twickenham ac Yokohama. Enillodd y tlws Ewropeaidd cyntaf erioed i dîm o Gymru, Camp Lawn 2012, gwobr Chwaraewr y Bencampwriaeth yn 2013 a Chwpan Ewrop gyda Toulon. Yn Sydney yn 2013 ciciodd y Llewod i’w buddugoliaeth gyntaf mewn cyfres ers un mlynedd ar bymtheg a gosod recordiau a roddodd ei enw ochr yn ochr ag enwau Neil Jenkins a Gavin Hastings. Ddwywaith cymerodd anaf difrifol i’w ben-glin flwyddyn neu fwy oddi arno, a dwywaith daeth yn ôl, yr eildro i ennill ei ganfed cap i Gymru. Gadawodd y gêm brawf gyda 101 o gapiau ac 801 o bwyntiau, yn drydydd ar restr y dynion a giciodd dros Gymru, ac mae wedi aros yn y gêm i ddysgu’r ciciwyr nesaf. Daeth y bachgen a freuddwydiai am chwarae i Gymru tra’r oedd yn chwarae i Orseinon yn un o’r cefnwyr a’r ciciwyr gorau a welodd y gêm erioed.[[cite:sp-leigh-halfpenny-wru,sp-leigh-halfpenny-sky-2010,sp-leigh-halfpenny-lions-2013,sp-leigh-halfpenny-sky-retire,sp-leigh-halfpenny-wru-coach]]",
+    "-> story-andy-powell-rugby.html | Andy Powell o Aberhonddu, wythwr Cymru a’r Llewod",
     ],
     refs=[],
 )
