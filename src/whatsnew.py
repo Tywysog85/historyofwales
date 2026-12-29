@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-29", 'The Glyn Valley Tramway', 'Tramffordd Dyffryn Glyn',
+     'The Glyn Valley Tramway: the narrow-gauge line that carried slate, granite and passengers up Dyffryn Ceiriog from Chirk to Glyn Ceiriog, by horse from 1873 and by steam from 1888, until 1935.',
+     'Tramffordd Dyffryn Glyn: y lein gul a gariai lechi, gwenithfaen a theithwyr i fyny Dyffryn Ceiriog o’r Waun i Lyn Ceiriog, â cheffylau o 1873 ac â stêm o 1888, hyd 1935.',
+     "story-glyn-valley-tramway.html"),
     ("2026-12-28", 'A Steward, a Rebel, a Friar and a Grammarian, and Two Great Gardens of the North', 'Distain, Gwrthryfelwr, Brawd a Gramadegydd, a Dwy Ardd Fawr yn y Gogledd',
      'Four new lives from the last age of the princes: Goronwy ab Ednyfed, steward of Llywelyn ap Gruffudd; Morgan ap Maredudd, who led Glamorgan in the rising of 1294; John of Wales, the Franciscan go-between of 1282; and Einion Offeiriad, of the first grammar of the Welsh poets; and two great gardens of north Wales: Portmeirion, Clough Williams-Ellis’s village beside a castle of the princes of Gwynedd, and Bodnant Garden in the Conwy valley.',
      'Pedwar bywyd newydd o oes olaf y tywysogion: Goronwy ab Ednyfed, distain Llywelyn ap Gruffudd; Morgan ap Maredudd, a arweiniodd Forgannwg yng ngwrthryfel 1294; Siôn o Gymru, y cyfryngwr Ffransisgaidd yn 1282; ac Einion Offeiriad, o ramadeg cyntaf beirdd Cymru; a dwy o erddi mawr gogledd Cymru: Portmeirion, pentref Clough Williams-Ellis wrth gastell tywysogion Gwynedd, a Gardd Bodnant yn nyffryn Conwy.', 'person-morgan-ap-maredudd.html'),
