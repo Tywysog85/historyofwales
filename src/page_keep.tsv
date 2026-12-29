@@ -2592,11 +2592,11 @@ cy/oesoedd/glyndwr	17037	106	0	0	9	565	115	1	46	79
 cy/oesoedd/industrial	14926	220	0	0	6	132	262	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
 cy/oesoedd/medieval	10537	118	0	0	10	9	304	1	1	1
-cy/oesoedd/modern	14541	255	0	0	7	9	291	1	1	1
+cy/oesoedd/modern	14657	256	0	0	7	9	292	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	27426	392	0	0	7	0	428	1	0	0
-cy/oesoedd/today	8183	136	0	0	5	28	127	1	3	3
+cy/oesoedd/today	8304	137	0	0	5	28	128	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
 cy/pobl/abraham-matthews	6538	23	0	0	3	383	15	1	74	30
@@ -3124,6 +3124,7 @@ cy/pobl/john-cale	6498	22	0	0	1	426	16	1	58	50
 cy/pobl/john-charles	6870	36	0	0	1	315	23	1	41	38
 cy/pobl/john-collis	4843	25	0	0	2	219	20	1	33	22
 cy/pobl/john-davies-mallwyd	4319	34	0	0	4	158	28	1	23	16
+cy/pobl/john-dawes	7742	32	7	0	7	801	15	1	116	96
 cy/pobl/john-dee	5896	44	0	0	4	187	33	1	30	19
 cy/pobl/john-dillwyn-llewelyn	5643	26	0	0	3	329	15	1	53	32
 cy/pobl/john-elias	7499	27	0	0	4	323	20	1	64	22
@@ -3308,6 +3309,7 @@ cy/pobl/nicole-cooke	6793	24	0	0	1	471	27	1	61	53
 cy/pobl/nidan	3074	19	1	0	1	97	10	1	17	9
 cy/pobl/noethon	2926	16	1	0	1	90	14	1	12	10
 cy/pobl/non	4011	25	0	0	5	141	32	1	19	16
+cy/pobl/non-evans	7956	29	12	0	5	663	18	1	101	73
 cy/pobl/nudd-hael	7775	31	0	0	7	341	52	1	40	42
 cy/pobl/olwen	6761	44	0	0	4	156	146	1	19	19
 cy/pobl/om-edwards	6770	42	1	0	1	248	30	1	37	26
@@ -4270,7 +4272,7 @@ cy/trefi/moelfre	6220	26	0	0	4	271	18	1	43	24
 cy/trefi/mold	7628	33	0	0	4	346	23	1	41	44
 cy/trefi/monmouth	6030	31	0	0	4	329	19	1	43	37
 cy/trefi/montgomery	6632	44	0	0	4	288	17	1	36	32
-cy/trefi/morriston	5886	27	0	0	4	271	19	1	39	28
+cy/trefi/morriston	6023	28	0	0	4	271	20	1	39	28
 cy/trefi/mountain-ash	8012	30	0	0	4	380	16	1	47	44
 cy/trefi/mumbles	6677	28	0	0	4	479	18	1	51	64
 cy/trefi/myddfai	5037	29	0	0	4	168	19	1	34	11
@@ -4301,7 +4303,7 @@ cy/trefi/pennal	6395	28	0	0	4	295	17	1	39	34
 cy/trefi/penrhyndeudraeth	6068	30	0	0	4	315	20	1	47	31
 cy/trefi/penygroes	6097	27	0	0	4	306	19	1	37	36
 cy/trefi/pontardawe	6469	28	0	0	4	379	19	1	47	46
-cy/trefi/pontarddulais	5072	26	0	0	4	232	17	1	33	25
+cy/trefi/pontarddulais	5210	28	0	0	4	232	18	1	33	25
 cy/trefi/pontrhydfendigaid	6283	32	0	0	4	338	22	1	43	41
 cy/trefi/pontrhydyfen	5915	27	0	0	4	293	17	1	47	28
 cy/trefi/pontyberem	5276	25	0	0	4	217	17	1	29	24
@@ -4399,11 +4401,11 @@ en/ages/glyndwr	18307	106	0	0	9	574	115	1	47	80
 en/ages/industrial	15161	220	0	0	6	132	262	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
 en/ages/medieval	11059	118	0	0	10	9	304	1	1	1
-en/ages/modern	14462	255	0	0	7	9	291	1	1	1
+en/ages/modern	14574	256	0	0	7	9	292	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29648	392	0	0	7	0	428	1	0	0
-en/ages/today	7855	136	0	0	5	28	127	1	3	3
+en/ages/today	7962	137	0	0	5	28	128	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
 en/battles/aberafan-castle-stormed	3960	24	2	0	3	129	8	1	23	10
@@ -6785,6 +6787,7 @@ en/people/john-cale	6663	22	0	0	1	426	16	1	58	50
 en/people/john-charles	6875	36	0	0	1	315	23	1	41	38
 en/people/john-collis	5011	25	0	0	2	219	20	1	33	22
 en/people/john-davies-mallwyd	4553	34	0	0	4	158	28	1	23	16
+en/people/john-dawes	8365	32	7	0	7	801	15	1	116	96
 en/people/john-dee	6360	44	0	0	4	187	33	1	30	19
 en/people/john-dillwyn-llewelyn	6012	26	0	0	3	329	15	1	53	32
 en/people/john-elias	8155	27	0	0	4	323	20	1	64	22
@@ -6969,6 +6972,7 @@ en/people/nicole-cooke	6768	24	0	0	1	471	27	1	61	53
 en/people/nidan	3303	19	1	0	1	97	10	1	17	9
 en/people/noethon	3172	16	1	0	1	90	14	1	12	10
 en/people/non	4256	25	0	0	5	141	32	1	19	16
+en/people/non-evans	7788	29	12	0	5	663	18	1	101	73
 en/people/nudd-hael	8580	31	0	0	7	341	52	1	40	42
 en/people/olwen	7235	44	0	0	4	156	146	1	19	19
 en/people/om-edwards	7209	42	1	0	1	239	30	1	37	24
@@ -8631,7 +8635,7 @@ en/towns/moelfre	6696	26	0	0	4	271	18	1	43	24
 en/towns/mold	7806	33	0	0	4	346	23	1	41	44
 en/towns/monmouth	6818	31	0	0	4	329	19	1	43	37
 en/towns/montgomery	7312	44	0	0	4	288	17	1	36	32
-en/towns/morriston	6151	27	0	0	4	271	19	1	39	28
+en/towns/morriston	6277	28	0	0	4	271	20	1	39	28
 en/towns/mountain-ash	8491	30	0	0	4	380	16	1	47	44
 en/towns/mumbles	6899	28	0	0	4	479	18	1	51	64
 en/towns/myddfai	5526	29	0	0	4	168	19	1	34	11
@@ -8663,7 +8667,7 @@ en/towns/penrhyndeudraeth	6853	30	0	0	4	315	20	1	47	31
 en/towns/penygroes	6642	27	0	0	4	306	19	1	37	36
 en/towns/place-name-map	12851	272	0	0	6	278	9	1	41	26
 en/towns/pontardawe	7185	28	0	0	4	379	19	1	47	46
-en/towns/pontarddulais	5470	26	0	0	4	232	17	1	33	25
+en/towns/pontarddulais	5605	28	0	0	4	232	18	1	33	25
 en/towns/pontrhydfendigaid	6757	32	0	0	4	338	22	1	43	41
 en/towns/pontrhydyfen	6311	27	0	0	4	293	17	1	47	28
 en/towns/pontyberem	5403	25	0	0	4	217	17	1	29	24
