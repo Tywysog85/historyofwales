@@ -1,0 +1,20 @@
+/* ---------- Pages read like a book, never in scraps (Ifan, 29 Dec 2026, STANDING RULE) ----------
+   Beside a sentence a source shows only as a small raised §; its name, title and link open with one tap (src/cites.py),
+   and on paper every source is still named in full. A quotation is the size of the text around it. Short neighbouring
+   paragraphs are joined by src/flow.py. Never bring back the named labels in the text or the large quotes. */
+@media screen {
+  :root :is(.prose, .story) :is(p, li, cite, figcaption) .cite-w { white-space: nowrap }
+  :root :is(.prose, .story) :is(p, li, cite, figcaption) .cite-w::before { content: "\2060" }  /* never alone at the start of a line */
+  :root :is(.prose, .story) :is(p, li, cite, figcaption) .cite-pop { white-space: normal }
+  :root :is(.prose, .story) :is(p, li, cite, figcaption) .cite { position: relative; display: inline-block; min-width: 0; min-height: 0; margin: 0 .05em 0 .12em; padding: 0;
+    border: 0; border-radius: 3px; background: none; font-size: 0; line-height: 0; vertical-align: baseline }
+  :root :is(.prose, .story) :is(p, li, cite, figcaption) .cite::before { content: "§"; margin: 0; font-family: var(--f-body); font-size: .82rem; line-height: 0; position: relative; top: -.42em; color: #ff8a80; color: color-mix(in srgb, var(--dragon) 70%, #fff) }
+  :root :is(.prose, .story) :is(p, li, cite, figcaption) .cite::after { content: ""; position: absolute; left: 50%; top: 50%; width: 28px; height: 32px; transform: translate(-50%, -70%) }  /* the place to tap stays bigger than the mark */
+  :root :is(.prose, .story) :is(p, li, cite, figcaption) .cite:is(:hover, [aria-expanded="true"])::before { color: var(--ink); text-decoration: underline }
+}
+:root .prose .pq { margin: 0; padding: .1rem 0 .1rem 1.2rem }
+:root .prose .pq p { display: inline; font-family: var(--f-body); font-size: 1em; line-height: inherit; font-style: italic }
+:root .prose .pq cite { display: inline; margin: 0; font-size: .85em; letter-spacing: 0 }
+:root .prose .pq cite::before { content: " – " }
+:root .prose { gap: 1.1rem }
+:root :is(.prose, .story) h2 { margin-top: 1.1rem; padding-top: .9rem; font-size: clamp(1.45rem, 2.6vw, 1.85rem) }
