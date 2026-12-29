@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Questions and answers for Glynneath and Pencoed, in English and Cymraeg (batch t1229b, 29 Dec 2026)."""
+
+FAQ = {
+    "town-glynneath.html": [
+        ("What does the name Glynneath mean?",
+         "The Cymraeg name Glyn-nedd means the glen or valley of the Nedd: glyn is a deep valley, and Nedd is the river the English call the Neath.",
+         "Beth yw ystyr yr enw Glyn-nedd?",
+         "Ystyr Glyn-nedd yw glyn neu gwm afon Nedd: gair am gwm dwfn yw glyn, a Nedd yw’r afon a elwir yn Neath yn Saesneg."),
+        ("What is Aberpergwm?",
+         "Aberpergwm House, on the west side of Glynneath, was the home of the Williams family from about 1560. Poets praised the hall in the fifteenth and sixteenth centuries; it was enlarged in 1876 and is now a ruin. Beside it stands St Cadoc’s Church, rebuilt for the family in 1808–9.",
+         "Beth yw Aberpergwm?",
+         "Tŷ Aberpergwm, ar ochr orllewinol Glyn-nedd, oedd cartref teulu Williams o tua 1560. Canodd y beirdd i’r neuadd yn y bymthegfed a’r unfed ganrif ar bymtheg; fe’i helaethwyd yn 1876 ac adfail yw bellach. Wrth ei ymyl saif Eglwys Sant Cadog, a ailgodwyd i’r teulu yn 1808–9."),
+        ("Who was Maria Jane Williams?",
+         "Maria Jane Williams (Llinos), born at Aberpergwm on 4 October 1795, was a singer, harpist and collector. Her collection of the old airs of the people won a prize at the Abergavenny eisteddfod of 1837 and was published in 1844 as Ancient National Airs of Gwent and Morgannwg. She died on 10 November 1873.",
+         "Pwy oedd Maria Jane Williams?",
+         "Cantores, telynores a chasglwr oedd Maria Jane Williams (Llinos), a aned yn Aberpergwm ar 4 Hydref 1795. Enillodd ei chasgliad o hen alawon y bobl wobr yn eisteddfod y Fenni yn 1837 ac fe’i cyhoeddwyd yn 1844 fel Ancient National Airs of Gwent and Morgannwg. Bu farw ar 10 Tachwedd 1873."),
+        ("When did the canal and the railway reach Glynneath?",
+         "The Neath Canal was begun in 1791 and finished in 1795, with its top end at Glynneath. Brunel’s Vale of Neath Railway, authorised in 1846, opened to Aberdare in 1851, crossing the Nant Gwrelych on the Pontwalby viaduct.",
+         "Pryd y cyrhaeddodd y gamlas a’r rheilffordd Lyn-nedd?",
+         "Dechreuwyd Camlas Nedd yn 1791 a’i gorffen yn 1795, a’i phen uchaf yng Nglyn-nedd. Agorodd Rheilffordd Cwm Nedd Brunel, a ganiatawyd yn 1846, i Aberdâr yn 1851, gan groesi Nant Gwrelych ar draphont Pontwalby."),
+    ],
+    "town-pencoed.html": [
+        ("What does the name Pencoed mean?",
+         "Pen-coed means the head or end of the wood, from pen, a head or end, and coed, a wood. Samuel Lewis gave the same meaning in 1849.",
+         "Beth yw ystyr yr enw Pen-coed?",
+         "Ystyr Pen-coed yw pen neu ymyl y coed, o pen a coed. Rhoddodd Samuel Lewis yr un ystyr yn 1849."),
+        ("Which parish was Pencoed in?",
+         "Pencoed was the Middle Hamlet of the parish of Coychurch, in Cymraeg Llangrallo, whose great thirteenth-century church of St Crallo is known as the Cathedral of the Vale of Glamorgan. In 1849 Pencoed had 421 people.",
+         "Ym mha blwyf yr oedd Pen-coed?",
+         "Pen-coed oedd Treflan Ganol plwyf Llangrallo, y gelwir ei heglwys fawr o’r drydedd ganrif ar ddeg, Eglwys Sant Crallo, yn Eglwys Gadeiriol Bro Morgannwg. Yn 1849 roedd 421 o bobl ym Mhen-coed."),
+        ("Who was Thomas Richards of Coychurch?",
+         "Thomas Richards (1710–1790) was curate of Coychurch from 1742 until his death. His Welsh and English dictionary, published in 1753, was the first substantial Welsh to English dictionary, and he was one of the first teachers of Iolo Morganwg.",
+         "Pwy oedd Thomas Richards o Langrallo?",
+         "Bu Thomas Richards (1710–1790) yn gurad Llangrallo o 1742 hyd ei farw. Ei eiriadur Cymraeg a Saesneg, a gyhoeddwyd yn 1753, oedd y geiriadur Cymraeg–Saesneg sylweddol cyntaf, ac roedd yn un o athrawon cyntaf Iolo Morganwg."),
+        ("When was the National Eisteddfod held at Pencoed?",
+         "The National Eisteddfod of Wales was held at Pencoed in 1998, as the Eisteddfod of Bro Ogwr.",
+         "Pryd y cynhaliwyd yr Eisteddfod Genedlaethol ym Mhen-coed?",
+         "Cynhaliwyd Eisteddfod Genedlaethol Cymru ym Mhen-coed yn 1998, fel Eisteddfod Bro Ogwr."),
+    ],
+}

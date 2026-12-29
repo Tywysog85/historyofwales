@@ -61,6 +61,7 @@ FILES.append(importlib.import_module("person_long_fychan"))  # Llywelyn ap Gruff
 FILES.append(importlib.import_module("person_long_rf"))  # Rhirid Flaidd, lord in Penllyn, patron of Cynddelw (23 Dec 2026; entry src/people2rf.py)
 FILES.append(importlib.import_module("person_long_gr"))  # Gwenllian ferch Rhys, wife of Ednyfed Fychan (23 Dec 2026; entry src/people2gr.py)
 FILES.append(importlib.import_module("person_long_md"))  # Mared ferch Gruffudd, sister of Llywelyn ap Gruffudd (28 Dec 2026; entry src/people2md.py)
+FILES.append(importlib.import_module("person_long_edm"))  # Sir Edmund Mortimer, Owain Glyndŵr's son-in-law (29 Dec 2026; entry src/people2edm.py)
 FILES.append(importlib.import_module("saintpages"))  # every Welsh saint with a page (src/saintpages.py)
 
 LONG, CITES = {}, {}

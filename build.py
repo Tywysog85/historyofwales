@@ -3146,6 +3146,8 @@ def _names_person(p, x):
     for t in paras:
         for m in re.finditer(r"(?<![\w’'-])" + re.escape(name) + r"(?![\w-])", t):
             after = t[m.end():m.end() + 40]
+            if MEN.wrong_mortimer(f"person-{p[0]}.html", t[:m.start()], after, t):
+                continue
             if re.match(r"\s+(?:[A-Z][a-zâêîôûŵŷ]|ab\s|ap\s|fab\s|ferch\s)", after):
                 continue
             if shared:
