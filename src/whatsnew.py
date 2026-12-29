@@ -11,6 +11,7 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-29", "New Page: Dominic Dale", "Tudalen Newydd: Dominic Dale", "The snooker player from Neath, ‘The Spaceman’, who won the 1997 Grand Prix as a 100–1 outsider and the 2007 Shanghai Masters in an all-Welsh final, reached two Crucible quarter-finals and became one of the best-known voices of the game.", "Y chwaraewr snwcer o Gastell-nedd, ‘The Spaceman’, a enillodd y Grand Prix yn 1997 ar 100–1 a Meistri Shanghai yn 2007 mewn rownd derfynol rhwng dau Gymro, a gyrhaeddodd ddwy rownd go-gynderfynol yn y Crucible ac a ddaeth yn un o leisiau mwyaf adnabyddus y gêm.", "person-dominic-dale.html"),
     ("2026-12-29", "W. W. Price, the Aberdare Schoolmaster Who Saved a Valley’s Past", "W. W. Price, yr Ysgolfeistr a Achubodd Hanes Cwm Cynon",
      "A new long read: the collier’s son from Aberaman who taught the Cynon Valley for thirty years, rescued the Bacon sisters’ drawings of 1827–28, wrote the lives of the makers of Hen Wlad fy Nhadau and left an index of 40,000 cards on the people of Wales.",
      "Erthygl newydd: mab y glöwr o Aberaman a fu’n dysgu yng Nghwm Cynon am ddeng mlynedd ar hugain, a achubodd luniau’r chwiorydd Bacon o 1827–28, a ysgrifennodd fywydau crewyr Hen Wlad fy Nhadau ac a adawodd fynegai o 40,000 o gardiau ar bobl Cymru.",

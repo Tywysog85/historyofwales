@@ -1994,6 +1994,8 @@ PAGE["person-non-evans.html"] = "c:Pontarddulais, St Teilo Street - geograph.org
 EXTRA["Pont Calzaghe, Newbridge - geograph.org.uk - 6788361.jpg"] = ("M J Roscoe", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
     "Newbridge in the Ebbw valley, home of the club where John Dawes began his first-class career", "Trecelyn yng Nghwm Ebwy, cartref y clwb lle dechreuodd John Dawes ei yrfa dosbarth cyntaf")
 PAGE["person-john-dawes.html"] = "c:Pont Calzaghe, Newbridge - geograph.org.uk - 6788361.jpg@50% 50%"
+EXTRA["Dominic Dale at Snooker German Masters (Martin Rulsch) 2014-01-30 05.jpg"] = ("Martin Rulsch", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "Dominic Dale at the German Masters in Berlin, January 2014, the season he won the Snooker Shoot Out and reached the Crucible quarter-finals for the second time", "Dominic Dale yn y German Masters yn Berlin, Ionawr 2014, y tymor yr enillodd y Shoot Out Snwcer a chyrraedd rownd go-gynderfynol y Crucible am yr eildro")
+PAGE["person-dominic-dale.html"] = "c:Dominic Dale at Snooker German Masters (Martin Rulsch) 2014-01-30 05.jpg@50% 25%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

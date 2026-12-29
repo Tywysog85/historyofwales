@@ -29,7 +29,7 @@ GROUPS = [  # (heading EN, heading CY, person ids, newest first)
     ("Cycling", "Beicio", ["arthur-linton", "nicole-cooke", "geraint-thomas"]),
     ("Paralympics and Swimming", "Y Gemau Paralympaidd a Nofio", ["tanni-grey-thompson", "david-roberts-swimmer"]),
     ("Golf, Snooker and Taekwondo", "Golff, Snwcer a Taekwondo",
-     ["dai-rees", "ian-woosnam", "ray-reardon", "mark-williams-snooker", "jade-jones"]),
+     ["dai-rees", "ian-woosnam", "ray-reardon", "mark-williams-snooker", "dominic-dale", "jade-jones"]),
 ]
 
 STORY_EN = [
