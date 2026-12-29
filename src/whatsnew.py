@@ -15,6 +15,10 @@ NEWS = [
      'The Glyn Valley Tramway: the narrow-gauge line that carried slate, granite and passengers up Dyffryn Ceiriog from Chirk to Glyn Ceiriog, by horse from 1873 and by steam from 1888, until 1935.',
      'Tramffordd Dyffryn Glyn: y lein gul a gariai lechi, gwenithfaen a theithwyr i fyny Dyffryn Ceiriog o’r Waun i Lyn Ceiriog, â cheffylau o 1873 ac â stêm o 1888, hyd 1935.',
      "story-glyn-valley-tramway.html"),
+    ("2026-12-29", "The last five early saints placed on their pages", "Y pum sant cynnar olaf ar eu tudalennau",
+     "The last five early saints on the list are now told on their pages: Llwni of Llanllwni on the Saints of Ceredigion, Gwrfyw, father of Nidan, on the Nidan page, Llyddgen of Llanllyddgen on the Cyndeyrn page, Llywen, who came from Brittany with Cadfan, on the Cadfan page, and Tudwen of Llandudwen and her holy well on the Ceidio page.",
+     "Mae’r pum sant cynnar olaf ar y rhestr bellach ar eu tudalennau: Llwni Llanllwni ar dudalen Saint Ceredigion, Gwrfyw, tad Nidan, ar dudalen Nidan, Llyddgen Llanllyddgen ar dudalen Cyndeyrn, Llywen, a ddaeth o Lydaw gyda Chadfan, ar dudalen Cadfan, a Thudwen Llandudwen a’i ffynnon sanctaidd ar dudalen Ceidio.",
+     "person-ceidio.html"),
     ("2026-12-28", 'A Steward, a Rebel, a Friar and a Grammarian, and Two Great Gardens of the North', 'Distain, Gwrthryfelwr, Brawd a Gramadegydd, a Dwy Ardd Fawr yn y Gogledd',
      'Four new lives from the last age of the princes: Goronwy ab Ednyfed, steward of Llywelyn ap Gruffudd; Morgan ap Maredudd, who led Glamorgan in the rising of 1294; John of Wales, the Franciscan go-between of 1282; and Einion Offeiriad, of the first grammar of the Welsh poets; and two great gardens of north Wales: Portmeirion, Clough Williams-Ellis’s village beside a castle of the princes of Gwynedd, and Bodnant Garden in the Conwy valley.',
      'Pedwar bywyd newydd o oes olaf y tywysogion: Goronwy ab Ednyfed, distain Llywelyn ap Gruffudd; Morgan ap Maredudd, a arweiniodd Forgannwg yng ngwrthryfel 1294; Siôn o Gymru, y cyfryngwr Ffransisgaidd yn 1282; ac Einion Offeiriad, o ramadeg cyntaf beirdd Cymru; a dwy o erddi mawr gogledd Cymru: Portmeirion, pentref Clough Williams-Ellis wrth gastell tywysogion Gwynedd, a Gardd Bodnant yn nyffryn Conwy.', 'person-morgan-ap-maredudd.html'),
@@ -6194,6 +6198,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-29|person-ceidio.html": ['people/ceidio', 'people/saints-of-ceredigion', 'people/nidan', 'people/cyndeyrn-ab-cyngar', 'people/cadfan'],
     '2026-12-28|person-morgan-ap-maredudd.html': ['people/goronwy-ab-ednyfed', 'people/morgan-ap-maredudd', 'people/john-of-wales', 'people/einion-offeiriad', 'places/portmeirion', 'places/bodnant'],
     "2026-12-28|text-hedd-wyn-war.html": ['texts/hedd-wyn-war', 'texts/hedd-wyn-englynion', 'texts/hedd-wyn-trawsfynydd', 'texts/hedd-wyn-yr-arwr', 'texts/t-gwynn-jones-gwlad', 'texts/t-gwynn-jones-love-brittany', 'texts/john-morris-jones-cymru-heine', 'texts/john-morris-jones-omar'],
     "2026-12-28|place-llandough-pillar-cross-and-the-penarth-cross.html": ['places/carved-stones-of-court-herbert-llanmihangel-and-tarren-deusant', 'places/llandough-pillar-cross-and-the-penarth-cross', 'places/holy-wells-of-strata-florida-and-ystrad-meurig'],

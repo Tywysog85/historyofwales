@@ -112,7 +112,7 @@ CITES = {
         short=("Future Generations Commissioner", "Comisiynydd Cenedlaethau’r Dyfodol"), t="Wales, where well-being isn’t just a buzz word, it’s the law",
         by=("Future Generations Commissioner for Wales", "Comisiynydd Cenedlaethau’r Dyfodol Cymru"),
         note=("“Wales became the first country in the world to legislate in the interests of future generations in 2015”; Nikhil Seth, then a UN Assistant Secretary General, said: “What Wales is doing today, the world will do tomorrow”; money that would have gone on a motorway through a nature reserve went to sustainable travel instead, and the new curriculum has the Act at its core.",
-              "Cymru oedd y wlad gyntaf yn y byd i ddeddfu er budd cenedlaethau’r dyfodol, yn 2015; meddai Nikhil Seth, Is-Ysgrifennydd Cyffredinol Cynorthwyol y Cenhedloedd Unedig ar y pryd: yr hyn y mae Cymru’n ei wneud heddiw, bydd y byd yn ei wneud yfory; aeth arian a fyddai wedi mynd ar draffordd drwy warchodfa natur at deithio cynaliadwy yn lle hynny, ac mae’r Ddeddf wrth galon y cwricwlwm newydd."),
+              "Cymru oedd y wlad gyntaf yn y byd i ddeddfu er budd cenedlaethau’r dyfodol, yn 2015; meddai Nikhil Seth, Ysgrifennydd Cyffredinol Cynorthwyol y Cenhedloedd Unedig ar y pryd: yr hyn y mae Cymru’n ei wneud heddiw, bydd y byd yn ei wneud yfory; aeth arian a fyddai wedi mynd ar draffordd drwy warchodfa natur at deithio cynaliadwy yn lle hynny, ac mae’r Ddeddf wrth galon y cwricwlwm newydd."),
         url="https://futuregenerations.wales/news/wales-where-well-being-isnt-just-a-buzz-word-its-the-law-reflects-on-seven-years-of-its-world-leading-future-generations-act/", lang="en"),
     "tb-euro-442": dict(
         short=("FourFourTwo", "FourFourTwo"), t="Wales 3 Belgium 1: Robson-Kanu, Vokes seal thrilling quarter-final triumph",
@@ -440,7 +440,7 @@ LONG["The Future Generations Act"] = dict(
         "Mae cyrff cyhoeddus i weithio mewn pum ffordd: meddwl yn yr hirdymor, atal problemau, cydgysylltu, cydweithio a chynnwys pobl.[[cite:g39-leg-wfg5,g39-fgc-act]]",
         "!! portrait",
         "## Yr hyn y mae Cymru’n ei wneud heddiw",
-        "Meddai Nikhil Seth, Is-Ysgrifennydd Cyffredinol Cynorthwyol y Cenhedloedd Unedig ar y pryd: “Yr hyn y mae Cymru’n ei wneud heddiw, bydd y byd yn ei wneud yfory.”[[cite:tb-fg-commissioner]]",
+        "Meddai Nikhil Seth, Ysgrifennydd Cyffredinol Cynorthwyol y Cenhedloedd Unedig ar y pryd: “Yr hyn y mae Cymru’n ei wneud heddiw, bydd y byd yn ei wneud yfory.”[[cite:tb-fg-commissioner]]",
         "Aeth arian a fyddai wedi mynd ar draffordd drwy warchodfa natur at deithio cynaliadwy yn lle hynny, ac mae’r Ddeddf wrth galon y cwricwlwm newydd i’r ysgolion.[[cite:tb-fg-commissioner]]",
     ],
     refs=[FUTUREGEN, FG_SITE],
