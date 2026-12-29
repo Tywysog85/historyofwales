@@ -10,5 +10,5 @@ BRIEF = {
                    homeLocation=["Ludlow", "Harlech Castle"],
                    events=[("Battle of Bryn Glas", "1402-06-22", "Pilleth"),
                            ("Letter to the people of Radnor and Presteigne", "1402-12-13", "Maelienydd"),
-                           ("The Tripartite Indenture", "1405-02-28", "Bangor")])),
+                           ("The Tripartite Indenture", "1405-02-28", None)])),
 }
