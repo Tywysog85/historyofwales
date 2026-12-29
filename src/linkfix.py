@@ -5,6 +5,8 @@ Applied to every built page in build.py, so one line here mends the link on ever
   English one (s2-... in English is c4-... in Welsh), so the Welsh links made from biography.wales addresses 404.
 - MOVED: a page that moved, or a copy kept by the Internet Archive (web.archive.org) when the page itself has gone.
 - GONE: nothing left anywhere: the link is taken off and the words of the source stay.
+- OFF_SITES: a whole website switched off for now (hacked, say): no page links to it, in either language, and every
+  source keeps its name and notes. The addresses stay in src/, so deleting the line here puts every link back.
 First list made 23 Nov 2026 from the report of 20 Nov (124 broken). To mend more, add lines here.
 """
 import re
@@ -179,9 +181,23 @@ GONE = [
     "https://www.storipowys.org.uk/merged-treasures/pryce-jones-and-britains-first-mail-order-company",
 ]
 
+OFF_SITES = [
+    # Hacked: 35 of the 36 pages the site links to say "HACKED BY ..." (checked 29 Dec 2026; list in notes/links-off.md).
+    "welsh-sports-hall-of-fame.wales",
+]
+
+_OFF = re.compile(r'<a\b([^>]*?)\s+href="(?:https?:)?//(?:[a-z0-9-]+\.)*(?:' + "|".join(re.escape(s) for s in OFF_SITES)
+                  + r')(?=[/:?#"])[^"]*"[^>]*>(.*?)</a>', re.S | re.I) if OFF_SITES else None
+_CLASS = re.compile(r'\sclass="[^"]*"')
 _MOVED = re.compile(r"(?<![0-9]/)(?:" + "|".join(re.escape(u) for u in sorted(MOVED, key=len, reverse=True)) + ")")
 _DWB = re.compile(r"(bywgraffiadur\.cymru/article/)([a-z0-9]+-[A-Z0-9]+-[A-Z0-9]+-\d+)(?![A-Za-z0-9-])")
 _GONE = [re.compile(r'<a\b[^>]*\bhref="' + re.escape(u) + r'"[^>]*>(.*?)</a>', re.S) for u in GONE]
+
+
+def _unlink(m):
+    """The source's words without its link; the class stays, so it looks and counts as the same source."""
+    c = _CLASS.search(m.group(1))
+    return f"<span{c.group(0) if c else ''}>" + m.group(2).replace(" ↗", "").replace("↗", "") + "</span>"
 
 
 def fix(text):
@@ -196,4 +212,6 @@ def fix(text):
     for u, rx in zip(GONE, _GONE):
         if u in text:
             text = rx.sub(lambda m: m.group(1).replace(" ↗", "").replace("↗", ""), text)
+    if _OFF and any(s in text for s in OFF_SITES):
+        text = _OFF.sub(_unlink, text)
     return text
