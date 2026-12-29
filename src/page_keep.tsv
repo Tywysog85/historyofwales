@@ -3203,7 +3203,6 @@ cy/pobl/lloyd-george	7121	38	0	0	1	315	33	1	36	41
 cy/pobl/lluan	3228	14	0	0	1	137	13	1	15	18
 cy/pobl/lludd	4072	35	0	0	5	91	73	1	19	6
 cy/pobl/llwchaiarn	5947	26	7	0	1	210	9	1	32	19
-cy/pobl/llwyd-ap-iwan	4101	20	0	0	1	209	16	1	27	24
 cy/pobl/llwyd-fab-cil-coed	4560	34	0	0	5	121	70	1	20	11
 cy/pobl/llwyddog	3157	19	3	0	1	135	9	1	17	17
 cy/pobl/llygad-gwr	3781	23	0	0	4	183	15	1	29	18
@@ -6873,7 +6872,6 @@ en/people/lloyd-george	7532	38	0	0	1	315	33	1	36	41
 en/people/lluan	3527	14	0	0	1	137	13	1	15	18
 en/people/lludd	4384	35	0	0	5	91	73	1	19	6
 en/people/llwchaiarn	6381	26	7	0	1	210	9	1	32	19
-en/people/llwyd-ap-iwan	4373	20	0	0	1	209	16	1	27	24
 en/people/llwyd-fab-cil-coed	4866	34	0	0	5	121	70	1	20	11
 en/people/llwyddog	3345	19	3	0	1	135	9	1	17	17
 en/people/llygad-gwr	4335	23	0	0	4	183	15	1	29	18
@@ -8784,3 +8782,7 @@ en/visit/stdavids	1727	29	0	0	0	0	26	1	0	0
 en/visit/teifi	1768	29	0	0	0	0	26	1	0	0
 en/visit/tywi	1866	29	0	0	0	0	26	1	0	0
 en/visit/valleys	2185	33	0	0	0	0	29	1	0	0
+cy/erthyglau/ww-price-aberdare	5344	27	0	0	0	302	7	1	67	18
+cy/pobl/llwyd-ap-iwan	7741	33	0	0	1	393	16	1	51	43
+en/long-reads/ww-price-aberdare	5640	27	0	0	0	302	7	1	67	18
+en/people/llwyd-ap-iwan	8116	33	0	0	1	393	16	1	51	43

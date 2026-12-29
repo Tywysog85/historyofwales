@@ -379,7 +379,7 @@ TOWNS = {
     "Pan orffennwyd hi yn 1756, pont William Edwards oedd y bont garreg un bwa hiraf ym Mhrydain. Ysgrifennwyd yr anthem yma yn 1856.", ["person-william-edwards.html", "person-evan-james.html", "story-llanwonno.html", "story-albion-colliery-cilfynydd-1894.html"]),
   T("Aberdare", "Aberdâr", "where the river Dâr meets the Cynon", "lle mae afon Dâr yn cwrdd â’r Cynon",
     "A coal town that became the Athens of Wales for its chapels, choirs and Welsh press. In 1900 it helped elect Keir Hardie, one of the first two Labour MPs.",
-    "Tref lo a ddaeth yn Athen Cymru am ei chapeli, ei chorau a’i gwasg Gymraeg. Yn 1900 helpodd i ethol Keir Hardie, un o’r ddau AS Llafur cyntaf.", []),
+    "Tref lo a ddaeth yn Athen Cymru am ei chapeli, ei chorau a’i gwasg Gymraeg. Yn 1900 helpodd i ethol Keir Hardie, un o’r ddau AS Llafur cyntaf.", ["story-ww-price-aberdare.html"]),
   T("Tonypandy", "Tonypandy", "the lea of the fulling mill (ton + pandy)", "ton y pandy",
     "The Cambrian Combine strike and riots of 1910 made its name known across Britain.",
     "Gwnaeth streic a therfysgoedd y Cambrian Combine yn 1910 ei henw’n hysbys drwy Brydain.", ["place-tonypandy.html"]),

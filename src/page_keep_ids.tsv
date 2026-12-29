@@ -2683,7 +2683,6 @@ cy/pobl/lloyd-george	p435f3048 pe83e5383 s02c4ba99 s119cf12b s155aeb4f s3010fc7f
 cy/pobl/lluan	s13c4ca9e s3860d09d s48706193 s9589bc82 sa14e9cd7 sa89d25eb sac616dad sbfc8a8c4 sf99069c9
 cy/pobl/lludd	pe15f3887 s1bb9cf14 s3794e6ea s77b8ddae scdf8d7d7 se5103ca5
 cy/pobl/llwchaiarn	s004794f6 s08319e38 s220cc936 s2267fe93 s436c5e76 s5258f579 s69922443 s6d6fb163 s7479c201 s74e9192b sa121116b sbe2bcbae sc82c37d0 sd5b53f7b se621dd39 sfb47c6c8
-cy/pobl/llwyd-ap-iwan	p580f49d0 s254ccc2b s2ff2ae1a s3fea1aa0 s4384d41c s4f04672a s73d8f8e8 s75b858f8 s959738f5 sb089b24d sd24a8c92 sd7dbc341 sd81966ef sdd30e6e3 sf9d956c9
 cy/pobl/llwyd-fab-cil-coed	pc8b7f570 s07da2ef7 s6755428f s67ecc4b6 s6f282b84 s70f41c04 s77f5a3ee s8535526a s95dcd063
 cy/pobl/llwyddog	s16cbb297 s51fd3254 s5b4f092a s9cbd2084 sbb556f20 sdfd9a637
 cy/pobl/llygad-gwr	p4d040a9d s432a4384 s5751dea6 s63755b9a s8a4abb00 s92e397d3 sb27e5704 sb83d0047 sd778093e se84b2e5e sebf330c2 sf889ad5f
@@ -5835,7 +5834,6 @@ en/people/lloyd-george	p435f3048 pe83e5383 s02c4ba99 s119cf12b s155aeb4f s3010fc
 en/people/lluan	s13c4ca9e s3860d09d s48706193 s9589bc82 sa14e9cd7 sa89d25eb sac616dad sbfc8a8c4 sf99069c9
 en/people/lludd	pe15f3887 s1bb9cf14 s3794e6ea s77b8ddae scdf8d7d7 se5103ca5
 en/people/llwchaiarn	s004794f6 s08319e38 s220cc936 s2267fe93 s436c5e76 s5258f579 s69922443 s6d6fb163 s7479c201 s74e9192b sa121116b sbe2bcbae sc82c37d0 sd5b53f7b se621dd39 sfb47c6c8
-en/people/llwyd-ap-iwan	p580f49d0 s254ccc2b s2ff2ae1a s3fea1aa0 s4384d41c s4f04672a s73d8f8e8 s75b858f8 s959738f5 sb089b24d sd24a8c92 sd7dbc341 sd81966ef sdd30e6e3 sf9d956c9
 en/people/llwyd-fab-cil-coed	pc8b7f570 s07da2ef7 s6755428f s67ecc4b6 s6f282b84 s70f41c04 s77f5a3ee s8535526a s95dcd063
 en/people/llwyddog	s16cbb297 s51fd3254 s5b4f092a s9cbd2084 sbb556f20 sdfd9a637
 en/people/llygad-gwr	p4d040a9d s432a4384 s5751dea6 s63755b9a s8a4abb00 s92e397d3 sb27e5704 sb83d0047 sd778093e se84b2e5e sebf330c2 sf889ad5f
@@ -7702,3 +7700,7 @@ en/trails/women	s04f39dd0 s2a2a607b s31ba629c s60a2833a s6d607a4b s8c5b57b4 s919
 en/trails/world	s4313adb9 s446139ce s60c047c3 s6f68b6fb s7beef24c s8a668143 s94731b5e sa0af1b53 scfeb573f sf15dfe11
 en/visit/conwy	s0aedd74c s120a5582 s1af8a939 s1ded1a78 s1f92458f s3e2f21bf s42ae74b1 s6c5ec5c7 s6e4b569b s6e9bac5d sa2b7d21c safa429cd sd07b6259 sef53720c
 en/visit/gwent	s07020dff s1543de78 s24498568 s57676018 s6a2dd4f1 s765231cc sa098b4f5 sa2fbb3b9 sa34f5699 saf2fba28 sc30978d7 sdd206f7c se0fbfe41 se72cc03e sff6f8782
+cy/erthyglau/ww-price-aberdare	p1f9dd716 p5ed5a2be s0ba6a5f0 s216ebd13 s2228bc53 s3b60d611 s3c767fcf s4dd6374a s6ece2eaa sc47db30f sdbf27eff se1378224 sed4b134a sf4f734ed sf70a34ad
+cy/pobl/llwyd-ap-iwan	p580f49d0 s0326419e s05e77e58 s06989812 s254ccc2b s2ff2ae1a s342a86b3 s3fea1aa0 s4384d41c s44d9c34d s47c43a72 s4e05da78 s4f04672a s5dbab9da s6b81303b s73d8f8e8 s73e9855f s75b858f8 s82fcf95f s8e9ceb31 s959738f5 sa04ae1a6 sb089b24d sb666f913 sd24a8c92 sd7dbc341 sd81966ef sdd30e6e3 sdfc1012a se05be0bf sf54da059 sf9d956c9 sfdaa5f7e
+en/long-reads/ww-price-aberdare	p1f9dd716 p5ed5a2be s0ba6a5f0 s216ebd13 s2228bc53 s3b60d611 s3c767fcf s4dd6374a s6ece2eaa sc47db30f sdbf27eff se1378224 sed4b134a sf4f734ed sf70a34ad
+en/people/llwyd-ap-iwan	p580f49d0 s0326419e s05e77e58 s06989812 s254ccc2b s2ff2ae1a s342a86b3 s3fea1aa0 s4384d41c s44d9c34d s47c43a72 s4e05da78 s4f04672a s5dbab9da s6b81303b s73d8f8e8 s73e9855f s75b858f8 s82fcf95f s8e9ceb31 s959738f5 sa04ae1a6 sb089b24d sb666f913 sd24a8c92 sd7dbc341 sd81966ef sdd30e6e3 sdfc1012a se05be0bf sf54da059 sf9d956c9 sfdaa5f7e

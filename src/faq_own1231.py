@@ -1,0 +1,25 @@
+"""FAQ for the 31 December own page (src/lr_ww_price_aberdare.py)."""
+FAQ = {
+    "story-ww-price-aberdare.html": [
+        ("Who was W. W. Price?",
+         "Watkin William Price, known as ‘W. W.’, was a schoolmaster and the great historian of Aberdare and the Cynon Valley. He taught in the valley’s schools for more than thirty years and spent almost his whole life gathering the history and biography of his district and county.",
+         "Pwy oedd W. W. Price?",
+         "Ysgolfeistr a hanesydd mawr Aberdâr a Chwm Cynon oedd Watkin William Price, a adwaenid fel ‘W. W.’. Bu’n dysgu yn ysgolion y cwm am fwy na deng mlynedd ar hugain a threuliodd bron ei oes gyfan yn casglu hanes a bywgraffiad ei ardal a’i sir."),
+        ("When and where was he born, and when did he die?",
+         "He was born on 4 September 1873 at 261 Cardiff Road, Aberaman, Aberdare, the son of Watkin and Sarah Price, a Cymraeg-speaking family from Breconshire. His father was a collier. He died on 31 December 1967, aged 94, leaving four sons and a daughter.",
+         "Pryd a ble y’i ganed, a phryd y bu farw?",
+         "Fe’i ganed ar 4 Medi 1873 yn 261 Cardiff Road, Aberaman, Aberdâr, yn fab i Watkin a Sarah Price, teulu Cymraeg ei iaith o Sir Frycheiniog. Glöwr oedd ei dad. Bu farw ar 31 Rhagfyr 1967, yn 94 oed, gan adael pedwar mab a merch."),
+        ("What is the W. W. Price index?",
+         "It is an index of some 40,000 cards on people of Wales, past and present, which he wrote out over his lifetime. The cards are at the National Library of Wales, and photocopies bound into thirty volumes can be read at Aberdare Central Library. For many people of the Cynon Valley it is the only reference that exists.",
+         "Beth yw mynegai W. W. Price?",
+         "Mynegai o ryw 40,000 o gardiau ar bobl Cymru, ddoe a heddiw, a ysgrifennodd dros ei oes. Mae’r cardiau yn Llyfrgell Genedlaethol Cymru, a gellir darllen llungopïau wedi’u rhwymo’n ddeg cyfrol ar hugain yn Llyfrgell Ganolog Aberdâr. I lawer o bobl Cwm Cynon dyma’r unig gyfeirlyfr sy’n bod."),
+        ("What did he save of the valley’s past?",
+         "He rescued a unique volume of drawings made in 1827 and 1828 by the nieces of Anthony Bacon II, showing the countryside of east Glamorgan before industry, and between 1941 and 1943 he copied by hand many hundreds of pages of the district’s mining deeds. The Cynon Valley Museum names the artists as Emma, Helen and Lucy Bacon, who stayed at Aberaman.",
+         "Beth a achubodd o hanes y cwm?",
+         "Achubodd gyfrol unigryw o luniau a wnaed yn 1827 ac 1828 gan nithoedd Anthony Bacon II, yn dangos cefn gwlad dwyrain Morgannwg cyn dyfodiad diwydiant, a rhwng 1941 ac 1943 copïodd â llaw gannoedd lawer o dudalennau o weithredoedd glofeydd yr ardal. Mae Amgueddfa Cwm Cynon yn enwi’r arlunwyr fel Emma, Helen a Lucy Bacon, a arhosai yn Aberaman."),
+        ("Why was he called ‘Bob Owen of the South’?",
+         "The Dictionary of Welsh Biography records that he was sometimes known by that name, and points its readers to the life of Bob Owen of Croesor, the quarry clerk who built an enormous library and became a serious researcher, an important genealogist and an authority on the history of the Welsh in America. Both men were given honorary MA degrees by the University of Wales; W. W. Price received his in 1952. He also wrote thirty articles for the Dictionary of Welsh Biography, among them the lives of Evan James and James James, the makers of Hen Wlad fy Nhadau.",
+         "Pam y’i gelwid yn ‘Bob Owen y De’?",
+         "Mae’r Bywgraffiadur Cymreig yn cofnodi y’i gelwid weithiau wrth yr enw hwnnw, ac yn cyfeirio ei ddarllenwyr at fywyd Bob Owen, Croesor, y clerc chwarel a gasglodd lyfrgell enfawr ac a ddaeth yn ymchwilydd o ddifrif, yn achyddwr pwysig ac yn awdurdod ar hanes y Cymry yn America. Cafodd y ddau radd MA er anrhydedd gan Brifysgol Cymru; cafodd W. W. Price ei radd ef yn 1952. Ysgrifennodd hefyd ddeg erthygl ar hugain i’r Bywgraffiadur Cymreig, yn eu plith fywydau Evan James a James James, crewyr Hen Wlad fy Nhadau."),
+    ],
+}

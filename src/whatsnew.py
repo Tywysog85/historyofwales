@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-29", "W. W. Price, the Aberdare Schoolmaster Who Saved a Valley’s Past", "W. W. Price, yr Ysgolfeistr a Achubodd Hanes Cwm Cynon",
+     "A new long read: the collier’s son from Aberaman who taught the Cynon Valley for thirty years, rescued the Bacon sisters’ drawings of 1827–28, wrote the lives of the makers of Hen Wlad fy Nhadau and left an index of 40,000 cards on the people of Wales.",
+     "Erthygl newydd: mab y glöwr o Aberaman a fu’n dysgu yng Nghwm Cynon am ddeng mlynedd ar hugain, a achubodd luniau’r chwiorydd Bacon o 1827–28, a ysgrifennodd fywydau crewyr Hen Wlad fy Nhadau ac a adawodd fynegai o 40,000 o gardiau ar bobl Cymru.",
+     "story-ww-price-aberdare.html"),
+    ('2026-12-29', 'Llwyd ap Iwan: the Page Has Grown', 'Llwyd ap Iwan: Mae’r Dudalen wedi Tyfu',
+     'The surveyor of the Wladfa, killed at Nant y Pysgod on 29 December 1909: the road to Cwm Hyfryd with John Daniel Evans, his letters home to Bala from 1889 to 1905, his marriage to Myfanwy Ruffydd, the debate over a move to South Africa after the floods, his home in the Andes, and the stone that marks where he fell.',
+     'Tirfesurydd y Wladfa, a laddwyd yn Nant y Pysgod ar 29 Rhagfyr 1909: y ffordd i Gwm Hyfryd gyda John Daniel Evans, ei lythyrau adref i’r Bala o 1889 hyd 1905, ei briodas â Myfanwy Ruffydd, y ddadl am symud i Dde Affrica wedi’r llifogydd, ei gartref yn yr Andes, a’r garreg sy’n nodi’r fan lle syrthiodd.',
+     'person-llwyd-ap-iwan.html'),
     ("2026-12-29", "New Page: Edmund Mortimer, the Lord Who Joined Owain Glyndŵr", "Tudalen Newydd: Edmund Mortimer, yr Arglwydd a Ymunodd ag Owain Glyndŵr",
      "He led an army against Owain in June 1402, was captured at Bryn Glas, married Catrin Glyndŵr before the year was out, and stood by Wales until he died in the siege of Harlech.",
      "Arweiniodd fyddin yn erbyn Owain ym mis Mehefin 1402, fe’i daliwyd ym Mryn Glas, priododd Gatrin Glyndŵr cyn diwedd y flwyddyn, a safodd dros Gymru hyd ei farw yng ngwarchae Harlech.",
