@@ -95,7 +95,7 @@ LONG["ioan-gruffudd"] = dict(
         "## Obo a chân",
         "Daeth yn oböydd a chanwr medrus, a chystadlodd yn yr Eisteddfod Genedlaethol. “Rhoddodd cystadlu mewn eisteddfodau yng Nghymru, gan gynnwys yr Eisteddfod Genedlaethol, hyder mawr i mi,” meddai, “sydd wedi bod o les mawr i mi yn fy ngyrfa.”[[cite:g67-indy-igru,g67-bbc-igru-druid]]",
         "## Pobol y Cwm",
-        "Dechreuodd actio gyda ffilm BBC Cymru Austin yn 1986, ac o 1987 i 1994 bu yn Pobol y Cwm. Yn ddeunaw aeth i RADA, a helpodd rhan yn Hedda Gabler yn ei flwyddyn olaf iddo ennill rhan Jeremy yn Poldark.[[cite:g67-bbcw-igru,g67-indy-igru]]",
+        "Dechreuodd actio gyda ffilm BBC Cymru Austin yn 1986, ac o 1987 i 1994 bu yn Pobol y Cwm. Yn ddeunaw aeth i RADA, a bu rhan yn Hedda Gabler yn ei flwyddyn olaf o gymorth iddo ennill rhan Jeremy yn Poldark.[[cite:g67-bbcw-igru,g67-indy-igru]]",
         "## Titanic a Hornblower",
         "Chwaraeodd y Pumed Swyddog Harold Lowe yn Titanic, ac o 1998 arweiniodd Hornblower, fel arwr llyngesol ifanc C. S. Forester. Bu’n Pip yn Great Expectations, ac yn y ffilm Gymraeg Solomon a Gaenor chwaraeodd y brif ran.[[cite:g67-bbcw-igru]]",
         "## Hollywood",
@@ -316,7 +316,7 @@ LONG["katherine-jenkins"] = dict(
         "## Singing for others",
         "At the sixtieth anniversary of VE Day in Trafalgar Square she sang “We’ll Meet Again” with Dame Vera Lynn, who passed the mantle of forces’ sweetheart to her. She sang at the tsunami relief concert in the Millennium Stadium and at Live 8 in Germany, and at Christmas 2005 she sang to about 8,000 troops at Basra, many of them from Wales.[[cite:g67-bbc-kjnk-troops,g67-bbc-kjnk-basra]]",
         "## Thirteen number ones",
-        "Classic FM named her the best-selling classical artist of the past twenty-five years, and on 30 May 2019 Guiding Light became her thirteenth number one on the classical albums chart, a Guinness world record for a woman; Cinema Paradiso, with a duet with Luke Evans, made it fourteen. In September 2022 she was the first to record the new national anthem, God Save the King, for BBC Radio 4.[[cite:g67-gwr-kjnk,g67-udm-kjnk,g67-indy-kjnk-gstk]]",
+        "Classic FM named her the best-selling classical artist of the past twenty-five years, and on 30 May 2019 Guiding Light became her thirteenth number one on the UK’s Official Classical Artist Albums Chart, a Guinness world record for a woman; Cinema Paradiso, with a duet with Luke Evans, made it fourteen. In September 2022 she was the first to record the new national anthem, God Save the King, for BBC Radio 4.[[cite:g67-gwr-kjnk,g67-udm-kjnk,g67-indy-kjnk-gstk]]",
     ],
     cy=[
         "Dechreuodd Katherine Jenkins, y mezzo-soprano o Gastell-nedd, ganu yn yr eglwys, cafodd ei henwi’n ferch gôr y flwyddyn Cymru, a daeth yn artist clasurol a werthodd fwyaf yn y DU y ganrif hon. Fel masgot tîm rygbi Cymru mae wedi canu yng ngemau Cymru yn Stadiwm y Mileniwm.[[cite:g67-bbc-kjnk-2023,g67-bbc-kjnk-2005,g67-guardian-kjnk]]",
@@ -334,7 +334,7 @@ LONG["katherine-jenkins"] = dict(
         "## Canu i eraill",
         "Ar drigain mlwyddiant Diwrnod VE yn Sgwâr Trafalgar canodd “We’ll Meet Again” gyda’r Fonesig Vera Lynn, a drosglwyddodd fantell cariad y lluoedd arfog iddi. Canodd yng nghyngerdd y tsunami yn Stadiwm y Mileniwm ac yn Live 8 yn yr Almaen, ac adeg Nadolig 2005 canodd i tua 8,000 o filwyr yn Basra, llawer ohonynt o Gymru.[[cite:g67-bbc-kjnk-troops,g67-bbc-kjnk-basra]]",
         "## Tri ar ddeg yn rhif un",
-        "Enwodd Classic FM hi’n artist clasurol a werthodd fwyaf yn y pum mlynedd ar hugain blaenorol, ac ar 30 Mai 2019 daeth Guiding Light yn drydydd rhif un ar ddeg iddi ar siart albymau clasurol, record byd Guinness i fenyw; gwnaeth Cinema Paradiso, gyda deuawd gyda Luke Evans, hi’n bedwar ar ddeg. Ym Medi 2022 hi oedd y gyntaf i recordio’r anthem genedlaethol newydd, God Save the King, i BBC Radio 4.[[cite:g67-gwr-kjnk,g67-udm-kjnk,g67-indy-kjnk-gstk]]",
+        "Enwodd Classic FM hi’n artist clasurol a werthodd fwyaf yn y pum mlynedd ar hugain blaenorol, ac ar 30 Mai 2019 daeth Guiding Light yn drydydd rhif un ar ddeg iddi ar Siart Albymau Artistiaid Clasurol Swyddogol y DU, record byd Guinness i fenyw. Cinema Paradiso, sy’n cynnwys deuawd â Luke Evans, oedd ei phedwerydd albwm ar ddeg i gyrraedd brig y siart. Ym Medi 2022 hi oedd y gyntaf i recordio’r anthem genedlaethol newydd, God Save the King, i BBC Radio 4.[[cite:g67-gwr-kjnk,g67-udm-kjnk,g67-indy-kjnk-gstk]]",
     ],
     refs=[ENCYC],
 )

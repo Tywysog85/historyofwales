@@ -1977,7 +1977,7 @@ def same_time_section(p):
     row = same_time(p)
     if not row:
         return ""
-    lead = bi(f"In order of birth, with {p[3]} among them.", f"Yn nhrefn eu geni, gyda {_llaes(p[4])} yn eu plith.")
+    lead = bi(f"In order of birth, with {p[3]} among them.", f"Yn nhrefn eu geni, {"gydag" if p[4][:1] in "AEIOUWYÂÊÎÔÛŴŶ" else "gyda"} {_llaes(p[4])} yn eu plith.")
     return section(f'<div class="same-time"><p class="st-lead">{lead}</p><div class="st-row">{"".join(time_chip(x, x[0] == p[0]) for x in row)}</div></div>',
                    "Lived at the same time", "Yn fyw yr un pryd")
 
@@ -7379,7 +7379,7 @@ def castles_page():
     legend = "".join(f'<li style="--gc:{g["col"]}"><i></i><span>{bi(g["en"], g["cy"])}</span><small>{bi(g["sumEn"], g["sumCy"])}</small></li>' for g in CS.GROUPS)
     tool = (f'<div class="cm-tools">'
             f'<div class="cm-search"><label class="sr-only" for="cm-q">{bi("Find a castle", "Chwilio am gastell")}</label>'
-            f'<input id="cm-q" type="search" autocomplete="off" placeholder="Find a castle…" data-ph-cy="Chwilio am gastell…" data-ph-en="Find a castle…">'
+            f'<input id="cm-q" type="search" autocomplete="off" placeholder="Find a castle…‖Chwilio am gastell…" data-ph-cy="Chwilio am gastell…" data-ph-en="Find a castle…">'
             f'<ul id="cm-res" class="cm-res" role="listbox" hidden></ul></div>'
             f'<div class="cm-btns"><button type="button" class="btn" id="cm-near">{bi("Castles near me", "Cestyll yn agos ataf")}</button>'
             f'<button type="button" class="btn ghost" id="cm-rand">{bi("Surprise me", "Synnwch fi")}</button></div>'

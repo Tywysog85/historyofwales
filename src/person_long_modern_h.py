@@ -296,7 +296,7 @@ LONG["dannie-abse"] = dict(
         "## The Presence",
         "After his wife Joan was killed in a car accident in 2005 he wrote The Presence (2007), a memoir of the year that followed. It won Wales Book of the Year in 2008. His collection Running Late won the Roland Mathias prize, and his last novel, The Strange Case of Dr Simmonds and Dr Glas, was nominated for the Booker Prize in 2002.[[cite:g56-guardian-abse,g56-indep-joanabse,g56-bbccy-abse,g56-poetryfoundation-abse]]",
         "## Remembered",
-        "Dannie Abse died on 28 September 2014, aged ninety-one, and a last collection, Ask the Moon, was due to appear the following year. On 9 April 2015 a tree was dedicated to him in the memorial garden at Cardiff City Stadium, with a plaque honouring his lifelong support of the Bluebirds.[[cite:g56-guardian-abse,g56-walesonline-abse]]",
+        "Dannie Abse died on 28 September 2014, aged ninety-one. Hutchinson published his final collection, Ask the Moon: New and Collected Poems 1948–2014, in 2014. On 9 April 2015 a tree was dedicated to him in the memorial garden at Cardiff City Stadium, with a plaque honouring his lifelong support of the Bluebirds.[[cite:g56-guardian-abse,g56-walesonline-abse]]",
     "-> story-leslie-hardman-belsen.html | Leslie Hardman of Glynneath, the first Jewish chaplain at Belsen",
     ],
     cy=[
@@ -321,7 +321,7 @@ LONG["dannie-abse"] = dict(
         "## The Presence",
         "Wedi i’w wraig Joan gael ei lladd mewn damwain car yn 2005 ysgrifennodd The Presence (2007), atgofion o’r flwyddyn a ddilynodd. Enillodd Lyfr y Flwyddyn Cymru yn 2008. Enillodd ei gasgliad Running Late wobr Roland Mathias, ac enwebwyd ei nofel olaf, The Strange Case of Dr Simmonds and Dr Glas, am Wobr Booker yn 2002.[[cite:g56-guardian-abse,g56-indep-joanabse,g56-bbccy-abse,g56-poetryfoundation-abse]]",
         "## Ei gofio",
-        "Bu farw Dannie Abse ar 28 Medi 2014, yn 91 oed, ac roedd casgliad olaf, Ask the Moon, i ymddangos y flwyddyn wedyn. Ar 9 Ebrill 2015 cysegrwyd coeden iddo yng ngardd goffa Stadiwm Dinas Caerdydd, gyda phlac yn anrhydeddu ei gefnogaeth oes i’r Adar Gleision.[[cite:g56-guardian-abse,g56-walesonline-abse]]",
+        "Bu farw Dannie Abse ar 28 Medi 2014, yn 91 oed. Cyhoeddodd Hutchinson ei gasgliad olaf, Ask the Moon: New and Collected Poems 1948–2014, yn 2014. Ar 9 Ebrill 2015 cysegrwyd coeden iddo yng ngardd goffa Stadiwm Dinas Caerdydd, gyda phlac yn anrhydeddu ei gefnogaeth oes i’r Adar Gleision.[[cite:g56-guardian-abse,g56-walesonline-abse]]",
     "-> story-leslie-hardman-belsen.html | Leslie Hardman o Lyn-nedd, y caplan Iddewig cyntaf yn Belsen",
     ],
     refs=[ENCYC],

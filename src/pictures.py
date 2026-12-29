@@ -1314,8 +1314,10 @@ def _bi(en, cy):
     return f'<span class="l-en" lang="en">{en}</span><span class="l-cy" lang="cy">{cy}</span>'
 
 
-def credit(ref):
+def credit(ref, own=None):
     p = _parse(ref)
+    if own:
+        p["en"], p["cy"] = own
     who = _esc(p["by"]) if p["by"] else ""
     lic = f'<a href="{_esc(p["licu"])}" target="_blank" rel="noopener license">{_esc(p["lic"])}</a>' if p["lic"] else ""
     bits = ", ".join(x for x in (who, lic) if x)
@@ -1324,8 +1326,10 @@ def credit(ref):
             f'{" · " + bits if bits else ""} · <a href="{COMMONS}File:{_q(p["file"].replace(" ", "_"), safe="")}" target="_blank" rel="noopener">Wikimedia Commons</a></p>')
 
 
-def hero_img(ref, frame=False):
+def hero_img(ref, frame=False, own=None):
     p = _parse(ref)
+    if own:
+        p["en"], p["cy"] = own
     real = SH.size(p["src"])
     if real:
         p["w"], p["h"] = real
@@ -1367,6 +1371,13 @@ _ART = re.compile(r'<div class="hero-art">.*?</svg></div>', re.S)
 _ILL = re.compile(r'<svg class="ill"[^>]*>.*?</svg>', re.S)
 
 
+# A picture shared by two pages can carry its own caption on one of them: page: (English, Cymraeg)
+CAPTION = {
+    "story-first-post-bus-llanidloes.html": ("The Old Market Hall in Llanidloes, the town where Britain’s Post Bus service began on 20 February 1967",
+                                             "Yr Hen Neuadd Farchnad yn Llanidloes, y dref lle dechreuodd gwasanaeth Bws Post Prydain ar 20 Chwefror 1967"),
+}
+
+
 def dress(path, era, html):
     """Put the page's picture at the top of the page, in place of the drawn scene, with its credit."""
     m = _HDR.search(html)
@@ -1388,7 +1399,8 @@ def dress(path, era, html):
     if not ref:
         MISSING.append(path)
         return html
-    pic = hero_img(ref, frame=framed(path, ref))
+    cred = credit(ref, CAPTION.get(path))
+    pic = hero_img(ref, frame=framed(path, ref), own=CAPTION.get(path))
     pic, cut, frame = pic.partition('<img class="hero-frame')
     frame = cut + frame
     pic = f'<div class="hero-art{" framed" if frame else ""}">{pic}</div>'
@@ -1400,9 +1412,9 @@ def dress(path, era, html):
     k = seg.rfind("</div>")
     if frame:   # the picture stands beside the words with its details straight under it (Ifan, 22 December 2026)
         w = seg.index('<div class="wrap">') + len('<div class="wrap">')
-        seg = f'{seg[:w]}<div class="hero-words">{seg[w:k]}</div><div class="hero-fig">{frame}{credit(ref)}</div>{seg[k:]}'
+        seg = f'{seg[:w]}<div class="hero-words">{seg[w:k]}</div><div class="hero-fig">{frame}{cred}</div>{seg[k:]}'
     else:
-        seg = seg[:k] + credit(ref) + seg[k:]
+        seg = seg[:k] + cred + seg[k:]
     return html[:m.start()] + seg + html[end:]
 
 

@@ -9,8 +9,8 @@ from people2a import P
 
 PEOPLE = [
  P("goronwy-ab-ednyfed", "medieval", "died 1268", "Goronwy ab Ednyfed", "Goronwy ab Ednyfed", "Steward of Gwynedd", "Distain Gwynedd", "", "rulers",
-   "Son of Ednyfed Fychan and steward of Gwynedd to Llywelyn ap Gruffudd, who witnessed the Treaty of Pipton and the Peace of Montgomery and from whom came the Tudors of Penmynydd.",
-   "Mab Ednyfed Fychan a distain Gwynedd i Lywelyn ap Gruffudd, a dystiodd Gytundeb Pipton a Heddwch Trefaldwyn ac y daeth Tuduriaid Penmynydd ohono.",
+   "Goronwy ab Ednyfed served Llywelyn ap Gruffudd as steward of Gwynedd. He witnessed the treaties of Pipton and Montgomery and was an ancestor of the Tudors of Penmynydd.",
+   "Bu Goronwy ab Ednyfed yn ddistain Gwynedd i Lywelyn ap Gruffudd. Bu’n dyst i Gytundeb Pipton a Heddwch Trefaldwyn ac yn hynafiad i Duduriaid Penmynydd.",
    ["Goronwy was a son of Ednyfed Fychan, steward of Llywelyn the Great, and of Gwenllian, daughter of the Lord Rhys. He followed his father as steward, distain, of Gwynedd, was constantly with Llywelyn ap Gruffudd, and set his name to the great agreements of the prince’s rise, from the pact with the Scots to the Peace of Montgomery in 1267.",
     "He died on 17 October 1268, and the chronicle called him illustrious in arms, generous, wise in council and upright. Bleddyn Fardd mourned him as the buttress of Gwynedd. Through his son Tudur Hen his line ran to Penmynydd, to Owain Tudur and to Henry VII."],
    ["Roedd Goronwy yn fab i Ednyfed Fychan, distain Llywelyn Fawr, ac i Wenllian, merch yr Arglwydd Rhys. Dilynodd ei dad yn ddistain Gwynedd, roedd gyda Llywelyn ap Gruffudd yn wastadol, a rhoes ei enw wrth gytundebau mawr twf y tywysog, o’r cytundeb â’r Albanwyr hyd Heddwch Trefaldwyn yn 1267.",

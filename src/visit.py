@@ -33,6 +33,7 @@ ENTRY = {
     "ticket": ("Paid entry: see the official page for prices", "Tâl mynediad: gweler y dudalen swyddogol am brisiau"),
     "daylight": ("Free entry during reasonable daylight hours. The steep path from the small car park can take up to 20 minutes on foot.", "Mynediad am ddim yn ystod oriau golau dydd rhesymol. Gall y daith gerdded i fyny’r llwybr serth o’r maes parcio bach gymryd hyd at 20 munud."),
     "open": ("Open land: free, at any reasonable time", "Tir agored: am ddim, ar unrhyw adeg resymol"),
+    "openday": ("Open land: free, all year during reasonable daylight hours", "Tir agored: am ddim, drwy’r flwyddyn yn ystod oriau rhesymol o olau dydd"),
     "paths": ("Free on public rights of way", "Am ddim ar hawliau tramwy cyhoeddus"),
     "check": ("Check local access arrangements before visiting.", "Gwiriwch y trefniadau mynediad lleol cyn ymweld."),
     "outside": ("Private land: see it from the road or public footpath", "Tir preifat: gwelwch ef o’r ffordd neu’r llwybr cyhoeddus"),
@@ -178,7 +179,7 @@ VISIT = {
     "dinlligwy": V("cadw", CADW + "din-lligwy-hut-group", "", "free",
                    note=("Off the A5025 about a mile north of Llanallgo; Capel Lligwy and the Lligwy tomb are a few minutes’ walk.", "Oddi ar yr A5025 tua milltir i’r gogledd o Lanallgo; mae Capel Lligwy a siambr Lligwy ychydig funudau o gerdded.")),
     "llanmelin": V("cadw", CADW + "llanmelin-wood-hillfort", "NP16 6LN", "free"),
-    "caerytwr": V("cadw", CADW + "caer-y-twr", "", "open",
+    "caerytwr": V("cadw", CADW + "caer-y-twr", "", "openday",
                   note=("A climb to the summit of Holyhead Mountain from the South Stack road.", "Dringfa i gopa Mynydd Twr o ffordd Ynys Lawd.")),
     "tymawr": V("cadw", CADW + "holyhead-mountain-hut-circles", "LL65 1YH", "free"),
     "caerdrewyn": V("private", "", "", "outside"),
@@ -429,10 +430,10 @@ VISIT = {
     "plas-yn-rhiw": V("nt", "", "", "check",
                       note=("On the hillside some two-thirds of a mile east-north-east of Rhiw, just off the road down to Porth Neigwl, in the community of Aberdaron. The National Trust cares for the house, so check its arrangements for the season before you go.", "Ar y llethr rhyw ddwy ran o dair o filltir i’r dwyrain-ogledd-ddwyrain o’r Rhiw, ychydig oddi ar y ffordd i lawr i Borth Neigwl, yng nghymuned Aberdaron. Mae’r Ymddiriedolaeth Genedlaethol yn gofalu am y tŷ, felly gwiriwch ei threfniadau am y tymor cyn mynd.")),
     # day 16 (28 December 2026), from the Coflein and Cadw records in _research/day16/ (no visit address in those files)
-    "portmeirion": V(("Portmeirion village", "pentref Portmeirion"), "", "", "check",
-                     note=("On the peninsula south-west of Penrhyndeudraeth, on the north side of the Traeth Bach estuary near Porthmadog in Gwynedd. Check the village’s own arrangements for visiting before you go.", "Ar y penrhyn i’r de-orllewin o Benrhyndeudraeth, ar ochr ogleddol aber y Traeth Bach ger Porthmadog yng Ngwynedd. Gwiriwch drefniadau’r pentref ei hun ar gyfer ymweld cyn mynd.")),
-    "bodnant": V("nt", "", "", "check",
-                 note=("On the east side of the Conwy valley above Tal-y-cafn, in the community of Llansanffraid Glan Conwy; the National Trust car park is on the east side of the Eglwysbach road. Check the arrangements for the season before you go.", "Ar ochr ddwyreiniol dyffryn Conwy uwchben Tal-y-cafn, yng nghymuned Llansanffraid Glan Conwy; mae maes parcio’r Ymddiriedolaeth Genedlaethol ar ochr ddwyreiniol ffordd Eglwys-bach. Gwiriwch y trefniadau am y tymor cyn mynd.")),
+    "portmeirion": V(("Portmeirion village", "pentref Portmeirion"), "https://portmeirion.wales/visit/plan-your-visit/opening-times", "LL48 6ER", "ticket",
+                     note=("On the peninsula south-west of Penrhyndeudraeth, on the north side of the Traeth Bach estuary near Porthmadog in Gwynedd. Day visitors need a ticket, bought in advance or at the toll booth on arrival. The car park is free, and only guide and assistance dogs are admitted.", "Ar y penrhyn i’r de-orllewin o Benrhyndeudraeth, ar ochr ogleddol aber y Traeth Bach ger Porthmadog yng Ngwynedd. Mae angen tocyn ar ymwelwyr dydd, ymlaen llaw neu wrth y tollborth ar ôl cyrraedd. Mae’r maes parcio am ddim, a dim ond cŵn tywys a chŵn cymorth a ganiateir.")),
+    "bodnant": V("nt", NT + "bodnant-garden", "LL28 5RE", "ticket",
+                 note=("On the east side of the Conwy valley above Tal-y-cafn, in the community of Llansanffraid Glan Conwy; the National Trust car park is on the east side of the Eglwysbach road, and some of its spaces are on a slope.", "Ar ochr ddwyreiniol dyffryn Conwy uwchben Tal-y-cafn, yng nghymuned Llansanffraid Glan Conwy; mae maes parcio’r Ymddiriedolaeth Genedlaethol ar ochr ddwyreiniol ffordd Eglwys-bach, ac mae rhai o’i fannau parcio ar lethr.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)

@@ -20,9 +20,9 @@ FAQ = {
          "Beth yw’r Gwyllt?",
          "Yr ardd goetir i’r gorllewin o’r pentref, ar ran ddeheuol y penrhyn. Mae ei phlannu cyntaf o binwydd, conwydd eraill a rhododendronau yn dyddio o tua 1850, ac ar ddechrau’r ugeinfed ganrif casglodd ei pherchennog Caton Haigh fathau lled-wydn ac egsotig, rhai newydd eu cyflwyno o Tsieina. Mae Cadw yn cyfrif ei chasgliad rhododendronau’n rhagorol."),
         ("Is Portmeirion a protected site?",
-         "Yes. Cadw registers its village gardens and the Gwyllt at Grade II* (register PGW(Gd)29(GWY), designated 1 February 2022), and many of its buildings are listed, among them the Town Hall, whose Hercules Hall from Emral Hall in Flintshire is Grade I. The national record is Coflein NPRN 28697.",
+         "Yes. Cadw registers the village gardens and the Gwyllt at Grade II* (PGW(Gd)29(GWY), designated 1 February 2022). Many of the buildings are listed, including the Grade I Town Hall, whose Hercules Hall, with its Jacobean plaster ceiling, came from Emral Hall in Flintshire. The Coflein record for the village is NPRN 28697.",
          "Ydy Portmeirion yn safle gwarchodedig?",
-         "Ydy. Mae Cadw yn cofrestru gerddi’r pentref a’r Gwyllt yn Radd II* (cofrestr PGW(Gd)29(GWY), dynodwyd 1 Chwefror 2022), ac mae llawer o’i adeiladau’n rhestredig, yn eu plith Neuadd y Dref, y mae ei Neuadd Hercules o Neuadd Emral yn sir y Fflint yn Radd I. Y cofnod cenedlaethol yw Coflein NPRN 28697."),
+         "Ydy. Mae Cadw yn cofrestru gerddi’r pentref a’r Gwyllt yn Radd II* (PGW(Gd)29(GWY), dynodwyd 1 Chwefror 2022). Mae llawer o’r adeiladau wedi’u rhestru, gan gynnwys Neuadd y Dref ar Radd I; o Neuadd Emral yn sir y Fflint y daeth ei Neuadd Hercules a’i nenfwd plastr Iagobeaidd. Rhif Coflein y pentref yw NPRN 28697."),
     ],
     "place-bodnant.html": [
         ("Where is Bodnant Garden?",
@@ -42,8 +42,8 @@ FAQ = {
          "Beth yw’r Pin Mill yn Bodnant?",
          "Tŷ gardd neu borthordy a godwyd tua 1730 yn Woodchester yn swydd Gaerloyw. Prynodd yr ail Arglwydd Aberconwy ef pan oedd yn adfail, ei dynnu i lawr a’i ailgodi yn Bodnant yn 1938–39 yn bafiliwn ar ben Teras y Gamlas."),
         ("Why is Bodnant famous for rhododendrons?",
-         "Henry Duncan McLaren brought rhododendrons to the garden, first in the Quarry Garden with Himalayan varieties, then began to hybridise them and went on raising new varieties all his life. The many hybrids raised at Bodnant are among the things Cadw names in registering the garden at Grade I.",
+         "Henry Duncan McLaren brought rhododendrons to the garden, first in the Quarry Garden with Himalayan varieties, then began to hybridise them with his head gardener, Frederick Puddle, and went on raising new varieties all his life. The many hybrids raised at Bodnant are among the things Cadw names in registering the garden at Grade I.",
          "Pam mae Bodnant yn enwog am rododendronau?",
-         "Daeth Henry Duncan McLaren â rhododendronau i’r ardd, yn gyntaf yng Ngardd y Chwarel â mathau o’r Himalaya, yna dechreuodd eu croesfridio a dal ati i fagu mathau newydd ar hyd ei oes. Mae’r croesiadau niferus a fagwyd yn Bodnant ymhlith y pethau y mae Cadw yn eu henwi wrth gofrestru’r ardd yn Radd I."),
+         "Daeth Henry Duncan McLaren â rhododendronau i’r ardd, yn gyntaf yng Ngardd y Chwarel â mathau o’r Himalaya, yna dechreuodd eu croesfridio gyda’i brif arddwr, Frederick Puddle, a dal ati i fagu mathau newydd ar hyd ei oes. Mae’r croesiadau niferus a fagwyd yn Bodnant ymhlith y pethau y mae Cadw yn eu henwi wrth gofrestru’r ardd yn Radd I."),
     ],
 }

@@ -101,7 +101,7 @@ LONG["david-thomas-iron"] = dict(
     ],
     cy=[
         "Mab fferm o Gwm Nedd oedd David Thomas, a wnaeth haearn â glo carreg a’r chwyth poeth ar raddfa waith yn Ynyscedwyn yng Nghwm Tawe yn 1837. Yna aeth â’r dull dros yr Iwerydd, codi’r ffwrnais haearn glo carreg barhaol gyntaf yn yr Unol Daleithiau, a dod yn un o feistri haearn mawr y byd. Ym Mhennsylvania galwent ef yn Dad Thomas.[[cite:pi-dthomas-dwb,g47-pa-dthomas]]",
-        "|| Ganed | 3 Tachwedd 1794, fferm Ty-llwyd, Llangatwg-nedd-Nedd",
+        "|| Ganed | 3 Tachwedd 1794, fferm Ty-llwyd, Llangatwg, ger Castell-nedd",
         "|| Haearn glo carreg ar raddfa waith | Ynyscedwyn, Ystradgynlais, 1837",
         "|| I America | Mehefin 1839, i Gwm Lehigh, Pennsylvania",
         "|| Ffwrnais gyntaf America | Catasauqua, 4 Gorffennaf 1840",

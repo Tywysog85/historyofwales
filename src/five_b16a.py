@@ -227,7 +227,7 @@ ADD['person:dic-aberdaron'] = dict(
         '## Cyfeillion ar y ffordd',
         'O’r pentref pysgotwyr hwnnw yr aeth Dic allan i’r byd, a lle bynnag yr âi sylwai gwŷr dysgedig arno. Yr hanes llawn cyntaf o’i fywyd yw cofiant a argraffwyd yn Llundain yn 1822, fel y gallai unrhyw elw ohono ddarparu ar ei gyfer, a William Rathbone, William Stanley Roscoe a gwŷr eraill o Lerpwl yn derbyn y tanysgrifiadau.[[cite:f16a-roscoe]]',
         'Dywed iddo ddysgu darllen y Beibl yn Gymraeg tua naw oed, dan addysg ei fam a’i frawd iau.[[cite:f16a-roscoe]]',
-        'Tua 1804 hwyliodd gyda’i dad mewn cwch bach i Lerpwl, a’i neges gyntaf yno oedd chwilio am siop lyfrau. Rhoddodd rhai a’i cyfarfu arian a llyfrau iddo, yn eu plith Fyrsil a cherdd Blair, The Grave.[[cite:f16a-roscoe]]',
+        'Tua 1804 hwyliodd gyda’i dad mewn cwch bach i Lerpwl, a’i neges gyntaf yno oedd chwilio am siop lyfrau. Rhoddodd rhai a gyfarfu ag ef arian a llyfrau iddo, yn eu plith Fyrsil a cherdd Blair, The Grave.[[cite:f16a-roscoe]]',
         'Ym Mangor daeth i sylw Dr William Cleaver, yr esgob, a welodd mor brin oedd ei ddysg, a’i ddilladu a rhoi iddo lyfrau gwerthfawr, yn eu plith Destament Groeg Robert Stephens a geiriadur Groeg Schrevelius. O Fangor aeth i fyw gyda’r Parch. John Williams yn Nhreffos ym Môn, lle bu am tua hanner blwyddyn, yn astudio Groeg yn bennaf.[[cite:f16a-roscoe]]',
         'Ym Môn cyfarfu â rhai ffoaduriaid o Ffrainc, a roes iddo ramadeg o’u hiaith, a chyda’u cymorth dysgodd nid yn unig ddarllen Ffrangeg ond ei siarad ag acen dda. Ymhen amser siaradai Eidaleg hefyd, a’r ddwy yn rhwydd iawn.[[cite:f16a-roscoe]]',
         '## Hebraeg yn Dover',
