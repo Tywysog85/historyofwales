@@ -11,6 +11,22 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-29", "Risca, the Town Below Twmbarlwm", "Rhisga, y Dref dan Dwmbarlwm",
+     "A new ten-minute page on Risca: the church on the site of a Roman building, the Crumlin Arm of the Monmouthshire Canal, John Frost’s Chartists on the march in 1839, the Black Vein explosion of 1860, Moriah chapel and its worship in Cymraeg, and the Tredegar Grounds.",
+     "Tudalen deg munud newydd am Risga: yr eglwys ar safle adeilad Rhufeinig, Cangen Crymlyn o Gamlas Sir Fynwy, Siartwyr John Frost ar eu taith yn 1839, ffrwydrad y Black Vein yn 1860, capel Moriah a’i addoliad yn Gymraeg, a Gerddi Tredegar.",
+     "town-risca.html"),
+    ("2026-12-29", "Abertillery, Where the Tyleri Meets the Ebbw Fach", "Abertyleri, lle mae’r Tyleri’n Cwrdd ag Ebwy Fach",
+     "A new ten-minute page on Abertillery: the old parish of Aberystruth, the Blaenau Gwent chapel of 1715, Edmund Jones and his history of the parish, the tinplate works of 1846, the collieries of Cwmtillery, Rose Heyworth, Vivian and Six Bells, and the war memorial of 1926.",
+     "Tudalen deg munud newydd am Abertyleri: hen blwyf Aberystruth, capel Blaenau Gwent o 1715, Edmund Jones a’i hanes y plwyf, gwaith tunplat 1846, glofeydd Cwmtyleri, Rose Heyworth, Vivian a Six Bells, a chofeb ryfel 1926.",
+     "town-abertillery.html"),
+    ("2026-12-29", "Glynneath, the Town at the Head of the Vale of Neath", "Glyn-nedd, y Dref ym Mhen Cwm Nedd",
+     "A new ten-minute page on Glynneath: the Roman road over the hill, the Williams family of Aberpergwm, their bard Dafydd Nicolas, Maria Jane Williams and her Ancient National Airs of Gwent and Morgannwg (1844), the Neath Canal of 1795, Brunel’s Pontwalby viaduct, and the coal, silica and chapels of the town.",
+     "Tudalen deg munud newydd am Lyn-nedd: y ffordd Rufeinig dros y bryn, teulu Williams Aberpergwm, eu bardd Dafydd Nicolas, Maria Jane Williams a’i Ancient National Airs of Gwent and Morgannwg (1844), Camlas Nedd 1795, traphont Pontwalby Brunel, a glo, silica a chapeli’r dref.",
+     "town-glynneath.html"),
+    ("2026-12-29", "Pencoed, the Middle Hamlet of Coychurch", "Pen-coed, Treflan Ganol Llangrallo",
+     "A new ten-minute page on Pencoed: the great church of St Crallo at Coychurch, Ilid and Llanilid, Thomas Richards and his Welsh dictionary of 1753, the squire’s house at Tregroes that became a college, Salem chapel of the Methodist revival, the railway of 1850 and the National Eisteddfod of 1998.",
+     "Tudalen deg munud newydd am Ben-coed: eglwys fawr Sant Crallo yn Llangrallo, Ilid a Llanilid, Thomas Richards a’i eiriadur Cymraeg yn 1753, tŷ’r sgweier yn Nhre-groes a ddaeth yn goleg, capel Salem y diwygiad Methodistaidd, rheilffordd 1850 ac Eisteddfod Genedlaethol 1998.",
+     "town-pencoed.html"),
     ("2026-12-28", 'A Steward, a Rebel, a Friar and a Grammarian, and Two Great Gardens of the North', 'Distain, Gwrthryfelwr, Brawd a Gramadegydd, a Dwy Ardd Fawr yn y Gogledd',
      'Four new lives from the last age of the princes: Goronwy ab Ednyfed, steward of Llywelyn ap Gruffudd; Morgan ap Maredudd, who led Glamorgan in the rising of 1294; John of Wales, the Franciscan go-between of 1282; and Einion Offeiriad, of the first grammar of the Welsh poets; and two great gardens of north Wales: Portmeirion, Clough Williams-Ellis’s village beside a castle of the princes of Gwynedd, and Bodnant Garden in the Conwy valley.',
      'Pedwar bywyd newydd o oes olaf y tywysogion: Goronwy ab Ednyfed, distain Llywelyn ap Gruffudd; Morgan ap Maredudd, a arweiniodd Forgannwg yng ngwrthryfel 1294; Siôn o Gymru, y cyfryngwr Ffransisgaidd yn 1282; ac Einion Offeiriad, o ramadeg cyntaf beirdd Cymru; a dwy o erddi mawr gogledd Cymru: Portmeirion, pentref Clough Williams-Ellis wrth gastell tywysogion Gwynedd, a Gardd Bodnant yn nyffryn Conwy.', 'person-morgan-ap-maredudd.html'),

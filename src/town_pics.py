@@ -747,4 +747,12 @@ EXTRA.update({
         'Gibea, the chapel of the Independents in Upper Brynamman', 'Gibea, capel yr Annibynwyr ym Mrynaman Uchaf'),
     'Cwmgwili school - geograph.org.uk - 1174014.jpg': ('Deborah Tilley', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0',
         'The old stone school at Cwmgwili, between Cross Hands and Capel Hendre', 'Hen ysgol garreg Cwmgwili, rhwng Cross Hands a Chapel Hendre'),
+    'Looking over Risca (geograph 4840366).jpg': ('Robin Drayton', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0',
+        'Risca from Danygraig cemetery, with the Ebbw valley bypass and Twmbarlwm beyond', 'Rhisga o fynwent Danygraig, a ffordd osgoi cwm Ebwy a Thwmbarlwm y tu hwnt'),
+    'Grays Colliery, Abertillery (4641438).jpg': ('Martin Ridley Collection', 'Public domain', 'https://creativecommons.org/publicdomain/mark/1.0/',
+        'Gray’s Colliery, Abertillery, about 1905, with the terraces climbing the valley side', 'Glofa Gray, Abertyleri, tua 1905, a’r terasau’n dringo ochr y cwm'),
+    'Grade II* listed Church of St Cadoc, Glynneath - geograph.org.uk - 2585919.jpg': ('Jaggery', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0',
+        'St Cadoc’s Church at Aberpergwm, Glynneath, rebuilt in 1808–9 for the Williams family', 'Eglwys Sant Cadog, Aberpergwm, Glyn-nedd, a ailadeiladwyd yn 1808–9 i deulu Williams'),
+    'Salem Chapel, Pencoed - geograph.org.uk - 2267937.jpg': ('Jaggery', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0',
+        'Salem Chapel, Pencoed', 'Capel Salem, Pencoed'),
 })
