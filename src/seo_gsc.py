@@ -6523,3 +6523,11 @@ DCT1229B = {"town-glynneath.html": "Glyn-nedd ym mhen Cwm Nedd: teulu Williams A
 assert all(len(v) <= 65 for v in list(TT1229B.values()) + list(TCT1229B.values()))
 assert all(len(v) <= 160 for v in list(DT1229B.values()) + list(DCT1229B.values()))
 T.update(TT1229B); TC.update(TCT1229B); D.update(DT1229B); DC.update(DCT1229B)
+# Dominic Dale, new sport page (29 December 2026; src/person_long_sport_dominic_dale.py)
+TDD = {"person-dominic-dale.html": "Dominic Dale, the Spaceman: Grand Prix 1997 and Shanghai 2007"}
+TCDD = {"person-dominic-dale.html": "Dominic Dale, y Spaceman: Grand Prix 1997 a Meistri Shanghai 2007"}
+DDD = {"person-dominic-dale.html": "The Neath snooker player who won the 1997 Grand Prix at 100–1 and the 2007 Shanghai Masters in an all-Welsh final, then became a voice of the game."}
+DCDD = {"person-dominic-dale.html": "Y chwaraewr snwcer o Gastell-nedd a enillodd y Grand Prix yn 1997 ar 100–1 a Meistri Shanghai yn 2007 mewn rownd derfynol Gymreig."}
+assert all(len(v) <= 65 for v in list(TDD.values()) + list(TCDD.values()))
+assert all(len(v) <= 160 for v in list(DDD.values()) + list(DCDD.values()))
+T.update(TDD); TC.update(TCDD); D.update(DDD); DC.update(DCDD)
