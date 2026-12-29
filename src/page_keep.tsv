@@ -2679,7 +2679,7 @@ cy/pobl/brynach	5827	32	0	0	5	217	32	1	31	23
 cy/pobl/buddug	7671	32	0	0	5	351	23	1	37	46
 cy/pobl/bugi	5624	22	0	0	1	263	13	1	25	36
 cy/pobl/cadell-ap-rhodri	9642	28	0	0	3	361	53	1	35	51
-cy/pobl/cadfan	7430	35	0	0	5	261	34	1	30	33
+cy/pobl/cadfan	7699	35	0	0	5	270	34	1	31	34
 cy/pobl/cadfarch	4471	19	1	0	1	219	14	1	33	23
 cy/pobl/cado	7294	24	0	0	1	287	16	1	29	38
 cy/pobl/cadog	7798	49	0	0	6	208	119	1	21	28
@@ -2714,7 +2714,7 @@ cy/pobl/caw-o-brydyn	8993	32	0	0	7	361	45	1	36	49
 cy/pobl/cawrdaf	6081	30	4	0	1	223	16	1	35	23
 cy/pobl/cayo-evans	6482	31	0	0	7	254	24	1	34	30
 cy/pobl/cedwyn	3272	15	0	0	1	156	13	1	16	21
-cy/pobl/ceidio	4672	14	0	0	1	248	7	1	26	34
+cy/pobl/ceidio	4865	14	0	0	1	257	7	1	27	35
 cy/pobl/ceinwen	5277	25	1	0	1	201	9	1	36	17
 cy/pobl/ceiriog	5797	26	1	0	1	253	19	1	40	25
 cy/pobl/celer	2984	22	3	0	1	119	9	1	21	10
@@ -2766,7 +2766,7 @@ cy/pobl/cynbryd	3517	16	1	0	1	134	10	1	17	16
 cy/pobl/cynddelw	9688	31	0	0	4	305	33	1	31	40
 cy/pobl/cynddylig	3459	15	2	0	1	159	10	1	16	22
 cy/pobl/cyndeyrn	5196	33	0	0	4	160	60	1	15	23
-cy/pobl/cyndeyrn-ab-cyngar	3126	16	1	0	1	131	14	1	14	17
+cy/pobl/cyndeyrn-ab-cyngar	3360	16	1	0	1	144	14	1	15	19
 cy/pobl/cynfarch-oer	7104	32	0	0	4	289	49	1	36	35
 cy/pobl/cynfelyn	5891	37	0	0	4	262	12	1	40	26
 cy/pobl/cynfelyn-ab-bleiddud	2935	19	1	0	1	132	13	1	25	10
@@ -3302,7 +3302,7 @@ cy/pobl/nennius	6844	52	0	0	13	75	104	1	15	5
 cy/pobl/nest	9167	43	0	0	6	318	72	1	30	45
 cy/pobl/neville-southall	3918	21	0	0	1	250	24	1	25	36
 cy/pobl/nicole-cooke	6793	24	0	0	1	471	27	1	61	53
-cy/pobl/nidan	2847	19	1	0	1	88	10	1	16	8
+cy/pobl/nidan	3074	19	1	0	1	97	10	1	17	9
 cy/pobl/noethon	2926	16	1	0	1	90	14	1	12	10
 cy/pobl/non	4011	25	0	0	5	141	32	1	19	16
 cy/pobl/nudd-hael	7775	31	0	0	7	341	52	1	40	42
@@ -3425,7 +3425,7 @@ cy/pobl/saeran	3255	19	2	0	1	116	10	1	15	13
 cy/pobl/saints-of-anglesey	7064	27	3	0	1	320	14	1	33	42
 cy/pobl/saints-of-brycheiniog	9128	26	0	0	1	387	10	1	32	57
 cy/pobl/saints-of-cardiff-and-gwent	7231	31	1	0	1	287	10	1	32	36
-cy/pobl/saints-of-ceredigion	6067	21	1	0	1	257	14	1	29	33
+cy/pobl/saints-of-ceredigion	6317	21	1	0	1	266	14	1	30	34
 cy/pobl/saints-of-dyffryn-clwyd	6588	28	1	0	1	256	11	1	31	31
 cy/pobl/saints-of-gower-and-glamorgan	8508	23	1	0	1	415	13	1	35	61
 cy/pobl/saints-of-llandeilo-fawr	6506	25	0	0	1	256	10	1	27	33
@@ -6337,7 +6337,7 @@ en/people/brynach	6373	32	0	0	5	220	32	1	32	23
 en/people/buddug	8156	32	0	0	5	351	23	1	37	46
 en/people/bugi	6398	22	0	0	1	263	13	1	25	36
 en/people/cadell-ap-rhodri	10334	28	0	0	3	361	53	1	35	51
-en/people/cadfan	7805	35	0	0	5	261	34	1	30	33
+en/people/cadfan	8084	35	0	0	5	270	34	1	31	34
 en/people/cadfarch	4783	19	1	0	1	219	14	1	33	23
 en/people/cado	7991	24	0	0	1	287	16	1	29	38
 en/people/cadog	8314	49	0	0	6	208	119	1	21	28
@@ -6372,7 +6372,7 @@ en/people/caw-o-brydyn	9840	32	0	0	7	361	45	1	36	49
 en/people/cawrdaf	6526	30	4	0	1	223	16	1	35	23
 en/people/cayo-evans	6636	31	0	0	7	254	24	1	34	30
 en/people/cedwyn	3572	15	0	0	1	156	13	1	16	21
-en/people/ceidio	5040	14	0	0	1	248	7	1	26	34
+en/people/ceidio	5264	14	0	0	1	257	7	1	27	35
 en/people/ceinwen	5459	25	1	0	1	201	9	1	36	17
 en/people/ceiriog	6345	26	1	0	1	253	19	1	40	25
 en/people/celer	3222	22	3	0	1	119	9	1	21	10
@@ -6424,7 +6424,7 @@ en/people/cynbryd	3721	16	1	0	1	134	10	1	17	16
 en/people/cynddelw	10929	31	0	0	4	305	33	1	31	40
 en/people/cynddylig	3667	15	2	0	1	159	10	1	16	22
 en/people/cyndeyrn	5490	33	0	0	4	160	60	1	15	23
-en/people/cyndeyrn-ab-cyngar	3309	16	1	0	1	131	14	1	14	17
+en/people/cyndeyrn-ab-cyngar	3551	16	1	0	1	144	14	1	15	19
 en/people/cynfarch-oer	8002	32	0	0	4	289	49	1	36	35
 en/people/cynfelyn	6173	37	0	0	4	262	12	1	40	26
 en/people/cynfelyn-ab-bleiddud	3177	19	1	0	1	132	13	1	25	10
@@ -6960,7 +6960,7 @@ en/people/nennius	7475	52	0	0	13	75	104	1	15	5
 en/people/nest	9893	43	0	0	6	318	72	1	30	45
 en/people/neville-southall	3945	21	0	0	1	250	24	1	25	36
 en/people/nicole-cooke	6768	24	0	0	1	471	27	1	61	53
-en/people/nidan	3058	19	1	0	1	88	10	1	16	8
+en/people/nidan	3303	19	1	0	1	97	10	1	17	9
 en/people/noethon	3172	16	1	0	1	90	14	1	12	10
 en/people/non	4256	25	0	0	5	141	32	1	19	16
 en/people/nudd-hael	8580	31	0	0	7	341	52	1	40	42
@@ -7083,7 +7083,7 @@ en/people/saeran	3480	19	2	0	1	116	10	1	15	13
 en/people/saints-of-anglesey	7524	27	3	0	1	320	14	1	33	42
 en/people/saints-of-brycheiniog	9762	26	0	0	1	387	10	1	32	57
 en/people/saints-of-cardiff-and-gwent	7986	31	1	0	1	287	10	1	32	36
-en/people/saints-of-ceredigion	6438	21	1	0	1	257	14	1	29	33
+en/people/saints-of-ceredigion	6705	21	1	0	1	266	14	1	30	34
 en/people/saints-of-dyffryn-clwyd	7031	28	1	0	1	256	11	1	31	31
 en/people/saints-of-gower-and-glamorgan	9440	23	1	0	1	415	13	1	35	61
 en/people/saints-of-llandeilo-fawr	6933	25	0	0	1	256	10	1	27	33
