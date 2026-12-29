@@ -38,6 +38,15 @@ GENERIC = {"town-bridgend.html": r"Ogmore|Ogwr|Glamorgan|Morgannwg|Coity|Coety|P
            "town-bethesda.html": r"Ogwen|Penrhyn|Llandygai|Llandegai|Bangor|Caernarfon|Arfon|quarry|quarrymen|chwarel|chwarelwyr",}
 # ...and towns not to link when the story is plainly about their namesake (whole-site audit, 16 Dec 2026, H04): Llanelli
 # (Llanelly) parish by Gilwern in Breconshire; Clydach by Gilwern or Clydach Vale in the Rhondda, not Clydach on the Tawe
+def wrong_mortimer(h, before, after, para):
+    """Many Mortimers were called Edmund: the lord of Wigmore of 1282, two earls of March, and Owain Glyndŵr's son-in-law
+    (1376–1409), the only one with a page. The name opens that page only in a paragraph about Glyndŵr's war (29 Dec 2026)."""
+    return h == "person-edmund-mortimer.html" and bool(
+        not re.search(r"Glynd|Owain|Owen|Harlech|Pilleth|Pyllalai|Mhyllalai|Bryn Glas|\b140\d", para) or re.search(r"\b12[789]\d\b|Giffard|Peckham|Aberedw", para)
+        or re.search(r"(?:young|ifanc)\s+$", before)
+        or re.match(r"(?:[’']s father|,?\s+(?:the present |y |third |3rd |trydydd |5th |5ed )*(?:earl of|iarll y|lord of Usk|arglwydd Bryn))", after, re.I))
+
+
 NOT_IF = {"town-llanelli.html": r"Gilwern|Llanelly|Clydach Gorge|Ceunant Clydach",
           # John Jones the astronomer is not John Jones, Shoni Sguborfawr of the Rebecca Riots (story-shoni-and-dai.html, 22 Dec 2026)
           "person-john-jones-seryddwr.html": r"Sguborfawr|Rebecca|Beca",
@@ -236,6 +245,8 @@ def _sub(part, lang, own, seen, rx, names, ctx=""):
         if names[m.group(1)][3] == "person" and _in_longer(m):   # "David Jones" inside "John David Jones" is another man
             return m.group(0)
         if h in GENERIC and not re.search(GENERIC[h], _ART[0]):
+            return m.group(0)
+        if wrong_mortimer(h, m.string[:m.start()], m.string[m.end():m.end() + 40], ctx or m.string):
             return m.group(0)
         if h in NOT_IF and re.search(NOT_IF[h], _ART[0]):
             return m.group(0)

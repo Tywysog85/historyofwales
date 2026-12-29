@@ -213,7 +213,7 @@ P_CY = _own([
 ])
 
 STORY = dict(id="elizabeth-mortimer-usk", era="medieval", art="castle", mins=11, figs=FIGS, people=[], places=[],
-  links=[("place-usk-castle.html", "Usk Castle", "Castell Brynbuga"), ("person-catrin-glyndwr.html", "Catrin Glyndŵr", "Catrin Glyndŵr")],
+  links=[("place-usk-castle.html", "Usk Castle", "Castell Brynbuga"), ("person-catrin-glyndwr.html", "Catrin Glyndŵr", "Catrin Glyndŵr"), ("person-edmund-mortimer.html", "Edmund Mortimer", "Edmund Mortimer")],
   en=TITLE, cy=TITLE_CY,
   sumEn="Elizabeth Mortimer was born at Usk in 1371, of the line of Llywelyn the Great. Her husband was Hotspur, and her brother married Owain Glyndŵr’s daughter. After Shrewsbury the king ordered her arrest, and Shakespeare made her Lady Percy, the Kate who listens to the Welsh song.",
   sumCy="Ym Mrynbuga yn 1371 y ganed Elizabeth Mortimer, o linach Llywelyn Fawr. Hotspur oedd ei gŵr, a phriododd ei brawd ferch Owain Glyndŵr. Wedi Amwythig gorchmynnodd y brenin ei dal, a gwnaeth Shakespeare hi’n Arglwyddes Percy, y Kate sy’n gwrando ar y gân Gymraeg.",

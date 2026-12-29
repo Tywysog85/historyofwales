@@ -382,7 +382,7 @@ cy/digwyddiadau/back-at-the-world-cup	6592	27	0	0	2	393	11	1	52	42
 cy/digwyddiadau/barclodiad-y-gawres	2753	27	0	0	4	91	11	1	19	6
 cy/digwyddiadau/barry-docks-open	5778	41	0	0	3	293	14	1	49	26
 cy/digwyddiadau/barti-ddu	3127	28	0	0	3	150	11	1	29	12
-cy/digwyddiadau/battle-of-bryn-glas	6079	41	0	0	3	272	11	1	39	30
+cy/digwyddiadau/battle-of-bryn-glas	6116	43	0	0	3	272	12	1	39	30
 cy/digwyddiadau/battle-of-chester	6322	29	0	0	4	339	12	1	38	45
 cy/digwyddiadau/battle-of-mynydd-carn	7855	32	0	0	4	430	14	1	57	52
 cy/digwyddiadau/battle-of-st-fagans	3113	27	0	0	3	131	13	1	21	11
@@ -670,8 +670,6 @@ cy/digwyddiadau/the-first-million-pound-cheque	7721	38	0	0	4	450	13	1	52	56
 cy/digwyddiadau/the-first-old-age-pensions	7304	29	0	0	4	314	13	1	53	29
 cy/digwyddiadau/the-first-railway-locomotive	6352	32	0	0	4	376	15	1	56	40
 cy/digwyddiadau/the-first-welsh-book	5214	32	0	0	3	264	14	1	45	26
-cy/digwyddiadau/the-first-welsh-dictionary	6869	28	0	0	3	362	13	1	52	38
-cy/digwyddiadau/the-first-welsh-book	3471	30	0	0	3	168	13	1	25	18
 cy/digwyddiadau/the-first-welsh-dictionary	6870	28	0	0	3	365	13	1	53	38
 cy/digwyddiadau/the-first-welsh-earl	3673	33	0	0	3	205	11	1	31	20
 cy/digwyddiadau/the-first-welsh-medium-secondary-school	5830	27	0	0	2	265	12	1	38	27
@@ -736,7 +734,7 @@ cy/digwyddiadau/the-nhs	6170	29	0	0	3	331	13	1	45	36
 cy/digwyddiadau/the-normans-leave-mon	4598	24	0	0	4	147	10	1	16	20
 cy/digwyddiadau/the-parys-druid-pennies	5954	31	0	0	3	368	14	1	46	47
 cy/digwyddiadau/the-peak-of-coal	3601	27	0	0	4	209	12	1	32	21
-cy/digwyddiadau/the-pennal-letter	5549	43	0	0	3	265	14	1	37	29
+cy/digwyddiadau/the-pennal-letter	6278	44	0	0	3	307	14	1	42	34
 cy/digwyddiadau/the-penrhyn-lockout	6631	43	0	0	4	382	16	1	50	43
 cy/digwyddiadau/the-peoples-of-wales	5997	28	0	0	5	281	13	1	43	29
 cy/digwyddiadau/the-pillar-of-eliseg	4105	31	1	0	4	195	14	1	23	24
@@ -2595,7 +2593,7 @@ cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8800	42	0	0	6	284	98	1	28	36
 cy/oesoedd/britons	7212	66	0	0	7	19	167	1	1	3
-cy/oesoedd/glyndwr	17037	106	0	0	9	565	115	1	46	79
+cy/oesoedd/glyndwr	17098	107	0	0	9	565	116	1	46	79
 cy/oesoedd/industrial	14926	220	0	0	6	132	262	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
 cy/oesoedd/medieval	10597	118	0	0	10	9	307	1	1	1
@@ -2867,6 +2865,7 @@ cy/pobl/eben-fardd	9264	25	0	0	3	406	20	1	69	35
 cy/pobl/edern	5943	22	1	0	1	171	17	1	27	17
 cy/pobl/edeyrn	4337	30	2	0	1	169	8	1	29	15
 cy/pobl/edgar-evans	5617	24	1	0	1	259	28	1	44	25
+cy/pobl/edmund-mortimer	7399	30	1	0	2	386	20	1	33	58
 cy/pobl/edmund-tudor	6431	26	0	0	5	279	17	1	49	24
 cy/pobl/edmwnd-prys	6588	31	0	0	3	385	28	1	37	55
 cy/pobl/ednyfed-fychan	6827	28	0	0	5	254	24	1	35	28
@@ -2980,7 +2979,7 @@ cy/pobl/gruffudd-ap-madog	7823	26	1	0	5	411	16	1	63	43
 cy/pobl/gruffudd-ap-nicolas	7160	24	0	0	4	381	18	1	67	34
 cy/pobl/gruffudd-ap-rhys	8421	38	0	0	5	317	72	1	31	45
 cy/pobl/gruffudd-llwyd	6242	27	0	0	5	296	19	1	59	21
-cy/pobl/gruffudd-young	6923	33	1	0	6	369	19	1	57	37
+cy/pobl/gruffudd-young	6923	33	1	0	6	369	20	1	57	37
 cy/pobl/gruffydd-robert	5029	25	0	0	4	215	18	1	44	16
 cy/pobl/gus-risman	7158	30	4	0	1	588	18	1	70	79
 cy/pobl/guto-r-glyn	6647	34	1	0	3	292	35	1	32	38
@@ -3052,7 +3051,7 @@ cy/pobl/henry-morgan	5538	25	0	0	4	155	29	1	31	10
 cy/pobl/henry-morton-stanley	3369	25	1	0	1	114	27	1	18	11
 cy/pobl/henry-richard	3519	33	1	0	4	114	25	1	12	15
 cy/pobl/henry-somerset-worcester	6594	34	3	0	3	383	21	1	78	29
-cy/pobl/henry-v	3468	30	1	0	4	116	21	1	12	16
+cy/pobl/henry-v	3477	30	1	0	4	116	22	1	12	16
 cy/pobl/henry-vaughan	6590	43	1	0	4	263	20	1	40	27
 cy/pobl/henwg	5110	20	1	0	1	209	8	1	27	25
 cy/pobl/hopcyn-ap-tomos	7728	51	0	0	6	234	100	1	29	28
@@ -4410,7 +4409,7 @@ en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8981	42	0	0	6	292	98	1	29	37
 en/ages/britons	7681	66	0	0	7	19	167	1	1	3
-en/ages/glyndwr	18307	106	0	0	9	574	115	1	47	80
+en/ages/glyndwr	18366	107	0	0	9	574	116	1	47	80
 en/ages/industrial	15161	220	0	0	6	132	262	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
 en/ages/medieval	11128	118	0	0	10	9	307	1	1	1
@@ -4783,7 +4782,7 @@ en/events/back-at-the-world-cup	6446	27	0	0	2	393	11	1	52	42
 en/events/barclodiad-y-gawres	2864	27	0	0	4	91	11	1	19	6
 en/events/barry-docks-open	5872	41	0	0	3	293	14	1	49	26
 en/events/barti-ddu	3250	28	0	0	3	150	11	1	29	12
-en/events/battle-of-bryn-glas	6700	41	0	0	3	272	11	1	39	30
+en/events/battle-of-bryn-glas	6745	43	0	0	3	272	12	1	39	30
 en/events/battle-of-chester	6736	29	0	0	4	339	12	1	38	45
 en/events/battle-of-mynydd-carn	8521	32	0	0	4	430	14	1	57	52
 en/events/battle-of-st-fagans	3146	27	0	0	3	131	13	1	21	11
@@ -5071,8 +5070,6 @@ en/events/the-first-million-pound-cheque	7921	38	0	0	4	450	13	1	52	56
 en/events/the-first-old-age-pensions	7428	29	0	0	4	314	13	1	53	29
 en/events/the-first-railway-locomotive	6503	32	0	0	4	376	15	1	56	40
 en/events/the-first-welsh-book	5615	32	0	0	3	264	14	1	45	26
-en/events/the-first-welsh-dictionary	7380	28	0	0	3	362	13	1	52	38
-en/events/the-first-welsh-book	3686	30	0	0	3	168	13	1	25	18
 en/events/the-first-welsh-dictionary	7374	28	0	0	3	365	13	1	53	38
 en/events/the-first-welsh-earl	3916	33	0	0	3	205	11	1	31	20
 en/events/the-first-welsh-medium-secondary-school	5988	27	0	0	2	265	12	1	38	27
@@ -5137,7 +5134,7 @@ en/events/the-nhs	6378	29	0	0	3	331	13	1	45	36
 en/events/the-normans-leave-mon	4880	24	0	0	4	147	10	1	16	20
 en/events/the-parys-druid-pennies	6172	31	0	0	3	368	14	1	46	47
 en/events/the-peak-of-coal	3760	27	0	0	4	209	12	1	32	21
-en/events/the-pennal-letter	6114	43	0	0	3	265	14	1	37	29
+en/events/the-pennal-letter	6887	44	0	0	3	307	14	1	42	34
 en/events/the-penrhyn-lockout	7094	43	0	0	4	382	16	1	50	43
 en/events/the-peoples-of-wales	6360	28	0	0	5	281	13	1	43	29
 en/events/the-pillar-of-eliseg	4389	31	1	0	4	195	14	1	23	24
@@ -6540,6 +6537,7 @@ en/people/eben-fardd	9962	25	0	0	3	406	20	1	69	35
 en/people/edern	6388	22	1	0	1	171	17	1	27	17
 en/people/edeyrn	4685	30	2	0	1	169	8	1	29	15
 en/people/edgar-evans	5867	24	1	0	1	259	28	1	44	25
+en/people/edmund-mortimer	7788	30	1	0	2	386	20	1	33	58
 en/people/edmund-tudor	6883	26	0	0	5	279	17	1	49	24
 en/people/edmwnd-prys	7142	31	0	0	3	385	28	1	37	55
 en/people/ednyfed-fychan	7402	28	0	0	5	254	24	1	35	28
@@ -6653,7 +6651,7 @@ en/people/gruffudd-ap-madog	8403	26	1	0	5	411	16	1	63	43
 en/people/gruffudd-ap-nicolas	7896	24	0	0	4	381	18	1	67	34
 en/people/gruffudd-ap-rhys	9332	38	0	0	5	317	72	1	31	45
 en/people/gruffudd-llwyd	6597	27	0	0	5	296	19	1	59	21
-en/people/gruffudd-young	7497	33	1	0	6	369	19	1	57	37
+en/people/gruffudd-young	7498	33	1	0	6	369	20	1	57	37
 en/people/gruffydd-robert	5364	25	0	0	4	215	18	1	44	16
 en/people/gus-risman	7623	30	4	0	1	588	18	1	70	79
 en/people/guto-r-glyn	7439	34	1	0	3	292	35	1	32	38
@@ -6725,7 +6723,7 @@ en/people/henry-morgan	5833	25	0	0	4	155	29	1	31	10
 en/people/henry-morton-stanley	3481	25	1	0	1	114	27	1	18	11
 en/people/henry-richard	3762	33	1	0	4	114	25	1	12	15
 en/people/henry-somerset-worcester	7080	34	3	0	3	383	21	1	78	29
-en/people/henry-v	3667	30	1	0	4	116	21	1	12	16
+en/people/henry-v	3664	30	1	0	4	116	22	1	12	16
 en/people/henry-vaughan	6935	43	1	0	4	263	20	1	40	27
 en/people/henwg	5491	20	1	0	1	209	8	1	27	25
 en/people/hopcyn-ap-tomos	8252	51	0	0	6	234	100	1	29	28

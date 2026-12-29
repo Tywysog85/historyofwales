@@ -964,6 +964,7 @@ LONG["Parliament at Machynlleth"] = dict(
         "His seal named him “Owenus Dei Gratia princeps Walliae”, Owain, by the grace of God, Prince of Wales. A second parliament met at Harlech in August 1405, with envoys from Scotland, France, Brittany and Castile.[[cite:g19-bradley-seal,gl-ogs-1405]]",
         "## The ancient capital",
         "Machynlleth still remembers. It is called Wales’ ancient capital, and its Parliament House, rebuilt by David Davies of Llandinam and reopened in 1912, is listed Grade I for its great importance to Welsh history.[[cite:g02-bbc-machclock,g02-cadw-senedddy]]",
+        "-> person-edmund-mortimer.html | Edmund Mortimer, Owain’s son-in-law and ally",
     ],
     cy=[
         "Ar 21 Mehefin 1404 casglodd Owain ei senedd gyntaf ym Machynlleth. Yn ôl traddodiad fe’i coronwyd yno’n Dywysog Cymru, a chyfarfu’r senedd yn yr adeilad a elwir heddiw y Senedd-dy.[[cite:gl-ogs-1404,g02-cadw-senedddy]]",
@@ -977,6 +978,7 @@ LONG["Parliament at Machynlleth"] = dict(
         "Ar ei sêl fe’i henwir yn ‘Owenus Dei Gratia princeps Walliae’, Owain, drwy ras Duw, Tywysog Cymru. Cyfarfu ail senedd yn Harlech ym mis Awst 1405, gyda llysgenhadon o’r Alban, Ffrainc, Llydaw a Chastîl.[[cite:g19-bradley-seal,gl-ogs-1405]]",
         "## Yr hen brifddinas",
         "Mae Machynlleth yn cofio o hyd. Fe’i gelwir yn hen brifddinas Cymru, ac mae ei Senedd-dy, a ailgodwyd gan David Davies o Landinam ac a ailagorodd yn 1912, yn rhestredig Gradd I am ei bwysigrwydd mawr i hanes Cymru.[[cite:g02-bbc-machclock,g02-cadw-senedddy]]",
+        "-> person-edmund-mortimer.html | Edmund Mortimer, mab yng nghyfraith a chynghreiriad Owain",
     ],
     refs=[REVOLT, OGS, LAND_OF_MY_FATHERS],
 )
@@ -1076,6 +1078,7 @@ LONG["The Tripartite Indenture"] = dict(
         "## Never carried out",
         "The plan was never carried out. Percy’s small force was beaten at Bramham Moor in Yorkshire in 1408, and Mortimer died in the siege of Harlech.[[cite:g31-bradley-percy,g20-bradley-1408]]",
         "But it shows how high Owain’s hopes ran in 1405.[[cite:g20-bradley-indenture,gl-owain-dwb]]",
+        "-> person-edmund-mortimer.html | Edmund Mortimer, Owain’s son-in-law and ally",
     ],
     cy=[
         "Ym mis Chwefror 1405 seliodd Owain, Edmund Mortimer a Henry Percy, iarll Northumberland, gytundeb i rannu Prydain Fwyaf rhyngddynt. Cyfran Owain oedd Cymru fwy, yn ymestyn ymhell i Loegr.[[cite:gl-ogs-1405,g20-bradley-indenture]]",
@@ -1088,6 +1091,7 @@ LONG["The Tripartite Indenture"] = dict(
         "## Ni ddaeth i fod",
         "Ni ddaeth y cynllun i fod erioed. Trechwyd llu bychan Percy ym Mramham Moor yn swydd Efrog yn 1408, a bu farw Mortimer yn y gwarchae ar Harlech.[[cite:g31-bradley-percy,g20-bradley-1408]]",
         "Ond mae’n dangos mor uchel oedd gobeithion Owain yn 1405.[[cite:g20-bradley-indenture,gl-owain-dwb]]",
+        "-> person-edmund-mortimer.html | Edmund Mortimer, mab yng nghyfraith a chynghreiriad Owain",
     ],
     refs=[REVOLT, R_R_DAVIES_AGE, OGS],
 )
