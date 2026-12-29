@@ -11,6 +11,22 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-29", "Cecil Griffiths, Neath’s Olympic Champion at Twenty", "Cecil Griffiths, Pencampwr Olympaidd Castell-nedd",
+     "A new long read: he gave Britain the lead in the relay at Antwerp in 1920, and a few pounds from a wartime sports day kept him out of the Games of 1924.",
+     "Erthygl hir newydd: rhoddodd Brydain ar y blaen yn y ras gyfnewid yn Antwerp yn 1920, a chadwyd ef o Gemau 1924 gan ychydig bunnoedd o ddiwrnod chwaraeon adeg y rhyfel.",
+     "story-cecil-griffiths-neath.html"),
+    ("2026-12-29", "Britain’s First Post Bus Ran from Llanidloes to Llangurig", "O Lanidloes i Langurig: Bws Post Cyntaf Prydain",
+     "A new long read: in February 1967 a minibus took the mail and the people of Montgomeryshire together, and two hundred other routes followed.",
+     "Erthygl hir newydd: ym mis Chwefror 1967 aeth bws mini â’r post a phobl Sir Drefaldwyn gyda’i gilydd, a dilynodd dau gant o deithiau eraill.",
+     "story-first-post-bus-llanidloes.html"),
+    ("2026-12-29", "Tecwyn Williams of Abertillery, Who Asked Where a Medicine Goes", "Tecwyn Williams o Abertyleri, a Ofynnodd i Ble’r Aiff Moddion",
+     "A new long read: the Welsh-speaking chemist who found out what the body does with a tablet, and whose laboratory studied thalidomide.",
+     "Erthygl hir newydd: y cemegydd o Gymro Cymraeg a ddarganfu beth a wna’r corff â thabled, ac a fu’n astudio thalidomid gyda’i labordy.",
+     "story-richard-tecwyn-williams.html"),
+    ("2026-12-29", "Pentre, 1871: the Rescuers Who Went Down at Two in the Morning", "Pentre, 1871: yr Achubwyr a Aeth i Lawr am Ddau o’r Gloch y Bore",
+     "A new long read: thirty-eight were killed at Pentre Colliery in the Rhondda. Two of them had gone down to look for the others.",
+     "Erthygl hir newydd: lladdwyd tri deg wyth yng Nglofa Pentre yn y Rhondda. Roedd dau ohonynt wedi mynd i lawr i chwilio am y lleill.",
+     "story-pentre-colliery-explosion-1871.html"),
     ("2026-12-29", "Holy Wells of Llŷn, Anglesey and Gwent", "Ffynhonnau Sanctaidd Llŷn, Môn a Gwent",
      "More Monuments of Wales, six holy wells: Ffynnon Gybi at Llangybi in Eifionydd, with its two well chambers, keeper's cottage and old cures; Ffynnon Gwenfaen on the cliffs of Rhoscolyn and Ffynnon Allgo by Llanallgo on Anglesey; and in Gwent the cold spring of Ffynnon Angoeron at Goetre Fawr, Saint Cybi's vaulted well at Llangybi by Usk, and the Virtuous Well of Trellech, praised on the village sundial of 1689.",
      "Rhagor o Henebion Cymru, chwe ffynnon sanctaidd: Ffynnon Gybi yn Llangybi yn Eifionydd, gyda’i dwy siambr, bwthyn y ceidwad a’i hen feddyginiaethau; Ffynnon Gwenfaen ar glogwyni Rhoscolyn a Ffynnon Allgo ger Llanallgo ym Môn; ac yng Ngwent ffynnon oer Angoeron yng Ngoetre Fawr, ffynnon gromennog Sant Cybi yn Llangybi ger Brynbuga, a’r Ffynnon Rinweddol yn Nhryleg, a ganmolwyd ar ddeial haul y pentref yn 1689.",

@@ -1,0 +1,25 @@
+"""FAQ for Richard Tecwyn Williams (20 February): src/lr_richard_tecwyn_williams.py."""
+FAQ = {
+    "story-richard-tecwyn-williams.html": [
+        ("Who was Richard Tecwyn Williams?",
+         "He was a Welsh-speaking biochemist, born at Abertillery on 20 February 1909, who studied what the body does with medicines. He was the first Professor of Biochemistry at St Mary’s Hospital Medical School in London.",
+         "Pwy oedd Richard Tecwyn Williams?",
+         "Biocemegydd a Chymro Cymraeg, a aned yn Abertyleri ar 20 Chwefror 1909, ac a astudiai beth a wna’r corff â moddion. Ef oedd Athro Biocemeg cyntaf Ysgol Feddygol Ysbyty St Mary’s yn Llundain."),
+        ("What is Detoxication Mechanisms?",
+         "It is the book that he published in 1947. It put a hundred years of scattered work in order, and set out what the body does with each kind of foreign substance. A second edition came out in 1959.",
+         "Beth yw Detoxication Mechanisms?",
+         "Y llyfr a gyhoeddodd yn 1947. Rhoddodd drefn ar gan mlynedd o waith gwasgaredig, a dangos beth a wna’r corff â phob math o sylwedd dieithr. Daeth ail argraffiad yn 1959."),
+        ("What are phase one and phase two in drug metabolism?",
+         "They are the two steps in which the body deals with most medicines. In phase one it opens the substance up. In phase two it joins on something of its own, so that it can be sent out. Tecwyn Williams brought in the idea.",
+         "Beth yw cam un a cham dau pan fydd y corff yn trin cyffur?",
+         "Y ddau gam y mae’r corff yn eu cymryd gyda’r rhan fwyaf o foddion. Yng ngham un mae’n agor y sylwedd. Yng ngham dau mae’n cysylltu rhywbeth o’i eiddo’i hun, fel y gellir ei anfon allan. Tecwyn Williams a gyflwynodd y syniad."),
+        ("What did Tecwyn Williams find out about thalidomide?",
+         "His laboratory at St Mary’s followed the drug through the body. In 1967 they reported that the harm to the unborn seemed to come from thalidomide itself, and not from the things that it breaks down to.",
+         "Beth a ddarganfu Tecwyn Williams am thalidomid?",
+         "Dilynodd ei labordy yn St Mary’s y cyffur drwy’r corff. Yn 1967 adroddwyd yr ymddangosai mai o thalidomid ei hun y dôi’r niwed i’r rhai heb eu geni, ac nid o’r pethau y mae’n chwalu iddynt."),
+        ("What is the R. T. Williams award?",
+         "It is a prize given by the International Society for the Study of Xenobiotics to one of its members for outstanding work over many years. It is named after Tecwyn Williams. Scott Obach won it in 2025.",
+         "Beth yw gwobr R. T. Williams?",
+         "Gwobr a roddir gan yr International Society for the Study of Xenobiotics i un o’i haelodau am waith rhagorol dros flynyddoedd lawer. Ar ôl Tecwyn Williams yr enwyd hi. Scott Obach a’i henillodd yn 2025."),
+    ],
+}

@@ -449,12 +449,14 @@ LONG["town-six-bells"] = dict(rich=True, en=[
     "|| The Guardian | 20 metres high[[cite:g82-bg-guardian]]",
     "## The Guardian",
     "On 28 June 1960 an explosion underground at the Arael Griffin colliery killed 45 miners, all local men. Fifty years later to the day the Guardian, a 20-metre memorial with a 12.6-metre figure made by Sebastien Boyesen from more than 20,000 strips of steel, was dedicated at a service led by Rowan Williams, Archbishop of Canterbury, with the names of the men cut into panels around its plinth.[[cite:g82-bg-guardian,g82-mw-guardian,g82-coflein-guardian,rv8-bg-guardian-assets]]",
+    "-> story-richard-tecwyn-williams.html | Tecwyn Williams of Abertillery, who found out what the body does with medicines",
 ], cy=[
     "Pentref glofaol ger Abertyleri yw Six Bells, a’i ddynion yn gweithio dan ddaear yng nglofa Arael Griffin.[[cite:fin2-mw-guardian]]",
     "|| Trychineb y lofa | 28 Mehefin 1960[[cite:fin2-mw-guardian,g82-bg-guardian]]",
     "|| Y Gwarcheidwad | 20 metr o uchder[[cite:g82-bg-guardian]]",
     "## Y Gwarcheidwad",
     "Ar 28 Mehefin 1960 lladdodd ffrwydrad dan ddaear yng nglofa Arael Griffin 45 o lowyr, pob un yn ddyn lleol. Hanner can mlynedd yn union wedyn cysegrwyd y Gwarcheidwad, cofeb 20 metr â ffigur 12.6 metr a wnaed gan Sebastien Boyesen o dros 20,000 o stribedi dur, mewn gwasanaeth dan arweiniad Rowan Williams, Archesgob Caergaint, ac enwau’r dynion wedi’u torri mewn paneli o amgylch ei blinth.[[cite:g82-bg-guardian,g82-mw-guardian,g82-coflein-guardian,rv8-bg-guardian-assets]]",
+    "-> story-richard-tecwyn-williams.html | Tecwyn Williams o Abertyleri, a ddarganfu beth a wna’r corff â moddion",
 ])
 
 LONG["town-llanover"] = dict(rich=True, en=[

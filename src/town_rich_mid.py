@@ -261,6 +261,7 @@ LONG["town-llanidloes"] = dict(rich=True, en=[
     "Lead was mined in the hills around Llanidloes before the Romans came, and the Van was the most productive of its mines. In 1865 exceptionally large deposits of lead ore were found there, and within a year of the shares going on sale in 1868 their value had soared from under £5 to over £85.[[cite:g02-powys-van]]",
     "## Richard Gwyn",
     "Richard Gwyn, schoolmaster and Welsh poet, was born at Llanidloes about 1537. He kept school in the Wrexham district and wrote Welsh poems, which he called carols, in defence of his faith, and the Church of Rome counts him its first martyr in Wales.[[cite:pt-gwyn-dwb]]",
+    "-> story-first-post-bus-llanidloes.html | Britain’s first Post Bus, Llanidloes to Llangurig",
 ], cy=[
     "Mae gwreiddiau Llanidloes, y dref gyntaf ar afon Hafren, yn yr Oesoedd Canol, a thyfodd ar blwm y bryniau o’i chwmpas, ac ar y groesffordd yn ei chanol saif Hen Neuadd y Farchnad.[[cite:g02-powys-llanidloes,g02-blb-llanidloesmh,g02-powys-van]]",
     "|| Hen Neuadd y Farchnad | tua 1600[[cite:g02-blb-llanidloesmh]]",
@@ -274,6 +275,7 @@ LONG["town-llanidloes"] = dict(rich=True, en=[
     "Cloddiwyd plwm ym mryniau Llanidloes cyn dyfod y Rhufeiniaid, a’r Fan oedd y mwyaf cynhyrchiol o’i mwyngloddiau. Yn 1865 cafwyd dyddodion eithriadol o fawr o fwyn plwm yno, ac o fewn blwyddyn i werthu’r cyfranddaliadau yn 1868 roedd eu gwerth wedi codi o lai na £5 i dros £85.[[cite:g02-powys-van]]",
     "## Richard Gwyn",
     "Ganed Richard Gwyn, ysgolfeistr a bardd Cymraeg, yn Llanidloes tua 1537. Cadwodd ysgol yn ardal Wrecsam ac ysgrifennodd gerddi Cymraeg, a alwai’n garolau, i amddiffyn ei ffydd, ac mae Eglwys Rufain yn ei gyfrif yn ferthyr cyntaf iddi yng Nghymru.[[cite:pt-gwyn-dwb]]",
+    "-> story-first-post-bus-llanidloes.html | Bws Post cyntaf Prydain, Llanidloes i Langurig",
 ])
 LONG["town-montgomery"] = dict(rich=True, en=[
     "Montgomery, Trefaldwyn, is a border town below its castle on a steep crag, and it was here, in 1267, that a king of England recognised Llywelyn ap Gruffudd as Prince of Wales.[[cite:g02-cadw-montgomery,g02-dwb-llywelyn2]]",

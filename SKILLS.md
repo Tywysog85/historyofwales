@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **A source whose website has been hacked** (29 Dec): cite it by name with `url=None` in `_src` and `refs`, so no reader is sent there; model `src/lr_cecil_griffiths.py` (Welsh Sports Hall of Fame).
 - **Sport cite prefixes and WRU community pages** (29 Dec 2026): before giving a writer a cite prefix, `grep -rl '"sp-<prefix>-' src/` (sp-jd- was Jonathan Davies; John Dawes is sp-jdw-; the build stops on a key used twice). WRU community articles read through `https://community.wru.wales/wp-json/wp/v2/posts/<id>` when the page shows nothing.
 - **BBC Wales archived artist pages and Classic FM load with curl** (29 Dec): for living musicians, `curl -sL` the BBC Wales Music archived biography and Classic FM artist/facts pages; WebFetch is often refused but curl reads them in full. Checkers can use them as modern sources.
 - **Bartrum's Welsh Classical Dictionary from the cloud** (29 Dec 2026, saints): the full text is on archive.org (id `a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000`, `_djvu.txt`); a good modern authority for early saints' feasts and kin in second checks. LBS vol. III often corrects vol. I–II in its footnotes (Dethgen → Lethgen): read both.
