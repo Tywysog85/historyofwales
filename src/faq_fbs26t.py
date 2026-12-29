@@ -8,7 +8,7 @@ FAQ = {
         ("What did Bob Dylan say about Geraint Watkins?",
          "Dylan played his records twice on his radio programme, Theme Time Radio Hour, and told his listeners that Geraint Watkins was his favourite English piano player. He is Welsh, from Abertridwr.",
          "Beth a ddywedodd Bob Dylan am Geraint Watkins?",
-         "Chwaraeodd Dylan ei recordiau ddwywaith ar ei raglen radio, Theme Time Radio Hour, a dweud wrth ei wrandawyr mai Geraint Watkins oedd ei hoff bianydd o Sais. Cymro o Abertridwr ydyw."),
+         "Chwaraeodd Dylan ei recordiau ddwywaith ar ei raglen radio, Theme Time Radio Hour, a dweud wrth ei wrandawyr mai Geraint Watkins oedd ei hoff bianydd ‘Seisnig’. Cymro o Abertridwr ydyw."),
         ("Did Geraint Watkins play on Shakin’ Stevens’s records?",
          "Yes. He is the pianist on This Ole House and Green Door, which both went to number one, and his accordion is on Oh Julie, which was another.",
          "A fu Geraint Watkins yn chwarae ar recordiau Shakin’ Stevens?",

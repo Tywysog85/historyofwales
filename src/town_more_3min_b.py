@@ -1055,7 +1055,7 @@ CITES["t3b-dwb-allenraine"] = dict(short=("Dictionary of Welsh Biography", "Y By
 
 ADD["town-newcastle-emlyn"] = dict(en=[
     "## The river that clings",
-    "The castle on the site of the old one was built anew by Sir Rhys ap Thomas, T. Morgan wrote, and that is why it is the ‘new castle’. For Emlyn he liked best am, ‘around’, and glynu, ‘to cling’: the Teifi bends right round the town, and runs so slowly that it seems to prefer to cling to it than to make for the sea.[[cite:t3b-morgan-emlyn]]",
+    "The castle on the site of the old one was built anew by Sir Rhys ap Thomas, T. Morgan wrote, and that is why it is the ‘new castle’. For Emlyn he liked best am, ‘around’, and glynu, ‘to cling’: the Teifi bends right round the town and runs so slowly that it seems to cling to it on its way to the sea.[[cite:t3b-morgan-emlyn]]",
     "## The borough of Adpar",
     "Adpar, on the north bank, is joined to the town by a stone bridge, and the two make one town. In Samuel Lewis’s day Adpar was said to be a borough of very old standing, once governed by a portreeve, a recorder and two bailiffs, and it shared a member of parliament with Cardigan, Aberystwyth and Lampeter. Its people believed that its charter had been lost in a fire.[[cite:t3b-lewis-atpar]]",
     "## The victory of 1258",

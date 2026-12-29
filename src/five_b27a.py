@@ -346,7 +346,7 @@ ADD["battle:arfderydd"] = dict(
 ADD["event:The first Welsh book"] = dict(
     en=[
         "## A Small Book of Seventeen Leaves",
-        "For all that it began, the first Welsh book is a small thing. It is a little quarto of seventeen leaves, and its author is not named anywhere in it; the printer, Edward Whitchurch, is known by his device, and it was Bishop Richard Davies, in his preface to the New Testament of 1567, who named Sir John Price as the man behind it.[[cite:bk-yny-nlw]] Before the prayers and the calendar comes the alphabet, with instructions for reading Welsh, to teach the reader how to read Cymraeg.[[cite:g49-pcw-ylh]]",
+        "For all that it began, the first Welsh book is a small thing. It is a little quarto of seventeen leaves, and its author is not named anywhere in it; the printer, Edward Whitchurch, is known by his device, and it was Bishop Richard Davies, in his preface to the New Testament of 1567, who named Sir John Price as the man behind it.[[cite:bk-yny-nlw]] Before the prayers and the calendar comes the alphabet, with instructions for reading Cymraeg.[[cite:g49-pcw-ylh]]",
         "## Price and the ‘Old Custom’",
         "Setting Cymraeg in type meant deciding how to spell it. Price set out the Welsh alphabet with a note on spelling and sounds. He disliked what he called oferlythyrau, ‘superfluous letters’, and would have liked to bring in the Greek alphabet, but he saw that breaking yr hen ddefod, ‘the old custom’, could not be done.[[cite:lt-gruffydd]] The address to the reader opens on the hope of the new age: ‘Ac yr awr y rhoes duw y prynt yn mysk ni er amylhau gwybodaeth y eireu bendigedic ef’, now that God has given print among us to spread the knowledge of his blessed words.[[cite:t10e5-gwerddon-prys]]",
         "## The Man Who Saved the Manuscripts",
@@ -356,7 +356,7 @@ ADD["event:The first Welsh book"] = dict(
     ],
     cy=[
         "## Llyfr bach o ddwy ddalen ar bymtheg",
-        "Er cymaint a gychwynnodd, peth bychan yw’r llyfr Cymraeg cyntaf. Cwarto bach o ddwy ddalen ar bymtheg ydyw, ac nid enwir ei awdur yn unman ynddo; adwaenir yr argraffydd, Edward Whitchurch, wrth ei arwyddnod, a’r Esgob Richard Davies, yn ei ragair i Destament Newydd 1567, a enwodd Syr Siôn Prys fel y gŵr y tu ôl iddo.[[cite:bk-yny-nlw]] Cyn y gweddïau a’r calendr daw’r wyddor, gyda chyfarwyddiadau i ddarllen Cymraeg, i ddysgu’r darllenydd sut i ddarllen Cymraeg.[[cite:g49-pcw-ylh]]",
+        "Er cymaint a gychwynnodd, peth bychan yw’r llyfr Cymraeg cyntaf. Cwarto bach o ddwy ddalen ar bymtheg ydyw, ac nid enwir ei awdur yn unman ynddo; adwaenir yr argraffydd, Edward Whitchurch, wrth ei arwyddnod, a’r Esgob Richard Davies, yn ei ragair i Destament Newydd 1567, a enwodd Syr Siôn Prys fel y gŵr y tu ôl iddo.[[cite:bk-yny-nlw]] Cyn y gweddïau a’r calendr daw’r wyddor, gyda chyfarwyddiadau i ddarllen Cymraeg.[[cite:g49-pcw-ylh]]",
         "## Prys a’r ‘hen ddefod’",
         "Golygai gosod Cymraeg mewn teip benderfynu sut i’w sillafu. Gosododd Prys yr wyddor Gymraeg gyda nodyn ar sillafu a seiniau. Nid oedd yn hoffi’r hyn a alwai’n oferlythyrau, a buasai’n hoffi dwyn i mewn yr wyddor Roeg, ond gwelodd na ellid torri’r hen ddefod.[[cite:lt-gruffydd]] Mae’r anerchiad at y darllenydd yn agor ar obaith yr oes newydd: ‘Ac yr awr y rhoes duw y prynt yn mysk ni er amylhau gwybodaeth y eireu bendigedic ef’.[[cite:t10e5-gwerddon-prys]]",
         "## Y gŵr a achubodd y llawysgrifau",

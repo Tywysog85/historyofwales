@@ -71,7 +71,7 @@ CITES = dict([
          "Cadw, Welsh Government", "Cadw, Llywodraeth Cymru",
          "Built in the late 12th or early 13th century by the de Braose family: a sub-circular mound topped by a circular enclosure and a stone keep; remains include part of the square keep, a late 12th or early 13th century gate with portcullis grooves and medieval doors in place, curtain wall and a tower west of the gate.",
          "Fe’i codwyd ddiwedd y 12fed ganrif neu ddechrau’r 13eg gan deulu de Braose: twmpath bron yn grwn â lloc crwn a gorthwr carreg arno; mae’r olion yn cynnwys rhan o’r gorthwr sgwâr, porth o ddiwedd y 12fed ganrif neu ddechrau’r 13eg â rhigolau porthcwlis a’r drysau canoloesol yn eu lle, llen-fur a thŵr i’r gorllewin o’r porth.",
-         "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=BR076"),
+         "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1734"),
     _src("gelli", "Morgan, Place-names (1912)", "Morgan, Enwau lleoedd (1912)", "The Place-names of Wales",
          "T. Morgan, Place-names of Wales (2nd ed., 1912)", "T. Morgan, Place-names of Wales (2il arg., 1912)",
          "Hay: the original name was Gelli, an enclosed park or forest, a grove; the present name is supposed to come from the Norman-French haye or haie, at first the hedge or enclosure itself, and later the wood and ground enclosed.",
@@ -233,5 +233,5 @@ WIRE = {
               (_W, "Cadw", "Hay Castle: Scheduled Monument Full Report (BR076)", "Welsh Government",
                "The scheduled monument record of Hay Castle: ringwork, square keep and gate.",
                "Cofnod heneb gofrestredig Castell y Gelli: cylchfur, gorthwr sgwâr a phorth.",
-               "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=BR076")]),
+               "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1734")]),
 }

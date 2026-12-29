@@ -83,6 +83,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 - **29 Dec, build:** a name told inside another page gets a search entry in `search_index()` (`build.py`); a hacked website is cited by name with `url=None` or switched off in `OFF_SITES` (`src/linkfix.py`); before a sport cite prefix, `grep -rl '"sp-<prefix>-' src/`; shared `ENTRY` texts (`src/visit.py`) and picture captions (`CAPTION`, `src/pictures.py`) need their own key; Edmund Mortimer namesakes via `wrong_mortimer()`.
 - **28–29 Dec, audits and names:** `python3 tools/audit_apply.py REPORT.txt <id>` (dry run, then `--write`); Cymraeg names kept on English pages by `KEEP_BEFORE`/`KEEP_AFTER` (`src/placename_rule.py`); "Read next" skips long reads already under "The full story".
 - **29 Dec, editing notes:** an audit's "[Delete this paragraph.]" is an instruction, never new words; `src/leftover_rule.py` stops the build on one.
+- **29 Dec, namesakes:** names link by themselves, so after a new town or place page check who else has the name; fix in `STORY` in `src/mentions.py`.
 - **29 Dec, sources:** wst.tv text sits in the HTML (curl), CueTracker via WebFetch, snooker.org scores by season; BBC Wales Music and Classic FM open with curl; WRU community pages via wp-json; Bartrum's Welsh Classical Dictionary and Glyndŵr's war sources (Wylie, Devon, Ellis, Dugdale) in full on archive.org.
 - 27–28 Dec short forms (rules, pictures, helpers, tools, sources, writers): archive lines 4052–4057.
 
