@@ -711,7 +711,7 @@ cy/digwyddiadau/the-nhs	p014710bc pcab8a723 s0bb7f6ce s17a81182 s31132e64 s3cc38
 cy/digwyddiadau/the-normans-leave-mon	pa8dcfe9f s02db1eaa s11f6c18b s2b71e03a s5c686fce s6f587d27 s726f434b s797dd3db s9746a7b1 se80a7437
 cy/digwyddiadau/the-parys-druid-pennies	p39133846 pe82dea3e s0a3cd066 s249e845b s31620228 s38b2d3d7 s4e03d648 s5b3431da s6a532018 s769afb45 s78d72771 s7ac299b2 saf0a1b3a sbdd5379b sbf8a910a secd6f1b0
 cy/digwyddiadau/the-peak-of-coal	p05d0de62 p080adfac s1b390369 s1be9fd89 s5f227cbd s6262d3e5 s8a159ad3 s9ed18d7a s9fced240 saa8e5688 sab7c9a2f sb80076a0 sbdfd8b18 sc7daabf8 sd1e47fc2 sd7356a3e se6081d19 sf8e4a999
-cy/digwyddiadau/the-pennal-letter	p4f9902b8 p625d5727 s047782f5 s14d2feba s22f2304c s268ef64e s2b4cb7d7 s310c5a4f s4e8a757a s8ba7b149 s90fb05ce sa9af291b sb6e8ca41 sbe0dba2c sc64777ea sc815367e sdb413572 sdf8deff9 sef4b9427 sf34875a4
+cy/digwyddiadau/the-pennal-letter	p4f9902b8 p625d5727 s047782f5 s14d2feba s22f2304c s268ef64e s2b4cb7d7 s310c5a4f s361b9100 s4e8a757a s7dbf329a s8ba7b149 s90fb05ce s97b697bc sa9af291b sb6e8ca41 sbe0dba2c sc64777ea sc815367e sdb413572 sdf8deff9 sef4b9427 sf34875a4
 cy/digwyddiadau/the-penrhyn-lockout	p2789d98b p592ab4fd pb941c0fb pfe756db7 s03921e7b s05162338 s08685b81 s0fadd3f7 s12085714 s24a640b6 s332d1ff5 s37fac8e0 s3c34ebad s4d87f815 s506ddd2b s5792af74 s5956e82e s5d053d97 s61dc7720 s6a82da75 s6af38f3b s7b6d5e9d s83b24cab s85fd07d2 s92cb84d3 s944e011a sb2af753d sc5a4682c sc9005a96 sdd8fecba sf1059fcb sf33bd38d
 cy/digwyddiadau/the-peoples-of-wales	p09e01141 p248a4599 pce6e681b s0b92782b s14372f96 s1fbae646 s379a1933 s413d49b6 s58434104 sa4cecc84 sbbb760e0 sc50f9c64 sc644981f scdcd208b sd27ee461 se43c1abb se5d79ac4
 cy/digwyddiadau/the-pillar-of-eliseg	p7a169eda s074fac58 s34fd5739 s42f5bdb6 s7a536827 s7af38de6 s87e8e6ff sa7b0b1d2 sd8aab670 sdb821381 se162da5a se274ddf4 se45c9127 sed6dfdea
@@ -2336,6 +2336,7 @@ cy/pobl/eben-fardd	p1ee61c3c p478eb734 p8f387c72 pf33b9c5e s019c48a2 s0363a7fa s
 cy/pobl/edern	p09d0b4e1 p218be32e p8d74394a s103daa5d s4030fe88 s5c3465eb s5eb23185 s6ef5e94a s9a788a82 s9b2e942c sb66c94af se6c09cb1 sf6006ff3
 cy/pobl/edeyrn	p372c20d0 p9d1b15db pe39e1fc1 s0cc2611e s2666aaf5 s61c08877 s6ee43494 s789a6c8c s81712c46 sb7caa79f sc03c834c scbd98512 se8838a88
 cy/pobl/edgar-evans	p09d83d77 p167f8d5c pd6bbe1a3 s20225626 s2537d2ca s3e872686 s6ccdb416 sa214d8e0 sa979e470 sb5fcca26 sce55b8cb seb131dc2
+cy/pobl/edmund-mortimer	p37110343 p5c2e7696 p6d1b061e p979b6261 pd1fd9e1f pd77597d2 s04237c44 s0747ae11 s0dce2c15 s165a823a s18749b8b s1dddb94d s1e9bdc44 s22bd838d s29f8dc24 s2b9681fe s3000657c s31b0db91 s3fdd5923 s43af019b s4508af72 s59baa873 s60196d72 s62fc5460 s6de5f0f2 s7e0115ec sc28da319 se83ce29b se8ab46a0 se9f93aa5 sed14f20b sf9a6be63
 cy/pobl/edmund-tudor	pbf729bff pcc1416f4 s0c990871 s0d48a645 s13cf7e6f s1e3c6308 s226b5bbb s3c4cba11 s5a69b3b3 s676e52a3 s72fb783c s7b7def1b s89706e62 s955e55bf scbebd056 sd9dbf857 seb6d4119
 cy/pobl/edmwnd-prys	p316dd3a7 p39b52d34 pc383f780 pcba649e6 s10e6f883 s2d2a8877 s5c7edc01 s5ccfc51e s6faae51e s71a8ceb3 s82a68b73 s8bf3d94d s95f8b0b8 sab1c2a02 sc0ccd0c0 sc99fb26d sca601c66 sdbb195e3 se54bfc7a sea5887c5 sf0ef4097 sf3a44ea3 sf82006a9 sfa41549e sfc8cef7b
 cy/pobl/ednyfed-fychan	pfba17765 s0c339622 s37bc2d4f s433514a5 s448c758d s58364590 s5b67fe3f s73319f8b s7dc5fbb9 s8844501d s935d2883 sad363a32 sc56d80dd se7f31d5a sf213a7c3
@@ -4561,7 +4562,7 @@ en/events/the-nhs	p014710bc pcab8a723 s0bb7f6ce s17a81182 s31132e64 s3cc38f4c s3
 en/events/the-normans-leave-mon	pa8dcfe9f s02db1eaa s11f6c18b s2b71e03a s5c686fce s6f587d27 s726f434b s797dd3db s9746a7b1 se80a7437
 en/events/the-parys-druid-pennies	p39133846 pe82dea3e s0a3cd066 s249e845b s31620228 s38b2d3d7 s4e03d648 s5b3431da s6a532018 s769afb45 s78d72771 s7ac299b2 saf0a1b3a sbdd5379b sbf8a910a secd6f1b0
 en/events/the-peak-of-coal	p05d0de62 p080adfac s1b390369 s1be9fd89 s5f227cbd s6262d3e5 s8a159ad3 s9ed18d7a s9fced240 saa8e5688 sab7c9a2f sb80076a0 sbdfd8b18 sc7daabf8 sd1e47fc2 sd7356a3e se6081d19 sf8e4a999
-en/events/the-pennal-letter	p4f9902b8 p625d5727 s047782f5 s14d2feba s22f2304c s268ef64e s2b4cb7d7 s310c5a4f s4e8a757a s8ba7b149 s90fb05ce sa9af291b sb6e8ca41 sbe0dba2c sc64777ea sc815367e sdb413572 sdf8deff9 sef4b9427 sf34875a4
+en/events/the-pennal-letter	p4f9902b8 p625d5727 s047782f5 s14d2feba s22f2304c s268ef64e s2b4cb7d7 s310c5a4f s361b9100 s4e8a757a s7dbf329a s8ba7b149 s90fb05ce s97b697bc sa9af291b sb6e8ca41 sbe0dba2c sc64777ea sc815367e sdb413572 sdf8deff9 sef4b9427 sf34875a4
 en/events/the-penrhyn-lockout	p2789d98b p592ab4fd pb941c0fb pfe756db7 s03921e7b s05162338 s08685b81 s0fadd3f7 s12085714 s24a640b6 s332d1ff5 s37fac8e0 s3c34ebad s4d87f815 s506ddd2b s5792af74 s5956e82e s5d053d97 s61dc7720 s6a82da75 s6af38f3b s7b6d5e9d s83b24cab s85fd07d2 s92cb84d3 s944e011a sb2af753d sc5a4682c sc9005a96 sdd8fecba sf1059fcb sf33bd38d
 en/events/the-peoples-of-wales	p09e01141 p248a4599 pce6e681b s0b92782b s14372f96 s1fbae646 s379a1933 s413d49b6 s58434104 sa4cecc84 sbbb760e0 sc50f9c64 sc644981f scdcd208b sd27ee461 se43c1abb se5d79ac4
 en/events/the-pillar-of-eliseg	p7a169eda s074fac58 s34fd5739 s42f5bdb6 s7a536827 s7af38de6 s87e8e6ff sa7b0b1d2 sd8aab670 sdb821381 se162da5a se274ddf4 se45c9127 sed6dfdea
@@ -5479,6 +5480,7 @@ en/people/eben-fardd	p1ee61c3c p478eb734 p8f387c72 pf33b9c5e s019c48a2 s0363a7fa
 en/people/edern	p09d0b4e1 p218be32e p8d74394a s103daa5d s4030fe88 s5c3465eb s5eb23185 s6ef5e94a s9a788a82 s9b2e942c sb66c94af se6c09cb1 sf6006ff3
 en/people/edeyrn	p372c20d0 p9d1b15db pe39e1fc1 s0cc2611e s2666aaf5 s61c08877 s6ee43494 s789a6c8c s81712c46 sb7caa79f sc03c834c scbd98512 se8838a88
 en/people/edgar-evans	p09d83d77 p167f8d5c pd6bbe1a3 s20225626 s2537d2ca s3e872686 s6ccdb416 sa214d8e0 sa979e470 sb5fcca26 sce55b8cb seb131dc2
+en/people/edmund-mortimer	p37110343 p5c2e7696 p6d1b061e p979b6261 pd1fd9e1f pd77597d2 s04237c44 s0747ae11 s0dce2c15 s165a823a s18749b8b s1dddb94d s1e9bdc44 s22bd838d s29f8dc24 s2b9681fe s3000657c s31b0db91 s3fdd5923 s43af019b s4508af72 s59baa873 s60196d72 s62fc5460 s6de5f0f2 s7e0115ec sc28da319 se83ce29b se8ab46a0 se9f93aa5 sed14f20b sf9a6be63
 en/people/edmund-tudor	pbf729bff pcc1416f4 s0c990871 s0d48a645 s13cf7e6f s1e3c6308 s226b5bbb s3c4cba11 s5a69b3b3 s676e52a3 s72fb783c s7b7def1b s89706e62 s955e55bf scbebd056 sd9dbf857 seb6d4119
 en/people/edmwnd-prys	p316dd3a7 p39b52d34 pc383f780 pcba649e6 s10e6f883 s2d2a8877 s5c7edc01 s5ccfc51e s6faae51e s71a8ceb3 s82a68b73 s8bf3d94d s95f8b0b8 sab1c2a02 sc0ccd0c0 sc99fb26d sca601c66 sdbb195e3 se54bfc7a sea5887c5 sf0ef4097 sf3a44ea3 sf82006a9 sfa41549e sfc8cef7b
 en/people/ednyfed-fychan	pfba17765 s0c339622 s37bc2d4f s433514a5 s448c758d s58364590 s5b67fe3f s73319f8b s7dc5fbb9 s8844501d s935d2883 sad363a32 sc56d80dd se7f31d5a sf213a7c3
