@@ -54,7 +54,7 @@ FAQ = {
         ("What did Henry IV do after the battle?",
          "Henry IV reached Shrewsbury about 24 September and marched as far as Anglesey, but by 15 October he was back at Shrewsbury with little to show for it. On 8 November he declared Owain’s lands forfeit and gave them to his half-brother John Beaufort, and on 20 November a general pardon was offered to all the Cymry, with Owain, Gruffudd Hanmer and one of the Pulestons excepted.",
          "Beth wnaeth Harri IV ar ôl y frwydr?",
-         "Cyrhaeddodd Harri IV yr Amwythig tua 24 Medi a gorymdeithio cyn belled â Môn, ond erbyn 15 Hydref roedd yn ôl yn yr Amwythig heb fawr i’w ddangos. Ar 8 Tachwedd cyhoeddodd fod tiroedd Owain wedi’u fforffedu a’u rhoi i’w hanner brawd John Beaufort, ac ar 20 Tachwedd cynigiwyd pardwn cyffredinol i’r Cymry i gyd, ac eithrio Owain, Gruffudd Hanmer ac un o’r Pulestoniaid."),
+         "Cyrhaeddodd Harri IV yr Amwythig tua 24 Medi a gorymdeithio cyn belled â Môn, ond erbyn 15 Hydref roedd yn ôl yn yr Amwythig heb fawr i’w ddangos. Ar 8 Tachwedd cyhoeddodd fod tiroedd Owain wedi’u fforffedu a’u rhoi i John Beaufort, hanner brawd y brenin, ac ar 20 Tachwedd cynigiwyd pardwn cyffredinol i’r Cymry i gyd, ac eithrio Owain, Gruffudd Hanmer ac un o’r Pulestoniaid."),
         ("What came next for Owain Glyndŵr?",
          "The next spring his cousins took Conwy, and in the summer of 1401 he won his first great victory at Hyddgen on Pumlumon.",
          "Beth ddaeth nesaf i Owain Glyndŵr?",

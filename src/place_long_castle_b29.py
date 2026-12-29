@@ -314,14 +314,14 @@ _s("cb29-lewis-lampeter", "Lewis, Topographical Dictionary", "Lewis, Topographic
    "lofty artificial mound with an entrenchment; in 1188 Archbishop Baldwin, Giraldus, John abbot of Whitland and Sisillus "
    "abbot of Strata Florida preached the crusade here; the foundation stone of St David’s College was laid by the bishop "
    "on 12 August 1822 and the college opened for students in 1827 at a cost of about £20,000, of which £6,000 came from the "
-   "government and £1,000 from the king; the charter is dated 6 February 1829.",
+   "government and £1,000 from the king. Lewis gives the charter date as 6 February 1829. The Christ College of Brecknock Act 1853 records the charter as 6 February 1828.",
    "Ystyr yr enw yw eglwys Sant Pedr, gyda Phont Steffan wedi’i ychwanegu o bont dros Deifi ryw hanner milltir i ffwrdd; "
    "tybiai rhai mai’r Brenin Stephen a’i cododd, y dywedid iddo wersylla yn ‘Nôl y Brenin’, ond dengys hen achau Cymraeg mai "
    "gwaith arglwydd lleol o’r enw Steffan ydoedd; enwir ‘gwŷr Llanbedr’ dro ar ôl tro gydag anrhydedd yn y Cronicl Cymraeg; i’r de-orllewin o’r dref mae llain o’r enw Mynwent Twmas, lle cloddiwyd darnau o eirch plwm yn aml, a Heol Sant Tomos yn arwain ati; gwŷr cyfoethog oedd hen arglwyddi’r lle, a dywedid bod olion sarn yn arwain o’u plasty at ddrws gorllewinol yr eglwys; dywedir i gastell Llanbedr gael "
    "ei ddymchwel tua chanol y 12fed ganrif gan Owain Gwynedd, a nodir ei safle gan dwmpath uchel o waith dyn gyda ffos; yn "
    "1188 pregethodd yr Archesgob Baldwin, Gerallt, Ioan abad Hendy-gwyn a Seisyll abad Ystrad Fflur y groesgad yma; gosodwyd "
    "carreg sylfaen Coleg Dewi Sant gan yr esgob ar 12 Awst 1822 ac agorodd y coleg i fyfyrwyr yn 1827 am tua £20,000, gyda "
-   "£6,000 gan y llywodraeth a £1,000 gan y brenin; dyddiad y siarter yw 6 Chwefror 1829.",
+   "£6,000 gan y llywodraeth a £1,000 gan y brenin. Mae Lewis yn rhoi 6 Chwefror 1829 fel dyddiad y siarter. Mae Deddf Coleg Crist Aberhonddu 1853 yn cofnodi dyddiad y siarter fel 6 Chwefror 1828.",
    _BHO + "pp459-473")
 _s("cb29-lloyd-stephen", "Lloyd, History of Wales", "Lloyd, Hanes Cymru",
    "A History of Wales, vol. II, pp. 427 (notes 87–89) and 476: Stephen’s castle", *_LLOYD,

@@ -168,7 +168,7 @@ P_EN = _own([
 ])
 
 P_CY = _own([
-    "Bu gan Bob Dylan raglen radio, Theme Time Radio Hour. Chwaraeai beth bynnag a fynnai arni, a dwywaith chwaraeodd record gan ddyn o Gwm Aber. Geraint Watkins, meddai wrth ei wrandawyr, oedd ei hoff bianydd o Sais.[[rob]]",
+    "Bu gan Bob Dylan raglen radio, Theme Time Radio Hour. Chwaraeai beth bynnag a fynnai arni, a dwywaith chwaraeodd record gan ddyn o Gwm Aber. Geraint Watkins, meddai wrth ei wrandawyr, oedd ei hoff bianydd ‘Seisnig’.[[rob]]",
     "Canmoliaeth uchel oedd hon, ac roedd un gair ohoni’n anghywir. O Abertridwr y daw Geraint Watkins.[[amer,maxa]]",
     "Mae llawer nad ydynt yn gwybod yr enw wedi clywed y piano. Mae ar recordiau rhif un Shakin’ Stevens, ar albwm roc a rôl gan Paul McCartney, ac ar recordiau a llwyfannau Nick Lowe, Van Morrison, Dave Edmunds a Bill Wyman.[[jl,run,key]] Rhwng y rheini canodd ei ganeuon ei hun, arweiniodd fand Cajun a lanwai dafarnau Llundain, a daliodd yntau i chwarae mewn tafarnau.[[folk,amer,ivy]]",
     "|| Pwy | Geraint Watkins, pianydd, organydd, acordionydd, canwr a chyfansoddwr caneuon",

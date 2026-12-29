@@ -121,7 +121,7 @@ cy/brwydrau/dinas-newydd	6635	31	0	0	3	283	10	1	37	32
 cy/brwydrau/dinmeir-and-st-davids-broken	3774	22	0	0	3	127	9	1	14	15
 cy/brwydrau/dinweiler-and-carmarthen-won-back	5751	34	1	0	3	237	11	1	38	23
 cy/brwydrau/doiran	2602	19	0	0	3	112	5	1	23	8
-cy/brwydrau/dolforwyn	5845	32	1	0	3	296	8	1	45	30
+cy/brwydrau/dolforwyn	5899	32	1	0	3	299	8	1	46	30
 cy/brwydrau/dolwyddelan	9430	33	0	0	4	519	10	1	41	80
 cy/brwydrau/driefontein	2299	18	1	0	3	84	5	1	22	3
 cy/brwydrau/dryslwyn	4003	26	0	0	3	206	9	1	20	28
@@ -717,7 +717,7 @@ cy/digwyddiadau/the-message-of-peace-and-goodwill	3577	25	0	0	3	231	10	1	26	29
 cy/digwyddiadau/the-methodist-revival	6319	46	0	0	3	308	15	1	49	30
 cy/digwyddiadau/the-methodists-break-away	7293	28	0	0	4	336	12	1	45	38
 cy/digwyddiadau/the-microphone	4039	30	0	0	2	212	15	1	29	24
-cy/digwyddiadau/the-millennium-stadium	5715	27	0	0	2	330	11	1	63	25
+cy/digwyddiadau/the-millennium-stadium	5795	27	0	0	2	340	11	1	63	27
 cy/digwyddiadau/the-mills-of-the-west	3439	29	0	0	5	176	11	1	25	19
 cy/digwyddiadau/the-miners-buy-tower	3443	27	0	0	2	207	11	1	24	26
 cy/digwyddiadau/the-miners-strike	5842	37	0	0	4	261	12	1	43	24
@@ -784,7 +784,7 @@ cy/digwyddiadau/the-welsh-rugby-union	5471	40	0	0	2	217	11	1	37	19
 cy/digwyddiadau/the-welsh-tract	6950	37	1	0	6	291	12	1	49	25
 cy/digwyddiadau/the-white-book-of-rhydderch	3930	28	0	0	4	214	11	1	28	24
 cy/digwyddiadau/the-wisest-of-kings	4844	27	0	0	4	209	11	1	20	28
-cy/digwyddiadau/the-womens-peace-petition	5309	31	0	0	4	256	15	1	55	16
+cy/digwyddiadau/the-womens-peace-petition	5394	31	0	0	4	265	15	1	56	17
 cy/digwyddiadau/thomas-button-in-hudson-bay	2784	27	0	0	2	159	11	1	25	17
 cy/digwyddiadau/thomas-charless-schools	2986	31	0	0	3	112	15	1	24	7
 cy/digwyddiadau/tinkinswood	5206	28	0	0	4	217	11	1	48	13
@@ -1794,7 +1794,7 @@ cy/lleoedd/morgraig-castle	8257	29	0	0	10	461	12	1	71	47
 cy/lleoedd/moridunum	6242	32	0	0	5	252	14	1	29	32
 cy/lleoedd/morlais-castle	6243	34	0	0	9	290	11	1	53	26
 cy/lleoedd/mynydd-y-gaer	6310	43	0	0	7	205	19	1	33	20
-cy/lleoedd/nanhyfer	6177	45	0	0	7	285	16	1	28	40
+cy/lleoedd/nanhyfer	6221	45	0	0	7	294	16	1	29	41
 cy/lleoedd/nant-gwrtheyrn	8852	32	0	0	6	581	14	1	81	65
 cy/lleoedd/nant-y-moch	5715	33	0	0	7	455	11	1	68	51
 cy/lleoedd/nantcribba-castle	6781	29	0	0	10	402	10	1	61	43
@@ -2917,7 +2917,7 @@ cy/pobl/enid	6930	44	0	0	4	135	146	1	18	16
 cy/pobl/enzo-maccarinelli	5084	21	1	0	1	326	16	1	55	30
 cy/pobl/erbin	6270	23	4	0	1	264	14	1	37	29
 cy/pobl/erfyl	7078	22	1	0	1	272	16	1	28	38
-cy/pobl/ernest-jones	6129	25	0	0	1	280	17	1	47	25
+cy/pobl/ernest-jones	6227	25	0	0	1	289	17	1	48	26
 cy/pobl/euddogwy	6763	31	0	0	5	308	18	1	31	45
 cy/pobl/eugrad	5728	28	3	0	1	191	16	1	31	18
 cy/pobl/eurgain	6555	23	2	0	1	300	16	1	30	41
@@ -3160,7 +3160,7 @@ cy/pobl/john-wynn-gwydir	6085	33	5	0	4	258	20	1	53	19
 cy/pobl/johnny-owen	5850	25	0	0	3	441	18	1	63	48
 cy/pobl/jonathan-davies	6615	30	3	0	1	516	19	1	56	73
 cy/pobl/jonathan-roose	7155	36	0	0	2	343	21	1	58	33
-cy/pobl/jonathan-thomas-rugby	6329	28	14	0	5	531	17	1	79	60
+cy/pobl/jonathan-thomas-rugby	6362	28	14	0	5	540	17	1	80	61
 cy/pobl/joseph-harris-gomer	4553	25	0	0	3	256	17	1	53	18
 cy/pobl/joseph-parry	3884	26	0	0	1	218	23	1	21	31
 cy/pobl/jpr-williams	7248	35	0	0	1	363	25	1	43	48
@@ -4137,7 +4137,7 @@ cy/trefi/aberfan	6442	30	0	0	4	359	18	1	52	37
 cy/trefi/aberffraw	6252	32	0	0	4	319	23	1	45	34
 cy/trefi/abergavenny	5923	26	0	0	4	249	17	1	41	22
 cy/trefi/abergele	6063	37	0	0	4	220	17	1	42	16
-cy/trefi/abermule	7275	41	0	0	4	323	16	1	45	33
+cy/trefi/abermule	7265	41	0	0	4	332	16	1	45	35
 cy/trefi/abertillery	6598	28	0	0	4	327	17	1	37	43
 cy/trefi/aberystwyth	7570	42	0	0	4	337	32	1	36	42
 cy/trefi/amlwch	6112	28	0	0	4	280	19	1	35	34
@@ -4497,7 +4497,7 @@ en/battles/dinas-newydd	6939	31	0	0	3	283	10	1	37	32
 en/battles/dinmeir-and-st-davids-broken	4110	22	0	0	3	127	9	1	14	15
 en/battles/dinweiler-and-carmarthen-won-back	6349	34	1	0	3	237	11	1	38	23
 en/battles/doiran	2935	19	0	0	3	112	5	1	23	8
-en/battles/dolforwyn	6286	32	1	0	3	296	8	1	45	30
+en/battles/dolforwyn	6332	32	1	0	3	299	8	1	46	30
 en/battles/dolwyddelan	9882	33	0	0	4	519	10	1	41	80
 en/battles/driefontein	2677	18	1	0	3	84	5	1	22	3
 en/battles/dryslwyn	4167	26	0	0	3	206	9	1	20	28
@@ -5115,7 +5115,7 @@ en/events/the-message-of-peace-and-goodwill	3691	25	0	0	3	231	10	1	26	29
 en/events/the-methodist-revival	6698	46	0	0	3	308	15	1	49	30
 en/events/the-methodists-break-away	7865	28	0	0	4	336	12	1	45	38
 en/events/the-microphone	4253	30	0	0	2	212	15	1	29	24
-en/events/the-millennium-stadium	5730	27	0	0	2	330	11	1	63	25
+en/events/the-millennium-stadium	5797	27	0	0	2	340	11	1	63	27
 en/events/the-mills-of-the-west	3598	29	0	0	5	176	11	1	25	19
 en/events/the-miners-buy-tower	3465	27	0	0	2	207	11	1	24	26
 en/events/the-miners-strike	5783	37	0	0	4	261	12	1	43	24
@@ -5182,7 +5182,7 @@ en/events/the-welsh-rugby-union	5561	40	0	0	2	217	11	1	37	19
 en/events/the-welsh-tract	7093	37	1	0	6	291	12	1	49	25
 en/events/the-white-book-of-rhydderch	4233	28	0	0	4	214	11	1	28	24
 en/events/the-wisest-of-kings	5223	27	0	0	4	209	11	1	20	28
-en/events/the-womens-peace-petition	5703	31	0	0	4	256	15	1	55	16
+en/events/the-womens-peace-petition	5793	31	0	0	4	265	15	1	56	17
 en/events/thomas-button-in-hudson-bay	2971	27	0	0	2	159	11	1	25	17
 en/events/thomas-charless-schools	3128	31	0	0	3	112	15	1	24	7
 en/events/tinkinswood	5223	28	0	0	4	217	11	1	48	13
@@ -6589,7 +6589,7 @@ en/people/enid	7418	44	0	0	4	135	146	1	18	16
 en/people/enzo-maccarinelli	5110	21	1	0	1	326	16	1	55	30
 en/people/erbin	6668	23	4	0	1	264	14	1	37	29
 en/people/erfyl	7623	22	1	0	1	272	16	1	28	38
-en/people/ernest-jones	6571	25	0	0	1	293	17	1	47	28
+en/people/ernest-jones	6676	25	0	0	1	302	17	1	48	29
 en/people/euddogwy	7604	31	0	0	5	308	18	1	31	45
 en/people/eugrad	6097	28	4	0	1	188	16	1	30	18
 en/people/eurgain	7172	23	2	0	1	300	16	1	30	41
@@ -6832,7 +6832,7 @@ en/people/john-wynn-gwydir	6736	33	5	0	4	258	20	1	53	19
 en/people/johnny-owen	5913	25	0	0	3	441	18	1	63	48
 en/people/jonathan-davies	6868	30	3	0	1	516	19	1	56	73
 en/people/jonathan-roose	7332	36	0	0	2	343	21	1	58	33
-en/people/jonathan-thomas-rugby	6160	28	14	0	5	531	17	1	79	60
+en/people/jonathan-thomas-rugby	6205	28	14	0	5	540	17	1	80	61
 en/people/joseph-harris-gomer	4894	25	0	0	3	256	17	1	53	18
 en/people/joseph-parry	4200	26	0	0	1	218	23	1	21	31
 en/people/jpr-williams	7228	35	0	0	1	363	25	1	43	48
@@ -7713,7 +7713,7 @@ en/places/morgraig-castle	8909	29	0	0	10	461	12	1	71	47
 en/places/moridunum	6743	32	0	0	5	252	14	1	29	32
 en/places/morlais-castle	6525	34	0	0	9	290	11	1	53	26
 en/places/mynydd-y-gaer	6882	43	0	0	7	205	19	1	33	20
-en/places/nanhyfer	6531	45	0	0	7	285	16	1	28	40
+en/places/nanhyfer	6581	45	0	0	7	294	16	1	29	41
 en/places/nant-gwrtheyrn	9500	32	0	0	6	581	14	1	81	65
 en/places/nant-y-moch	5907	33	0	0	7	455	11	1	68	51
 en/places/nantcribba-castle	7145	29	0	0	10	402	10	1	61	43
@@ -8513,7 +8513,7 @@ en/towns/aberfan	6949	30	0	0	4	359	18	1	52	37
 en/towns/aberffraw	6913	32	0	0	4	319	23	1	45	34
 en/towns/abergavenny	6514	26	0	0	4	249	17	1	41	22
 en/towns/abergele	6393	37	0	0	4	220	17	1	42	16
-en/towns/abermule	7867	41	0	0	4	323	16	1	45	33
+en/towns/abermule	7840	41	0	0	4	332	16	1	45	35
 en/towns/abertillery	6921	28	0	0	4	327	17	1	37	43
 en/towns/aberystwyth	7957	42	0	0	4	337	32	1	36	42
 en/towns/amlwch	6770	28	0	0	4	280	19	1	35	34

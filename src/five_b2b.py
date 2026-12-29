@@ -135,7 +135,7 @@ _c("f2b-dwb-harris", ("DWB", "Y Bywgraffiadur"), "Harris, Howell (1714–1773), 
    ("In 1742 the Welsh reformers and their societies formed an Association, in alliance with the Methodist movement "
     "in England; on 18 May 1744 Harris married Anne, daughter of John Williams of Ysgrîn, Radnorshire; in 1752 he "
     "settled at Trefeca and founded the ‘Family’, with buildings on a large scale and many trades; he was one of the "
-    "founders of the Brecknockshire Agricultural Society (1755), the Heritage Foundation’s first blue plaque in Wales; in 1762 he went back "
+    "founders of the Brecknockshire Agricultural Society (1755); in 1762 he went back "
     "to the Associations; he supported the countess of Huntingdon, who in 1768 built a college at Trefeca-isaf for "
     "training preachers; his hymns appear in Llyfr o Hymneu o Waith Amryw Awdwyr (1740); the Trefeca press printed his "
     "last testimony in 1774 and the ‘Family’ made his autobiography from his diaries (1791; Welsh 1792).",

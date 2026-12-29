@@ -690,7 +690,7 @@ LONG["The Red Book of Hergest"] = dict(
         "|| Copïydd | Hywel Fychan ap Hywel Goch o Fuellt",
         "|| Fe’i cedwir | Coleg Iesu, Rhydychen (llsgr. 111)",
         "## Llyfrgell mewn un llyfr",
-        "Ynddo mae un ar ddeg o destunau’r Mabinogion, gan gynnwys Breuddwyd Rhonabwy, yn ogystal â Brut y Tywysogion, y farwnad i Lywelyn ap Gruffudd, canu Heledd a meddyginiaethau Meddygon Myddfai.[[cite:g11-rhyddiaith-redbook,nlw-chronicle,me-elegy-dwb,g10-nation-heledd,g06-nbgw-myddfai]]",
+        "Ynddo mae un chwedl ar ddeg y Mabinogion, gan gynnwys Breuddwyd Rhonabwy, yn ogystal â Brut y Tywysogion, y farwnad i Lywelyn ap Gruffudd, canu Heledd a meddyginiaethau Meddygon Myddfai.[[cite:g11-rhyddiaith-redbook,nlw-chronicle,me-elegy-dwb,g10-nation-heledd,g06-nbgw-myddfai]]",
         "!! cols",
         "## Hopcyn ap Tomas",
         "Roedd Hopcyn ap Tomas ab Einion yn byw yn Ynysdawy ym mhlwyf Llangyfelach. Ym mis Gorffennaf 1403, yng Nghaerfyrddin, ceisiodd Owain Glyndŵr ei hun ef i glywed beth a ragwelai’r hen broffwydoliaethau, oherwydd adwaenid Hopcyn fel ‘meistr ar y Brut’.[[cite:bk-hopcyn-dwb,gl-ogs-1403]]",
