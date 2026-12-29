@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Sport cite prefixes and WRU community pages** (29 Dec 2026): before giving a writer a cite prefix, `grep -rl '"sp-<prefix>-' src/` (sp-jd- was Jonathan Davies; John Dawes is sp-jdw-; the build stops on a key used twice). WRU community articles read through `https://community.wru.wales/wp-json/wp/v2/posts/<id>` when the page shows nothing.
 - **Applying a long audit report by script** (28 Dec 2026, J132–J431): `python3 tools/audit_apply.py REPORT.txt J392` finds each CURRENT text in `src/` across cite marks, tags and the Cymraeg rule, `--write` applies it. Read the dry run, have the findings checked against their sources first, and do its "HAND EDIT" and "NOT FOUND" ones by hand.
 - **A Cymraeg name turned English on English pages** (28 Dec 2026): "Y Gelli Gandryll", "Molawd Dyffryn Clwyd" and "Môn a Menai" are kept by `KEEP_BEFORE`/`KEEP_AFTER` in `src/placename_rule.py`; a won "Welsh title" by the language-noun line in `src/cymraeg_rule.py`. Never fix these in the page's own text.
 - **The same card or button twice** (28 Dec 2026): "Read next" leaves out long reads already under "The full story" (`read_next` in `build.py`), and "More to read" gives one button for each page.
