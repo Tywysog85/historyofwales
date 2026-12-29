@@ -4,7 +4,7 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at [historyofwal
 
 ## What is on it
 
-Over 8,000 pages in English and Cymraeg: the twelve ages, a timeline with a page for every event, people, places, towns, castles, battles, kings and princes, saints, long reads, the Library of old texts, maps, 3D tours, games and quizzes, and teacher packs. Addresses are tidy by language and kind (`/en/people/…`, `/cy/pobl/…`; `src/routes.py`).
+Over 9,000 pages in English and Cymraeg: the twelve ages, a timeline with a page for every event, people, places, towns, castles, battles, kings and princes, saints, long reads, the Library of old texts, maps, 3D tours, games and quizzes, and teacher packs. Addresses are tidy by language and kind (`/en/people/…`, `/cy/pobl/…`; `src/routes.py`).
 
 The notes in this folder (`EDITORIAL.md`, `STYLE.md`, `SOURCES.md`, `SKILLS.md`, `TODO.md`, `notes/`) are listed in `CLAUDE.md`, which is the place to start.
 
