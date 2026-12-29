@@ -429,6 +429,7 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "GVT waiting room at Pontfadog - geograph.org.uk - 1307484.jpg": ("Richard Green", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The Glyn Valley Tramway waiting room of 1893 at Pontfadog, restored by the Glyn Valley Tramway Group", "Ystafell aros Tramffordd Dyffryn Glyn o 1893 ym Mhontfadog, wedi’i hadfer gan y Glyn Valley Tramway Group"),
     "Limestone cliffs, Loggerheads - geograph.org.uk - 35455.jpg": ("David Medcalf", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "Limestone cliffs above the gorge of the river Alyn in Loggerheads Country Park, near Mold, where the Leete was cut for the Mold Mines in 1824", "Clogwyni calchfaen uwchben ceunant afon Alun ym Mharc Gwledig Loggerheads, ger yr Wyddgrug, lle torrwyd y Leete i Fwynfeydd yr Wyddgrug yn 1824"),
     "Mabinogion_-_Peredur_and_the_bloody_spear.jpg": ("S. Williams", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
         "Peredur sees the bleeding spear, from an old edition of the Mabinogion",
@@ -596,6 +597,8 @@ EXTRA = {
            "The market square, Brynmawr", "Sgwâr y farchnad, Bryn-mawr"),
     "Margam Sands and Port Talbot Steelworks - geograph.org.uk - 2313915.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Margam Sands, Port Talbot", "Traeth Margam, Port Talbot"),
+    "Grays Colliery, Abertillery (4641438).jpg": ("Martin Ridley, National Library of Wales", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "Grays Colliery, Abertillery", "Glofa Grays, Abertyleri"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -1985,6 +1988,12 @@ PAGE["person-gethin-jenkins.html"] = "c:Wales v France rugby at the Principality
 EXTRA["Pen-clawdd - geograph.org.uk - 1417180.jpg"] = ("Colin Smith", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
     "Penclawdd on Gower, the cockling village where Haydn Tanner was born in 1917", "Pen-clawdd ar Benrhyn Gŵyr, y pentref cocos lle ganed Haydn Tanner yn 1917")
 PAGE["person-haydn-tanner.html"] = "c:Pen-clawdd - geograph.org.uk - 1417180.jpg@50% 40%"
+EXTRA["Pontarddulais, St Teilo Street - geograph.org.uk - 184974.jpg"] = ("Martin Bodman", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "St Teilo Street, Pontarddulais, the village where Non Evans grew up and first took up judo at the village club", "Stryd Teilo, Pontarddulais, y pentref lle magwyd Non Evans ac y dechreuodd jiwdo yng nghlwb y pentref")
+PAGE["person-non-evans.html"] = "c:Pontarddulais, St Teilo Street - geograph.org.uk - 184974.jpg@50% 50%"
+EXTRA["Pont Calzaghe, Newbridge - geograph.org.uk - 6788361.jpg"] = ("M J Roscoe", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Newbridge in the Ebbw valley, home of the club where John Dawes began his first-class career", "Trecelyn yng Nghwm Ebwy, cartref y clwb lle dechreuodd John Dawes ei yrfa dosbarth cyntaf")
+PAGE["person-john-dawes.html"] = "c:Pont Calzaghe, Newbridge - geograph.org.uk - 6788361.jpg@50% 50%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

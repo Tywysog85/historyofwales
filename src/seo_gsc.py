@@ -1471,8 +1471,12 @@ T34 = {"place-harlech.html": "Harlech Castle History: Owain Glyndŵr’s Court a
        "town-morriston.html": "Morriston (Treforys): History and Name of the Copper Town",
        "town-llangollen.html": "Llangollen: History and Name, Saint Collen’s Town on the Dee",
        "town-brymbo.html": "Brymbo: History and Name of the Iron and Steel Village",
-       "town-cwmgwili.html": "Cwmgwili: History and Name of the Colliers’ Village"}
+       "town-cwmgwili.html": "Cwmgwili: History and Name of the Colliers’ Village",
+       "town-risca.html": "Risca (Rhisga): History and Name of the Town Below Twmbarlwm",
+       "town-abertillery.html": "Abertillery (Abertyleri): History and Name of the Ebbw Fach Town"}
 T.update(T34)
+D.update({"town-risca.html": "Risca in the Ebbw valley: Twmbarlwm, the church on a Roman site, the canal of 1797, the Chartists of 1839, the Black Vein explosion of 1860 and Welsh chapels.",
+          "town-abertillery.html": "Abertillery, where the Tyleri meets the Ebbw Fach: the name, Edmund Jones and Blaenau Gwent chapel, tinplate in 1846, Cwmtillery coal and the war memorial."})
 
 # 14 Dec (Ifan 12 Dec: "all the searched pages get good titles"): visited/searched pages 9–12 Dec with plain titles
 T35 = {"event-aberfans-money-returned.html": "Aberfan’s Money Returned, 1997: The £150,000 Paid Back",
@@ -6137,6 +6141,7 @@ TCSWR = {"battle-aber-tywi.html": "Aber Tywi, 1044: Gruffudd ap Llywelyn yn enni
         "topic-index.html": "Pori hanes Cymru fesul pwnc: glo, chwaraeon, rhyfel a’r iaith",
         "town-aberaeron.html": "Hanes Aberaeron: tref gynlluniedig a’i harbwr Sioraidd",
         "town-abercarn.html": "Hanes Abercarn: haearn, glo a’r Eglwys Gymraeg",
+        "town-abertillery.html": "Hanes Abertyleri: aber y Tyleri, glo Cwmtyleri a Blaenau Gwent",
         "town-abercynon.html": "Hanes Abercynon: taith reilffordd ager gyntaf y byd",
         "town-aberdulais.html": "Hanes Aberdulais: y rhaeadr a yrrodd waith copr a thunplat",
         "town-aberdyfi.html": "Hanes Aberdyfi: senedd Llywelyn Fawr yn 1216",
@@ -6302,6 +6307,7 @@ TCSWR = {"battle-aber-tywi.html": "Aber Tywi, 1044: Gruffudd ap Llywelyn yn enni
         "town-pumsaint.html": "Hanes Pumsaint: ger Dolaucothi, mwynglawdd aur y Rhufeiniaid",
         "town-pwllheli.html": "Hanes Pwllheli: tref Llŷn lle lansiwyd Plaid Cymru",
         "town-rhayader.html": "Hanes Rhaeadr Gwy: castell yr Arglwydd Rhys a Beca",
+        "town-risca.html": "Hanes Rhisga: y dref dan Twmbarlwm, y gamlas a’r Black Vein",
         "town-rhosllannerchrugog.html": "Hanes Rhosllannerchrugog: glowyr, capeli a’r Stiwt",
         "town-rhossili.html": "Hanes Rhosili: traeth, Pen Pyrod ac ogof y Ddynes Goch",
         "town-rhyl.html": "Hanes y Rhyl: tref glan môr ac Ysgol Glan Clwyd",
@@ -6475,6 +6481,12 @@ D28A = {'person-phil-campbell.html': 'Phil Campbell of Pontypridd, Motörhead’
 DC28A = {'person-phil-campbell.html': 'Phil Campbell o Bontypridd, gitarydd Motörhead o 1984 hyd 2015, a thref yr Hen Bont, yr anthem a Freddie Welsh a’i lluniodd.', 'person-pelagius.html': 'Pelagius, y Brython a ddysgai yn Rhufain fod pobl yn rhydd i ddewis y da, a gliriwyd yn Diospolis yn 415, a pham y daeth Garmon i Gymru.', 'person-ruth-jones.html': 'Ruth Jones o Borthcawl, cyd-awdur Gavin & Stacey a chreawdwr Stella, o gapteiniaid môr Cei Newydd i’w BAFTA yn 2025.', 'person-twm-or-nant.html': 'Thomas Edwards, Twm o’r Nant (1739–1810), awdur ac actor anterliwtiau’r gogledd, bardd eisteddfodol a llais y werin.', 'person-rhygyfarch.html': 'Rhygyfarch ap Sulien (1057–1099) o Lanbadarn Fawr, awdur y Fuchedd Ladin i Ddewi Sant, penillion y Sallwyr a’r Galarnad dros Gymru.', 'person-hugh-griffith.html': 'Y clerc banc o Fôn a chwaraeodd Lŷr a Falstaff yn Stratford, a enillodd Oscar am Ben-Hur ac a ddaeth yn ymgymerwr Grand Slam.', 'person-rhys-ap-thomas.html': 'Sut y daeth arglwydd dyffryn Tywi â Chymru i Bosworth dros Harri Tudur yn 1485, ennill y Gardas a chynnal y Twrnamaint Mawr yng Nghaeriw yn 1507.'}
 assert all(len(v) <= 65 for v in list(T28A.values()) + list(TC28A.values()))
 T.update(T28A); TC.update(TC28A); D.update(D28A); DC.update(DC28A)
+T29A = {'person-john-ap-john.html': 'John ap John: Apostle of the Quakers in Wales and the Welsh Tract', 'person-katherine-jenkins.html': 'Katherine Jenkins: The Choirgirl of Neath Who Sang for the Nation'}
+TC29A = {'person-john-ap-john.html': 'John ap John: Apostol y Crynwyr yng Nghymru a’r Rhandir Cymreig', 'person-katherine-jenkins.html': 'Katherine Jenkins: Merch y Côr o Gastell-nedd a Ganodd i’r Genedl'}
+D29A = {'person-john-ap-john.html': 'The Ruabon Puritan who met George Fox in 1653, preached through Wales in Cymraeg, went to prison for his faith and helped win the Welsh Tract.', 'person-katherine-jenkins.html': 'The Welsh mezzo-soprano from Neath: choirgirl of Wales, Royal Academy scholar, Wales rugby’s mascot, the forces’ sweetheart and record-breaking classical star.'}
+DC29A = {'person-john-ap-john.html': 'Piwritan o Riwabon a gyfarfu â George Fox yn 1653, a bregethodd drwy Gymru yn Gymraeg, a garcharwyd am ei ffydd ac a helpodd i ennill y Rhandir Cymreig.', 'person-katherine-jenkins.html': 'Y mezzo-soprano o Gastell-nedd: merch côr Cymru, ysgolhaig yr Academi Frenhinol, masgot tîm rygbi Cymru, cariad y lluoedd a seren glasurol sy’n torri recordiau.'}
+assert all(len(v) <= 65 for v in list(T29A.values()) + list(TC29A.values()))
+T.update(T29A); TC.update(TC29A); D.update(D29A); DC.update(DC29A)
 
 # Mared ferch Gruffudd, sister of Llywelyn ap Gruffudd (new page, 28 December 2026; src/people2md.py)
 TMD = {"person-mared-ferch-gruffudd.html": "Mared, Sister of Llywelyn the Last and Lady of Bromfield"}
@@ -6491,3 +6503,16 @@ D58W = {"battle-abergavenny.html": "The Abergavenny massacre of Christmas 1175, 
         "book-llandeilo.html": "The Latin gospel book of about AD 730 that belonged to Teilo’s church at Llandeilo Fawr, whose margins hold the oldest Welsh prose, the Surexit memorandum."}
 assert all(len(v) <= 65 for v in T58W.values()) and all(len(v) <= 160 for v in D58W.values())
 T.update(T58W); D.update(D58W)
+
+# Glynneath and Pencoed, new town pages (every-town phase 2, batch t1229b, 29 December 2026; src/town_glynneath.py, src/town_pencoed.py)
+TT1229B = {"town-glynneath.html": "Glynneath (Glyn-nedd): History and Name, Aberpergwm and the Canal",
+           "town-pencoed.html": "Pencoed (Pen-coed): History and Name, Salem and Tregroes"}
+TCT1229B = {"town-glynneath.html": "Hanes Glyn-nedd: Aberpergwm, y gamlas a thraphont Brunel",
+            "town-pencoed.html": "Hanes Pen-coed: Salem, Tre-groes a geiriadur Thomas Richards"}
+DT1229B = {"town-glynneath.html": "Glynneath at the head of the Vale of Neath: the Williams family of Aberpergwm, Maria Jane Williams’s Welsh airs, the 1795 canal and Brunel’s railway.",
+           "town-pencoed.html": "Pencoed, the Middle Hamlet of Coychurch: Thomas Richards’s Welsh dictionary of 1753, Salem chapel, Tregroes, Llanilid and the 1998 Eisteddfod."}
+DCT1229B = {"town-glynneath.html": "Glyn-nedd ym mhen Cwm Nedd: teulu Williams Aberpergwm, alawon Maria Jane Williams, camlas 1795 a rheilffordd Brunel.",
+            "town-pencoed.html": "Pen-coed, Treflan Ganol Llangrallo: geiriadur Thomas Richards (1753), capel Salem, Tre-groes, Llanilid ac Eisteddfod 1998."}
+assert all(len(v) <= 65 for v in list(TT1229B.values()) + list(TCT1229B.values()))
+assert all(len(v) <= 160 for v in list(DT1229B.values()) + list(DCT1229B.values()))
+T.update(TT1229B); TC.update(TCT1229B); D.update(DT1229B); DC.update(DCT1229B)

@@ -7212,6 +7212,9 @@ def search_index():
     # "athrwys" opens the Arthur II long read first (site search, 11 Dec 2026), not the kings named ab Athrwys
     items.append(dict(k="person", t="Athrwys ap Meurig (Arthur II)", c="Athrwys ap Meurig (Arthur II)", u="story-arthur-ii.html", y=["Long read", "Darlleniad hir"],
                       b=["Athrwys son of Meurig, King of Gwent and Glamorgan, the second King Arthur.", "Athrwys fab Meurig, Brenin Gwent a Morgannwg, yr ail Frenin Arthur."], e="saints"))
+    # "Vivod" / "Feifod" opens the Hafod Adam long read, where the township and estate are told (Ifan yes 28 Dec 2026)
+    items.append(dict(k="place", t="Vivod (Feifod), Llangollen", c="Feifod (Vivod), Llangollen", u="story-hafod-adam-dyffryn-ceiriog.html", y=["Long read", "Darlleniad hir"],
+                      b=["Vivod, the old township of Llangollen Traean and the Vivod estate, its house enlarged in 1871 and its industrial farm of about 1870.", "Feifod, hen drefgordd Traean Llangollen ac ystâd Feifod, a’i thŷ a helaethwyd yn 1871 a’i fferm ddiwydiannol o tua 1870."], e="modern"))
     # each archive card on Archives and Sources opens at its card (review list 8, no. 177)
     items += [dict(k="page", t=c[3], c=c[4], u=f"archives.html#{c[0]}", y=[c[5], c[6]], b=[c[7][:220], c[8][:220]], e="modern") for c in ARCH.CARDS]
     items += menu_search_items(items)   # every page in the Menu is in search and Browse Everything too (second 30 Nov 2026 review)

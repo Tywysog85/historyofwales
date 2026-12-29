@@ -127,7 +127,7 @@ TOWNS = {
     "Dinas eglwys gadeiriol a sefydlwyd, yn ôl traddodiad, gan Gyndeyrn ac Asaff yn y 500au. Bu William Morgan yn esgob yma.", ["person-william-morgan.html", "story-ffynnon-fair-cefn.html"]),
   T("Llangollen", "Llangollen", "church of Saint Collen", "llan Collen",
     "Under Castell Dinas Brân and near the Pillar of Eliseg and Valle Crucis abbey. The International Musical Eisteddfod has met here since 1947.",
-    "O dan Gastell Dinas Brân ac yn agos at Golofn Eliseg ac abaty Glyn y Groes. Mae’r Eisteddfod Gerddorol Ryngwladol wedi cwrdd yma ers 1947.", ["place-llangollen.html", "place-eliseg.html"]),
+    "O dan Gastell Dinas Brân ac yn agos at Golofn Eliseg ac abaty Glyn y Groes. Mae’r Eisteddfod Gerddorol Ryngwladol wedi cwrdd yma ers 1947.", ["place-llangollen.html", "place-eliseg.html", "story-glyn-valley-tramway.html"]),
   T("Rhyl", "Y Rhyl", "‘the hill’, Welsh yr with English hill", "y fannod Gymraeg gyda’r Saesneg hill",
     "A fishing village that became one of the great Victorian seaside towns of north Wales.",
     "Pentref pysgota a ddaeth yn un o drefi glan môr mawr oes Fictoria yn y gogledd.", []),
@@ -164,7 +164,7 @@ TOWNS = {
     "Tref fwyaf y gogledd, yn ddinas ers 2022. Sefydlwyd Cymdeithas Bêl-droed Cymru yma yn 1876, a chwaraeodd Cymru ei gêm gartref gyntaf yma yn 1877.", ["story-minera-lead-mountain.html"]),
   T("Chirk", "Y Waun", "Welsh: the moor; English from the river Ceiriog", "y waun; daw’r Saesneg o afon Ceiriog",
     "Chirk Castle was built by Roger Mortimer around 1295. Nearby, Telford’s Chirk Aqueduct forms part of the Pontcysyllte Aqueduct and Canal World Heritage Site.",
-    "Codwyd Castell y Waun gan Roger Mortimer tua 1295. Mae traphont ddŵr Telford yn y Waun gerllaw, yn rhan o Safle Treftadaeth y Byd Traphont Ddŵr a Chamlas Pontcysyllte.", ["place-pontcysyllte.html"]),
+    "Codwyd Castell y Waun gan Roger Mortimer tua 1295. Mae traphont ddŵr Telford yn y Waun gerllaw, yn rhan o Safle Treftadaeth y Byd Traphont Ddŵr a Chamlas Pontcysyllte.", ["place-pontcysyllte.html", "story-glyn-valley-tramway.html"]),
   T("Rhosllannerchrugog", "Rhosllannerchrugog", "moor of the heathery glade", "rhos y llannerch rugog",
     "A mining village famous for its choirs and its strong Welsh, called ‘the Rhos’.",
     "Pentref glofaol enwog am ei gorau a’i Gymraeg cryf, a elwir yn ‘y Rhos’.", [], (53.0130, -3.0590)),
@@ -326,7 +326,7 @@ TOWNS = {
  "Neath Port Talbot": [
   T("Neath", "Castell-nedd", "the castle on the river Nedd", "castell ar afon Nedd",
     "Roman Nidum, then a Cistercian abbey that was one of the richest in Wales and a patron of the poets.",
-    "Nidum Rufeinig, yna abaty Sistersaidd a oedd ymhlith cyfoethocaf Cymru ac yn noddi’r beirdd.", []),
+    "Nidum Rufeinig, yna abaty Sistersaidd a oedd ymhlith cyfoethocaf Cymru ac yn noddi’r beirdd.", ["town-glynneath.html"]),
   T("Port Talbot", "Port Talbot", "the port of the Talbot family", "porthladd teulu Talbot",
     "Its steelworks, one of the largest in Europe, gave work to generations. Richard Burton grew up here and Anthony Hopkins was born here.",
     "Rhoddodd ei waith dur, un o’r mwyaf yn Ewrop, waith i genedlaethau. Magwyd Richard Burton yma a ganwyd Anthony Hopkins yma.", ["person-richard-burton.html", "person-anthony-hopkins.html"]),
@@ -337,7 +337,7 @@ TOWNS = {
  "Bridgend": [
   T("Bridgend", "Pen-y-bont ar Ogwr", "the end of the bridge on the river Ogwr", "pen y bont ar afon Ogwr",
     "A market town that grew where roads crossed the Ogwr, between the castles of Newcastle and Coity.",
-    "Tref farchnad a dyfodd lle croesai ffyrdd afon Ogwr, rhwng cestyll y Castellnewydd a Choety.", ["story-kenfig-under-the-sand.html", "story-dunraven-castle-on-the-cliff.html"]),
+    "Tref farchnad a dyfodd lle croesai ffyrdd afon Ogwr, rhwng cestyll y Castellnewydd a Choety.", ["story-kenfig-under-the-sand.html", "story-dunraven-castle-on-the-cliff.html", "town-pencoed.html"]),
   T("Maesteg", "Maesteg", "fair field", "maes teg",
     "A town of coal and iron at the head of the Llynfi valley, known for its choirs and chapels.",
     "Tref glo a haearn ym mhen uchaf Cwm Llynfi, sy’n adnabyddus am ei chorau a’i chapeli.", []),
@@ -410,7 +410,7 @@ TOWNS = {
     "Tref lo yng Nghwm Rhymni.", []),
   T("Blackwood", "Coed-duon", "the black wood", "coed duon",
     "The Chartists met at the Coach and Horses here to plan the march on Newport in 1839.",
-    "Cyfarfu’r Siartwyr yn y Coach and Horses yma i gynllunio’r orymdaith ar Gasnewydd yn 1839.", ["a-z.html#az-chartists", "story-nine-mile-point-stay-down.html"]),
+    "Cyfarfu’r Siartwyr yn y Coach and Horses yma i gynllunio’r orymdaith ar Gasnewydd yn 1839.", ["a-z.html#az-chartists", "story-nine-mile-point-stay-down.html", "town-risca.html"]),
  ],
  "Blaenau Gwent": [
   T("Tredegar", "Tredegar", "named after the Morgans of Tredegar House, from Tref Degar", "ar ôl teulu Morgan Tŷ Tredegar",
@@ -418,7 +418,7 @@ TOWNS = {
     "Cartref Aneurin Bevan, a’r Gymdeithas Cymorth Meddygol y cododd y Gwasanaeth Iechyd ar ei phatrwm.", ["person-aneurin-bevan.html", "a-z.html#az-tredegar", "story-nantyglo-round-towers.html"]),
   T("Ebbw Vale", "Glynebwy", "the valley of the river Ebwy", "glyn Ebwy",
     "Its steelworks were once the largest in Europe.",
-    "Ei waith dur oedd y mwyaf yn Ewrop ar un adeg.", ["topic-industry.html", "story-nantyglo-round-towers.html"]),
+    "Ei waith dur oedd y mwyaf yn Ewrop ar un adeg.", ["topic-industry.html", "story-nantyglo-round-towers.html", "town-abertillery.html"]),
  ],
  "Torfaen": [
   T("Blaenavon", "Blaenafon", "the source of the river (Afon Lwyd)", "blaen yr afon",
