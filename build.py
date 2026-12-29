@@ -6792,7 +6792,7 @@ index_head = re.sub(r"<title>.*?</title>\n", "", index_head, count=1)
 index_head = re.sub(r'<meta name="description"[^>]*>\n', "", index_head, count=1)
 _bare_head = index_head
 index_head = (head_tags("History of Wales: Welsh history from the first people to today",
-                        "The history of Wales in full from the first people to today: over 8,000 pages in English and Cymraeg, told from the original records with sources.",
+                        "The history of Wales in full from the first people to today: over 9,000 pages in English and Cymraeg, told from the original records with sources.",
                         "", "website", card_for("index.html", "Cymru", "")) + SEO.ld_script(SEO.home_ld(BASE_URL)) + "\n" + index_head)
 _body_filled = (body.replace("__WALES__", geo["outline"]).replace("__WELSHV__", str(WELSH_JS_VER)).replace("__PNV__", PN_VER)
                 .replace("__DATA__", json.dumps(DATA, ensure_ascii=False, separators=(",", ":")))
@@ -8079,6 +8079,7 @@ style += VS.CSS
 style += RP.REF_CSS + RP.TOWN_CSS + RP.BATTLE_CSS + RP.DOC_CSS + RP.TOPIC_CSS + RP.MAP_CSS
 style += read("a11y.css")  # 44 px tap targets on phones, the skip link (src/a11y.css); kept last so it wins
 style += read("reading.css")  # bigger phone buttons (src/reading.css, 30 Nov 2026; the ivory page was tried and taken off the same day, Ifan)
+style += read("flow.css")  # sources as a small raised mark, quotes the size of the text (Ifan, 29 Dec 2026: src/flow.css)
 style += read("wide_text.css")  # PC text and fact tables widen with the browser; must stay LAST (Ifan, 1 Dec 2026: src/wide_text_rule.py)
 
 
@@ -8335,6 +8336,8 @@ def main():
         print("\n".join("  " + h for h in hidden[:200]))
         if os.environ.get("ALLOW_HIDDEN_PAGES") != "1":
             sys.exit(1)
+    import flow as FLOW   # pages read like a book: short neighbouring paragraphs become one (src/flow.py, Ifan 29 Dec 2026); after the sitemap, so no page's "Last updated" date moves
+    files = {name: FLOW.join(text) if isinstance(text, str) and name.endswith(".html") and FLOW.wanted(name) else text for name, text in files.items()}
     for name, text in files.items():
         write(os.path.join(out, name), text)
     for name, text in shared_files.items():
@@ -8474,6 +8477,7 @@ def main():
     SCHK.restamp(out)  # the ?v= of the scripts the build makes, from their finished text (src/site_checks.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
     import keep_info as KEEP; keep_save = KEEP.check(out, defer=True)  # no page loses words, poem lines, quotes, references, citations, pictures or credits against src/page_keep.tsv (src/keep_info.py, Ifan 18 Dec 2026)
+    FLOW.check(out)  # no new or grown page is written in scraps (src/flow.py, Ifan 29 Dec 2026)
     AUDIT.check(out)  # the 5 Dec 2026 audit's checks: A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years, long reads, Cymraeg pairs (src/audit_checks.py)
     SRCCHK.leftover(out)
     import release_checks as RELC; RELC.check(out)  # release checks: search marks, promoted pages in search, structured data, section/map links, castle years, print (src/release_checks.py, 7 Dec 2026)

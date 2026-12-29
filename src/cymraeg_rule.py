@@ -286,7 +286,7 @@ HEAD_FIXED = {}
 
 # Descriptions Ifan approved word for word: left exactly as written
 HEAD_AS_WRITTEN = {
-    "The history of Wales in full from the first people to today: over 8,000 pages in English and Cymraeg, told from the original records with sources.",   # home page (Ifan's own words, 14 Dec 2026; 8,000 from 16 Dec)
+    "The history of Wales in full from the first people to today: over 9,000 pages in English and Cymraeg, told from the original records with sources.",   # home page (Ifan's own words, 14 Dec 2026; 8,000 from 16 Dec, 9,000 from 29 Dec)
 }
 
 

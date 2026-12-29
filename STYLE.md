@@ -41,6 +41,10 @@ English headings are in Title Case ("Where These Words Come From"), done by the 
 
 The gap between home page sections is one setting, `--home-gap` near the end of `src/v6.css` (about 56 px on a phone, 112 px on a wide screen). Ifan wants the gaps tight and even: change that value, not single sections.
 
+## Reading text (Ifan, 29 December 2026, standing rule)
+
+- **Never broken up.** Beside a sentence a source is only a small raised § (its name and link open with a tap; paper names it in full); a quotation is italic and the size of the text; short neighbouring paragraphs become one. `src/flow.css`, `src/flow.py`; the build stops if they are taken out. Never bring back the named source labels in the text or the large quotes.
+
 ## Pictures
 
 - **Real pictures on every page**: a photograph or old artwork at the top, with its details (what it shows, who made it) straight under it: under the framed picture on a computer, at the foot of the picture band on a phone and on full-width pictures (Ifan, 22 Dec 2026; `src/pictures.py` `dress()`). Only freely licensed pictures (CC0, public domain, CC BY, CC BY-SA), each credited.
