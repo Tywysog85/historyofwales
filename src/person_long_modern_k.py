@@ -282,6 +282,7 @@ LONG["lynn-davies"] = dict(
         "## Leading the sport",
         "After he retired in 1973 he became technical director of athletics in Canada, in charge of their teams at the 1974 Commonwealth Games, the 1975 Pan American Games and the 1976 Montreal Olympics. Homesick, he and his wife Meriel came back to Wales, where he became technical officer for the Sports Council for Wales and later manager of the British athletics team. He went on to be President of UK Athletics.[[cite:g58-wa-ldavies]]",
         "He was made an MBE and, in 2006, a CBE for his services to athletics. In 2007 he was one of the first five athletes inducted into the Welsh Athletics Hall of Fame, and he is a vice-patron of Welsh Athletics.[[cite:g58-wa-ldavies]]",
+    "-> story-cecil-griffiths-neath.html | Cecil Griffiths of Neath, Olympic champion in 1920",
     ],
     cy=[
         "Enillodd Lynn Davies o Nant-y-moel y naid hir Olympaidd yn Tokyo yn 1964, ac ef o hyd yw pencampwr Olympaidd unigol cyntaf, ac unig un, Cymru mewn athletau. Aeth ymlaen i fod yn bencampwr Ewrop ac yn bencampwr y Gymanwlad ddwywaith, yr athletwr cyntaf i ddal y tri theitl yr un pryd, ac yn ddiweddarach arweiniodd athletau Prydain fel Llywydd UK Athletics.[[cite:g58-wa-ldavies]]",
@@ -301,6 +302,7 @@ LONG["lynn-davies"] = dict(
         "## Arwain y gamp",
         "Wedi iddo ymddeol yn 1973 daeth yn gyfarwyddwr technegol athletau yng Nghanada, yn gyfrifol am eu timau yng Ngemau’r Gymanwlad 1974, Gemau Pan-Americanaidd 1975 a Gemau Olympaidd Montreal 1976. Gyda hiraeth, daeth ef a’i wraig Meriel yn ôl i Gymru, lle daeth yn swyddog technegol i Gyngor Chwaraeon Cymru ac yn ddiweddarach yn rheolwr tîm athletau Prydain. Aeth ymlaen i fod yn Llywydd UK Athletics.[[cite:g58-wa-ldavies]]",
         "Fe’i gwnaed yn MBE ac, yn 2006, yn CBE am ei wasanaeth i athletau. Yn 2007 roedd yn un o’r pum athletwr cyntaf a dderbyniwyd i Oriel Anfarwolion Athletau Cymru, ac mae’n is-noddwr Athletau Cymru.[[cite:g58-wa-ldavies]]",
+    "-> story-cecil-griffiths-neath.html | Cecil Griffiths o Gastell-nedd, pencampwr Olympaidd 1920",
     ],
     refs=[ENCYC],
 )
