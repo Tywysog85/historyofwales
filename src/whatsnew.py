@@ -11,6 +11,22 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-29", "Risca, the Town Below Twmbarlwm", "Rhisga, y Dref dan Dwmbarlwm",
+     "A new ten-minute page on Risca: the church on the site of a Roman building, the Crumlin Arm of the Monmouthshire Canal, John Frost’s Chartists on the march in 1839, the Black Vein explosion of 1860, Moriah chapel and its worship in Cymraeg, and the Tredegar Grounds.",
+     "Tudalen deg munud newydd am Risga: yr eglwys ar safle adeilad Rhufeinig, Cangen Crymlyn o Gamlas Sir Fynwy, Siartwyr John Frost ar eu taith yn 1839, ffrwydrad y Black Vein yn 1860, capel Moriah a’i addoliad yn Gymraeg, a Gerddi Tredegar.",
+     "town-risca.html"),
+    ("2026-12-29", "Abertillery, Where the Tyleri Meets the Ebbw Fach", "Abertyleri, lle mae’r Tyleri’n Cwrdd ag Ebwy Fach",
+     "A new ten-minute page on Abertillery: the old parish of Aberystruth, the Blaenau Gwent chapel of 1715, Edmund Jones and his history of the parish, the tinplate works of 1846, the collieries of Cwmtillery, Rose Heyworth, Vivian and Six Bells, and the war memorial of 1926.",
+     "Tudalen deg munud newydd am Abertyleri: hen blwyf Aberystruth, capel Blaenau Gwent o 1715, Edmund Jones a’i hanes y plwyf, gwaith tunplat 1846, glofeydd Cwmtyleri, Rose Heyworth, Vivian a Six Bells, a chofeb ryfel 1926.",
+     "town-abertillery.html"),
+    ("2026-12-29", "Glynneath, the Town at the Head of the Vale of Neath", "Glyn-nedd, y Dref ym Mhen Cwm Nedd",
+     "A new ten-minute page on Glynneath: the Roman road over the hill, the Williams family of Aberpergwm, their bard Dafydd Nicolas, Maria Jane Williams and her Ancient National Airs of Gwent and Morgannwg (1844), the Neath Canal of 1795, Brunel’s Pontwalby viaduct, and the coal, silica and chapels of the town.",
+     "Tudalen deg munud newydd am Lyn-nedd: y ffordd Rufeinig dros y bryn, teulu Williams Aberpergwm, eu bardd Dafydd Nicolas, Maria Jane Williams a’i Ancient National Airs of Gwent and Morgannwg (1844), Camlas Nedd 1795, traphont Pontwalby Brunel, a glo, silica a chapeli’r dref.",
+     "town-glynneath.html"),
+    ("2026-12-29", "Pencoed, the Middle Hamlet of Coychurch", "Pen-coed, Treflan Ganol Llangrallo",
+     "A new ten-minute page on Pencoed: the great church of St Crallo at Coychurch, Ilid and Llanilid, Thomas Richards and his Welsh dictionary of 1753, the squire’s house at Tregroes that became a college, Salem chapel of the Methodist revival, the railway of 1850 and the National Eisteddfod of 1998.",
+     "Tudalen deg munud newydd am Ben-coed: eglwys fawr Sant Crallo yn Llangrallo, Ilid a Llanilid, Thomas Richards a’i eiriadur Cymraeg yn 1753, tŷ’r sgweier yn Nhre-groes a ddaeth yn goleg, capel Salem y diwygiad Methodistaidd, rheilffordd 1850 ac Eisteddfod Genedlaethol 1998.",
+     "town-pencoed.html"),
     ("2026-12-29", "Cecil Griffiths, Neath’s Olympic Champion at Twenty", "Cecil Griffiths, Pencampwr Olympaidd Castell-nedd",
      "A new long read: he gave Britain the lead in the relay at Antwerp in 1920, and a few pounds from a wartime sports day kept him out of the Games of 1924.",
      "Erthygl hir newydd: rhoddodd Brydain ar y blaen yn y ras gyfnewid yn Antwerp yn 1920, a chadwyd ef o Gemau 1924 gan ychydig bunnoedd o ddiwrnod chwaraeon adeg y rhyfel.",
