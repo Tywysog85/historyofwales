@@ -1,0 +1,37 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for four pages grown to ten minutes on 29 December 2026 (batch v30b): R. Williams Parry,
+John ap John, Henwg and Martyn Lloyd-Jones."""
+
+BRIEF = {
+    "person-r-williams-parry.html": dict(
+        en="Robert Williams Parry was born on 6 March 1884 at Tal-y-sarn in Dyffryn Nantlle, a cousin of T. H. Parry-Williams and Sir Thomas Parry. He learnt the strict metres from two village poets and won the chair at the National Eisteddfod at Colwyn Bay in 1910 with ‘Yr Haf’, the most admired awdl of the twentieth century. While he served in the army, from 1916 to 1918, he wrote his famous englynion for Hedd Wyn. He lectured at Bangor from 1922 to 1944, wrote the poems of the fox, the owls and the bluebells, and after the fire at Penyberth in 1936 turned to sharp satirical sonnets. His books were Yr Haf a Cherddi Eraill (1924) and Cerddi’r Gaeaf (1952). He died on 4 January 1956 and lies at Coetmor, Bethesda.",
+        cy="Ganed Robert Williams Parry ar 6 Mawrth 1884 yn Nhal-y-sarn yn Nyffryn Nantlle, yn gefnder i T. H. Parry-Williams a Syr Thomas Parry. Dysgodd y mesurau caeth gan ddau fardd o’r pentref ac enillodd y gadair yn Eisteddfod Genedlaethol Bae Colwyn yn 1910 ag ‘Yr Haf’, awdl fwyaf edmygedig yr ugeinfed ganrif. Tra bu’n gwasanaethu yn y fyddin, o 1916 hyd 1918, canodd ei englynion enwog i Hedd Wyn. Bu’n darlithio ym Mangor o 1922 hyd 1944, canodd gerddi’r llwynog, y tylluanod a chlychau’r gog, ac wedi’r tân ym Mhenyberth yn 1936 trodd at sonedau dychan llym. Ei lyfrau oedd Yr Haf a Cherddi Eraill (1924) a Cherddi’r Gaeaf (1952). Bu farw ar 4 Ionawr 1956 ac mae’n gorwedd yng Nghoetmor, Bethesda.",
+        about=dict(jobTitle="Poet and university lecturer",
+                   events=[("Wins the chair at the National Eisteddfod with Yr Haf", "1910", "Colwyn Bay"),
+                           ("Becomes a lecturer at University College, Bangor", "1922", "Bangor"),
+                           ("Cerddi’r Gaeaf published", "1952", "Bangor")],
+                   alternateName=["R. Williams Parry", "Bardd yr Haf"], homeLocation=["Tal-y-sarn"])),
+    "person-john-ap-john.html": dict(
+        en="John ap John, Siôn ap Siôn, was born about 1625 at Pen-y-cefn in the parish of Ruabon and was a Puritan of Morgan Llwyd’s church at Wrexham. On 21 July 1653 he went to Swarthmoor to meet George Fox and became the apostle of the Quakers in Wales. He preached through the towns of Wales in Cymraeg and English, was imprisoned at Swansea, Cardiff, Tenby and Beaumaris, and travelled with Fox in 1657. From 1667 he built the monthly, half-yearly and, in 1682, yearly meetings of the Welsh Friends, and in 1681 he was among the leaders who asked William Penn for the Welsh Tract in Pennsylvania. He died on 16 November 1697 at Whitehough in Staffordshire and was buried at Basford.",
+        cy="Ganed John ap John, Siôn ap Siôn, tua 1625 ym Mhen-y-cefn ym mhlwyf Rhiwabon, ac roedd yn Biwritan yn eglwys Morgan Llwyd yn Wrecsam. Ar 21 Gorffennaf 1653 aeth i Swarthmoor i gyfarfod â George Fox, a daeth yn apostol y Crynwyr yng Nghymru. Pregethodd drwy drefi Cymru yn Gymraeg ac yn Saesneg, fe’i carcharwyd yn Abertawe, Caerdydd, Dinbych-y-pysgod a Biwmares, a theithiodd gyda Fox yn 1657. O 1667 adeiladodd gyfarfodydd misol, hanner-blynyddol ac, yn 1682, blynyddol Cyfeillion Cymru, ac yn 1681 roedd ymhlith yr arweinwyr a ofynnodd i William Penn am y Rhandir Cymreig ym Mhennsylvania. Bu farw ar 16 Tachwedd 1697 yn Whitehough yn Swydd Stafford a’i gladdu yn Basford.",
+        about=dict(jobTitle="Quaker preacher",
+                   events=[("Meets George Fox at Swarthmoor", "1653-07-21", "Swarthmoor"),
+                           ("Travels through Wales with George Fox", "1657", "Wales"),
+                           ("First yearly meeting of the Welsh Friends", "1682", "Wales")],
+                   alternateName=["Siôn ap Siôn"], homeLocation=["Ruabon"])),
+    "person-henwg.html": dict(
+        en="Henwg, also called Einwg Hen, is the saint of Llanhenwg, now Llanhennock, on a ridge north-east of Caerleon in Gwent. The notices of Taliesin in the Iolo Manuscripts make him a man of Caerleon, the old Roman fortress of Isca, of a line running back through Saint Clydog of Ewyas to Bran son of Llyr; they call him the bard of Saint Cadog’s college at Llancarfan, and tell that he went to Rome to ask for the saints Garmon and Bleiddan, Germanus and Lupus, who came to Britain in AD 429. His son was Taliesin, Chief of the Bards of the West, who built the church of Llanhenwg in his memory. The church, now St John the Baptist’s, was largely rebuilt in 1863 and is listed by Cadw.",
+        cy="Henwg, a elwir hefyd yn Einwg Hen, yw sant Llanhenwg, Llanhenog heddiw, ar grib i’r gogledd-ddwyrain o Gaerllion yng Ngwent. Mae hanesion Taliesin yn Llawysgrifau Iolo yn ei wneud yn ŵr o Gaerllion, hen gaer Rufeinig Isca, o linach sy’n rhedeg yn ôl drwy Sant Clydog o Ewias at Frân fab Llŷr; maent yn ei alw’n fardd Côr Sant Catwg yn Llancarfan, ac yn adrodd iddo fynd i Rufain i ofyn am y saint Garmon a Bleiddan, Germanus a Lupus, a ddaeth i Brydain yn 429 OC. Ei fab oedd Taliesin, Pen Beirdd y Gorllewin, a gododd eglwys Llanhenwg er cof amdano. Ailadeiladwyd yr eglwys, Sant Ioan Fedyddiwr heddiw, i raddau helaeth yn 1863, ac mae wedi’i rhestru gan Cadw.",
+        about=dict(jobTitle="Saint and bard",
+                   events=[("Garmon and Bleiddan sent to Britain", "0429", "Britain"),
+                           ("Llanhennock church rebuilt by Prichard and Seddon", "1863", "Llanhennock")],
+                   alternateName=["Einwg Hen", "Henwg Fardd"], homeLocation=["Caerleon"])),
+    "person-martyn-lloyd-jones.html": dict(
+        en="Martyn Lloyd-Jones was born in Cardiff on 20 December 1899 and grew up from 1906 in Llangeitho, the village of Daniel Rowland, where he learnt Cymraeg. A brilliant doctor at Barts, assistant to the royal physician Sir Thomas Horder and MD in 1923, he gave up medicine and in February 1927 became minister of Bethlehem, Sandfields, Aberavon, on £220 a year. From 1938 he preached at Westminster Chapel in London, sole minister from 1943 to 1968, where about two thousand came each Sunday; his sermons on Romans and Ephesians became more than twenty volumes. He led the Evangelical Movement of Wales from 1948 to 1980, died on St David’s Day 1981 and lies at Newcastle Emlyn.",
+        cy="Ganed Martyn Lloyd-Jones yng Nghaerdydd ar 20 Rhagfyr 1899 a’i fagu o 1906 yn Llangeitho, pentref Daniel Rowland, lle dysgodd Gymraeg. Yn feddyg disglair yn Barts, yn gynorthwyydd i feddyg y teulu brenhinol, Syr Thomas Horder, ac yn MD yn 1923, rhoddodd y gorau i feddygaeth ac ym mis Chwefror 1927 daeth yn weinidog Bethlehem, Sandfields, Aberafan, am £220 y flwyddyn. O 1938 pregethodd yng Nghapel Westminster yn Llundain, yn unig weinidog o 1943 hyd 1968, lle deuai tua dwy fil bob Sul; daeth ei bregethau ar Rufeiniaid ac Effesiaid yn fwy nag ugain cyfrol. Arweiniodd Fudiad Efengylaidd Cymru o 1948 hyd 1980, bu farw ar Ddydd Gŵyl Dewi 1981 ac mae’n gorwedd yng Nghastellnewydd Emlyn.",
+        about=dict(jobTitle="Minister and preacher",
+                   events=[("Becomes minister at Bethlehem, Sandfields, Aberavon", "1927-02-01", "Aberavon"),
+                           ("Begins at Westminster Chapel", "1938-09", "London"),
+                           ("Dies on St David’s Day", "1981-03-01", "London")],
+                   alternateName=["Dr Martyn", "David Martyn Lloyd-Jones"], homeLocation=["Llangeitho"])),
+}

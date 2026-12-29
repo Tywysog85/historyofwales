@@ -1986,6 +1986,12 @@ PAGE["person-gethin-jenkins.html"] = "c:Wales v France rugby at the Principality
 EXTRA["Pen-clawdd - geograph.org.uk - 1417180.jpg"] = ("Colin Smith", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
     "Penclawdd on Gower, the cockling village where Haydn Tanner was born in 1917", "Pen-clawdd ar Benrhyn Gŵyr, y pentref cocos lle ganed Haydn Tanner yn 1917")
 PAGE["person-haydn-tanner.html"] = "c:Pen-clawdd - geograph.org.uk - 1417180.jpg@50% 40%"
+EXTRA["Pontarddulais, St Teilo Street - geograph.org.uk - 184974.jpg"] = ("Martin Bodman", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "St Teilo Street, Pontarddulais, the village where Non Evans grew up and first took up judo at the village club", "Stryd Teilo, Pontarddulais, y pentref lle magwyd Non Evans ac y dechreuodd jiwdo yng nghlwb y pentref")
+PAGE["person-non-evans.html"] = "c:Pontarddulais, St Teilo Street - geograph.org.uk - 184974.jpg@50% 50%"
+EXTRA["Pont Calzaghe, Newbridge - geograph.org.uk - 6788361.jpg"] = ("M J Roscoe", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Newbridge in the Ebbw valley, home of the club where John Dawes began his first-class career", "Trecelyn yng Nghwm Ebwy, cartref y clwb lle dechreuodd John Dawes ei yrfa dosbarth cyntaf")
+PAGE["person-john-dawes.html"] = "c:Pont Calzaghe, Newbridge - geograph.org.uk - 6788361.jpg@50% 50%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
