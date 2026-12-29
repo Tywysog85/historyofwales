@@ -262,6 +262,8 @@ LONG["holy-wells-of-strata-florida-and-ystrad-meurig"] = _page([
      "Roedd yr ysgol ynghlwm wrth Ledrod hefyd. Ysgrifennodd Meyrick i Edward Richard gael ei benodi’n feistr ar ysgol rad newydd ei gwaddoli ym mhlwyf Lledrod, a chofnododd Lewis i’r ysgol honno, a sefydlwyd gan y Parch. Thomas Oliver, brodor o’r plwyf a ficer Dudley, gael ei huno ag Ystrad Meurig wedi marw Richard. Barnai Lewis yr ysgol unedig yn un o ysgolion clasurol gorau’r dywysogaeth. Adroddir ei hanes llawn, hyd ymddiswyddiad ei phrifathro olaf yn 1973, ar ei thudalen ei hun.[[cite:" + _MY + "," + _LL + "," + _LY + "," + _UW + "]]"),
     ("-> place-ystrad-meurig.html | Ystrad Meurig School (St John’s College)",
      "-> place-ystrad-meurig.html | Ysgol Ystrad Meurig (Coleg Sant Ioan)"),
+    ("-> place-ffynnon-gybi-holy-well-llangybi.html | Ffynnon Gybi, the Holy Well of Llangybi",
+     "-> place-ffynnon-gybi-holy-well-llangybi.html | Ffynnon Gybi, Llangybi"),
 
     ("## Two Wells, One Upland",
      "## Dwy Ffynnon, Un Ucheldir"),
