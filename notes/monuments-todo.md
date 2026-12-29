@@ -729,16 +729,16 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 
 ### Gwynedd
 - [x] St Beuno's Well (Clynnog; Holy Well; SAM CN091; 53.01876,-4.36698) [A] /en/places/bachwen-and-the-monuments-of-clynnog (shared page)
-- [ ] St Cybi's Well (Llanystumdwy; Holy Well; SAM CN037; 52.94558,-4.34207) [A]
+- [x] St Cybi's Well (Llanystumdwy; Holy Well; SAM CN037; 52.94558,-4.34207) [A]
 
 ### Isle of Anglesey
-- [ ] Ffynnon Allgo (Moelfre; Holy Well; SAM AN068; 53.33852,-4.25595) [A]
-- [ ] Ffynnon Gwenfaen (Rhoscolyn; Holy Well; SAM AN055; 53.24733,-4.61005) [A]
+- [x] Ffynnon Allgo (Moelfre; Holy Well; SAM AN068; 53.33852,-4.25595) [A]
+- [x] Ffynnon Gwenfaen (Rhoscolyn; Holy Well; SAM AN055; 53.24733,-4.61005) [A]
 
 ### Monmouthshire
-- [ ] Ffynnon Angoeron Holy Well (Goetre Fawr; Holy Well; SAM MM358; 51.74094,-3.01868) [A]
-- [ ] Ffynnon Cybi (St. Cybi's Well) (Llangybi; Holy Well; SAM MM332; 51.66523,-2.90583) [A]
-- [ ] The Virtuous Well (Trellech United; Holy Well; SAM MM171; 51.74244,-2.72121) [A]
+- [x] Ffynnon Angoeron Holy Well (Goetre Fawr; Holy Well; SAM MM358; 51.74094,-3.01868) [A]
+- [x] Ffynnon Cybi (St. Cybi's Well) (Llangybi; Holy Well; SAM MM332; 51.66523,-2.90583) [A]
+- [x] The Virtuous Well (Trellech United; Holy Well; SAM MM171; 51.74244,-2.72121) [A]
 
 ### Pembrokeshire
 - [x] Higgons Well (Uzmaston, Boulston and Slebech; Holy Well; SAM PE430; 51.79700,-4.95741) [A]

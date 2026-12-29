@@ -438,6 +438,8 @@ LONG["churchyard-crosses-of-dingestow-llangovan-and-trellech"] = _page([
      "-> place-churchyard-crosses-of-magor-undy-portskewett-and-penterry.html | Croesau Mynwent Magwyr, Gwndy, Porthsgiwed a Phenterri"),
     ("-> place-churchyard-crosses-of-llanwern-marshfield-machen-and-llantarnam.html | Crosses of Llanwern, Marshfield, Machen and Llantarnam",
      "-> place-churchyard-crosses-of-llanwern-marshfield-machen-and-llantarnam.html | Croesau Mynwent Llanwern, Maerun, Machen a Llantarnam"),
+    ("-> place-holy-wells-of-gwent-angoeron-cybi-and-the-virtuous-well.html | Holy Wells of Gwent: Angoeron, Cybi and the Virtuous Well",
+     "-> place-holy-wells-of-gwent-angoeron-cybi-and-the-virtuous-well.html | Ffynhonnau Sanctaidd Gwent: Angoeron, Cybi a’r Ffynnon Rinweddol"),
 ])
 
 PLACES = [

@@ -1,0 +1,8 @@
+"""In Brief box for the Pentre Colliery explosion (24 February): src/lr_pentre_colliery_1871.py."""
+BRIEF = {
+    "story-pentre-colliery-explosion-1871.html": dict(
+        en="Pentre Colliery in the Rhondda exploded at twenty past nine on the night of Friday 24 February 1871. Thirty-eight men and boys were killed: thirty-six of the night shift, and two rescuers, Joseph Thomas and William Rosser the younger, who were overcome by gas. Rosser’s father went down after him, found him alive, and was too weak from the gas to bring him out. The dead left twenty widows and seventy children. The jury found that gas had come suddenly out of the coal and was probably lit at the furnace that aired the pit, and blamed nobody. They asked for a man at the top of the shaft all night. The inspector, Thomas Wales, asked for a wider shaft and a fan. The pit closed in 1929.",
+        cy="Ffrwydrodd Glofa Pentre yn y Rhondda am ugain munud wedi naw nos Wener 24 Chwefror 1871. Lladdwyd tri deg wyth o ddynion a bechgyn: tri deg chwech o’r sifft nos, a dau achubwr, Joseph Thomas a William Rosser yr ieuengaf, a drechwyd gan nwy. Aeth tad Rosser i lawr ar ei ôl, cael hyd iddo’n fyw, a bod yn rhy wan gan y nwy i ddod ag ef allan. Gadawodd y meirw ugain o weddwon a saith deg o blant. Barnodd y rheithgor fod nwy wedi dod yn sydyn o’r glo ac wedi’i danio, yn ôl pob tebyg, wrth y ffwrnais a awyrai’r pwll, ac ni feiodd neb. Gofynnodd am ddyn ar ben y siafft drwy’r nos. Gofynnodd yr arolygydd, Thomas Wales, am siafft letach a ffan. Caeodd y pwll yn 1929.",
+        about=dict(jobTitle=None, events=[("The Pentre Colliery explosion", "1871", "Pentre, Rhondda")],
+                   alternateName=["Pentre Colliery disaster", "Tanchwa Glofa Pentre"])),
+}
