@@ -270,3 +270,7 @@ en/people/robert-vaughan-hengwrt | source mu2-walescom | 2026-12-28 | audit J419
 cy/pobl/robert-vaughan-hengwrt | source mu2-walescom | 2026-12-28 | audit J419: the National Library's own account of the Hengwrt manuscripts takes the place of a tourism page
 en/people/dominic-dale | quotes 11->0, citations 782->400, claims 97->26, sources 103->92 | 2026-12-29 | Ifan: page too broken up; short paragraphs joined, quotes woven into the text, sources grouped at paragraph ends (no fact or source lost)
 cy/pobl/dominic-dale | quotes 11->0, citations 782->400, claims 97->26, sources 103->92 | 2026-12-29 | Ifan: page too broken up; short paragraphs joined, quotes woven into the text, sources grouped at paragraph ends (no fact or source lost)
+en/places/hafod | citations 403->387, claims 51->50, sources 50->47 | 2026-12-29 | audit W29-131: the leftover note "[Delete this paragraph.]" taken out; its three sources now stand by the grant sentence
+cy/lleoedd/hafod | citations 403->387, claims 51->50, sources 50->47 | 2026-12-29 | audit W29-131: the leftover note "[Dileer y paragraff hwn.]" taken out; its three sources now stand by the grant sentence
+en/people/harry-secombe | citations 597->594, claims 50->49 | 2026-12-29 | audit W29-131: the leftover note "[Delete this paragraph.]" taken out; its source still stands by the paragraph before
+cy/pobl/harry-secombe | citations 597->594, claims 50->49 | 2026-12-29 | audit W29-131: the leftover note "[Dileer y paragraff hwn.]" taken out; its source still stands by the paragraph before
