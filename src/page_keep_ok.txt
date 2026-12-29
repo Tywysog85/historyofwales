@@ -268,3 +268,5 @@ en/ages/glyndwr | pictures 116->115 | 2026-12-28 | Goronwy ab Ednyfed (died 1268
 cy/oesoedd/glyndwr | pictures 116->115 | 2026-12-28 | Goronwy ab Ednyfed (died 1268) moved to the Age of Princes, his card with him
 en/people/robert-vaughan-hengwrt | source mu2-walescom | 2026-12-28 | audit J419: the National Library's own account of the Hengwrt manuscripts takes the place of a tourism page
 cy/pobl/robert-vaughan-hengwrt | source mu2-walescom | 2026-12-28 | audit J419: the National Library's own account of the Hengwrt manuscripts takes the place of a tourism page
+en/people/dominic-dale | quotes 11->0, citations 782->400, claims 97->26, sources 103->92 | 2026-12-29 | Ifan: page too broken up; short paragraphs joined, quotes woven into the text, sources grouped at paragraph ends (no fact or source lost)
+cy/pobl/dominic-dale | quotes 11->0, citations 782->400, claims 97->26, sources 103->92 | 2026-12-29 | Ifan: page too broken up; short paragraphs joined, quotes woven into the text, sources grouped at paragraph ends (no fact or source lost)
