@@ -191,7 +191,7 @@ STORY = dict(id="cadrawd", era="industrial", art="book", mins=11, figs=FIGS, peo
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {"cadrawd": dict(cy_slug="cadrawd", picture="c:Llangynwyd, St Cynwyd (geograph 6372699).jpg",
-    related=["mari-lwyd"], subjects=["books", "language"], dwb=["s-EVAN-CHR-1846"],
+    related=["mari-lwyd", "ww-price-aberdare"], subjects=["books", "language"], dwb=["s-EVAN-CHR-1846"],
     refs=[
       (_O, "D. Myrddin Lloyd and Arwyn Lloyd Hughes", "EVANS, THOMAS CHRISTOPHER (Cadrawd; 1846 - 1918), antiquary and folk-lorist", "Dictionary of Welsh Biography, 1959",
        "His life, his trade, his books and his collection.", "Ei fywyd, ei grefft, ei lyfrau a’i gasgliad.", _DWB),

@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-29", "W. W. Price, the Aberdare Schoolmaster Who Saved a Valley’s Past", "W. W. Price, yr Ysgolfeistr a Achubodd Hanes Cwm Cynon",
+     "A new long read: the collier’s son from Aberaman who taught the Cynon Valley for thirty years, rescued the Bacon sisters’ drawings of 1827–28, wrote the lives of the makers of Hen Wlad fy Nhadau and left an index of 40,000 cards on the people of Wales.",
+     "Erthygl newydd: mab y glöwr o Aberaman a fu’n dysgu yng Nghwm Cynon am ddeng mlynedd ar hugain, a achubodd luniau’r chwiorydd Bacon o 1827–28, a ysgrifennodd fywydau crewyr Hen Wlad fy Nhadau ac a adawodd fynegai o 40,000 o gardiau ar bobl Cymru.",
+     "story-ww-price-aberdare.html"),
+    ('2026-12-29', 'Llwyd ap Iwan: the Page Has Grown', 'Llwyd ap Iwan: Mae’r Dudalen wedi Tyfu',
+     'The surveyor of the Wladfa, killed at Nant y Pysgod on 29 December 1909: the road to Cwm Hyfryd with John Daniel Evans, his letters home to Bala from 1889 to 1905, his marriage to Myfanwy Ruffydd, the debate over a move to South Africa after the floods, his home in the Andes, and the stone that marks where he fell.',
+     'Tirfesurydd y Wladfa, a laddwyd yn Nant y Pysgod ar 29 Rhagfyr 1909: y ffordd i Gwm Hyfryd gyda John Daniel Evans, ei lythyrau adref i’r Bala o 1889 hyd 1905, ei briodas â Myfanwy Ruffydd, y ddadl am symud i Dde Affrica wedi’r llifogydd, ei gartref yn yr Andes, a’r garreg sy’n nodi’r fan lle syrthiodd.',
+     'person-llwyd-ap-iwan.html'),
     ("2026-12-29", "Holy Wells of Llŷn, Anglesey and Gwent", "Ffynhonnau Sanctaidd Llŷn, Môn a Gwent",
      "More Monuments of Wales, six holy wells: Ffynnon Gybi at Llangybi in Eifionydd, with its two well chambers, keeper's cottage and old cures; Ffynnon Gwenfaen on the cliffs of Rhoscolyn and Ffynnon Allgo by Llanallgo on Anglesey; and in Gwent the cold spring of Ffynnon Angoeron at Goetre Fawr, Saint Cybi's vaulted well at Llangybi by Usk, and the Virtuous Well of Trellech, praised on the village sundial of 1689.",
      "Rhagor o Henebion Cymru, chwe ffynnon sanctaidd: Ffynnon Gybi yn Llangybi yn Eifionydd, gyda’i dwy siambr, bwthyn y ceidwad a’i hen feddyginiaethau; Ffynnon Gwenfaen ar glogwyni Rhoscolyn a Ffynnon Allgo ger Llanallgo ym Môn; ac yng Ngwent ffynnon oer Angoeron yng Ngoetre Fawr, ffynnon gromennog Sant Cybi yn Llangybi ger Brynbuga, a’r Ffynnon Rinweddol yn Nhryleg, a ganmolwyd ar ddeial haul y pentref yn 1689.",
