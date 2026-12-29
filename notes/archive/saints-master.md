@@ -283,7 +283,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Gwladys | 3:11580 | 1007 | page | gwladys |
 | Gwrdaf | 3:11701 | 163 | shared cawrdaf | gwrdaf |
 | Gwrddelw | 3:11722 | 328 | batch 11 | gwrddelw |
-| Gwrfyw | 3:11776 | 148 | add to nidan | gwrfyw |
+| Gwrfyw | 3:11776 | 148 | shared nidan (batch 21) | gwrfyw |
 | Gwrgi | 3:11805 | 284 | shared eliffer-gosgorddfawr | gwrgi |
 | Gwrhai Or Gwrai | 3:11838 | 262 | shared gwynog | gwrhai |
 | Gwrhir | 3:11876 | 160 | shared saints-of-cardiff-and-gwent | gwrhir |
@@ -360,16 +360,16 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Llorcan Wyddel | 3:21652 | 837 | batch 3 | llorcan-wyddel |
 | Lluan | 3:21782 | 317 | batch 12 | lluan |
 | Llwchaiarn | 3:21820 | 950 | batch 3 | llwchaiarn |
-| Llwni | 3:21955 | 142 | add to saints-of-ceredigion | llwni |
+| Llwni | 3:21955 | 142 | shared saints-of-ceredigion (batch 21) | llwni |
 | Llwyddog | 3:21978 | 302 | batch 12 | llwyddog |
 | Llwydian | 3:22026 | 221 | shared llwyddog | llwydian |
-| Llyddgen | 3:22067 | 83 | add to cyndeyrn-ab-cyngar | llyddgen |
+| Llyddgen | 3:22067 | 83 | shared cyndeyrn-ab-cyngar (batch 21) | llyddgen |
 | Llyfab | 3:22084 | 219 | shared llonio | llyfab |
 | Llyr | 3:22121 | 230 | shared ursula | llyr |
 | Llyr Merini | 3:22148 | 299 | batch 12 | llyr-merini |
 | Llywel | 3:22186 | 361 | batch 8 | llywel |
 | Llywelyn | 3:22229 | 585 | batch 5 | llywelyn-sant |
-| Llywen | 3:22296 | 154 | add to cadfan | llywen |
+| Llywen | 3:22296 | 154 | shared cadfan (batch 21) | llywen |
 | Llywes | 3:22313 | 202 | shared maelog | llywes |
 | Mable | 3:22376 | 106 | not Welsh | mable |
 | Mabon | 3:22397 | 633 | page | mabon |
@@ -507,7 +507,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Tudno | 4:15204 | 657 | page | tudno |
 | Tudur | 4:15292 | 667 | batch 3 | tudur-sant |
 | Tudwal | 4:15377 | 1788 | page | tudwal |
-| Tudwen | 4:15584 | 110 | add to ceidio | tudwen |
+| Tudwen | 4:15584 | 110 | shared ceidio (batch 21) | tudwen |
 | Tudwg | 4:15606 | 494 | shared tyfodwg | tudwg |
 | Twrog | 4:15820 | 1493 | batch 1 | twrog |
 | Tybie | 4:16001 | 429 | batch 7 | tybie |
