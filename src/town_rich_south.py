@@ -432,6 +432,7 @@ LONG["town-neath"] = dict(rich=True, en=[
     "## Wallace and the rugby",
     "The young Alfred Russel Wallace came to Neath with his brother in 1841 as a surveyor, and lectured at the Mechanics’ Institute. On 12 March 1881 the Welsh Rugby Union held its first meeting in the Castle Hotel, and the National Eisteddfod came to the town in 1918, 1934 and 1994.[[cite:pi-arw-dwb,g08-castlehotel-wru,g08-eisteddfod-locations]]",
     "-> story-leslie-hardman-belsen.html | Leslie Hardman of Glynneath, the first Jewish chaplain at Belsen",
+    "-> story-cecil-griffiths-neath.html | Cecil Griffiths of Neath, Olympic champion in 1920",
 ], cy=[
     "Bu Castell-nedd, ar afon Nedd, yn gaer Rufeinig, yn dref gastell ac yn gartref i’r abaty a alwyd unwaith y tecaf yng Nghymru gyfan. Sefydlwyd Undeb Rygbi Cymru yma yn 1881.[[cite:g08-bbc-nidum,g08-cadw-neathabbey,g08-castlehotel-wru]]",
     "|| Caer Rufeinig | Nidum, y ganrif 1af[[cite:g08-bbc-nidum]]",
@@ -448,6 +449,7 @@ LONG["town-neath"] = dict(rich=True, en=[
     "## Wallace a’r rygbi",
     "Daeth yr Alfred Russel Wallace ifanc i Gastell-nedd gyda’i frawd yn 1841 yn dirfesurydd, a darlithiodd yn Sefydliad y Mecanyddion. Ar 12 Mawrth 1881 cynhaliodd Undeb Rygbi Cymru ei gyfarfod cyntaf yng Ngwesty’r Castell, a daeth yr Eisteddfod Genedlaethol i’r dref yn 1918, 1934 a 1994.[[cite:pi-arw-dwb,g08-castlehotel-wru,g08-eisteddfod-locations]]",
     "-> story-leslie-hardman-belsen.html | Leslie Hardman o Lyn-nedd, y caplan Iddewig cyntaf yn Belsen",
+    "-> story-cecil-griffiths-neath.html | Cecil Griffiths o Gastell-nedd, pencampwr Olympaidd 1920",
 ])
 
 LONG["town-port-talbot"] = dict(rich=True, en=[
@@ -1500,6 +1502,7 @@ LONG["town-treorchy"] = dict(rich=True, en=[
     "Donald Davies, a pioneer of digital computing and of the packet switching that carries data across networks, was born in Treorchy on 7 June 1924.[[cite:pm-ddav-dwb]]",
     "-> story-leslie-dilley-star-wars-oscars.html | Leslie Dilley, from the Rhondda to Star Wars",
     "-> story-smallpox-south-wales-1962.html | The smallpox outbreak of 1962",
+    "-> story-pentre-colliery-explosion-1871.html | The Pentre Colliery explosion, 1871",
 ], cy=[
     "Tref y gân yw Treorci, yn y Rhondda Fawr uchaf. Canodd ei chôr meibion i’r Frenhines Victoria yng Nghastell Windsor, ac yn 2020 enwyd ei stryd brysur yn stryd fawr orau’r Deyrnas Unedig.[[cite:g08-bbc-treorchychoir,g08-guardian-treorchy]]",
     "|| Sefydlu’r côr meibion | 1883[[cite:g08-bbc-treorchychoir]]",
@@ -1515,6 +1518,7 @@ LONG["town-treorchy"] = dict(rich=True, en=[
     "Ganed Donald Davies, un o arloeswyr cyfrifiadura digidol a’r packet switching sy’n cario data ar draws rhwydweithiau, yn Nhreorci ar 7 Mehefin 1924.[[cite:pm-ddav-dwb]]",
     "-> story-leslie-dilley-star-wars-oscars.html | Leslie Dilley, o’r Rhondda i Star Wars",
     "-> story-smallpox-south-wales-1962.html | Y frech wen yn 1962",
+    "-> story-pentre-colliery-explosion-1871.html | Tanchwa Glofa Pentre, 1871",
 ])
 
 LONG["town-llantrisant"] = dict(rich=True, en=[
@@ -1665,6 +1669,7 @@ LONG["town-ferndale"] = dict(rich=True, en=[
     "## Stanley Baker",
     "The actor Sir Stanley Baker was born at 32 Albany Street on 28 February 1928. A teacher at Ferndale school saw his gift, and at fourteen he was on the screen.[[cite:pm-sbak-dwb]]",
     "-> story-smallpox-south-wales-1962.html | The smallpox outbreak of 1962",
+    "-> story-pentre-colliery-explosion-1871.html | The Pentre Colliery explosion, 1871",
 ], cy=[
     "Yng Nglynrhedynog, yn y Rhondda Fach, yr oedd glofa glo ager gyntaf y Rhondda, a suddwyd yn 1857. Mewn cytiau pren y bu’r glowyr cyntaf yn byw, ac yn y 1870au cododd cwmni’r lofa’r terasau hir o dai cerrig i’r teuluoedd a ddaeth i weithio’i phyllau.[[cite:g09-gro-ferndale,g09-rct-ferndale,g09-ggat-rhondda020]]",
     "|| Siafft lo gyntaf | 1857[[cite:g09-gro-ferndale]]",
@@ -1679,6 +1684,7 @@ LONG["town-ferndale"] = dict(rich=True, en=[
     "## Stanley Baker",
     "Ganed yr actor Syr Stanley Baker yn 32 Albany Street ar 28 Chwefror 1928. Gwelodd athro yn ysgol Glynrhedynog ei ddawn, ac yn bedair ar ddeg oed roedd ar y sgrin.[[cite:pm-sbak-dwb]]",
     "-> story-smallpox-south-wales-1962.html | Y frech wen yn 1962",
+    "-> story-pentre-colliery-explosion-1871.html | Tanchwa Glofa Pentre, 1871",
 ])
 
 LONG["town-porth"] = dict(rich=True, en=[

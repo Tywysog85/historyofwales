@@ -242,6 +242,8 @@ LONG["cross-stones-of-nefyn-pistyll-and-llangybi"] = _page([
      "-> story-inscribed.html | Meini Arysgrifedig Cynnar Cymru"),
     ("-> place-inscribed-stones-of-llanaelhaearn-dolbenmaen-and-talsarnau.html | Inscribed Stones of Llanaelhaearn, Dolbenmaen and Talsarnau",
      "-> place-inscribed-stones-of-llanaelhaearn-dolbenmaen-and-talsarnau.html | Cerrig Arysgrifenedig Llanaelhaearn, Dolbenmaen a Thalsarnau"),
+    ("-> place-ffynnon-gybi-holy-well-llangybi.html | Ffynnon Gybi, the Holy Well of Llangybi",
+     "-> place-ffynnon-gybi-holy-well-llangybi.html | Ffynnon Gybi, Llangybi"),
 ])
 
 PLACES = [

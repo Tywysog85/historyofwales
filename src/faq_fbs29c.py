@@ -1,0 +1,25 @@
+"""FAQ for the Pentre Colliery explosion (24 February): src/lr_pentre_colliery_1871.py."""
+FAQ = {
+    "story-pentre-colliery-explosion-1871.html": [
+        ("When was the Pentre Colliery explosion?",
+         "At twenty past nine on the night of Friday 24 February 1871. The colliery was in the parish of Ystradyfodwg, in the Rhondda Fawr.",
+         "Pryd oedd tanchwa Glofa Pentre?",
+         "Am ugain munud wedi naw nos Wener 24 Chwefror 1871. Roedd y lofa ym mhlwyf Ystradyfodwg, yn y Rhondda Fawr."),
+        ("How many people were killed at Pentre Colliery in 1871?",
+         "Thirty-eight. Thirty-six were at work on the night shift, and two were rescuers. The first newspaper reports said forty-one. They left twenty widows and seventy children.",
+         "Faint o bobl a laddwyd yng Nglofa Pentre yn 1871?",
+         "Tri deg wyth. Roedd tri deg chwech wrth eu gwaith ar y sifft nos, a dau’n achubwyr. Pedwar deg un a ddywedai’r adroddiadau papur newydd cyntaf. Gadawsant ugain o weddwon a saith deg o blant."),
+        ("Who were the rescuers who died at Pentre?",
+         "Joseph Thomas, who was thirty, and William Rosser the younger, who was twenty-one. They were two of the six men who went down first, at two o’clock in the morning, and the gas left by the explosion overcame them.",
+         "Pwy oedd yr achubwyr a fu farw ym Mhentre?",
+         "Joseph Thomas, a oedd yn dri deg oed, a William Rosser yr ieuengaf, a oedd yn un ar hugain. Roeddent yn ddau o’r chwe dyn a aeth i lawr gyntaf, am ddau o’r gloch y bore, a threchwyd hwy gan y nwy a adawodd y danchwa."),
+        ("What caused the explosion at Pentre Colliery?",
+         "The jury found that there had been a sudden discharge of gas, probably lit at the furnace that drew air through the pit. The inspector, Thomas Wales, believed that it came from the end of the No. 3 heading. Nobody was blamed.",
+         "Beth achosodd y danchwa yng Nglofa Pentre?",
+         "Barnodd y rheithgor fod nwy wedi’i ryddhau’n sydyn a’i danio, yn ôl pob tebyg, wrth y ffwrnais a dynnai awyr drwy’r pwll. Credai’r arolygydd, Thomas Wales, mai o ben y No. 3 heading y daeth. Ni feiwyd neb."),
+        ("When did Pentre Colliery close?",
+         "In 1929. The ground was landscaped afterwards and is used for recreation.",
+         "Pryd y caeodd Glofa Pentre?",
+         "Yn 1929. Tirluniwyd y safle wedyn, a lle hamdden ydyw bellach."),
+    ],
+}

@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Questions and answers for Risca and Abertillery, in English and Cymraeg (batch t1229a, 29 Dec 2026)."""
+
+FAQ = {
+    "town-risca.html": [
+        ("What does the name Risca mean?",
+         "The Cymraeg name is Rhisga, written Ryseley in the 1600s and Rhysga in the 1700s. In 1887 T. Morgan gave the explanations known in his day, rhisg, ‘bark’, yr hesg-gae, ‘the sedgy field’, and is-y-cae, ‘below the field’, and added his own, Isca, the Latin name of the Usk.",
+         "Beth yw ystyr yr enw Rhisga?",
+         "Ysgrifennid yr enw yn Ryseley yn yr 1600au ac yn Rhysga yn yr 1700au. Yn 1887 rhoddodd T. Morgan yr esboniadau a adwaenid yn ei ddydd, rhisg, rhisgl y coed, yr hesg-gae, y cae hesg, ac is-y-cae, islaw’r cae, ac ychwanegu ei esboniad ei hun, Isca, enw Lladin yr Wysg."),
+        ("What happened at the Black Vein Colliery in 1860?",
+         "On 1 December 1860 an explosion at the Black Vein Colliery, Risca, killed 142 men and boys. Twelve who could not be identified were buried together on the mountainside above the town, and the owner John Russell sold his home at Piercefield to make a fund for the families.",
+         "Beth ddigwyddodd yng Nglofa’r Black Vein yn 1860?",
+         "Ar 1 Rhagfyr 1860 lladdodd ffrwydrad yng Nglofa’r Black Vein, Rhisga, 142 o ddynion a bechgyn. Claddwyd deuddeg na ellid eu hadnabod gyda’i gilydd ar y mynydd uwchben y dref, a gwerthodd y perchennog John Russell ei gartref yn Piercefield i greu cronfa i’r teuluoedd."),
+        ("Did the Chartists march through Risca?",
+         "Yes. On the night of 3 November 1839 John Frost’s column gathered more men at Newbridge, Abercarn and Risca on its way to the Welsh Oak at Cefn and Newport, and the old parish church of Risca was locked as they passed.",
+         "A orymdeithiodd y Siartwyr drwy Risga?",
+         "Do. Ar noson 3 Tachwedd 1839 casglodd mintai John Frost ragor o ddynion yn Nhrecelyn, Abercarn a Rhisga ar ei ffordd i’r Welsh Oak yn y Cefn a Chasnewydd, a chlowyd hen eglwys blwyf Rhisga wrth iddynt fynd heibio."),
+        ("What is Twmbarlwm?",
+         "Twmbarlwm, the ‘Twmp’, is the hill above Risca, with an Iron Age hill fort and a great castle mound on its summit. Digs in 2021 dated charcoal in its rock-cut ditch to 175–26 BC, and the people of Risca still walk to the top on Good Friday.",
+         "Beth yw Twmbarlwm?",
+         "Twmbarlwm, y ‘Twmp’, yw’r bryn uwchben Rhisga, a bryngaer o Oes yr Haearn a thwmpath castell mawr ar ei gopa. Dyddiodd cloddiadau 2021 siarcol yn ei ffos graig i 175–26 CC, ac mae pobl Rhisga’n dal i gerdded i’r copa ar Wener y Groglith."),
+    ],
+    "town-abertillery.html": [
+        ("What does the name Abertillery mean?",
+         "Abertillery, Abertyleri in Cymraeg, means the mouth of the Tyleri, where the stream meets the Ebbw Fach. The stream’s name, recorded as Teleri in 1212, is the same as the woman’s name Tyleri, made of the honorific ty- and the name Eleri.",
+         "Beth yw ystyr yr enw Abertyleri?",
+         "Ystyr Abertyleri yw aber y Tyleri, lle mae’r nant yn cwrdd ag Ebwy Fach. Mae enw’r nant, a gofnodwyd fel Teleri yn 1212, yr un â’r enw merch Tyleri, o’r rhagddodiad anrhydedd ty- a’r enw Eleri."),
+        ("When did Abertillery become a town?",
+         "Abertillery grew in the old parish of Aberystruth after a tinplate works was set up in 1846 and the Cwmtillery colliery was sunk from 1843. It had its own church district from 1854 and a Local Board from December 1876, when it had about 6,000 people; by 1912 it had 40,733.",
+         "Pryd y daeth Abertyleri’n dref?",
+         "Tyfodd Abertyleri yn hen blwyf Aberystruth wedi sefydlu gwaith tunplat yn 1846 a suddo glofa Cwmtyleri o 1843. Cafodd ei hardal eglwys ei hun o 1854 a Bwrdd Lleol o Ragfyr 1876, pan oedd tua 6,000 o bobl yno; erbyn 1912 roedd 40,733."),
+        ("Who was Edmund Jones of Aberystruth?",
+         "Edmund Jones (1702–1793), born at Pen-llwyn in Aberystruth parish, was an Independent minister who brought Howel Harris to preach in Monmouthshire in 1738 and wrote the history of the parish in 1779. He was known as ‘Yr Hen Broffwyd’, the Old Prophet.",
+         "Pwy oedd Edmund Jones o Aberystruth?",
+         "Gweinidog gyda’r Annibynwyr oedd Edmund Jones (1702–1793), a aned ym Mhen-llwyn ym mhlwyf Aberystruth. Daeth â Howel Harris i bregethu yn Sir Fynwy yn 1738 ac ysgrifennodd hanes y plwyf yn 1779. Fe’i gelwid yn ‘Yr Hen Broffwyd’."),
+        ("Which collieries were in Abertillery?",
+         "The main pits were Cwmtillery, first sunk in 1843 and closed in 1982, Rose Heyworth, sunk in 1872 and closed on 9 October 1985, Vivian, which raised its first coal in 1891, and Six Bells just to the south, where an explosion killed 45 men on 28 June 1960.",
+         "Pa lofeydd oedd yn Abertyleri?",
+         "Y prif byllau oedd Cwmtyleri, a suddwyd gyntaf yn 1843 ac a gaeodd yn 1982, Rose Heyworth, a suddwyd yn 1872 ac a gaeodd ar 9 Hydref 1985, Vivian, a gododd ei glo cyntaf yn 1891, a Six Bells ychydig i’r de, lle lladdodd ffrwydrad 45 o ddynion ar 28 Mehefin 1960."),
+    ],
+}

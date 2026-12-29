@@ -105,6 +105,7 @@ LONG["welsh-national-school-of-medicine"] = dict(
         "## A Legacy for Wales",
         "Few institutions have done more for the people of Wales. Generations of doctors and dentists have learned their skills at Newport Road and at the Heath and carried them to every town and valley in the country. The school’s story is one of Welsh people building something great for their own nation: a Caerphilly doctor’s pledge, a Rhondda coalowner’s gift, a Cardiff surgeon’s lifetime of service, and a Welsh-speaking provost’s hospital.[[cite:uni-med-dwb-edwards,uni-med-dwb-thomas,uni-med-dwb-sheen,uni-med-dwb-atjones]]",
         "Anyone who walks along Newport Road can still stand before Bruce Vaughan’s tower, the building that Sir William James Thomas paid for and that opened in the year the school became a full school of medicine. It is a fitting memorial to them all.[[cite:uni-med-cadw-queens,uni-med-dwb-thomas]]",
+    "-> story-richard-tecwyn-williams.html | Tecwyn Williams of Abertillery, who found out what the body does with medicines",
     ],
     cy=[
         "Ar Heol Casnewydd yng Nghaerdydd, ynghanol y traffig prysur, saif tŵr tal o garreg Caerfaddon olau, wedi’i gerfio â cherfluniau a bwa Gothig mawr ynddo. Fe’i codwyd yn Sefydliad Ffisioleg ysgol feddygol Caerdydd, a dyma’r gofeb fwyaf trawiadol i un o gampau balchaf Cymru fodern: hyfforddi meddygon y genedl ei hun yn ei phrifddinas ei hun. O ychydig ystafelloedd mewn hen ysbyty yn 1893, tyfodd yr ysgol yn Ysgol Feddygaeth Genedlaethol Cymru, ac yna’n ysbyty dysgu mawr yn y Mynydd Bychan.[[cite:uni-med-cadw-queens,uni-cdf-roberts]]",
@@ -153,6 +154,7 @@ LONG["welsh-national-school-of-medicine"] = dict(
         "## Etifeddiaeth i Gymru",
         "Ychydig o sefydliadau a wnaeth fwy dros bobl Cymru. Mae cenedlaethau o feddygon a deintyddion wedi dysgu eu crefft yn Heol Casnewydd ac yn y Mynydd Bychan a’i chario i bob tref a chwm yn y wlad. Mae hanes yr ysgol yn hanes Cymry’n codi rhywbeth mawr i’w cenedl eu hunain: addewid meddyg o Gaerffili, rhodd perchennog glo o’r Rhondda, oes o wasanaeth llawfeddyg o Gaerdydd, ac ysbyty profost Cymraeg ei iaith.[[cite:uni-med-dwb-edwards,uni-med-dwb-thomas,uni-med-dwb-sheen,uni-med-dwb-atjones]]",
         "Gall unrhyw un sy’n cerdded ar hyd Heol Casnewydd sefyll o hyd o flaen tŵr Bruce Vaughan, yr adeilad y talodd Syr William James Thomas amdano ac a agorodd yn y flwyddyn y daeth yr ysgol yn ysgol feddygaeth lawn. Mae’n gofeb addas iddynt oll.[[cite:uni-med-cadw-queens,uni-med-dwb-thomas]]",
+    "-> story-richard-tecwyn-williams.html | Tecwyn Williams o Abertyleri, a ddarganfu beth a wna’r corff â moddion",
     ],
 )
 
