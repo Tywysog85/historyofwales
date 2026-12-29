@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-29", "New Page: Edmund Mortimer, the Lord Who Joined Owain Glyndŵr", "Tudalen Newydd: Edmund Mortimer, yr Arglwydd a Ymunodd ag Owain Glyndŵr",
+     "He led an army against Owain in June 1402, was captured at Bryn Glas, married Catrin Glyndŵr before the year was out, and stood by Wales until he died in the siege of Harlech.",
+     "Arweiniodd fyddin yn erbyn Owain ym mis Mehefin 1402, fe’i daliwyd ym Mryn Glas, priododd Gatrin Glyndŵr cyn diwedd y flwyddyn, a safodd dros Gymru hyd ei farw yng ngwarchae Harlech.",
+     "person-edmund-mortimer.html"),
     ("2026-12-29", 'The Glyn Valley Tramway', 'Tramffordd Dyffryn Glyn',
      'The Glyn Valley Tramway: the narrow-gauge line that carried slate, granite and passengers up Dyffryn Ceiriog from Chirk to Glyn Ceiriog, by horse from 1873 and by steam from 1888, until 1935.',
      'Tramffordd Dyffryn Glyn: y lein gul a gariai lechi, gwenithfaen a theithwyr i fyny Dyffryn Ceiriog o’r Waun i Lyn Ceiriog, â cheffylau o 1873 ac â stêm o 1888, hyd 1935.',

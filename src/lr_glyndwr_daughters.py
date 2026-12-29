@@ -252,7 +252,7 @@ STORY = dict(id="glyndwrs-daughters", era="medieval", art="castle", mins=12, fig
   people=["owain-glyndwr", "catrin-glyndwr", "sion-cent"],
   places=["sycharth", "harlech", "carregcennen"],
   links=[("person-owain-glyndwr.html", "Owain Glyndŵr", "Owain Glyndŵr"),
-         ("person-catrin-glyndwr.html", "Catrin Glyndŵr", "Catrin Glyndŵr"),
+         ("person-catrin-glyndwr.html", "Catrin Glyndŵr", "Catrin Glyndŵr"), ("person-edmund-mortimer.html", "Edmund Mortimer", "Edmund Mortimer"),
          ("person-sion-cent.html", "Siôn Cent", "Siôn Cent"),
          ("place-sycharth.html", "Sycharth", "Sycharth"),
          ("place-harlech.html", "Harlech Castle", "Castell Harlech"),

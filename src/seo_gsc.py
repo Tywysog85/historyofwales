@@ -6491,3 +6491,11 @@ D58W = {"battle-abergavenny.html": "The Abergavenny massacre of Christmas 1175, 
         "book-llandeilo.html": "The Latin gospel book of about AD 730 that belonged to Teilo’s church at Llandeilo Fawr, whose margins hold the oldest Welsh prose, the Surexit memorandum."}
 assert all(len(v) <= 65 for v in T58W.values()) and all(len(v) <= 160 for v in D58W.values())
 T.update(T58W); D.update(D58W)
+
+# Sir Edmund Mortimer, Owain Glyndŵr's son-in-law (new page, 29 December 2026; src/people2edm.py)
+TEDM = {"person-edmund-mortimer.html": "Edmund Mortimer, the Marcher Lord Who Joined Owain Glyndŵr"}
+TCEDM = {"person-edmund-mortimer.html": "Edmund Mortimer: yr arglwydd a ymunodd ag Owain Glyndŵr"}
+DEDM = {"person-edmund-mortimer.html": "Sir Edmund Mortimer (1376–1409): captured at Bryn Glas, abandoned by Henry IV, husband of Catrin Glyndŵr and ally of Owain until his death at Harlech."}
+DCEDM = {"person-edmund-mortimer.html": "Syr Edmund Mortimer (1376–1409): ei ddal ym Mryn Glas, ei adael gan Harri IV, ei briodas â Chatrin Glyndŵr a’i farw yng ngwarchae Harlech."}
+assert all(len(v) <= 65 for v in list(TEDM.values()) + list(TCEDM.values()))
+T.update(TEDM); TC.update(TCEDM); D.update(DEDM); DC.update(DCEDM)

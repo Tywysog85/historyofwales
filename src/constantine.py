@@ -292,8 +292,10 @@ SEE = {
     "william-jones-chartist": ["john-frost", "zephaniah-williams"],   # src/eight_a.py, _b, _c (30 Nov 2026)
     "arthur-prince-of-wales": ["harri-tudur", "john-wynn-gwydir"],
     "harri-tudur": ["arthur-prince-of-wales"],
-    "gwladus-ddu": ["llywelyn-fawr", "gruffudd-ap-llywelyn-fawr"],
+    "gwladus-ddu": ["llywelyn-fawr", "gruffudd-ap-llywelyn-fawr", "edmund-mortimer"],
     "mared-ferch-gruffudd": ["llywelyn-ap-gruffudd", "gruffudd-ap-llywelyn-fawr", "gruffudd-ap-madog", "dafydd-ap-gruffudd", "gwenllian-ferch-llywelyn"],   # src/people2md.py (28 Dec 2026)
+    "edmund-mortimer": ["catrin-glyndwr", "owain-glyndwr", "gwladus-ddu", "adam-of-usk", "llywelyn-fawr"],   # src/people2edm.py (29 Dec 2026)
+    "catrin-glyndwr": ["edmund-mortimer", "owain-glyndwr"],
     "llywelyn-fawr": ["gwladus-ddu"],
     "john-wynn-gwydir": ["william-morgan", "arthur-prince-of-wales"],
     "gareth-jones": ["paul-robeson", "lloyd-george"],
