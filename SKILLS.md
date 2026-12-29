@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **A source whose website has been hacked** (29 Dec): cite it by name with `url=None` in `_src` and `refs`, so no reader is sent there; model `src/lr_cecil_griffiths.py` (Welsh Sports Hall of Fame).
 - **Bartrum's Welsh Classical Dictionary from the cloud** (29 Dec 2026, saints): the full text is on archive.org (id `a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000`, `_djvu.txt`); a good modern authority for early saints' feasts and kin in second checks. LBS vol. III often corrects vol. I–II in its footnotes (Dethgen → Lethgen): read both.
 - **Applying a long audit report by script** (28 Dec 2026, J132–J431): `python3 tools/audit_apply.py REPORT.txt J392` finds each CURRENT text in `src/` across cite marks, tags and the Cymraeg rule, `--write` applies it. Read the dry run, have the findings checked against their sources first, and do its "HAND EDIT" and "NOT FOUND" ones by hand.
 - **A Cymraeg name turned English on English pages** (28 Dec 2026): "Y Gelli Gandryll", "Molawd Dyffryn Clwyd" and "Môn a Menai" are kept by `KEEP_BEFORE`/`KEEP_AFTER` in `src/placename_rule.py`; a won "Welsh title" by the language-noun line in `src/cymraeg_rule.py`. Never fix these in the page's own text.
