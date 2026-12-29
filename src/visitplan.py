@@ -342,7 +342,7 @@ def hours(pid, who, entry):
     return h
 
 
-LIKE = {"daylight": "free", "paths": "open", "permissive": "open", "plaque": "outside"}   # entries planned like another (src/visit.py; audit 21 Dec 2026, D04/D05)
+LIKE = {"daylight": "free", "paths": "open", "permissive": "open", "plaque": "outside", "openday": "open"}   # entries planned like another (src/visit.py; audit 21 Dec 2026, D04/D05)
 
 
 def _hours(pid, who, entry):
@@ -704,7 +704,7 @@ def towns():
 
 
 # ---------- a day, laid out (the same rows as render() in src/static/visitplan.js) ----------
-ENTRY = {"free": ("Free entry", "Mynediad am ddim"), "daylight": ("Free entry in daylight; steep path from the car park", "Mynediad am ddim yng ngolau dydd; llwybr serth o’r maes parcio"), "ticket": ("Paid entry", "Tâl mynediad"), "open": ("Open land, free", "Tir agored, am ddim"), "paths": ("Free on public paths", "Am ddim ar lwybrau cyhoeddus"), "check": ("Check local access arrangements", "Gwiriwch y trefniadau mynediad lleol"),
+ENTRY = {"free": ("Free entry", "Mynediad am ddim"), "daylight": ("Free entry in daylight; steep path from the car park", "Mynediad am ddim yng ngolau dydd; llwybr serth o’r maes parcio"), "ticket": ("Paid entry", "Tâl mynediad"), "open": ("Open land, free", "Tir agored, am ddim"), "openday": ("Open land, free in daylight", "Tir agored, am ddim yng ngolau dydd"), "paths": ("Free on public paths", "Am ddim ar lwybrau cyhoeddus"), "check": ("Check local access arrangements", "Gwiriwch y trefniadau mynediad lleol"),
          "outside": ("Seen from the road or path", "I’w weld o’r ffordd neu’r llwybr"),
          "permissive": ("Permissive access", "Mynediad drwy ganiatâd"), "plaque": ("View the plaque from the road", "Gwelwch y plac o’r ffordd"), "partfree": ("Grounds free, some parts paid", "Y tir am ddim, tâl am rai rhannau"),
          "estate": ("Wider estate free. Admission required for the castle and garden", "Yr ystâd ehangach am ddim. Tâl mynediad i’r castell a’r ardd"),
@@ -1018,7 +1018,7 @@ def pages():
     opts = "".join(f'<option value="{e(t[0])}">' + (f'<option value="{e(t[1])}">' if t[1] != t[0] else "") for t in T)
     opts += "".join(f'<option value="{e(s["en"])}">' + (f'<option value="{e(s["cy"])}">' if s["cy"] != s["en"] else "") for s in S)
     form = (f'<form class="vp-form" id="vp-form" autocomplete="off"><div class="vp-from"><label for="vp-q">{bi("Where will you start?", "O ble byddwch chi’n cychwyn?")}</label>'
-            f'<div class="vp-in"><input id="vp-q" name="from" list="vp-list" type="text" required placeholder="A town, or a historic place" data-ph-cy="Tref, neu le hanesyddol" data-ph-en="A town, or a historic place">'
+            f'<div class="vp-in"><input id="vp-q" name="from" list="vp-list" type="text" required placeholder="A town, or a historic place‖Tref, neu le hanesyddol" data-ph-cy="Tref, neu le hanesyddol" data-ph-en="A town, or a historic place">'
             f'<button type="button" class="btn" id="vp-loc">{bi("Use my location", "Defnyddio fy lleoliad")}</button></div><datalist id="vp-list">{opts}</datalist>'
             f'<p class="vp-err" id="vp-err" role="alert" hidden></p><p class="vp-geo" id="vp-geo" role="status" hidden></p></div>'
             f'<fieldset><legend>{bi("How long have you got?", "Faint o amser sydd gennych chi?")}</legend><div class="vp-chips">{lens}</div></fieldset>'

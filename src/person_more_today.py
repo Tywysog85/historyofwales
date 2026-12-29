@@ -845,7 +845,7 @@ ADD["david-roberts-swimmer"] = dict(en=[
     "## Sydney, 2000",
     "Daeth ei Gemau Paralympaidd cyntaf, yn Sydney rhwng 18 a 29 Hydref 2000, â’r nifer uchaf erioed o athletwyr, 3,871 o 123 o wledydd, mwy nag a ddaeth i’r Gemau Olympaidd ym Munich yn 1972, a gwerthwyd y nifer uchaf erioed o docynnau, 1.2 miliwn. Yn y seremoni agoriadol cyneuodd y rasiwr cadair olwyn Louise Sauvage y crochan a chanodd Kylie Minogue, a thorrwyd mwy na 300 o recordiau byd a Pharalympaidd. Daeth Prydain yn ail yn nhabl y medalau, ac enillodd pencampwraig arall o Gymru, Tanni Grey-Thompson, bedair medal aur.[[cite:g71-ipc-sydney]]",
     "## Beijing, 2008",
-    "Yn Beijing, rhwng 6 a 17 Medi 2008, cystadlodd 3,950 o athletwyr o 146 o wledydd mewn 472 o gystadlaethau mewn ugain camp, ac roedd rhwyfo’n rhan o’r Gemau Paralympaidd am y tro cyntaf. Am y tro cyntaf hefyd, roedd yn rhaid i’r trefnwyr lwyfannu’r Gemau Paralympaidd yn yr un lleoliadau â’r Gemau Olympaidd. Rasiodd y nofwyr yn y Ciwb Dŵr, lle gwerthwyd pob tocyn i bob sesiwn, torrwyd 279 o recordiau byd i gyd, a daeth Prydain yn ail yn nhabl y medalau gyda dwy fedal aur a deugain.[[cite:g71-ipc-beijing]]",
+    "Yn Beijing, rhwng 6 a 17 Medi 2008, cystadlodd 3,950 o athletwyr o 146 o wledydd mewn 472 o gystadlaethau mewn ugain camp, ac roedd rhwyfo’n rhan o’r Gemau Paralympaidd am y tro cyntaf. Am y tro cyntaf hefyd, roedd yn rhaid i’r trefnwyr lwyfannu’r Gemau Paralympaidd yn yr un lleoliadau â’r Gemau Olympaidd. Rasiodd y nofwyr yn y Ciwb Dŵr, lle gwerthwyd pob tocyn i bob sesiwn, torrwyd 279 o recordiau byd a daeth Prydain yn ail yn nhabl y medalau gyda dwy fedal aur a deugain.[[cite:g71-ipc-beijing]]",
 ])
 
 # ---- Taron Egerton (Aberystwyth town cite pxn-sjo-ab is in person_more_modern)

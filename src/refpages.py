@@ -986,7 +986,7 @@ def sites_page(have):
     gcss = "".join(f".g{i}{{--gc:{c[3]}}}" for i, c in enumerate(ST.CATS))
     legend = "".join(f'<li style="--gc:{c[3]}"><i></i><span>{bi(c[1], c[2])}</span><small>{bi(c[4], c[5])}</small></li>' for c in ST.CATS)
     tool = (f'<div class="cm-tools"><div class="cm-search"><label class="sr-only" for="cm-q">{bi("Find a site", "Chwilio am safle")}</label>'
-            f'<input id="cm-q" type="search" autocomplete="off" placeholder="Find a site…" data-ph-cy="Chwilio am safle…" data-ph-en="Find a site…">'
+            f'<input id="cm-q" type="search" autocomplete="off" placeholder="Find a site…‖Chwilio am safle…" data-ph-cy="Chwilio am safle…" data-ph-en="Find a site…">'
             f'<ul id="cm-res" class="cm-res" role="listbox" hidden></ul></div>'
             f'<div class="cm-btns"><button type="button" class="btn" id="cm-near">{bi("Sites near me", "Safleoedd yn agos ataf")}</button>'
             f'<button type="button" class="btn ghost" id="cm-rand">{bi("Surprise me", "Synnwch fi")}</button></div>'

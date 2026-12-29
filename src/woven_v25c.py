@@ -97,7 +97,7 @@ WOVEN["person:david-thomas-iron"] = _w([
     ("David Thomas, a farmer’s son from the Neath valley, made iron with anthracite and the hot blast on a working scale at Ynyscedwyn in the Swansea valley in 1837. Then he took the method across the Atlantic, built the first lasting anthracite iron furnace in the United States, and became one of the great ironmasters of the world. In Pennsylvania they called him Father Thomas.[[cite:pi-dthomas-dwb,g47-pa-dthomas]]",
      "Mab fferm o Gwm Nedd oedd David Thomas, a wnaeth haearn â glo carreg a’r chwyth poeth ar raddfa waith yn Ynyscedwyn yng Nghwm Tawe yn 1837. Yna aeth â’r dull dros yr Iwerydd, codi’r ffwrnais haearn glo carreg barhaol gyntaf yn yr Unol Daleithiau, a dod yn un o feistri haearn mawr y byd. Ym Mhennsylvania galwent ef yn Dad Thomas.[[cite:pi-dthomas-dwb,g47-pa-dthomas]]"),
     ("|| Born | 3 November 1794, Ty-llwyd farm, Cadoxton-juxta-Neath",
-     "|| Ganed | 3 Tachwedd 1794, fferm Ty-llwyd, Llangatwg-nedd-Nedd"),
+     "|| Ganed | 3 Tachwedd 1794, fferm Ty-llwyd, Llangatwg, ger Castell-nedd"),
     ("|| Anthracite iron on a working scale | Ynyscedwyn, Ystradgynlais, 1837",
      "|| Haearn glo carreg ar raddfa waith | Ynyscedwyn, Ystradgynlais, 1837"),
     ("|| To America | June 1839, to the Lehigh Valley, Pennsylvania",

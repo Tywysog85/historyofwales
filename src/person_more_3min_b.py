@@ -145,7 +145,7 @@ ADD["david-griffiths-missionary"] = dict(en=[
 ], cy=[
     "## O Fadagasgar i China",
     "Roedd ei gyfaill David Jones, a aned yn 1797 ym Mhen-rhiw ger Neuadd-lwyd, wedi astudio yn bedair ar ddeg dan Thomas Phillips yn academi Neuadd-lwyd, lle cafodd Griffiths yntau ei addysg. Pan orfodwyd Jones i adael Madagasgar daliodd ati â’r gwaith o Mauritius, lle bu farw ym Medi 1841.[[cite:p3b-dwb-davidjones,pi-dgriff-dwb]]",
-    "Parhaodd galwad teulu Griffiths i’r genhedlaeth nesaf. Roedd gŵr Jane Griffiths, Griffith John, wedi’i ordeinio yn Ebeneser, Abertawe, yn Ebrill 1855, a chyrhaeddodd Shanghai y mis Medi hwnnw, ac o’i ganolfan barhaol yn Hankow teithiodd unwaith 3,000 o filltiroedd drwy’r taleithiau. Yn 1885 cyhoeddodd y Testament Newydd yn nhafodiaith Wen-li China, fel y rhoddodd ei dad-yng-nghyfraith y Beibl i Fadagasgar. Bu farw Jane ar y ffordd yn ôl o Loegr yn 1873; dathlodd ei gŵr ei jiwbilî fel cenhadwr yn Hankow yn 1905 a’i gladdu yn Sgeti, Abertawe, yn 1912.[[cite:p3b-dwb-griffithjohn]]",
+    "Parhaodd galwad teulu Griffiths i’r genhedlaeth nesaf. Roedd gŵr Jane Griffiths, Griffith John, wedi’i ordeinio yn Ebeneser, Abertawe, yn Ebrill 1855, a chyrhaeddodd Shanghai y mis Medi hwnnw, ac o’i ganolfan barhaol yn Hankow teithiodd unwaith 3,000 o filltiroedd drwy’r taleithiau. Yn 1885 cyhoeddodd y Testament Newydd yn nhafodiaith Wen-li China, fel y rhoddodd ei dad-yng-nghyfraith y Beibl i Fadagasgar. Bu farw Jane ar y ffordd yn ôl o Loegr yn 1873; dathlodd ei gŵr ei jiwbilî fel cenhadwr yn Hankow yn 1905 ac fe’i claddwyd yn Sgeti, Abertawe, yn 1912.[[cite:p3b-dwb-griffithjohn]]",
 ])
 
 # ---------------------------------------------------------------- Rhys Davies

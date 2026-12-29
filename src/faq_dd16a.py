@@ -7,7 +7,7 @@ FAQ = {
         ("What was the distain of Gwynedd?",
          "The distain, the steward or seneschal, stood at the head of the prince’s household. J. E. Lloyd writes that the office made its holders ‘guardians of the dignity of the court in the absence of their lord’. Ednyfed Fychan held it under Llywelyn the Great, and his son Goronwy held it under Llywelyn ap Gruffudd until his death in 1268.",
          "Beth oedd distain Gwynedd?",
-         "Y distain oedd pen ar lys y tywysog. Mae J. E. Lloyd yn ysgrifennu bod y swydd yn gwneud ei deiliaid yn warcheidwaid urddas y llys yn absenoldeb eu harglwydd. Daliodd Ednyfed Fychan hi dan Lywelyn Fawr, a’i fab Goronwy dan Lywelyn ap Gruffudd hyd ei farw yn 1268."),
+         "Y distain oedd pen ar lys y tywysog. Mae J. E. Lloyd yn ysgrifennu bod y swydd yn gwneud ei deiliaid yn warcheidwaid urddas y llys yn absenoldeb eu harglwydd. Daliodd Ednyfed Fychan hi dan Lywelyn Fawr, a daliodd ei fab Goronwy hi dan Lywelyn ap Gruffudd. Bu farw Goronwy yn 1268."),
         ("Which agreements did Goronwy witness?",
          "His name stands as witness to the agreement with the Scots, the compact with Gruffudd ap Gwenwynwyn, the Treaty of Pipton of 19 June 1265 and the Peace of Montgomery of September 1267, by which the crown acknowledged Llywelyn’s right to the title of prince of Wales.",
          "Pa gytundebau a dystiodd Goronwy?",

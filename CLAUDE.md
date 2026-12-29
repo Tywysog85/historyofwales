@@ -50,7 +50,7 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at https://histo
 - Never cite Wikipedia. Sources beside claims, a reference list, and a real picture on every content page. **Pictures in the text sit beside the paragraph about their subject** (`STYLE.md`).
 - **Never broken up** (29 Dec): full joined-up paragraphs and sections, few set-apart quotes, sources only as a small §; `EDITORIAL.md`, "Pages read like a book". The build stops on scraps.
 - **Every page has a real ending**, a closing paragraph that ties the story together.
-- **Outside audits:** master prompt `/mnt/project-files/audit-prompt/master-weekly-audit-prompt-2026-12-28.txt`; Ifan's choices go into its PREVIOUS EDITORIAL DECISIONS; refresh `NIGHTLY-FACT-CHECKED.txt` beside it from `/mnt/project-files/fact-check/done.txt` first.
+- **Outside audits:** master prompt `/mnt/project-files/audit-prompt/master-weekly-audit-prompt-2026-12-29.txt`; Ifan's choices go into its PREVIOUS EDITORIAL DECISIONS; refresh `NIGHTLY-FACT-CHECKED.txt` beside it from `/mnt/project-files/fact-check/done.txt` first.
 
 ## Words (full rules in `EDITORIAL.md`; the build checks most)
 

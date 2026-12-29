@@ -1363,7 +1363,7 @@ cy/lleoedd/blaenavon	p7c102560 s0ee29ea7 s23e0c955 s26366449 s2879fa25 s2a6f3437
 cy/lleoedd/blaenllyfni-castle	p82b1eb55 s1e7624f8 s38c49163 s4b18ea69 s5b85b03d s5e5d8b26 s60391637 s7c6b284f s96d89c75 s9e871c37 sbfa14d44 sd8925dc2 sdcd42ee2 sdebaf945 sf3634059 sfef59766
 cy/lleoedd/bleddfa-castle	pccb1aa9a s368a26f7 s3811f0fa s80250647 sb379e708 sc5bef2fe sd2e6b3e8 sd7f97a0d see4abfbd sfa41759c
 cy/lleoedd/bodelwyddan-castle	pf2d095c3 s08ecb3ea s1d35666f s2a4ebcda s2f586d9b s44c91d8f s49eec51b s640b6745 s7375de4d s92e2288d saac6068a se627839a sf1b3615c
-cy/lleoedd/bodnant	pd2f727eb s004ccb56 s43e681f8 sb94c113f sdb14ca92
+cy/lleoedd/bodnant	pd2f727eb s004ccb56 s43e681f8 s6ee71c64 sb94c113f sdb14ca92
 cy/lleoedd/bodowyr-chambered-tomb	pa7efc342 s1883cbd9 s29071fe3 s2c713a46 s2cfcaf92 s3ac2c69d s5061b3ab s6bdd8e93 s72d3b8b1 s769afb45 s803c6966 s85feca75 s8a12949e saa1ff803 sac709502 sad739934 sb05cfa87 sb10a7cdf sb72ea215 se322c8ae sfc5b2fb0
 cy/lleoedd/botanic	p747bd81f s0390e77f s104f0aa5 s12c95e59 s21a21642 s3dcbac22 s40f13ff2 s46926c78 s63d002a7 s65fe5d2e s698597ef s7f5b6a09 s8b006472 sb69a1d47 sb6bb0f32 sc5ea957f sde2453d7 se4d61f80 se90d999d sf352de85 sfebf48e1
 cy/lleoedd/braich-y-dinas	s36258b1a s51b70c8a s584df8f8 s5ad3edd9 s6591ced4 s6c443464 s6ebbcccf sa6a622dd scd511813 scd7d07c6 sd58b4472 seecdb901 sf3c99d81
@@ -2308,7 +2308,7 @@ cy/pobl/david-jones-artist	p347606bd p65f6033e pcf3c714e s167aa459 s6f96b673 s86
 cy/pobl/david-jones-llandovery	p7093faa1 paa9f4edb pacc65183 s1c351552 s1d235898 s21ca1a14 s24afe6c2 s3acf3cb5 s5c030eb9 s6540e987 s83c9d306 s872d4ead s8870a891 s941d163c saa09d812 sbf7dee77 sdb055bd3 sfcef2d30 sfda45f78
 cy/pobl/david-jones-madagascar	p231a1eec p35ebbc1e p9bfe38fe s03d81a2d s0cc5662f s0ff3b39c s46e87329 s9062ad67 sbdc87a8f sbf40f9ab sc307d69f sca991a42 sd2cc8dca sdd30e6e3 sea025262 sfaa161dd sfc7969d0
 cy/pobl/david-powel	p231a1eec p2ef83158 pd8369ed8 s0928a897 s2703be92 s30214e7a s5ccada1e s5d42c46e s660910d7 s668f292a s6d7aa7d3 s86700c99 s92d05ef0 s9aee6e8f sa5299d98 sc494a914 sc747190c se0997f62 sf15dfe11 sf4044526 sf7193f61 sf8e5a5b3 sfaa161dd sff52b414
-cy/pobl/david-roberts-swimmer	p4999aa00 p7bc7e76d pd8b44199 s032831a5 s09e307ef s0ea5c0bc s0ecf5e17 s1c60b106 s34ab2563 s445094d9 s455d1b40 s47b31f29 s4e36d331 s63f7731a s6b2e0b96 s7ec1210d s7f64f96b s84c3139a sa84be385 sc6c57b74 sd27e89c8 sd78ec887 se29a05d0 se4ab27be sff595513
+cy/pobl/david-roberts-swimmer	p4999aa00 p7bc7e76d pd8b44199 s032831a5 s09e307ef s0ea5c0bc s0ecf5e17 s1c60b106 s1f609b64 s34ab2563 s445094d9 s455d1b40 s47b31f29 s4e36d331 s63f7731a s6b2e0b96 s7ec1210d s7f64f96b s84c3139a sa84be385 sc6c57b74 sd27e89c8 sd78ec887 se29a05d0 se4ab27be sff595513
 cy/pobl/david-thomas-iron	p1aeba9e3 p5200f790 pbbda3de6 s024eacbe s0ee29ea7 s1db61dd5 s6f68b6fb s81a4cc9d s8e9684f7 sb5bcb22f sbdbc9e19 sc1643bed sda9d7874 se78f2fff sf9f045ca
 cy/pobl/deifer	p25b3bf4c p2a37d45d p7cd35190 s470dfc83 s5098a8ed s5f13b46d s795a8c5c s7a4e5842 s82211fdd s834427e0 s842ab91d sa9f3383d sab1367d3 sb90b0c4f sc046a736 sdf2f5c84
 cy/pobl/deiniol	p1b89e570 p20d0d08f p52075616 s110e627a s237d99b2 s2af309a2 s3f501ac1 s43a7b78d s54bd7c35 s5bd0c2fb s867f6512 s908df192 saae89839 sb0b98b05 sd98184b4 se20e020d se37b102b se4c31d29 seb2958a5 sfef38566
@@ -2797,7 +2797,7 @@ cy/pobl/nicole-cooke	p44bc0055 p5ed1190e pf78b3a19 s0f9d30e1 s1fc18010 s2e654cff
 cy/pobl/nidan	s2a427c2d s6b9782e4 saa1ff803 seaf06b04
 cy/pobl/noethon	s038fe362 s2699bf65 s2dae92b9 s541afae3 s66e15131 s740f33f1 s948816dd s9dd7f4ca
 cy/pobl/non	pab608bd0 s1427c8e8 s69859fe5 s6d738bb3 s9d9d219d sada431ee sb238c969 sb513baca se772de09
-cy/pobl/non-evans	p12c9abc7 pa6dcec6d pda3b5e50 s0390679b s05e02535 s07de18dc s1b5c2736 s2806366f s39961ba8 s3ec781c4 s4937e444 s62dbea6b s6ec30d7b s6ee73763 s7c7ced56 s83297f91 s8d698d0a sa9d0b4ba sb010de31 sb30a344c sb964eb80 sc41ce0fe sff1c43ee sff7da020
+cy/pobl/non-evans	p12c9abc7 pa6dcec6d pda3b5e50 s0390679b s05e02535 s07de18dc s1b5c2736 s2806366f s39961ba8 s3ec781c4 s490d0f03 s4937e444 s62dbea6b s6ec30d7b s6ee73763 s7c7ced56 s83297f91 s8d698d0a sa9d0b4ba sb010de31 sb30a344c sb964eb80 sc41ce0fe sff1c43ee sff7da020
 cy/pobl/nudd-hael	p20d0d08f p38236ff6 p95087ee0 s01438f6f s129663f2 s2e17a737 s30b4a17d s38ac9bee s482b0360 s4d4fdb50 s5ad4c5ee s66419311 s68b1bd08 s82f43623 s8409b74e s85f15e2c s91b056eb sa3c37c09 sb32f255b sba4c0fdc sbbbf9cbe sbc1e8cbe sc0de8434 sd21de61e se13a6532 se2dbcf84 sf1bc68a0 sf354ffd7
 cy/pobl/olwen	p5efb4a5e p66055dc6 p8d31e471 s0f78cfae s1b306903 s246dc3b3 s3be6522a s6190eb6f s74da3012 s8447c863 s8492aebe scc9d5cd5 seb758810
 cy/pobl/om-edwards	p4252a259 s04aa0dbc s13fc8cfc s217fab3c s22eb2a63 s29c38587 s2df0023c s414cee78 s41e53b2b s652ff778 s83ea0112 s98fb6976 sa57780d5 sb6ac7a5f sce0db8e2 sf5f86133
@@ -5462,7 +5462,7 @@ en/people/david-jones-artist	p347606bd p65f6033e pcf3c714e s167aa459 s6f96b673 s
 en/people/david-jones-llandovery	p7093faa1 paa9f4edb pacc65183 s1c351552 s1d235898 s21ca1a14 s24afe6c2 s3acf3cb5 s5c030eb9 s6540e987 s83c9d306 s872d4ead s8870a891 s941d163c saa09d812 sbf7dee77 sdb055bd3 sfcef2d30 sfda45f78
 en/people/david-jones-madagascar	p231a1eec p35ebbc1e p9bfe38fe s03d81a2d s0cc5662f s0ff3b39c s46e87329 s9062ad67 sbdc87a8f sbf40f9ab sc307d69f sca991a42 sd2cc8dca sdd30e6e3 sea025262 sfaa161dd sfc7969d0
 en/people/david-powel	p231a1eec p2ef83158 pd8369ed8 s0928a897 s2703be92 s30214e7a s5ccada1e s5d42c46e s660910d7 s668f292a s6d7aa7d3 s86700c99 s92d05ef0 s9aee6e8f sa5299d98 sc494a914 sc747190c se0997f62 sf15dfe11 sf4044526 sf7193f61 sf8e5a5b3 sfaa161dd sff52b414
-en/people/david-roberts-swimmer	p4999aa00 p7bc7e76d pd8b44199 s032831a5 s09e307ef s0ea5c0bc s0ecf5e17 s1c60b106 s34ab2563 s445094d9 s455d1b40 s47b31f29 s4e36d331 s63f7731a s6b2e0b96 s7ec1210d s7f64f96b s84c3139a sa84be385 sc6c57b74 sd27e89c8 sd78ec887 se29a05d0 se4ab27be sff595513
+en/people/david-roberts-swimmer	p4999aa00 p7bc7e76d pd8b44199 s032831a5 s09e307ef s0ea5c0bc s0ecf5e17 s1c60b106 s1f609b64 s34ab2563 s445094d9 s455d1b40 s47b31f29 s4e36d331 s63f7731a s6b2e0b96 s7ec1210d s7f64f96b s84c3139a sa84be385 sc6c57b74 sd27e89c8 sd78ec887 se29a05d0 se4ab27be sff595513
 en/people/david-thomas-iron	p1aeba9e3 p5200f790 pbbda3de6 s024eacbe s0ee29ea7 s1db61dd5 s6f68b6fb s81a4cc9d s8e9684f7 sb5bcb22f sbdbc9e19 sc1643bed sda9d7874 se78f2fff sf9f045ca
 en/people/deifer	p25b3bf4c p2a37d45d p7cd35190 s470dfc83 s5098a8ed s5f13b46d s795a8c5c s7a4e5842 s82211fdd s834427e0 s842ab91d sa9f3383d sab1367d3 sb90b0c4f sc046a736 sdf2f5c84
 en/people/deiniol	p1b89e570 p20d0d08f p52075616 s110e627a s237d99b2 s2af309a2 s3f501ac1 s43a7b78d s54bd7c35 s5bd0c2fb s867f6512 s908df192 saae89839 sb0b98b05 sd98184b4 se20e020d se37b102b se4c31d29 seb2958a5 sfef38566
@@ -5951,7 +5951,7 @@ en/people/nicole-cooke	p44bc0055 p5ed1190e pf78b3a19 s0f9d30e1 s1fc18010 s2e654c
 en/people/nidan	s2a427c2d s6b9782e4 saa1ff803 seaf06b04
 en/people/noethon	s038fe362 s2699bf65 s2dae92b9 s541afae3 s66e15131 s740f33f1 s948816dd s9dd7f4ca
 en/people/non	pab608bd0 s1427c8e8 s69859fe5 s6d738bb3 s9d9d219d sada431ee sb238c969 sb513baca se772de09
-en/people/non-evans	p12c9abc7 pa6dcec6d pda3b5e50 s0390679b s05e02535 s07de18dc s1b5c2736 s2806366f s39961ba8 s3ec781c4 s4937e444 s62dbea6b s6ec30d7b s6ee73763 s7c7ced56 s83297f91 s8d698d0a sa9d0b4ba sb010de31 sb30a344c sb964eb80 sc41ce0fe sff1c43ee sff7da020
+en/people/non-evans	p12c9abc7 pa6dcec6d pda3b5e50 s0390679b s05e02535 s07de18dc s1b5c2736 s2806366f s39961ba8 s3ec781c4 s490d0f03 s4937e444 s62dbea6b s6ec30d7b s6ee73763 s7c7ced56 s83297f91 s8d698d0a sa9d0b4ba sb010de31 sb30a344c sb964eb80 sc41ce0fe sff1c43ee sff7da020
 en/people/nudd-hael	p20d0d08f p38236ff6 p95087ee0 s01438f6f s129663f2 s2e17a737 s30b4a17d s38ac9bee s482b0360 s4d4fdb50 s5ad4c5ee s66419311 s68b1bd08 s82f43623 s8409b74e s85f15e2c s91b056eb sa3c37c09 sb32f255b sba4c0fdc sbbbf9cbe sbc1e8cbe sc0de8434 sd21de61e se13a6532 se2dbcf84 sf1bc68a0 sf354ffd7
 en/people/olwen	p5efb4a5e p66055dc6 p8d31e471 s0f78cfae s1b306903 s246dc3b3 s3be6522a s6190eb6f s74da3012 s8447c863 s8492aebe scc9d5cd5 seb758810
 en/people/om-edwards	p4252a259 s04aa0dbc s13fc8cfc s217fab3c s22eb2a63 s29c38587 s2df0023c s414cee78 s41e53b2b s652ff778 s83ea0112 s98fb6976 sa57780d5 sb6ac7a5f sce0db8e2 sf5f86133
@@ -6270,7 +6270,7 @@ en/places/blaenavon	p7c102560 s0ee29ea7 s23e0c955 s26366449 s2879fa25 s2a6f3437 
 en/places/blaenllyfni-castle	p82b1eb55 s1e7624f8 s38c49163 s4b18ea69 s5b85b03d s5e5d8b26 s60391637 s7c6b284f s96d89c75 s9e871c37 sbfa14d44 sd8925dc2 sdcd42ee2 sdebaf945 sf3634059 sfef59766
 en/places/bleddfa-castle	pccb1aa9a s368a26f7 s3811f0fa s80250647 sb379e708 sc5bef2fe sd2e6b3e8 sd7f97a0d see4abfbd sfa41759c
 en/places/bodelwyddan-castle	pf2d095c3 s08ecb3ea s1d35666f s2a4ebcda s2f586d9b s44c91d8f s49eec51b s640b6745 s7375de4d s92e2288d saac6068a se627839a sf1b3615c
-en/places/bodnant	pd2f727eb s004ccb56 s43e681f8 sb94c113f sdb14ca92
+en/places/bodnant	pd2f727eb s004ccb56 s43e681f8 s6ee71c64 sb94c113f sdb14ca92
 en/places/bodowyr-chambered-tomb	pa7efc342 s1883cbd9 s29071fe3 s2c713a46 s2cfcaf92 s3ac2c69d s5061b3ab s6bdd8e93 s72d3b8b1 s769afb45 s803c6966 s85feca75 s8a12949e saa1ff803 sac709502 sad739934 sb05cfa87 sb10a7cdf sb72ea215 se322c8ae sfc5b2fb0
 en/places/botanic	p747bd81f s0390e77f s104f0aa5 s12c95e59 s21a21642 s3dcbac22 s40f13ff2 s46926c78 s63d002a7 s65fe5d2e s698597ef s7f5b6a09 s8b006472 sb69a1d47 sb6bb0f32 sc5ea957f sde2453d7 se4d61f80 se90d999d sf352de85 sfebf48e1
 en/places/braich-y-dinas	s36258b1a s51b70c8a s584df8f8 s5ad3edd9 s6591ced4 s6c443464 s6ebbcccf sa6a622dd scd511813 scd7d07c6 sd58b4472 seecdb901 sf3c99d81

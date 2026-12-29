@@ -128,7 +128,7 @@ LONG["ron-davies"] = dict(
         "In 1999 his native Caerphilly elected him to the new Assembly.[[cite:g59-bbc-rdavies-2002]] His saying that devolution is “a process, not an event” meant that more powers would come to Wales over time.[[cite:g17-senedd-20quotes]] Later he served Caerphilly again as a councillor.[[cite:g59-bbc-rdavies-2010]]",
     ],
     cy=[
-        "Cofir Ron Davies o Fachen fel pensaer datganoli. Fel Ysgrifennydd Gwladol Cymru arweiniodd ymgyrch Ie 1997 a llywio drwy’r Senedd y gyfraith a greodd Gynulliad Cenedlaethol Cymru.[[cite:g17-bbc-davies-quits,g17-senedd-20quotes]]",
+        "Cofir Ron Davies o Fachen fel pensaer datganoli. Fel Ysgrifennydd Gwladol Cymru arweiniodd ymgyrch Ie 1997 a llywiodd drwy’r Senedd y gyfraith a greodd Gynulliad Cenedlaethol Cymru.[[cite:g17-bbc-davies-quits,g17-senedd-20quotes]]",
         "|| Ganed | 1946, Machen[[cite:g59-bbc-rdavies-1998,g59-bbc-rdavies-2002]]",
         "|| Swyddi | Aelod Seneddol Caerffili o 1983; Ysgrifennydd Gwladol Cymru o 1997; Aelod Cynulliad Caerffili o 1999[[cite:g17-bbc-davies-quits,g16-bbc-devo20]]",
         "|| Enw barddol | Ron o Vachen, Gorsedd y Beirdd, 1998[[cite:g59-bbc-rdavies-1998]]",

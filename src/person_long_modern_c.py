@@ -84,7 +84,7 @@ LONG["david-brunt"] = dict(
         "Yn 1934 cyhoeddodd Physical and Dynamical Meteorology. Ymdriniai â’r tywydd fel nwyon yn symud, mater o ddeinameg hylifau, a gwelodd yn gynnar gymaint y gallai mathemateg ystadegaeth ei wneud â thomenni mawr o ddata. Mae’r BBC wedi ei alw’n dad meteoroleg.[[cite:pm-dbru-dwb,g52-bbc-brunt]]",
         "Ysgrifennodd i bawb hefyd: ymddangosodd Weather Science for Everybody yn 1936 a Weather Study yn 1942. At ei gilydd ysgrifennodd 58 o bapurau gwyddonol a phump o lyfrau pwysig.[[cite:pm-dbru-dwb]]",
         "## Ei enw mewn gwyddoniaeth",
-        "Mae ei enw ar amledd Brunt–Väisälä, sef y graddau y mae parsel o aer yn siglo i fyny ac i lawr pan wthir ef i fyny neu i lawr o’i le mewn haen sefydlog o’r awyr. Mae gwyddonwyr y tywydd yn dal i’w ddefnyddio i fesur pa mor sefydlog yw’r awyr.[[cite:g52-ams-bruntvaisala]]",
+        "Mae ei enw ar amledd Brunt–Väisälä, sef pa mor aml y mae parsel o aer yn siglo i fyny ac i lawr pan wthir ef i fyny neu i lawr o’i le mewn haen sefydlog o’r awyr. Mae gwyddonwyr y tywydd yn dal i’w ddefnyddio i fesur pa mor sefydlog yw’r awyr.[[cite:g52-ams-bruntvaisala]]",
         "Tua diwedd ei yrfa cysylltodd y tywydd ag iechyd pobl. Barnodd fod yr hinsoddau gorau yn cadw’r tymheredd misol rhwng 0°C yn y mis oeraf a 24°C yn y mis poethaf, fel y gwna’r rhan fwyaf o ogledd-orllewin Ewrop, a thybiai mai hinsawdd Seland Newydd oedd yr orau i iechyd pobl.[[cite:g52-bbc-brunt]]",
         "## Anrhydeddau",
         "Fe’i hetholwyd yn Gymrawd y Gymdeithas Frenhinol yn 1939 ac enillodd ei Medal Frenhinol yn 1944. Gwasanaethodd y Gymdeithas yn ysgrifennydd o 1948 hyd 1957 ac yn is-lywydd o 1949 hyd 1957. Fe’i hurddwyd yn farchog yn 1949 a’i wneud yn KBE yn 1959.[[cite:pm-dbru-dwb]]",

@@ -22,6 +22,6 @@ FAQ = {
         ("What is Ffynnon Allgo?",
          "It is the holy well of Saint Gallgo, a son of Caw and brother of Gildas, near his church at Llanallgo. Cadw records a rectangular sunken tank with paving beside it and walling round it, with a projecting middle level on the long sides that may have been seating. Angharad Llwyd and Samuel Lewis wrote that its waters were held in high veneration for cures, and that a Well Chapel, Capel y Ffynnon, stood against the west end of the church.",
          "Beth yw Ffynnon Allgo?",
-         "Ffynnon sanctaidd Sant Gallgo ydyw, mab i Caw a brawd i Gildas, ger ei eglwys yn Llanallgo. Mae Cadw yn cofnodi tanc petryal suddedig â phalmant wrth ei ochr a walio o’i gwmpas, a lefel ganol yn ymwthio ar yr ochrau hir a all fod wedi bod yn seddau. Ysgrifennodd Angharad Llwyd a Samuel Lewis fod parch mawr i’w dyfroedd am iachâd, a bod Capel y Ffynnon yn sefyll wrth dalcen gorllewinol yr eglwys."),
+         "Ffynnon sanctaidd Sant Gallgo ydyw, mab i Caw a brawd i Gildas, ger ei eglwys yn Llanallgo. Mae Cadw yn cofnodi tanc petryal suddedig â phalmant wrth ei ochr a mur o’i gwmpas, a lefel ganol yn ymwthio ar yr ochrau hir a all fod wedi bod yn seddau. Ysgrifennodd Angharad Llwyd a Samuel Lewis fod parch mawr i’w dyfroedd am iachâd, a bod Capel y Ffynnon yn sefyll wrth dalcen gorllewinol yr eglwys."),
     ],
 }
