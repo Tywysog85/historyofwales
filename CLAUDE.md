@@ -48,6 +48,7 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at https://histo
 - **At least a 5-minute read** (1,100 English words; the build stops new or shrunk pages below it). **Growing to 10 minutes:** only pages already 3 minutes or more; never hubs, lists, tools or the home page.
 - **In Brief box + FAQ (EN and CY) on every page grown to 10 minutes:** `src/inbrief_<batch>.py`, `src/faq_<batch>.py`; brief `/mnt/project-files/ai-citing/helper-brief.md`.
 - Never cite Wikipedia. Sources beside claims, a reference list, and a real picture on every content page. **Pictures in the text sit beside the paragraph about their subject** (`STYLE.md`).
+- **Never broken up** (29 Dec): full joined-up paragraphs and sections, few set-apart quotes, sources only as a small §; `EDITORIAL.md`, "Pages read like a book". The build stops on scraps.
 - **Every page has a real ending**, a closing paragraph that ties the story together.
 - **Outside audits:** master prompt `/mnt/project-files/audit-prompt/master-weekly-audit-prompt-2026-12-28.txt`; Ifan's choices go into its PREVIOUS EDITORIAL DECISIONS; refresh `NIGHTLY-FACT-CHECKED.txt` beside it from `/mnt/project-files/fact-check/done.txt` first.
 

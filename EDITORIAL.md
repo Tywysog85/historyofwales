@@ -62,9 +62,20 @@ Every long read ends with a short list of further reading and references (`src/r
 - Cite only works that really exist, with the right author, title, publisher and year. Never invent one; if a detail can't be checked, leave it out.
 - Give the title as published, even when it uses a word the site avoids (for example "The Atlantic Celts"). The note in our own words follows the site's rules.
 
+## Pages read like a book, never broken up
+
+Ifan, 29 December 2026: "i dont want pages broken up so much", "fix this page and all other pages like this. i dont want to see it again in the future", "make sure the better layout applies to future pages too". On every page, new or grown, in English and Cymraeg:
+
+- **Full paragraphs**, usually 70 to 140 words, each carrying its thought through. Never a run of one- and two-sentence ones.
+- **Full sections.** A heading needs a real chapter under it, 150 words or more. Join thin sections under one heading.
+- **Few set-apart quotes** ("> " lines): two or three on a page, never two close together. Put the others inside the paragraph, in quotation marks, with the speaker's name.
+- **One source mark for a run of sentences** from the same source, at the end of the run: `[[cite:a,b]]`. Every claim keeps its source. (On a page already live keep the marks it has: the build counts them.)
+
+The layout is shared, so every page gets it by itself: `src/flow.py` joins short neighbouring paragraphs, and `src/flow.css` keeps sources to a small § and quotes to the size of the text. The build stops on a new or grown page that is still written in scraps.
+
 ## Sources beside the claims
 
-Ifan asked on 12 November 2026 for the source to sit right beside the claim it supports, not only in the list at the bottom. A small chip with a § (for example "§ Antiquity, 2019 +2") follows the sentence; tap it and a card shows each source, who wrote it, what it shows, and a link. How to add one is at the top of `src/cites.py`.
+Ifan asked on 12 November 2026 for the source to sit right beside the claim it supports, not only in the list at the bottom. A small raised § follows the sentence (the source's name showed there too until 29 December 2026, when Ifan had it taken out because it broke up the reading); tap it and a card shows each source, who wrote it, what it shows, and a link. How to add one is at the top of `src/cites.py`.
 
 - Start with what the site features and what readers will question: the facts on the home page, superlatives ("largest", "first", "oldest") and traditional stories.
 - Give the claim's own evidence where there is any: the archaeological paper, the museum or archive that holds the find, the old text itself. Open and read each source before it goes in.
