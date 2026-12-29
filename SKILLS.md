@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Snooker sources** (29 Dec 2026): wst.tv news pages need JavaScript, but the article text sits in the page HTML (curl and read it); CueTracker blocks curl but opens with WebFetch; snooker.org has every round score by season (`/trn/<9798>/<event>_res.shtml`).
 - **Make site search find a name told inside another page** (29 Dec 2026): add one `items.append(dict(k="place", t=..., c=..., u="story-<id>.html", y=["Long read","Darlleniad hir"], b=[en, cy], e=...))` in `search_index()` in `build.py`, beside the Athrwys and Vivod entries; test without a full build by `import build as B; B.search_index()` from the repo root.
 - **Sources for Glyndŵr's war, and a namesake in many pages** (29 Dec 2026): Wylie's *Henry IV*, Devon's *Issues of the Exchequer*, Ellis's *Original Letters* and Dugdale vol. 6 are in full on archive.org. Several Edmund Mortimers share one name: `wrong_mortimer()` in `src/mentions.py` links it only beside Glyndŵr's war. In a project thread a build dies if the turn ends: wait for it with foreground `sleep` calls.
 - **A source whose website has been hacked** (29 Dec): cite it by name with `url=None` in `_src` and `refs`, so no reader is sent there; model `src/lr_cecil_griffiths.py` (Welsh Sports Hall of Fame). To switch a whole website off on every page, add it to `OFF_SITES` in `src/linkfix.py`; deleting the line puts every link back (`notes/links-off.md`).

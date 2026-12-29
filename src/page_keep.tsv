@@ -902,7 +902,7 @@ cy/erthyglau/bywyd-bob-dydd-cymru-yr-oesoedd-canol-cynnar	6911	25	0	0	0	176	10	1
 cy/erthyglau/cacen-waed-gwyddau	4009	23	0	0	0	231	9	1	39	19
 cy/erthyglau/cad-goddeu-brwydr-y-coed	9141	29	1	0	0	454	12	1	52	58
 cy/erthyglau/cadoediad-nadolig-1914-cymru	4616	24	1	0	0	277	8	1	57	20
-cy/erthyglau/cadrawd	4152	25	0	0	0	215	7	1	46	13
+cy/erthyglau/cadrawd	4245	26	0	0	0	215	8	1	46	13
 cy/erthyglau/caeau-hafod-a-hendre	7521	25	0	0	0	222	9	1	32	21
 cy/erthyglau/caer-rufeinig-coelbren	6130	25	0	0	0	210	9	1	48	11
 cy/erthyglau/caer-rufeinig-pen-y-gaer	6435	26	0	0	0	205	8	1	35	19
@@ -1295,6 +1295,7 @@ cy/erthyglau/wilson-blackett	4902	24	0	0	0	123	6	1	17	12
 cy/erthyglau/world	7866	22	0	0	0	294	6	1	41	29
 cy/erthyglau/writers	5588	32	0	0	0	141	8	1	14	17
 cy/erthyglau/wrnau-cae-mickney-a-phresaddfed	6584	26	0	0	0	279	8	1	63	15
+cy/erthyglau/ww-price-aberdare	5344	27	0	0	0	302	7	1	67	18
 cy/erthyglau/wythnos-olaf-epynt	7084	27	2	0	0	313	6	1	58	27
 cy/erthyglau/y-brythoniaid-cyntaf	6236	25	1	0	0	239	13	1	29	27
 cy/erthyglau/y-colera-yng-nghymru	7698	27	0	0	0	266	6	1	36	31
@@ -2601,7 +2602,7 @@ cy/oesoedd/modern	14657	256	0	0	7	9	292	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	27426	392	0	0	7	0	428	1	0	0
-cy/oesoedd/today	8304	137	0	0	5	28	128	1	3	3
+cy/oesoedd/today	8446	138	0	0	5	28	129	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
 cy/pobl/abraham-matthews	6538	23	0	0	3	383	15	1	74	30
@@ -2843,6 +2844,7 @@ cy/pobl/dingad-ab-brychan	6274	21	2	0	1	283	13	1	28	39
 cy/pobl/doged	5992	23	3	0	1	217	14	1	28	25
 cy/pobl/dogfael	8510	27	2	0	5	410	21	1	51	48
 cy/pobl/dogfan	6302	22	2	0	1	265	13	1	44	24
+cy/pobl/dominic-dale	8084	29	11	0	5	782	18	1	97	103
 cy/pobl/dona	7167	22	1	0	1	261	10	1	42	23
 cy/pobl/donald-davies	6752	26	1	0	1	484	27	1	40	79
 cy/pobl/donna-lewis	6088	32	2	0	5	388	12	1	56	43
@@ -3203,6 +3205,7 @@ cy/pobl/lloyd-george	7121	38	0	0	1	315	33	1	36	41
 cy/pobl/lluan	3228	14	0	0	1	137	13	1	15	18
 cy/pobl/lludd	4072	35	0	0	5	91	73	1	19	6
 cy/pobl/llwchaiarn	5947	26	7	0	1	210	9	1	32	19
+cy/pobl/llwyd-ap-iwan	7741	33	0	0	1	393	16	1	51	43
 cy/pobl/llwyd-fab-cil-coed	4560	34	0	0	5	121	70	1	20	11
 cy/pobl/llwyddog	3157	19	3	0	1	135	9	1	17	17
 cy/pobl/llygad-gwr	3781	23	0	0	4	183	15	1	29	18
@@ -4414,7 +4417,7 @@ en/ages/modern	14574	256	0	0	7	9	292	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29648	392	0	0	7	0	428	1	0	0
-en/ages/today	7962	137	0	0	5	28	128	1	3	3
+en/ages/today	8095	138	0	0	5	28	129	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
 en/battles/aberafan-castle-stormed	3960	24	2	0	3	129	8	1	23	10
@@ -5810,7 +5813,7 @@ en/long-reads/builth-longhouses	8975	26	0	0	0	364	14	1	57	34
 en/long-reads/bulkeley-papers-baron-hill	7510	24	0	0	0	228	9	1	56	10
 en/long-reads/burnt-mounds-of-south-wales	6921	27	0	0	0	261	10	1	63	12
 en/long-reads/cad-goddeu	9442	29	1	0	0	415	12	1	52	49
-en/long-reads/cadrawd	4467	25	0	0	0	215	7	1	46	13
+en/long-reads/cadrawd	4563	26	0	0	0	215	8	1	46	13
 en/long-reads/cae-mickney-and-presaddfed-urns	7072	26	0	0	0	279	8	1	63	15
 en/long-reads/caerau-hillfort	6424	24	1	0	0	352	10	1	52	37
 en/long-reads/caernarfon-gold-talisman	6196	24	0	0	0	174	9	1	40	9
@@ -6256,6 +6259,7 @@ en/long-reads/wool-and-the-looms	8587	24	0	0	0	396	10	1	45	50
 en/long-reads/workhouses-of-wales	6805	25	0	0	0	208	8	1	32	22
 en/long-reads/world	8001	22	0	0	0	294	6	1	41	29
 en/long-reads/writers	6090	32	0	0	0	141	8	1	14	17
+en/long-reads/ww-price-aberdare	5640	27	0	0	0	302	7	1	67	18
 en/long-reads/wynne-history-of-wales	5282	26	0	0	0	186	12	1	33	15
 en/long-reads/ynys-hir	5389	26	0	0	0	201	10	1	54	7
 en/long-reads/ynys-wen-white-island	6046	23	1	0	0	234	9	1	29	27
@@ -6512,6 +6516,7 @@ en/people/dingad-ab-brychan	6803	21	2	0	1	283	13	1	28	39
 en/people/doged	6440	23	3	0	1	217	14	1	28	25
 en/people/dogfael	9041	27	2	0	5	410	21	1	51	48
 en/people/dogfan	6776	22	2	0	1	265	13	1	44	24
+en/people/dominic-dale	7854	29	11	0	5	782	18	1	97	103
 en/people/dona	7648	22	1	0	1	261	10	1	42	23
 en/people/donald-davies	7323	26	1	0	1	484	27	1	40	79
 en/people/donna-lewis	6194	32	2	0	5	388	12	1	56	43
@@ -6872,6 +6877,7 @@ en/people/lloyd-george	7532	38	0	0	1	315	33	1	36	41
 en/people/lluan	3527	14	0	0	1	137	13	1	15	18
 en/people/lludd	4384	35	0	0	5	91	73	1	19	6
 en/people/llwchaiarn	6381	26	7	0	1	210	9	1	32	19
+en/people/llwyd-ap-iwan	8116	33	0	0	1	393	16	1	51	43
 en/people/llwyd-fab-cil-coed	4866	34	0	0	5	121	70	1	20	11
 en/people/llwyddog	3345	19	3	0	1	135	9	1	17	17
 en/people/llygad-gwr	4335	23	0	0	4	183	15	1	29	18
@@ -8782,7 +8788,3 @@ en/visit/stdavids	1727	29	0	0	0	0	26	1	0	0
 en/visit/teifi	1768	29	0	0	0	0	26	1	0	0
 en/visit/tywi	1866	29	0	0	0	0	26	1	0	0
 en/visit/valleys	2185	33	0	0	0	0	29	1	0	0
-cy/erthyglau/ww-price-aberdare	5344	27	0	0	0	302	7	1	67	18
-cy/pobl/llwyd-ap-iwan	7741	33	0	0	1	393	16	1	51	43
-en/long-reads/ww-price-aberdare	5640	27	0	0	0	302	7	1	67	18
-en/people/llwyd-ap-iwan	8116	33	0	0	1	393	16	1	51	43
