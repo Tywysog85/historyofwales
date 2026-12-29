@@ -725,3 +725,8 @@ Line numbers are fixed: the archive does not change except for entries added at 
 
 - Auto-links and the PC photos build, weekly link check, two-hop .html names, applying long audits, namesake cards and links, live check, private registers, royal rolls, gallery pictures, London Gazette, Commons-only scans, busy machine writers, ancientmonuments.uk, "the Welsh" meaning a text, Brut years vs Lloyd, short titles, woven page sources, fan sites, resuming writers, Peniarth 20 and Welsh Journals, home page Google summary, Camelot, Commons 429, battle page links, death-year audit: lines 4002–4026
 - SKILLS.md short forms of 27 Dec: lines 4030–4032
+
+**New skills as of 29 December 2026, evening (word for word)**
+
+- Pages that flow like a book, flow.py, snooker sources, site search for names inside pages, Glyndŵr's war sources and Mortimer namesakes, hacked source websites, sport cite prefixes and WRU, BBC Wales and Classic FM, Bartrum, audit traps, audit_apply.py, Cymraeg names on English pages, the same card twice: lines 4036–4048
+- SKILLS.md short forms of 27–28 Dec: lines 4052–4057
