@@ -6,12 +6,12 @@ from people2a import P
 
 PEOPLE = [
  P("arthur-machen", "industrial", "1863–1947", "Arthur Machen", "Arthur Machen", "Writer of Gwent and of the other world", "Llenor o Went a’r byd arall", "", "words",
-   "The writer who grew up three miles north of Caerleon, whose stories of the other world made his name, and whose short story The Bowman of 1914 gave rise to the Angel of Mons.",
-   "Y llenor a fagwyd dair milltir i’r gogledd o Gaerllion, y gwnaeth ei storïau am y byd arall ei enw, ac y rhoes ei stori fer The Bowman yn 1914 gychwyn i Angel Mons.",
+   "The writer who grew up three miles north of Caerleon, whose stories of the other world made his name, and whose short story The Bowmen of 1914 gave rise to the Angel of Mons.",
+   "Y llenor a fagwyd dair milltir i’r gogledd o Gaerllion, y gwnaeth ei storïau am y byd arall ei enw, ac y rhoes ei stori fer The Bowmen yn 1914 gychwyn i Angel Mons.",
    ["Arthur Machen, first named Arthur Llewellin Jones, was born in 1863 and spent his early years at Llanddewi Fach rectory, three miles north of Caerleon-on-Usk. After Hereford Cathedral School he went to London, acted with F. R. Benson’s company in 1900 and became a journalist on the Evening News.",
-    "His story The Bowman (1914) gave rise to the Angel of Mons, and Far Off Things (1923) tells of his early years. Celebrated for his stories of the other world, among them The Hill of Dreams, he retired to Amersham, received a Civil List pension in 1932 and died in 1947."],
+    "His story The Bowmen (1914) gave rise to the Angel of Mons, and Far Off Things (1922) tells of his early years. Celebrated for his stories of the other world, among them The Hill of Dreams, he retired to Amersham, received a Civil List pension in 1932 and died in 1947."],
    ["Ganed Arthur Machen, a enwyd i gychwyn yn Arthur Llewellin Jones, yn 1863, a threuliodd ei flynyddoedd cynnar yn rheithordy Llanddewi Fach, dair milltir i’r gogledd o Gaerllion-ar-Wysg. Wedi Ysgol Eglwys Gadeiriol Henffordd aeth i Lundain, actiodd gyda chwmni F. R. Benson yn 1900 a daeth yn newyddiadurwr ar yr Evening News.",
-    "Rhoes ei stori The Bowman (1914) gychwyn i Angel Mons, ac mae Far Off Things (1923) yn adrodd ei flynyddoedd cynnar. Yn enwog am ei storïau am y byd arall, yn eu plith The Hill of Dreams, ymneilltuodd i Amersham, cafodd bensiwn y Rhestr Sifil yn 1932 a bu farw yn 1947."]),
+    "Rhoes ei stori The Bowmen (1914) gychwyn i Angel Mons, ac mae Far Off Things (1922) yn adrodd ei flynyddoedd cynnar. Yn enwog am ei storïau am y byd arall, yn eu plith The Hill of Dreams, ymneilltuodd i Amersham, cafodd bensiwn y Rhestr Sifil yn 1932 a bu farw yn 1947."]),
  P("caradoc-evans", "industrial", "1878–1945", "Caradoc Evans", "Caradoc Evans", "Short-story writer from Rhydlewis", "Awdur storïau byrion o Rydlewis", "", "words",
    "The draper’s assistant from Rhydlewis who learned to write at evening classes in London, whose first book, My People (1915), stirred strong feeling, and whose best stories rank with the best of his time.",
    "Cynorthwyydd y dilledydd o Rydlewis a ddysgodd ysgrifennu mewn dosbarthiadau nos yn Llundain, y cynhyrfodd ei lyfr cyntaf, My People (1915), deimladau cryfion, ac y mae ei storïau gorau gyda goreuon ei gyfnod.",
