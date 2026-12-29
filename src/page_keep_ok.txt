@@ -244,10 +244,6 @@ en/towns/newport-pembrokeshire | citations 319->311, claims 47->46, sources 33->
 cy/trefi/newport-pembrokeshire | citations 319->311, claims 47->46, sources 33->32 | 2026-12-24 | recheck r1-01 read-through: repeated lines cut and the closing paragraph moved to the end; the kiln line and its BBC source put back, so every source stays on the page
 en/long-reads/welsh-names-return | pictures 10->9 | 2026-12-25 | related card now Llygad Gŵr, whose photo is being fetched
 cy/erthyglau/yr-enwau-cymraeg-adref | pictures 10->9 | 2026-12-25 | related card now Llygad Gŵr, whose photo is being fetched
-en/places/lliw-reservoirs | references 7->6 | 2026-12-25 | new page moved from Twentieth-Century to Victorian Wales, so the age-page reference changed
-cy/lleoedd/lliw-reservoirs | references 7->6 | 2026-12-25 | new page moved from Twentieth-Century to Victorian Wales, so the age-page reference changed
-en/ages/modern | pictures 284->283 | 2026-12-25 | the Lliw reservoirs (built 1862-94) moved to the Victorian age page
-cy/oesoedd/modern | pictures 284->283 | 2026-12-25 | the Lliw reservoirs (built 1862-94) moved to the Victorian age page
 en/long-reads/william-davies-evans-gambit | pictures 6->5 | 2026-12-28 | outside audit, 27 Dec 2026, J21: the card of John Evans of Waunfawr, a namesake with no part in the story, removed
 cy/erthyglau/william-davies-evans-gwyddbwyll | pictures 6->5 | 2026-12-28 | outside audit, 27 Dec 2026, J21: the card of John Evans of Waunfawr, a namesake with no part in the story, removed
 en/long-reads/william-jones-monmouth-almshouses | pictures 5->4 | 2026-12-28 | outside audit, 27 Dec 2026, J31: the card of William Jones the Chartist, a namesake, removed

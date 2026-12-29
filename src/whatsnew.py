@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-29", "Holy Wells of Llŷn, Anglesey and Gwent", "Ffynhonnau Sanctaidd Llŷn, Môn a Gwent",
+     "More Monuments of Wales, six holy wells: Ffynnon Gybi at Llangybi in Eifionydd, with its two well chambers, keeper's cottage and old cures; Ffynnon Gwenfaen on the cliffs of Rhoscolyn and Ffynnon Allgo by Llanallgo on Anglesey; and in Gwent the cold spring of Ffynnon Angoeron at Goetre Fawr, Saint Cybi's vaulted well at Llangybi by Usk, and the Virtuous Well of Trellech, praised on the village sundial of 1689.",
+     "Rhagor o Henebion Cymru, chwe ffynnon sanctaidd: Ffynnon Gybi yn Llangybi yn Eifionydd, gyda’i dwy siambr, bwthyn y ceidwad a’i hen feddyginiaethau; Ffynnon Gwenfaen ar glogwyni Rhoscolyn a Ffynnon Allgo ger Llanallgo ym Môn; ac yng Ngwent ffynnon oer Angoeron yng Ngoetre Fawr, ffynnon gromennog Sant Cybi yn Llangybi ger Brynbuga, a’r Ffynnon Rinweddol yn Nhryleg, a ganmolwyd ar ddeial haul y pentref yn 1689.",
+     "place-ffynnon-gybi-holy-well-llangybi.html"),
     ("2026-12-28", 'A Steward, a Rebel, a Friar and a Grammarian, and Two Great Gardens of the North', 'Distain, Gwrthryfelwr, Brawd a Gramadegydd, a Dwy Ardd Fawr yn y Gogledd',
      'Four new lives from the last age of the princes: Goronwy ab Ednyfed, steward of Llywelyn ap Gruffudd; Morgan ap Maredudd, who led Glamorgan in the rising of 1294; John of Wales, the Franciscan go-between of 1282; and Einion Offeiriad, of the first grammar of the Welsh poets; and two great gardens of north Wales: Portmeirion, Clough Williams-Ellis’s village beside a castle of the princes of Gwynedd, and Bodnant Garden in the Conwy valley.',
      'Pedwar bywyd newydd o oes olaf y tywysogion: Goronwy ab Ednyfed, distain Llywelyn ap Gruffudd; Morgan ap Maredudd, a arweiniodd Forgannwg yng ngwrthryfel 1294; Siôn o Gymru, y cyfryngwr Ffransisgaidd yn 1282; ac Einion Offeiriad, o ramadeg cyntaf beirdd Cymru; a dwy o erddi mawr gogledd Cymru: Portmeirion, pentref Clough Williams-Ellis wrth gastell tywysogion Gwynedd, a Gardd Bodnant yn nyffryn Conwy.', 'person-morgan-ap-maredudd.html'),
