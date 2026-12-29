@@ -1628,6 +1628,8 @@ cy/lleoedd/ewloe	7557	38	0	0	10	460	8	1	61	54
 cy/lleoedd/farming-colleges-of-wales	6219	29	1	0	7	251	8	1	35	28
 cy/lleoedd/ffestiniog-stwlan	5587	40	0	0	7	379	9	1	67	36
 cy/lleoedd/ffridd-faldwyn	5580	37	0	0	7	267	10	1	51	23
+cy/lleoedd/ffynnon-gwenfaen-and-ffynnon-allgo	8663	31	0	0	10	433	12	1	36	68
+cy/lleoedd/ffynnon-gybi-holy-well-llangybi	10086	32	0	0	10	409	12	1	41	61
 cy/lleoedd/ffyst-samson-and-the-stones-of-pencaer	9426	36	0	0	6	507	11	1	64	62
 cy/lleoedd/fish-stone-and-the-standing-stones-of-crickhowell	9568	33	0	0	7	603	10	1	46	94
 cy/lleoedd/fishguard	7355	33	0	0	4	479	11	1	51	66
@@ -1683,6 +1685,7 @@ cy/lleoedd/henllan-chapel	5604	32	0	0	7	318	13	1	52	31
 cy/lleoedd/heston-brake-and-thornwell-long-barrows	7526	30	0	0	6	293	11	1	49	27
 cy/lleoedd/hirfaen-and-the-standing-stones-of-the-teifi	7406	32	0	0	7	461	10	1	47	65
 cy/lleoedd/holt-castle	7763	31	0	0	10	408	9	1	57	46
+cy/lleoedd/holy-wells-of-gwent-angoeron-cybi-and-the-virtuous-well	9708	35	0	0	10	427	13	1	44	59
 cy/lleoedd/holy-wells-of-strata-florida-and-ystrad-meurig	7861	30	0	0	10	384	12	1	35	58
 cy/lleoedd/hwylfar-ceirw-and-the-great-orme	6854	30	0	0	7	371	11	1	54	43
 cy/lleoedd/hyddgen-stone-row-and-the-standing-stones-of-arwystli	8564	29	0	0	7	401	12	1	34	57
@@ -2591,6 +2594,8 @@ cy/oesoedd/britons	7212	66	0	0	7	19	167	1	1	3
 cy/oesoedd/glyndwr	17037	106	0	0	9	565	115	1	46	79
 cy/oesoedd/industrial	14926	220	0	0	6	132	262	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
+cy/oesoedd/medieval	10597	118	0	0	10	9	307	1	1	1
+cy/oesoedd/modern	14541	255	0	0	7	9	291	1	1	1
 cy/oesoedd/medieval	10537	118	0	0	10	9	304	1	1	1
 cy/oesoedd/modern	14657	256	0	0	7	9	292	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
@@ -4400,6 +4405,8 @@ en/ages/britons	7681	66	0	0	7	19	167	1	1	3
 en/ages/glyndwr	18307	106	0	0	9	574	115	1	47	80
 en/ages/industrial	15161	220	0	0	6	132	262	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
+en/ages/medieval	11128	118	0	0	10	9	307	1	1	1
+en/ages/modern	14462	255	0	0	7	9	291	1	1	1
 en/ages/medieval	11059	118	0	0	10	9	304	1	1	1
 en/ages/modern	14574	256	0	0	7	9	292	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
@@ -7533,6 +7540,8 @@ en/places/ewloe	7877	38	0	0	10	460	8	1	61	54
 en/places/farming-colleges-of-wales	6633	29	1	0	7	251	8	1	35	28
 en/places/ffestiniog-stwlan	5738	40	0	0	7	379	9	1	67	36
 en/places/ffridd-faldwyn	5728	37	0	0	7	267	10	1	51	23
+en/places/ffynnon-gwenfaen-and-ffynnon-allgo	9188	31	0	0	10	433	12	1	36	68
+en/places/ffynnon-gybi-holy-well-llangybi	10719	32	0	0	10	409	12	1	41	61
 en/places/ffyst-samson-and-the-stones-of-pencaer	9415	36	0	0	6	507	11	1	64	62
 en/places/fish-stone-and-the-standing-stones-of-crickhowell	9858	33	0	0	7	603	10	1	46	94
 en/places/fishguard	7743	33	0	0	4	487	11	1	52	67
@@ -7588,6 +7597,7 @@ en/places/henllan-chapel	5822	32	0	0	7	318	13	1	52	31
 en/places/heston-brake-and-thornwell-long-barrows	7516	30	0	0	6	293	11	1	49	27
 en/places/hirfaen-and-the-standing-stones-of-the-teifi	7410	32	0	0	7	461	10	1	47	65
 en/places/holt-castle	8053	31	0	0	10	408	9	1	57	46
+en/places/holy-wells-of-gwent-angoeron-cybi-and-the-virtuous-well	10192	35	0	0	10	427	13	1	44	59
 en/places/holy-wells-of-strata-florida-and-ystrad-meurig	8379	30	0	0	10	384	12	1	35	58
 en/places/hwylfar-ceirw-and-the-great-orme	7021	30	0	0	7	371	11	1	54	43
 en/places/hyddgen-stone-row-and-the-standing-stones-of-arwystli	9032	29	0	0	7	401	12	1	34	57
