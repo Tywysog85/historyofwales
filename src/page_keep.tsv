@@ -4126,6 +4126,7 @@ cy/trefi/aberffraw	6252	32	0	0	4	319	23	1	45	34
 cy/trefi/abergavenny	5923	26	0	0	4	249	17	1	41	22
 cy/trefi/abergele	6063	37	0	0	4	220	17	1	42	16
 cy/trefi/abermule	7275	41	0	0	4	323	16	1	45	33
+cy/trefi/abertillery	6598	28	0	0	4	327	17	1	37	43
 cy/trefi/aberystwyth	7570	42	0	0	4	337	32	1	36	42
 cy/trefi/amlwch	6112	28	0	0	4	280	19	1	35	34
 cy/trefi/ammanford	5986	29	0	0	4	292	16	1	44	31
@@ -4194,6 +4195,7 @@ cy/trefi/fishguard	7195	30	0	0	4	395	19	1	52	45
 cy/trefi/flemingston	7338	41	0	0	4	372	15	1	50	42
 cy/trefi/flint	6050	31	0	0	4	260	20	1	44	23
 cy/trefi/gelligaer	5524	28	0	0	4	233	19	1	38	22
+cy/trefi/glynneath	6376	33	0	0	4	340	22	1	35	47
 cy/trefi/goodwick	6390	28	0	0	4	373	18	1	49	43
 cy/trefi/gorseinon	7035	38	0	0	4	292	18	1	41	29
 cy/trefi/greenfield	5712	28	0	0	4	250	18	1	48	19
@@ -4258,7 +4260,7 @@ cy/trefi/loughor	6826	27	0	0	4	343	18	1	53	33
 cy/trefi/machynlleth	5901	31	0	0	4	272	18	1	40	27
 cy/trefi/maesteg	5980	27	0	0	4	318	14	1	51	31
 cy/trefi/manorbier	5880	28	0	0	4	309	14	1	35	41
-cy/trefi/map-enwau-lleoedd	11329	272	0	0	6	278	9	1	41	26
+cy/trefi/map-enwau-lleoedd	11456	276	0	0	6	278	9	1	41	26
 cy/trefi/margam	6222	27	0	0	4	334	18	1	36	46
 cy/trefi/meifod	6882	29	0	0	4	310	16	1	49	29
 cy/trefi/menai-bridge	6566	30	0	0	4	372	19	1	40	50
@@ -4292,6 +4294,7 @@ cy/trefi/pembroke-dock	6350	27	0	0	4	316	15	1	40	37
 cy/trefi/penarth	6645	28	0	0	4	359	15	1	48	40
 cy/trefi/pencader	6000	40	0	0	4	272	14	1	40	28
 cy/trefi/penclawdd	6395	28	1	0	4	274	19	1	40	27
+cy/trefi/pencoed	6806	30	0	0	4	366	19	1	34	53
 cy/trefi/penmachno	5812	27	0	0	4	305	17	1	39	35
 cy/trefi/penmaenmawr	5856	31	0	0	4	241	20	1	36	24
 cy/trefi/penmynydd	6307	33	0	0	4	362	21	1	39	48
@@ -4321,6 +4324,7 @@ cy/trefi/rhossili	5931	26	0	0	4	281	17	1	39	31
 cy/trefi/rhuddlan	6338	32	0	0	4	337	19	1	47	37
 cy/trefi/rhyl	7172	30	0	0	4	391	17	1	51	44
 cy/trefi/rhymney	5664	40	0	0	4	199	17	1	38	16
+cy/trefi/risca	7348	32	0	0	4	351	20	1	37	48
 cy/trefi/ruabon	6291	28	0	0	4	279	17	1	39	31
 cy/trefi/ruthin	6198	28	0	0	4	299	18	1	46	30
 cy/trefi/saundersfoot	5651	27	0	0	4	267	14	1	48	22
@@ -8486,6 +8490,7 @@ en/towns/aberffraw	6913	32	0	0	4	319	23	1	45	34
 en/towns/abergavenny	6514	26	0	0	4	249	17	1	41	22
 en/towns/abergele	6393	37	0	0	4	220	17	1	42	16
 en/towns/abermule	7867	41	0	0	4	323	16	1	45	33
+en/towns/abertillery	6921	28	0	0	4	327	17	1	37	43
 en/towns/aberystwyth	7957	42	0	0	4	337	32	1	36	42
 en/towns/amlwch	6770	28	0	0	4	280	19	1	35	34
 en/towns/ammanford	6353	29	0	0	4	292	16	1	44	31
@@ -8554,6 +8559,7 @@ en/towns/fishguard	7399	30	0	0	4	395	19	1	52	45
 en/towns/flemingston	7666	41	0	0	4	372	15	1	50	42
 en/towns/flint	6386	31	0	0	4	260	20	1	44	23
 en/towns/gelligaer	5789	28	0	0	4	233	19	1	38	22
+en/towns/glynneath	6608	33	0	0	4	340	22	1	35	47
 en/towns/goodwick	6769	28	0	0	4	373	18	1	49	43
 en/towns/gorseinon	7405	38	0	0	4	292	18	1	41	29
 en/towns/greenfield	6120	28	0	0	4	250	18	1	48	19
@@ -8651,13 +8657,14 @@ en/towns/pembroke-dock	6399	27	0	0	4	316	15	1	40	37
 en/towns/penarth	6938	28	0	0	4	359	15	1	48	40
 en/towns/pencader	6351	40	0	0	4	272	14	1	40	28
 en/towns/penclawdd	6625	28	1	0	4	274	19	1	40	27
+en/towns/pencoed	7364	30	0	0	4	366	19	1	34	53
 en/towns/penmachno	6517	27	0	0	4	305	17	1	39	35
 en/towns/penmaenmawr	6163	31	0	0	4	241	20	1	36	24
 en/towns/penmynydd	7223	33	0	0	4	362	21	1	39	48
 en/towns/pennal	6825	28	0	0	4	295	17	1	39	34
 en/towns/penrhyndeudraeth	6853	30	0	0	4	315	20	1	47	31
 en/towns/penygroes	6642	27	0	0	4	306	19	1	37	36
-en/towns/place-name-map	12851	272	0	0	6	278	9	1	41	26
+en/towns/place-name-map	13000	276	0	0	6	278	9	1	41	26
 en/towns/pontardawe	7185	28	0	0	4	379	19	1	47	46
 en/towns/pontarddulais	5470	26	0	0	4	232	17	1	33	25
 en/towns/pontrhydfendigaid	6757	32	0	0	4	338	22	1	43	41
@@ -8681,6 +8688,7 @@ en/towns/rhossili	6158	26	0	0	4	281	17	1	39	31
 en/towns/rhuddlan	6986	32	0	0	4	337	19	1	47	37
 en/towns/rhyl	7350	30	0	0	4	391	17	1	51	44
 en/towns/rhymney	5881	40	0	0	4	199	17	1	38	16
+en/towns/risca	7621	32	0	0	4	351	20	1	37	48
 en/towns/ruabon	6564	28	0	0	4	279	17	1	39	31
 en/towns/ruthin	6428	28	0	0	4	299	18	1	46	30
 en/towns/saundersfoot	5972	27	0	0	4	267	14	1	48	22
