@@ -28,6 +28,7 @@ COUNTIES = [("powys", "Powys", "Powys"), ("anglesey", "Anglesey", "Ynys Môn"), 
 
 # (long read id, county key): the order within a county is the order of the cards
 STORIES = [
+    ("cecil-griffiths-neath", "neath-port-talbot"), ("first-post-bus-llanidloes", "powys"), ("pentre-colliery-explosion-1871", "rhondda"), ("richard-tecwyn-williams", "blaenau-gwent"),
     ("andy-powell-rugby", "powys"), ("leslie-hardman-belsen", "neath-port-talbot"), ("morfa-colliery-explosion-1870", "neath-port-talbot"), ("sea-empress-oil-spill-1996", "pembrokeshire"), ("operation-julie", "ceredigion"),
     ("megan-watts-hughes", "merthyr"), ("john-graham-chambers", "carmarthenshire"), ("elizabeth-mortimer-usk", "monmouthshire"), ("benbow-phillips-brazil", "ceredigion"),
     ("gipsy-daniels-boxer", "carmarthenshire"), ("joe-erskine-boxer", "cardiff"), ("rachel-thomas-actress", "neath-port-talbot"), ("chaz-davies-racer", "powys"),

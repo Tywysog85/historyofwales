@@ -60,6 +60,7 @@ LONG["david-brunt"] = dict(
         "He was elected a Fellow of the Royal Society in 1939 and won its Royal Medal in 1944. He served the Society as secretary from 1948 to 1957 and vice-president from 1949 to 1957. He was knighted in 1949 and made KBE in 1959.[[cite:pm-dbru-dwb]]",
         "His biographer in the Dictionary of Welsh Biography called him undoubtedly the most distinguished meteorologist in Britain in the first half of the twentieth century, the years when the subject became a science of mathematics and of the upper air. The University of Wales gave him an honorary doctorate in 1951.[[cite:pm-dbru-dwb]]",
         "He died on 5 February 1965.[[cite:pm-dbru-dwb]]",
+    "-> story-richard-tecwyn-williams.html | Tecwyn Williams of Abertillery, who found out what the body does with medicines",
     ],
     cy=[
         "Troes David Brunt, mab gwas fferm o rostiroedd sir Drefaldwyn a gafodd ei wersi cyntaf i gyd yn Gymraeg, astudio’r tywydd yn wyddor fathemategol. Ef oedd athro llawn-amser cyntaf meteoroleg ym Mhrydain, ac mae amledd a ddefnyddir gan wyddonwyr hyd heddiw yn dwyn ei enw.[[cite:pm-dbru-dwb,g52-ams-bruntvaisala]]",
@@ -89,6 +90,7 @@ LONG["david-brunt"] = dict(
         "Fe’i hetholwyd yn Gymrawd y Gymdeithas Frenhinol yn 1939 ac enillodd ei Medal Frenhinol yn 1944. Gwasanaethodd y Gymdeithas yn ysgrifennydd o 1948 hyd 1957 ac yn is-lywydd o 1949 hyd 1957. Fe’i hurddwyd yn farchog yn 1949 a’i wneud yn KBE yn 1959.[[cite:pm-dbru-dwb]]",
         "Galwodd ei gofiannydd yn y Bywgraffiadur ef, heb amheuaeth, y meteorolegydd disgleiriaf ym Mhrydain yn hanner cyntaf yr ugeinfed ganrif, y blynyddoedd pan droes y pwnc yn wyddor fathemategol ac yn wyddor yr awyr uchaf. Rhoes Prifysgol Cymru ddoethuriaeth er anrhydedd iddo yn 1951.[[cite:pm-dbru-dwb]]",
         "Bu farw ar 5 Chwefror 1965.[[cite:pm-dbru-dwb]]",
+    "-> story-richard-tecwyn-williams.html | Tecwyn Williams o Abertyleri, a ddarganfu beth a wna’r corff â moddion",
     ],
     refs=[ENCYC],
 )

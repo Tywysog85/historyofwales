@@ -176,7 +176,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="dinas-colliery-explosion-1879", era="industrial", art="pit", mins=11, figs=FIGS, people=[], places=[],
-  links=[("story-morfa-colliery-explosion-1870.html", "The Morfa Colliery explosions, Port Talbot", "Tanchwaoedd Glofa Morfa, Port Talbot"),
+  links=[("story-pentre-colliery-explosion-1871.html", "The Pentre Colliery explosion, 1871", "Tanchwa Glofa Pentre, 1871"),
+         ("story-morfa-colliery-explosion-1870.html", "The Morfa Colliery explosions, Port Talbot", "Tanchwaoedd Glofa Morfa, Port Talbot"),
          ("story-llanerch-colliery-explosion-1890.html", "The Llanerch Colliery explosion, 1890", "Tanchwa Glofa Llanerch, 1890"),
          ("town-porth.html", "Porth", "Y Porth"), ("story-coal.html", "Coal and the Valleys", "Glo a’r Cymoedd"), ("event-senghenydd.html", "Senghenydd, 1913", "Senghennydd, 1913"), ("town-tonypandy.html", "Tonypandy", "Tonypandy")],
   en=TITLE, cy=TITLE_CY,

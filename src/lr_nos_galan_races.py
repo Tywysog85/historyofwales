@@ -176,7 +176,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="nos-galan-races", era="modern", art="book", mins=10, figs=FIGS, people=[], places=[],
-  links=[("story-llanwonno.html", "Llanwonno: The Church on the Mountain", "Llanwynno: Yr Eglwys ar y Mynydd"),
+  links=[("story-cecil-griffiths-neath.html", "Cecil Griffiths of Neath, Olympic champion in 1920", "Cecil Griffiths o Gastell-nedd, pencampwr Olympaidd 1920"),
+         ("story-llanwonno.html", "Llanwonno: The Church on the Mountain", "Llanwynno: Yr Eglwys ar y Mynydd"),
          ("town-mountain-ash.html", "Mountain Ash", "Aberpennar"), ("town-porth.html", "Porth", "Y Porth")],
   en=TITLE, cy=TITLE_CY,
   sumEn="On the last night of 1958 a hundred and one runners set off through Mountain Ash at 11.46 p.m. and finished the next year. The story of the Nos Galan races: Guto Nyth Brân, the schoolboy who knew where he was buried, Bernard Baldwin, and the torch that comes down from the mountain in a stranger’s hand.",

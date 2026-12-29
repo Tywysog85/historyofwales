@@ -1,0 +1,8 @@
+"""In Brief boxes for Richard Tecwyn Williams (20 February): src/lr_richard_tecwyn_williams.py."""
+BRIEF = {
+    "story-richard-tecwyn-williams.html": dict(
+        en="Richard Tecwyn Williams, a Welsh-speaking biochemist, was born at Abertillery on 20 February 1909. He studied at Cardiff, and in 1932 gave the first full account of glucuronic acid, which the body uses to carry foreign substances away. After Birmingham and Liverpool he was the first Professor of Biochemistry at St Mary’s Hospital Medical School, London, until 1976. His book Detoxication Mechanisms (1947) set out what the body does with drugs, and he showed that it mostly works in two steps, phase one and phase two. In the 1960s his laboratory studied thalidomide. He was a Fellow of the Royal Society, and died on 29 December 1979.",
+        cy="Biocemegydd a Chymro Cymraeg oedd Richard Tecwyn Williams, a aned yn Abertyleri ar 20 Chwefror 1909. Astudiodd yng Nghaerdydd, ac yn 1932 rhoddodd y disgrifiad llawn cyntaf o asid glwcwronig, y mae’r corff yn ei ddefnyddio i gario sylweddau dieithr ymaith. Ar ôl Birmingham a Lerpwl ef oedd Athro Biocemeg cyntaf Ysgol Feddygol Ysbyty St Mary’s, Llundain, hyd 1976. Dangosodd ei lyfr Detoxication Mechanisms (1947) beth a wna’r corff â chyffuriau, ac mai mewn dau gam y gweithia gan amlaf, cam un a cham dau. Yn yr 1960au astudiodd ei labordy thalidomid. Roedd yn Gymrawd o’r Gymdeithas Frenhinol, a bu farw ar 29 Rhagfyr 1979.",
+        about=dict(jobTitle="Biochemist", events=[("Detoxication Mechanisms is published", "1947", "London")],
+                   alternateName=["R. Tecwyn Williams", "R. T. Williams", "Tecwyn Williams"], homeLocation="Abertillery")),
+}
