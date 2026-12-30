@@ -429,6 +429,7 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Dylife from Penycrocbren - geograph.org.uk - 2470720.jpg": ("David Purchase", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Dylife and its old lead workings, seen from Penycrocbren, the hill of the Roman fortlet and the gibbet", "Dylife a’i hen weithfeydd plwm, o Benycrocbren, bryn y gaer Rufeinig fach a’r grocbren"),
     "GVT waiting room at Pontfadog - geograph.org.uk - 1307484.jpg": ("Richard Green", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The Glyn Valley Tramway waiting room of 1893 at Pontfadog, restored by the Glyn Valley Tramway Group", "Ystafell aros Tramffordd Dyffryn Glyn o 1893 ym Mhontfadog, wedi’i hadfer gan y Glyn Valley Tramway Group"),
     "Limestone cliffs, Loggerheads - geograph.org.uk - 35455.jpg": ("David Medcalf", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "Limestone cliffs above the gorge of the river Alyn in Loggerheads Country Park, near Mold, where the Leete was cut for the Mold Mines in 1824", "Clogwyni calchfaen uwchben ceunant afon Alun ym Mharc Gwledig Loggerheads, ger yr Wyddgrug, lle torrwyd y Leete i Fwynfeydd yr Wyddgrug yn 1824"),
     "Mabinogion_-_Peredur_and_the_bloody_spear.jpg": ("S. Williams", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -2182,3 +2183,13 @@ EXTRA.update({
         "Sir William ap Thomas and Gwladys ferch Dafydd Gam, the star of Abergavenny, on their tomb in St Mary’s Priory Church", "Syr Wiliam ap Thomas a Gwladys ferch Dafydd Gam, seren y Fenni, ar eu bedd yn Eglwys Priordy’r Santes Fair"),
 })
 PAGE["place-abergavenny-priory.html"] = "c:Abergavenny, St. Mary's Priory Church, Sir William ap Thomas (d.1446) and his wife, Gwladys memorial - geograph.org.uk - 7056808.jpg"
+
+# Abbeys night 7 (30 Dec 2026): Usk Priory and Monmouth Priory (src/place_long_cathedral_<id>.py)
+EXTRA.update({
+    "Usk Priory Church, from the Castle.jpg": ("WelshDave", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+        "The priory church of St Mary at Usk, seen from the castle", "Eglwys priordy’r Santes Fair ym Mrynbuga, o’r castell"),
+    "Geoffrey of Monmouth, Historia regum Britanniae, dedication.jpg": ("Unknown medieval scribe", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+        "The opening of the History of the Kings of Britain by Geoffrey of Monmouth, the town's most famous son, in a manuscript now at Bern", "Dechrau Hanes Brenhinoedd Prydain gan Sieffre o Fynwy, mab enwocaf y dref, mewn llawysgrif sydd yn awr yn Bern"),
+})
+PAGE["place-usk-priory.html"] = "c:Usk Priory Church, from the Castle.jpg"
+PAGE["place-monmouth-priory.html"] = "c:Geoffrey of Monmouth, Historia regum Britanniae, dedication.jpg@50% 30%"
