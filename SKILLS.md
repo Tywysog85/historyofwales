@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **30 Dec, pictures in the text:** one Commons API call with `titles=File:A|File:B…` (up to 50) gives size, maker, licence and date and works when searches answer 429 or "too busy"; then `generator=categorymembers`. A 330-wide fetched copy: remove its line from `src/photo_files.json` and fetch again. Test `AT` phrases on `person_long.LONG` after `grow()`, not before.
 - **New long reads and src/flow.py** (30 Dec 2026): write paragraphs of 70+ words and sections of 150+ words, no set-apart quotes; the build line "Pages that read broken up … 0 of them new" confirms a new page passes.
 - **29 Dec, flow** (full text archive lines 4036–4048): pages read like a book: paragraphs of 120–220 words, quotes woven in, one cite at each paragraph end; `src/flow.py` joins short paragraphs and stops a new or grown page still in scraps (old ones listed in `src/flow_todo.tsv`).
 - **29 Dec, build:** a name told inside another page gets a search entry in `search_index()` (`build.py`); a hacked website is cited by name with `url=None` or switched off in `OFF_SITES` (`src/linkfix.py`); before a sport cite prefix, `grep -rl '"sp-<prefix>-' src/`; shared `ENTRY` texts (`src/visit.py`) and picture captions (`CAPTION`, `src/pictures.py`) need their own key; Edmund Mortimer namesakes via `wrong_mortimer()`.
