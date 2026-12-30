@@ -252,7 +252,7 @@ add("Q20590470", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "12th
 add("Q13131947", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
     "A castle mound in the Teifi valley near the Roman fort of Bremia at Llanio, in Pennardd.", "Tomen castell yn nyffryn Teifi ger caer Rufeinig Bremia yn Llanio, ym Mhennardd.",
     ["place-tomen-llanio.html"])
-add("Q13131952", "welsh", "Lords of Penllyn", "Arglwyddi Penllyn", "recorded 1202",
+add("Q13131952", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "recorded 1202",
     "The great mound of the princely court of Penllyn in Bala, won by Llywelyn ab Iorwerth in 1202.", "Tomen fawr llys tywysogaidd Penllyn yn y Bala, a enillwyd gan Lywelyn ab Iorwerth yn 1202.",
     ["place-tomen-y-bala.html", "town-bala.html"])
 add("Q13126930", "norman", "Gilbert fitz Richard of Clare", "Gilbert fitz Richard o Clare", "about 1110",
