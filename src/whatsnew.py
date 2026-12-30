@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "Margaret Hanmer, Wife of Owain Glyndŵr", "Marged Hanmer, gwraig Owain Glyndŵr",
+     "A new page on the judge’s daughter whom Iolo Goch called the best of all wives: her welcome at Sycharth, the three brothers who joined Owain’s war, the court at Harlech and her years a prisoner in London.",
+     "Tudalen newydd am ferch y barnwr a alwodd Iolo Goch yr orau o’r holl wragedd: ei chroeso yn Sycharth, y tri brawd a ymunodd â rhyfel Owain, y llys yn Harlech a’i blynyddoedd yn garcharor yn Llundain.",
+     "person-margaret-hanmer.html"),
     ("2026-12-30", "New Long Read: When Buffalo Bill Came to Builth Wells", "Erthygl Newydd: Pan Ddaeth Buffalo Bill i Lanfair-ym-Muallt",
      "The day Buffalo Bill’s Wild West came to Builth Wells in 1904, with companion pages on Sir Rowland Gwynne, Breconshire’s first Whig, and the Brynmawr rubber factory.",
      "Y diwrnod y daeth sioe Gorllewin Gwyllt Buffalo Bill i Lanfair-ym-Muallt yn 1904, gydag erthyglau cydymaith am Syr Rowland Gwynne, Chwig cyntaf Brycheiniog, a ffatri rwber Bryn-mawr.",

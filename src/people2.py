@@ -142,6 +142,8 @@ import people2md as _MD
 ALL = ALL + _MD.PEOPLE  # Mared ferch Gruffudd, sister of Llywelyn ap Gruffudd, 28 December 2026 (src/people2md.py)
 import people2edm as _EDM
 ALL = ALL + _EDM.PEOPLE  # Sir Edmund Mortimer, Owain Glyndŵr's son-in-law, 29 December 2026 (src/people2edm.py)
+import people2mhan as _MHAN
+ALL = ALL + _MHAN.PEOPLE  # Margaret Hanmer, Owain Glyndŵr's wife, 30 December 2026 (src/people2mhan.py)
 import people2z as _Z
 ALL = ALL + _Z.PEOPLE  # Thomas Stephens, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews, David Jones, Dictionary research of 7 December 2026 (src/people2z.py)
 import people2t as _T

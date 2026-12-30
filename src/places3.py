@@ -1644,7 +1644,7 @@ LONG.update({
 })
 
 PEOPLE.update({
- "sycharth": ["owain-glyndwr", "iolo-goch", "catrin-glyndwr"],
+ "sycharth": ["owain-glyndwr", "margaret-hanmer", "iolo-goch", "catrin-glyndwr"],
  "glyndyfrdwy": ["owain-glyndwr", "iolo-goch", "madog-ap-maredudd"],
  "pilleth": ["owain-glyndwr", "catrin-glyndwr", "rhys-gethin"],
  "pennal": ["owain-glyndwr"],

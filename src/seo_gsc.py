@@ -6511,6 +6511,15 @@ DEDM = {"person-edmund-mortimer.html": "Sir Edmund Mortimer (1376–1409): captu
 DCEDM = {"person-edmund-mortimer.html": "Syr Edmund Mortimer (1376–1409): ei ddal ym Mryn Glas, ei adael gan Harri IV, ei briodas â Chatrin Glyndŵr a’i farw yng ngwarchae Harlech."}
 assert all(len(v) <= 65 for v in list(TEDM.values()) + list(TCEDM.values()))
 T.update(TEDM); TC.update(TCEDM); D.update(DEDM); DC.update(DCEDM)
+
+# Margaret Hanmer, Owain Glyndŵr's wife (30 December 2026)
+TMHAN = {"person-margaret-hanmer.html": "Margaret Hanmer, Wife of Owain Glyndŵr"}
+TCMHAN = {"person-margaret-hanmer.html": "Marged Hanmer, gwraig Owain Glyndŵr"}
+DMHAN = {"person-margaret-hanmer.html": "Margaret Hanmer, the judge’s daughter who married Owain Glyndŵr: Sycharth, Iolo Goch’s praise, her three brothers, Harlech and her years a prisoner in London."}
+DCMHAN = {"person-margaret-hanmer.html": "Marged Hanmer, merch y barnwr a briododd Owain Glyndŵr: Sycharth, mawl Iolo Goch, ei thri brawd, Harlech a’i blynyddoedd yn garcharor yn Llundain."}
+assert all(len(v) <= 65 for v in list(TMHAN.values()) + list(TCMHAN.values()))
+assert all(len(v) <= 160 for v in list(DMHAN.values()) + list(DCMHAN.values()))
+T.update(TMHAN); TC.update(TCMHAN); D.update(DMHAN); DC.update(DCMHAN)
 # Glynneath and Pencoed, new town pages (every-town phase 2, batch t1229b, 29 December 2026; src/town_glynneath.py, src/town_pencoed.py)
 TT1229B = {"town-glynneath.html": "Glynneath (Glyn-nedd): History and Name, Aberpergwm and the Canal",
            "town-pencoed.html": "Pencoed (Pen-coed): History and Name, Salem and Tregroes"}
