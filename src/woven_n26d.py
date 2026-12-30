@@ -204,6 +204,8 @@ WOVEN["place:st-lythans-chambered-tomb"] = _w([
      'Felly mae’r beddrod a gododd ffermwyr cyntaf y Fro ar ei lethr esmwyth wedi cario llawer bywyd ers hynny: enw o straeon Arthur, dymuniadau a rhybuddion hen bobl y Fro, nodiadau’r hynafiaethwyr, y gwartheg a dreuliodd i’w garnedd, a thryweli’r cloddwyr a gafodd hyd i’w hymylon yn 2011 a 2012. Mae ei dri maen tal yn dal i gynnal y maen capan mawr fel y gwnaethant ers Oes Newydd y Cerrig, ac ni chloddiwyd y siambr oddi tanynt erioed. Saif yng ngofal Cadw heddiw, ar agor i bawb a gerddo ar draws y cae i’w gweld.'),
     ('-> place-tinkinswood.html | Tinkinswood',
      '-> place-tinkinswood.html | Tinkinswood'),
+    ('-> place-dyffryn-gardens.html | Dyffryn Gardens',
+     '-> place-dyffryn-gardens.html | Gerddi Dyffryn'),
     ('-> place-gwal-y-filiast-llanglydwen.html | Gwal y Filiast, Llanglydwen',
      '-> place-gwal-y-filiast-llanglydwen.html | Gwâl y Filiast, Llanglydwen'),
     ('-> town-cardiff.html | Cardiff',

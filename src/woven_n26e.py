@@ -720,5 +720,7 @@ WOVEN["place:pontcysyllte"] = _w([
      'Glandŵr Cymru, yr Ymddiriedolaeth Camlesi ac Afonydd, yw prif dirfeddiannwr Safle Treftadaeth y Byd bellach.[[cite:g13-whs-plan]]'),
     ('From the first stone of 1795 to the narrowboats that cross today, Pontcysyllte has carried the canal over the Dee for more than two hundred years, on hollow stone piers and an iron trough cast close by at Plas Kynaston, held down by nothing but the weight of its own water. It is the crown of the canal in Wales and the first great masterpiece of Thomas Telford.[[cite:g13-cadw-aqueduct,lp-pontcysyllte-coflein,tx-pont-unesco]]',
      'O garreg gyntaf 1795 hyd at y cychod cul sy’n croesi heddiw, mae Pontcysyllte wedi cario’r gamlas dros Ddyfrdwy ers dros ddau gan mlynedd, ar bileri carreg gwag a chafn haearn a fwriwyd gerllaw ym Mhlas Kynaston, wedi’i ddal i lawr gan ddim ond pwysau ei ddŵr ei hun. Hi yw coron y gamlas yng Nghymru a champwaith mawr cyntaf Thomas Telford.[[cite:g13-cadw-aqueduct,lp-pontcysyllte-coflein,tx-pont-unesco]]'),
+    ('-> place-chirk-aqueduct.html | Chirk Aqueduct and the Horseshoe Falls',
+     '-> place-chirk-aqueduct.html | Traphont Ddŵr y Waun a Rhaeadr y Bedol'),
 ])
 
