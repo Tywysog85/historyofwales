@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "New Long Read: When Buffalo Bill Came to Builth Wells", "Erthygl Newydd: Pan Ddaeth Buffalo Bill i Lanfair-ym-Muallt",
+     "The day Buffalo Bill’s Wild West came to Builth Wells in 1904, with companion pages on Sir Rowland Gwynne, Breconshire’s first Whig, and the Brynmawr rubber factory.",
+     "Y diwrnod y daeth sioe Gorllewin Gwyllt Buffalo Bill i Lanfair-ym-Muallt yn 1904, gydag erthyglau cydymaith am Syr Rowland Gwynne, Chwig cyntaf Brycheiniog, a ffatri rwber Bryn-mawr.",
+     "story-buffalo-bill-builth-wells.html"),
     ("2026-12-30", "Usk Priory", "Priordy Brynbuga",
      "A new page on Usk Priory, the Benedictine nunnery of St Mary: its nuns and prioresses, the feast of St Radegund, Adam of Usk and his epitaph in Cymraeg, Pwll Melyn, and the church that still stands.",
      "Tudalen newydd am Briordy Brynbuga, lleiandy Benedictaidd y Santes Fair: ei lleianod a’i phrioresau, gŵyl Santes Radegund, Adda o Frynbuga a’i feddargraff Gymraeg, Pwll Melyn, a’r eglwys sy’n sefyll o hyd.",
@@ -6327,6 +6331,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-buffalo-bill-builth-wells.html": ['long-reads/buffalo-bill-builth-wells', 'long-reads/rowland-gwynne-first-whig', 'long-reads/brynmawr-rubber-factory'],
     "2026-12-29|person-ceidio.html": ['people/ceidio', 'people/saints-of-ceredigion', 'people/nidan', 'people/cyndeyrn-ab-cyngar', 'people/cadfan'],
     '2026-12-28|person-morgan-ap-maredudd.html': ['people/goronwy-ab-ednyfed', 'people/morgan-ap-maredudd', 'people/john-of-wales', 'people/einion-offeiriad', 'places/portmeirion', 'places/bodnant'],
     "2026-12-28|text-hedd-wyn-war.html": ['texts/hedd-wyn-war', 'texts/hedd-wyn-englynion', 'texts/hedd-wyn-trawsfynydd', 'texts/hedd-wyn-yr-arwr', 'texts/t-gwynn-jones-gwlad', 'texts/t-gwynn-jones-love-brittany', 'texts/john-morris-jones-cymru-heine', 'texts/john-morris-jones-omar'],

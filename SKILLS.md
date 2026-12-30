@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Pounds rule reads docstrings too** (30 Dec 2026): `src/pounds_rule.py` stops on any `$` sum or "N dollars to the pound" anywhere in a src file, a module docstring included; write sums as "about £10 (fifty dollars)". Test before building with `python3 -c "import sys;sys.path.insert(0,'src');import pounds_rule;print(pounds_rule.find('.'))"`.
 - **New long reads and src/flow.py** (30 Dec 2026): write paragraphs of 70+ words and sections of 150+ words, no set-apart quotes; the build line "Pages that read broken up … 0 of them new" confirms a new page passes.
 - **29 Dec, flow** (full text archive lines 4036–4048): pages read like a book: paragraphs of 120–220 words, quotes woven in, one cite at each paragraph end; `src/flow.py` joins short paragraphs and stops a new or grown page still in scraps (old ones listed in `src/flow_todo.tsv`).
 - **"Read like a book" for castle pages, and unique cite keys across writers** (30 Dec 2026): tell each writer to read EDITORIAL.md "Pages read like a book" (full joined-up paragraphs, few pull quotes; the build stops on broken-up new pages from 31 Dec). When writers draft fragments in parallel, check for duplicate keys before assembling: `grep -o '_s("cbNN-[a-z0-9-]*"' file | sort | uniq -d` (two writers both made `cb36-cadw-tomen`; a duplicate silently overwrites the first source).
