@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "New Long Read: When Buffalo Bill Came to Builth Wells", "Erthygl Newydd: Pan Ddaeth Buffalo Bill i Lanfair-ym-Muallt",
+     "The day Buffalo Bill’s Wild West came to Builth Wells in 1904, with companion pages on Sir Rowland Gwynne, Breconshire’s first Whig, and the Brynmawr rubber factory.",
+     "Y diwrnod y daeth sioe Gorllewin Gwyllt Buffalo Bill i Lanfair-ym-Muallt yn 1904, gydag erthyglau cydymaith am Syr Rowland Gwynne, Chwig cyntaf Brycheiniog, a ffatri rwber Bryn-mawr.",
+     "story-buffalo-bill-builth-wells.html"),
     ("2026-12-29", "New Page: Dominic Dale", "Tudalen Newydd: Dominic Dale", "The snooker player from Neath, ‘The Spaceman’, who won the 1997 Grand Prix as a 100–1 outsider and the 2007 Shanghai Masters in an all-Welsh final, reached two Crucible quarter-finals and became one of the best-known voices of the game.", "Y chwaraewr snwcer o Gastell-nedd, ‘The Spaceman’, a enillodd y Grand Prix yn 1997 ar 100–1 a Meistri Shanghai yn 2007 mewn rownd derfynol rhwng dau Gymro, a gyrhaeddodd ddwy rownd go-gynderfynol yn y Crucible ac a ddaeth yn un o leisiau mwyaf adnabyddus y gêm.", "person-dominic-dale.html"),
     ("2026-12-29", "W. W. Price, the Aberdare Schoolmaster Who Saved a Valley’s Past", "W. W. Price, yr Ysgolfeistr a Achubodd Hanes Cwm Cynon",
      "A new long read: the collier’s son from Aberaman who taught the Cynon Valley for thirty years, rescued the Bacon sisters’ drawings of 1827–28, wrote the lives of the makers of Hen Wlad fy Nhadau and left an index of 40,000 cards on the people of Wales.",
@@ -6303,6 +6307,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-buffalo-bill-builth-wells.html": ['long-reads/buffalo-bill-builth-wells', 'long-reads/rowland-gwynne-first-whig', 'long-reads/brynmawr-rubber-factory'],
     "2026-12-29|person-ceidio.html": ['people/ceidio', 'people/saints-of-ceredigion', 'people/nidan', 'people/cyndeyrn-ab-cyngar', 'people/cadfan'],
     '2026-12-28|person-morgan-ap-maredudd.html': ['people/goronwy-ab-ednyfed', 'people/morgan-ap-maredudd', 'people/john-of-wales', 'people/einion-offeiriad', 'places/portmeirion', 'places/bodnant'],
     "2026-12-28|text-hedd-wyn-war.html": ['texts/hedd-wyn-war', 'texts/hedd-wyn-englynion', 'texts/hedd-wyn-trawsfynydd', 'texts/hedd-wyn-yr-arwr', 'texts/t-gwynn-jones-gwlad', 'texts/t-gwynn-jones-love-brittany', 'texts/john-morris-jones-cymru-heine', 'texts/john-morris-jones-omar'],

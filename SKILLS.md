@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Pounds rule reads docstrings too** (30 Dec 2026): `src/pounds_rule.py` stops on any `$` sum or "N dollars to the pound" anywhere in a src file, a module docstring included; write sums as "about £10 (fifty dollars)". Test before building with `python3 -c "import sys;sys.path.insert(0,'src');import pounds_rule;print(pounds_rule.find('.'))"`.
 - **29 Dec, flow** (full text archive lines 4036–4048): pages read like a book: paragraphs of 120–220 words, quotes woven in, one cite at each paragraph end; `src/flow.py` joins short paragraphs and stops a new or grown page still in scraps (old ones listed in `src/flow_todo.tsv`).
 - **29 Dec, build:** a name told inside another page gets a search entry in `search_index()` (`build.py`); a hacked website is cited by name with `url=None` or switched off in `OFF_SITES` (`src/linkfix.py`); before a sport cite prefix, `grep -rl '"sp-<prefix>-' src/`; shared `ENTRY` texts (`src/visit.py`) and picture captions (`CAPTION`, `src/pictures.py`) need their own key; Edmund Mortimer namesakes via `wrong_mortimer()`.
 - **28–29 Dec, audits and names:** `python3 tools/audit_apply.py REPORT.txt <id>` (dry run, then `--write`); Cymraeg names kept on English pages by `KEEP_BEFORE`/`KEEP_AFTER` (`src/placename_rule.py`); "Read next" skips long reads already under "The full story".
