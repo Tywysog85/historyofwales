@@ -510,6 +510,8 @@ LONG["inscribed-stones-of-maenclochog-and-morvil"] = _page([
      "-> place-ogham-stones-of-cilgerran-and-bridell.html | Meini Ogam Cilgerran a Bridell"),
     ("-> event-the-bluestones-of-preseli.html | The Bluestones of Preseli",
      "-> event-the-bluestones-of-preseli.html | Cerrig Gleision y Preseli"),
+    ("-> place-carantacus-stone-llandissilio.html | The Carantacus Stone, Llandissilio",
+     "-> place-carantacus-stone-llandissilio.html | Carreg Carantacus, Llandysilio"),
     ("-> town-fishguard.html | The Town of Fishguard",
      "-> town-fishguard.html | Tref Abergwaun"),
 ])

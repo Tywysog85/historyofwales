@@ -79,6 +79,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **30 Dec, joining thin sections:** `python3 src/joined.py event "<key>"` lists a page's sections by number; a plan in `src/joined.py` (`JOIN`, `MOVE`, `FIX`) regroups them under fewer headings, English and Cymraeg at once, with no text rewritten; the build stops if a section is missed.
+- **30 Dec, shared names:** the shared-names stop is the last check before `keep_save()`, so a stop there means a full rebuild; when a new page links a shared name (e.g. `/en/people/caratacus`), add both the `en/places/...` and `cy/lleoedd/...` lines to `src/shared_names_ok.txt` before the first build (the check may flag only one language).
 - **Event pages take woven pictures through a hook in src/event_long.py** (30 Dec): five.weave carries no figs for events either; after the `_five.weave` line add `LONG["<Event title>"]["figs"] = dict(... **_wvXX.FIGS)`, as battle_long.py and person_long.py do. tertullian.org shows a check page; the same ANF translations load from ccel.org.
 - **Correcting a shared wrong fact** (30 Dec 2026, dams): when a checker finds a source wrong (e.g. Port Talbot Blast Furnace 4 "late 1950s"; Tata says completed January 1954), `grep -rn` the phrase in `src/` and fix every page and cite note in the same PR, adding the better cite key.
 - **Pounds rule reads docstrings too** (30 Dec 2026): `src/pounds_rule.py` stops on any `$` sum or "N dollars to the pound" anywhere in a src file, a module docstring included; write sums as "about £10 (fifty dollars)". Test before building with `python3 -c "import sys;sys.path.insert(0,'src');import pounds_rule;print(pounds_rule.find('.'))"`.

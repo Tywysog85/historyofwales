@@ -84,7 +84,6 @@ en/events/the-government-of-wales-act.html	1.54
 en/events/the-mumbles-railway.html	1.54
 en/events/the-white-book-of-rhydderch.html	1.54
 cy/digwyddiadau/llywelyn-fawr-dies.html	1.53
-cy/digwyddiadau/wales-and-france-make-a-treaty.html	1.52
 cy/digwyddiadau/barclodiad-y-gawres.html	1.5
 cy/digwyddiadau/bleddyn-ap-cynfyn.html	1.5
 cy/digwyddiadau/cranogwen-edits-y-frythones.html	1.5
@@ -155,7 +154,6 @@ en/people/rhys-prichard.html	1.45
 en/people/tegid.html	1.45
 en/people/william-owen-pughe.html	1.45
 en/people/william-wroth.html	1.45
-en/events/wales-and-france-make-a-treaty.html	1.44
 cy/digwyddiadau/its-not-unusual.html	1.43
 cy/digwyddiadau/the-first-welsh-earl.html	1.43
 cy/pobl/roy-jenkins.html	1.43
@@ -299,7 +297,6 @@ cy/lleoedd/strataflorida.html	1.29
 cy/pobl/jade-jones.html	1.29
 cy/pobl/john-dillwyn-llewelyn.html	1.29
 cy/pobl/joseph-harris-gomer.html	1.29
-cy/pobl/morgan-mwynfawr.html	1.29
 cy/pobl/owain-myfyr.html	1.29
 en/events/llywelyn-fawr-dies.html	1.29
 en/people/jade-jones.html	1.29
@@ -355,8 +352,6 @@ en/people/tanni-grey-thompson.html	1.27
 en/people/taron-egerton.html	1.27
 en/people/twm-sion-cati.html	1.27
 en/places/llanilltud.html	1.27
-cy/digwyddiadau/victory-at-moel-y-don.html	1.26
-en/events/victory-at-moel-y-don.html	1.26
 cy/digwyddiadau/the-french-land.html	1.25
 cy/digwyddiadau/the-national-wool-museum-is-founded.html	1.25
 cy/digwyddiadau/victory-at-cadfan.html	1.25
@@ -376,7 +371,6 @@ en/people/clement-davies.html	1.24
 cy/digwyddiadau/death-of-saint-david.html	1.23
 cy/digwyddiadau/hywel-dda-dies.html	1.23
 cy/digwyddiadau/the-empire-games-in-cardiff.html	1.23
-cy/lleoedd/bodnant.html	1.23
 cy/llyfrau/myddfai.html	1.23
 en/events/castell-henllys.html	1.23
 en/events/mametz-wood.html	1.23
@@ -448,15 +442,12 @@ en/events/that-try.html	1.19
 cy/digwyddiadau/parliament-at-machynlleth.html	1.18
 cy/digwyddiadau/richard-gwyn-executed.html	1.18
 cy/digwyddiadau/victory-at-hyddgen.html	1.18
-cy/digwyddiadau/wales-beat-the-all-blacks-1953.html	1.18
 cy/lleoedd/pantycelyn.html	1.18
 cy/pobl/john-jones-seryddwr.html	1.18
 cy/pobl/r-s-thomas.html	1.18
 en/events/parliament-at-machynlleth.html	1.18
 en/events/richard-gwyn-executed.html	1.18
 en/events/the-methodist-revival.html	1.18
-en/events/wales-beat-the-all-blacks-1953.html	1.18
-en/people/morgan-mwynfawr.html	1.18
 en/people/r-s-thomas.html	1.18
 en/places/nanhyfer.html	1.18
 en/places/pantycelyn.html	1.18
@@ -497,7 +488,6 @@ cy/digwyddiadau/the-education-act.html	1.14
 cy/pobl/aneurin-bevan.html	1.14
 cy/pobl/elen-luyddog.html	1.14
 cy/pobl/gwyddfarch.html	1.14
-cy/pobl/hopcyn-ap-tomos.html	1.14
 cy/pobl/lleuci.html	1.14
 cy/pobl/madog-ap-uthr.html	1.14
 cy/testunau/sion-eos.html	1.14
@@ -563,11 +553,8 @@ en/people/rhun-ap-maelgwn.html	1.11
 en/people/richard-burton.html	1.11
 en/people/walter-map.html	1.11
 en/places/cilmeri.html	1.11
-cy/digwyddiadau/glyndwrs-rising.html	1.1
-cy/pobl/dominic-dale.html	1.1
 en/battles/llandovery-castle-taken.html	1.1
 en/events/battle-of-bryn-glas.html	1.1
-en/events/glyndwrs-rising.html	1.1
 en/events/owain-lawgoch-sails.html	1.1
 cy/brwydrau/einion-ab-anarawd-takes-humphreys-castle.html	1.09
 cy/digwyddiadau/a-bigger-senedd.html	1.09
@@ -611,6 +598,7 @@ en/people/t-e-lawrence.html	1.09
 en/people/william-edwards.html	1.09
 cy/digwyddiadau/castell-henllys.html	1.08
 cy/lleoedd/aberglasney.html	1.08
+cy/lleoedd/bodnant.html	1.08
 cy/pobl/r-w-morgan.html	1.08
 en/events/hywel-dda-dies.html	1.08
 en/people/r-w-morgan.html	1.08
@@ -620,17 +608,12 @@ cy/lleoedd/pentreifan.html	1.07
 cy/pobl/john-penry.html	1.07
 cy/pobl/medrawd.html	1.07
 en/people/non-evans.html	1.07
-cy/digwyddiadau/the-book-of-aneirin.html	1.06
-cy/digwyddiadau/the-penrhyn-lockout.html	1.06
 cy/digwyddiadau/wales-in-magna-carta.html	1.06
 cy/lleoedd/cefnllys-castle.html	1.06
 cy/lleoedd/pennal.html	1.06
 cy/pobl/einion-frenin.html	1.06
-en/events/the-book-of-aneirin.html	1.06
-en/events/the-penrhyn-lockout.html	1.06
 en/events/victory-at-hyddgen.html	1.06
 en/events/wales-in-magna-carta.html	1.06
-en/people/dominic-dale.html	1.06
 en/places/cefnllys-castle.html	1.06
 en/places/pennal.html	1.06
 cy/digwyddiadau/frances-hoggan-doctor.html	1.05
@@ -701,7 +684,6 @@ cy/pobl/lludd.html	1.0
 cy/pobl/manawydan.html	1.0
 cy/pobl/mary-jones.html	1.0
 cy/pobl/merfyn-frych.html	1.0
-cy/pobl/morgan-hen.html	1.0
 cy/pobl/owain-glyndwr.html	1.0
 cy/pobl/pol.html	1.0
 cy/pobl/prydydd-y-moch.html	1.0
@@ -714,7 +696,6 @@ cy/pobl/tudur-sant.html	1.0
 cy/pobl/tyfai.html	1.0
 cy/pobl/tyrnog.html	1.0
 cy/pobl/tysul.html	1.0
-cy/testunau/benfras-mab-duw.html	1.0
 cy/testunau/cynddelw-teulu-owain-gwynedd.html	1.0
 cy/testunau/lhuyd.html	1.0
 cy/testunau/marwnad-y-milfeib.html	1.0
@@ -752,7 +733,6 @@ en/people/clydwyn.html	1.0
 en/people/cynfelyn-ab-bleiddud.html	1.0
 en/people/gwyn-thomas.html	1.0
 en/people/henry-morton-stanley.html	1.0
-en/people/hopcyn-ap-tomos.html	1.0
 en/people/hywel-fychan.html	1.0
 en/people/ieuan-ap-sulien.html	1.0
 en/people/islwyn.html	1.0
@@ -762,7 +742,6 @@ en/people/manawydan.html	1.0
 en/people/margaret-lloyd-george.html	1.0
 en/people/michael-moritz.html	1.0
 en/people/morfydd-owen.html	1.0
-en/people/morgan-hen.html	1.0
 en/people/mynyddog-mwynfawr.html	1.0
 en/people/owain-glyndwr.html	1.0
 en/people/rhiainfellt.html	1.0
@@ -774,5 +753,4 @@ en/places/albro-castle.html	1.0
 en/places/bleddfa-castle.html	1.0
 en/places/bryn-castell.html	1.0
 en/places/castellhenllys.html	1.0
-en/texts/benfras-mab-duw.html	1.0
 en/texts/cynddelw-teulu-owain-gwynedd.html	1.0
