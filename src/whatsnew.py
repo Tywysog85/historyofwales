@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "St George’s Well, the Hanmer Cross and the Carantacus Stone", "Ffynnon Sain Siôr, Croes Hanmer a Charreg Carantacus",
+     "More Monuments of Wales: St George’s Well at Llan Sain Siôr by Abergele, the well of the horses, where the people of the coast of Rhos brought their animals for the blessing of Saint George; the carved churchyard cross of St Chad’s at Hanmer in Maelor, with the Virgin and Child, the Crucifixion and two mitred bishops on its head, in the parish of Marged Hanmer, wife of Owain Glyndŵr; and the Carantacus Stone, a sixth-century stone found again at Egremont in 1889 and now inside St Tysilio’s church, Llandissilio.",
+     "Rhagor o Henebion Cymru: Ffynnon Sain Siôr yn Llan Sain Siôr ger Abergele, ffynnon y ceffylau, lle deuai pobl arfordir Rhos â’u hanifeiliaid i gael bendith Sain Siôr; croes gerfiedig mynwent Sant Chad yn Hanmer ym Maelor, gyda’r Forwyn a’r Plentyn, y Croeshoeliad a dau esgob â meitrau ar ei phen, ym mhlwyf Marged Hanmer, gwraig Owain Glyndŵr; a Charreg Carantacus, carreg o’r chweched ganrif a gafwyd eto yn Egremont yn 1889 ac sydd bellach y tu mewn i eglwys Sant Tysilio, Llandysilio.",
+     "place-st-georges-well-abergele.html"),
     ('2026-12-30', 'Tertullian: Britons Subject to Christ: the Page Has Grown', 'Tertullian: y Brythoniaid yn Ddeiliaid i Grist: Mae’r Dudalen wedi Tyfu',
      'The page on Tertullian’s words of about AD 200 has grown into a full story: the writer of Carthage, the free Britons beyond the reach of Rome, the martyrs of the City of Legions, and the bishops of Britain at Arles and Rimini.',
      'Mae’r dudalen am eiriau Tertullian tua 200 OC wedi tyfu’n stori lawn: yr awdur o Carthago, y Brythoniaid rhydd y tu hwnt i gyrraedd Rhufain, merthyron Dinas y Llengoedd, ac esgobion Prydain yn Arles a Rimini.',

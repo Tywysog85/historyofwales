@@ -1491,6 +1491,7 @@ cy/lleoedd/cantref-tegeingl	7153	39	0	0	7	372	11	1	62	36
 cy/lleoedd/cantref-tewdos	8228	34	0	0	7	372	9	1	63	35
 cy/lleoedd/cantref-uwch-aeron	8153	33	1	0	10	429	9	1	66	46
 cy/lleoedd/capel-garmon-chambered-tomb	6355	29	0	0	6	292	12	1	48	27
+cy/lleoedd/carantacus-stone-llandissilio	10002	31	1	0	7	370	12	1	28	62
 cy/lleoedd/cardiff-bay-barrage	4934	38	0	0	7	316	9	1	65	23
 cy/lleoedd/cardiff-castle	11475	45	0	0	10	667	15	1	79	82
 cy/lleoedd/cardiff-metropolitan-university	6542	29	2	0	6	406	8	1	43	57
@@ -1685,6 +1686,7 @@ cy/lleoedd/gwydir-castle	6946	31	0	0	4	391	10	1	64	39
 cy/lleoedd/gwynedd-commote-courts	7619	32	0	0	10	357	9	1	45	39
 cy/lleoedd/hafod	6602	32	0	0	6	387	15	1	50	47
 cy/lleoedd/halkyn-castle	6338	29	0	0	6	310	13	1	55	28
+cy/lleoedd/hanmer-churchyard-cross	8402	30	0	0	10	343	12	1	30	54
 cy/lleoedd/harlech	12143	50	1	0	9	678	32	1	80	83
 cy/lleoedd/harold-stone-and-the-stones-of-rhos	11261	34	0	0	7	689	11	1	47	117
 cy/lleoedd/harolds-stones-trellech	6420	32	0	0	7	390	12	1	59	41
@@ -1912,6 +1914,7 @@ cy/lleoedd/st-davids-college-lampeter	5912	28	0	0	6	326	8	1	34	46
 cy/lleoedd/st-dogmaels-abbey	8618	36	0	0	10	620	9	1	74	79
 cy/lleoedd/st-donats-castle	5659	33	0	0	10	268	9	1	64	14
 cy/lleoedd/st-fagans-castle	7094	30	0	0	4	445	10	1	69	46
+cy/lleoedd/st-georges-well-abergele	7535	30	0	0	10	335	11	1	30	53
 cy/lleoedd/st-illtyds-motte	6507	24	0	0	10	275	11	1	52	22
 cy/lleoedd/st-lythans-chambered-tomb	6693	28	0	0	6	348	11	1	56	32
 cy/lleoedd/st-meiligs-cross-and-the-crosses-of-llowes-cwmdu-and-partrishow	10421	32	0	0	7	496	12	1	62	59
@@ -2619,6 +2622,7 @@ cy/oesoedd/industrial	14945	220	0	0	6	132	263	1	13	17
 cy/oesoedd/glyndwr	17102	107	0	0	9	565	116	1	46	79
 cy/oesoedd/industrial	14926	220	0	0	6	132	262	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
+cy/oesoedd/medieval	10639	118	0	0	10	9	309	1	1	1
 cy/oesoedd/medieval	10706	118	0	0	10	9	312	1	1	1
 cy/oesoedd/modern	14657	256	0	0	7	9	292	1	1	1
 cy/oesoedd/medieval	10597	118	0	0	10	9	307	1	1	1
@@ -2628,7 +2632,7 @@ cy/oesoedd/medieval	10660	118	0	0	10	9	310	1	1	1
 cy/oesoedd/modern	14681	256	0	0	7	9	293	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
-cy/oesoedd/saints	27426	392	0	0	7	0	428	1	0	0
+cy/oesoedd/saints	27429	392	0	0	7	0	429	1	0	0
 cy/oesoedd/today	8446	138	0	0	5	28	129	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
@@ -4443,6 +4447,7 @@ en/ages/industrial	15181	220	0	0	6	132	263	1	13	17
 en/ages/glyndwr	18373	107	0	0	9	574	116	1	47	80
 en/ages/industrial	15161	220	0	0	6	132	262	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
+en/ages/medieval	11164	118	0	0	10	9	309	1	1	1
 en/ages/medieval	11240	118	0	0	10	9	312	1	1	1
 en/ages/modern	14574	256	0	0	7	9	292	1	1	1
 en/ages/medieval	11128	118	0	0	10	9	307	1	1	1
@@ -4452,7 +4457,7 @@ en/ages/medieval	11189	118	0	0	10	9	310	1	1	1
 en/ages/modern	14597	256	0	0	7	9	293	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
-en/ages/saints	29648	392	0	0	7	0	428	1	0	0
+en/ages/saints	29654	392	0	0	7	0	429	1	0	0
 en/ages/today	8095	138	0	0	5	28	129	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
@@ -7448,6 +7453,7 @@ en/places/cantref-tegeingl	7673	39	0	0	7	372	11	1	62	36
 en/places/cantref-tewdos	9182	34	0	0	7	372	9	1	63	35
 en/places/cantref-uwch-aeron	8869	33	1	0	10	429	9	1	66	46
 en/places/capel-garmon-chambered-tomb	6869	29	0	0	6	292	12	1	48	27
+en/places/carantacus-stone-llandissilio	10013	31	1	0	7	370	12	1	28	62
 en/places/cardiff-bay-barrage	5106	38	0	0	7	316	9	1	65	23
 en/places/cardiff-castle	12097	45	0	0	10	667	15	1	79	82
 en/places/cardiff-metropolitan-university	6742	29	2	0	6	406	8	1	43	57
@@ -7642,6 +7648,7 @@ en/places/gwydir-castle	7637	31	0	0	4	391	10	1	64	39
 en/places/gwynedd-commote-courts	8192	32	0	0	10	357	9	1	45	39
 en/places/hafod	6779	32	0	0	6	387	15	1	50	47
 en/places/halkyn-castle	6596	29	0	0	6	310	13	1	55	28
+en/places/hanmer-churchyard-cross	8603	30	0	0	10	343	12	1	30	54
 en/places/harlech	12593	50	1	0	9	678	32	1	80	83
 en/places/harold-stone-and-the-stones-of-rhos	11199	34	0	0	7	689	11	1	47	117
 en/places/harolds-stones-trellech	6634	32	0	0	7	390	12	1	59	41
@@ -7869,6 +7876,7 @@ en/places/st-davids-college-lampeter	6041	28	0	0	6	326	8	1	34	46
 en/places/st-dogmaels-abbey	9208	36	0	0	10	620	9	1	74	79
 en/places/st-donats-castle	5936	33	0	0	10	268	9	1	64	14
 en/places/st-fagans-castle	7536	30	0	0	4	445	10	1	69	46
+en/places/st-georges-well-abergele	8019	30	0	0	10	335	11	1	30	53
 en/places/st-illtyds-motte	7057	24	0	0	10	275	11	1	52	22
 en/places/st-lythans-chambered-tomb	6802	28	0	0	6	348	11	1	56	32
 en/places/st-meiligs-cross-and-the-crosses-of-llowes-cwmdu-and-partrishow	10729	32	0	0	7	496	12	1	62	59
