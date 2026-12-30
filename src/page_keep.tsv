@@ -16,7 +16,7 @@ cy/3d/sycharth	359	1	0	0	0	0	2	1	0	0
 cy/athrawon/ancient	2288	22	0	0	0	0	6	1	0	0
 cy/athrawon/britons	3480	27	1	0	0	31	11	1	2	5
 cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
-cy/athrawon/industrial	2959	27	1	0	0	9	11	1	1	1
+cy/athrawon/industrial	3057	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
 cy/athrawon/medieval	3003	27	1	0	0	0	11	1	0	0
 cy/athrawon/modern	2686	27	1	0	0	0	11	1	0	0
@@ -997,6 +997,7 @@ cy/erthyglau/dull-y-cymry-o-ryfela	5886	24	0	0	0	138	7	1	20	13
 cy/erthyglau/dwnrhefn	8955	29	0	0	0	556	6	1	71	66
 cy/erthyglau/dwr-a-phwer-cymru	5884	26	0	0	0	217	8	1	37	19
 cy/erthyglau/dydd-miwsig-cymru	4821	20	0	0	0	513	6	1	78	52
+cy/erthyglau/dylife-pentref-plwm	6763	27	0	0	0	561	6	1	90	59
 cy/erthyglau/e-o-gordon-llundain-gynhanesyddol	4156	26	0	0	0	171	6	1	26	17
 cy/erthyglau/ednywain-bendew	6934	25	0	0	0	337	9	1	83	15
 cy/erthyglau/efrog-gadarn	6164	23	0	0	0	323	7	1	55	32
@@ -1428,7 +1429,7 @@ cy/lleoedd/caerleon-castle	7917	30	0	0	10	386	12	1	61	38
 cy/lleoedd/caerleon-training-college	6111	31	0	0	7	380	8	1	41	55
 cy/lleoedd/caernarfon	10511	50	0	0	9	559	29	1	53	78
 cy/lleoedd/caerseion	7835	33	1	0	7	421	9	1	65	44
-cy/lleoedd/caersws-roman-fort	8511	35	0	0	5	564	10	1	82	62
+cy/lleoedd/caersws-roman-fort	8638	37	0	0	5	564	11	1	82	62
 cy/lleoedd/caerwent	7576	45	0	0	5	368	26	1	38	50
 cy/lleoedd/caerwrgan	6316	35	1	0	7	291	10	1	48	29
 cy/lleoedd/caerytwr	7126	30	0	0	7	347	13	1	48	39
@@ -1550,7 +1551,7 @@ cy/lleoedd/cilmeri	7761	48	1	0	10	383	14	1	46	47
 cy/lleoedd/cilwhybert-motte	3915	22	0	0	10	252	10	1	45	22
 cy/lleoedd/claerwen	5606	26	0	0	7	373	10	1	47	47
 cy/lleoedd/clynnog	9318	34	0	0	7	477	15	1	39	74
-cy/lleoedd/clywedog	5633	31	0	0	7	312	12	1	54	28
+cy/lleoedd/clywedog	5739	32	0	0	7	312	13	1	54	28
 cy/lleoedd/coed-y-bwnydd	5184	34	0	0	7	279	10	1	54	23
 cy/lleoedd/coetan-arthur-st-davids-head	5584	35	0	0	6	293	10	1	53	26
 cy/lleoedd/cofiwch-dryweryn	5878	30	0	0	7	365	11	1	47	44
@@ -1944,7 +1945,7 @@ cy/lleoedd/stones-of-cynwyl-elfed-and-llangeler	8028	33	0	0	6	416	10	1	45	57
 cy/lleoedd/stones-of-efailwen-and-the-taf	8292	35	0	0	6	451	10	1	50	61
 cy/lleoedd/stones-of-llansteffan-and-llangain	9921	38	0	0	6	597	12	1	68	72
 cy/lleoedd/stones-of-mynydd-llangyndeyrn	7099	29	0	0	6	378	10	1	50	42
-cy/lleoedd/strata-marcella	8387	38	0	0	10	463	10	1	60	56
+cy/lleoedd/strata-marcella	8542	39	0	0	10	463	11	1	60	56
 cy/lleoedd/strataflorida	8125	57	0	0	10	323	34	1	29	48
 cy/lleoedd/sudbrook	5984	33	0	0	7	309	9	1	58	26
 cy/lleoedd/swansea-castle	5859	34	0	0	10	335	9	1	55	33
@@ -3005,7 +3006,7 @@ cy/pobl/gwenllian	9888	46	0	0	7	481	82	1	63	56
 cy/pobl/gwenllian-ferch-llywelyn	7966	38	0	0	10	254	73	1	35	27
 cy/pobl/gwenllian-ferch-rhys	6322	29	2	0	5	310	26	1	50	29
 cy/pobl/gwenole	4780	25	0	0	2	169	13	1	21	21
-cy/pobl/gwenwynwyn	8472	37	0	0	5	340	64	1	40	43
+cy/pobl/gwenwynwyn	8562	38	0	0	5	340	65	1	40	43
 cy/pobl/gwerful-mechain	5693	25	0	0	3	259	36	1	37	28
 cy/pobl/gwerthefyr-fendigaid	7320	24	1	0	4	322	16	1	41	38
 cy/pobl/gwilym-davies	5158	27	3	0	7	243	16	1	47	19
@@ -3590,7 +3591,7 @@ cy/pobl/william-preece	6490	26	0	0	1	355	26	1	39	49
 cy/pobl/william-price	6573	25	0	0	4	350	18	1	35	50
 cy/pobl/william-salesbury	6057	37	2	0	4	270	36	1	31	35
 cy/pobl/william-wroth	4148	29	1	0	4	155	21	1	19	18
-cy/pobl/wynford-vaughan-thomas	8505	31	0	0	4	406	15	1	78	30
+cy/pobl/wynford-vaughan-thomas	8602	33	0	0	4	406	16	1	78	30
 cy/pobl/ynyr-gwent	6174	33	3	0	1	232	16	1	37	23
 cy/pobl/yr-arglwydd-rhys	9791	59	0	0	5	232	109	1	23	32
 cy/pobl/ysbaddaden	7872	46	0	0	4	198	70	1	28	20
@@ -5882,6 +5883,7 @@ en/long-reads/drowned-valleys	5914	27	0	0	0	295	13	1	42	31
 en/long-reads/druids	9642	27	5	0	0	434	14	1	49	55
 en/long-reads/dunraven-castle-on-the-cliff	9604	29	0	0	0	556	6	1	71	66
 en/long-reads/dust-veil	8319	26	0	0	0	405	17	1	33	61
+en/long-reads/dylife-lead-village	6991	27	0	0	0	561	6	1	90	59
 en/long-reads/dynasty-of-the-holy-grail	5227	25	0	0	0	138	9	1	27	10
 en/long-reads/earlier-madoc	5176	26	2	0	0	124	12	1	23	10
 en/long-reads/ednowain-bendew	7779	25	0	0	0	337	9	1	83	15
@@ -6679,7 +6681,7 @@ en/people/gwenllian	10666	46	0	0	7	481	82	1	63	56
 en/people/gwenllian-ferch-llywelyn	8516	38	0	0	10	254	73	1	35	27
 en/people/gwenllian-ferch-rhys	6796	29	2	0	5	310	26	1	50	29
 en/people/gwenole	5092	25	0	0	2	169	13	1	21	21
-en/people/gwenwynwyn	9107	37	0	0	5	340	64	1	40	43
+en/people/gwenwynwyn	9195	38	0	0	5	340	65	1	40	43
 en/people/gwerful-mechain	6450	25	0	0	3	259	36	1	37	28
 en/people/gwerthefyr-fendigaid	8199	24	1	0	4	322	16	1	41	38
 en/people/gwilym-davies	5468	27	3	0	7	243	16	1	47	19
@@ -7264,7 +7266,7 @@ en/people/william-preece	7066	26	0	0	1	355	26	1	39	49
 en/people/william-price	6884	25	0	0	4	350	18	1	35	50
 en/people/william-salesbury	6490	37	2	0	4	270	36	1	31	35
 en/people/william-wroth	4520	29	1	0	4	155	21	1	19	18
-en/people/wynford-vaughan-thomas	9146	31	0	0	4	406	15	1	78	30
+en/people/wynford-vaughan-thomas	9251	33	0	0	4	406	16	1	78	30
 en/people/ynyr-gwent	6709	33	3	0	1	232	16	1	37	23
 en/people/yr-arglwydd-rhys	10585	59	0	0	5	232	109	1	23	32
 en/people/ysbaddaden	8670	46	0	0	4	198	70	1	28	20
@@ -7352,7 +7354,7 @@ en/places/caerleon-castle	8466	30	0	0	10	386	12	1	61	38
 en/places/caerleon-training-college	6277	31	0	0	7	380	8	1	41	55
 en/places/caernarfon	11202	50	0	0	9	559	29	1	53	78
 en/places/caerseion	7962	33	1	0	7	421	9	1	65	44
-en/places/caersws-roman-fort	9038	35	0	0	5	564	10	1	82	62
+en/places/caersws-roman-fort	9166	37	0	0	5	564	11	1	82	62
 en/places/caerwent	7995	45	0	0	5	368	26	1	38	50
 en/places/caerwrgan	6643	35	1	0	7	291	10	1	48	29
 en/places/caerytwr	7408	30	0	0	7	347	13	1	48	39
@@ -7474,7 +7476,7 @@ en/places/cilmeri	8480	48	1	0	10	383	14	1	46	47
 en/places/cilwhybert-motte	4080	22	0	0	10	252	10	1	45	22
 en/places/claerwen	5734	26	0	0	7	373	10	1	47	47
 en/places/clynnog	9685	34	0	0	7	477	15	1	39	74
-en/places/clywedog	5769	31	0	0	7	312	12	1	54	28
+en/places/clywedog	5876	32	0	0	7	312	13	1	54	28
 en/places/coed-y-bwnydd	5293	34	0	0	7	279	10	1	54	23
 en/places/coetan-arthur-st-davids-head	5684	35	0	0	6	293	10	1	53	26
 en/places/cofiwch-dryweryn	6165	30	0	0	7	365	11	1	47	44
@@ -7868,7 +7870,7 @@ en/places/stones-of-cynwyl-elfed-and-llangeler	8091	33	0	0	6	416	10	1	45	57
 en/places/stones-of-efailwen-and-the-taf	8338	35	0	0	6	451	10	1	50	61
 en/places/stones-of-llansteffan-and-llangain	9780	38	0	0	6	597	12	1	68	72
 en/places/stones-of-mynydd-llangyndeyrn	7162	29	0	0	6	378	10	1	50	42
-en/places/strata-marcella	8918	38	0	0	10	463	10	1	60	56
+en/places/strata-marcella	9098	39	0	0	10	463	11	1	60	56
 en/places/strataflorida	8881	57	0	0	10	323	34	1	29	48
 en/places/sudbrook	6121	33	0	0	7	309	9	1	58	26
 en/places/swansea-castle	6234	34	0	0	10	335	9	1	55	33

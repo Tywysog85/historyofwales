@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", 'Dylife: the Lead Village on the Mountain', 'Dylife: y Pentref Plwm ar y Mynydd',
+     "Dylife: the Lead Village on the Mountain: the Roman fortlet, the Red Wheel of 1851, Cobden and Bright's company, and the village of a thousand people near Staylittle that emptied when the lead gave out.",
+     'Dylife: y Pentref Plwm ar y Mynydd: y gaer Rufeinig fach, Rhod Goch 1851, cwmni Cobden a Bright, a phentref o fil o bobl ger Penffordd-las a wagiodd pan ballodd y plwm.',
+     "story-dylife-lead-village.html"),
     ("2026-12-30", "Three More Castles: Tomen Cefn Glaniwrch, Tomen Llanio and Tomen y Bala", "Tri Chastell Arall: Tomen Cefn Glaniwrch, Tomen Llanio a Thomen y Bala",
      "Five-minute reads in English and Cymraeg: Tomen Cefn Glaniwrch above the Iwrch in Mochnant Is Rhaeadr, in the land of the princes of Powys; Tomen Llanio in the Teifi valley, about a mile and a half from the Roman fort of Bremia; and Tomen y Bala, the great mound in the heart of Bala in Penllyn, won by Llywelyn ab Iorwerth in 1202.",
      "Darlleniadau pum munud yn Saesneg a Chymraeg: Tomen Cefn Glaniwrch uwchben Iwrch ym Mochnant Is Rhaeadr, yn nhir tywysogion Powys; Tomen Llanio yn nyffryn Teifi, tua milltir a hanner o gaer Rufeinig Bremia; a Thomen y Bala, y domen fawr yng nghanol y Bala ym Mhenllyn, a enillwyd gan Lywelyn ab Iorwerth yn 1202.",
