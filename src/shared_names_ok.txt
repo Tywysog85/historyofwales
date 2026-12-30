@@ -154,3 +154,7 @@ en/long-reads/nantlais.html /en/people/lewis-jones-patagonia
 cy/lleoedd/castell-du-sennybridge.html /cy/lleoedd/castell-coch-ystradfellte
 en/places/castell-du-sennybridge.html /en/places/castell-coch-ystradfellte
 cy/lleoedd/carantacus-stone-llandissilio.html /cy/pobl/caratacus
+# 30 Dec 2026, day 17 writer A: Gruffudd Llwyd the poet (gruffudd-llwyd-poet, fl. c. 1380-1410) is kept apart from Sir Gruffudd Llwyd the knight (gruffudd-llwyd, died 1335); each link below checked to go to the right one
+en/people/gruffudd-llwyd-poet.html /en/people/gruffudd-llwyd
+en/people/owain-glyndwr.html /en/people/gruffudd-llwyd-poet
+en/people/llywelyn-goch-ap-meurig-hen.html /en/people/gruffudd-llwyd-poet

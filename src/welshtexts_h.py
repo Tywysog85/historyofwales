@@ -649,7 +649,7 @@ PAGES["lleucu-llwyd"] = dict(pEn=[
     "Mae’r gerdd yn gorffen gyda’r bardd yn wylo dagrau i lawr ei wyneb, a chyda rhestr o bopeth sydd rhyngddo a’i gariad: y pridd a’r meini, yr arch dderw, y ddôr drom, y mur, y clo o ddur du a’r glicied.[[cite:cw-lleucu-ws]]",
     "!! cw-lleucu-farewell",
 ], people=["iolo-goch"],
-    links=[("town-pennal.html", "Pennal", "Pennal"), ("text-marwnad-dafydd.html", "Iolo Goch’s elegy for Dafydd ap Gwilym", "Marwnad Dafydd ap Gwilym, gan Iolo Goch"),
+    links=[("person-llywelyn-goch-ap-meurig-hen.html", "Llywelyn Goch ap Meurig Hen", "Llywelyn Goch ap Meurig Hen"), ("town-pennal.html", "Pennal", "Pennal"), ("text-marwnad-dafydd.html", "Iolo Goch’s elegy for Dafydd ap Gwilym", "Marwnad Dafydd ap Gwilym, gan Iolo Goch"),
            ("text-sion-y-glyn.html", "Lewys Glyn Cothi’s lament for his son Siôn", "Marwnad Siôn y Glyn")])
 
 PAGES["sion-y-glyn"] = dict(pEn=[
