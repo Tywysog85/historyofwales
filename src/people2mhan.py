@@ -1,9 +1,9 @@
 # Margaret (Marged) Hanmer, wife of Owain Glyndŵr (30 December 2026). Her fuller page is in src/person_long_mhan.py.
-# Same format and house voice as people2a.py. No source gives her birth or death: 'living 1413' is the last record.
+# Same format and house voice as people2a.py. No source gives her birth or death: married c. 1383, last recorded June 1413.
 from people2a import P
 
 PEOPLE = [
- P("margaret-hanmer", "medieval", "married c. 1383, living 1413", "Margaret Hanmer", "Marged Hanmer",
+ P("margaret-hanmer", "medieval", "fl. c. 1383–1413", "Margaret Hanmer", "Marged Hanmer",
    "Wife of Owain Glyndŵr", "Gwraig Owain Glyndŵr", "", "rulers",
    "Margaret Hanmer was a judge’s daughter from Maelor who married Owain Glyndŵr about 1383. Iolo Goch called her the best of all wives. She kept house at Sycharth and then at Harlech Castle, where she was taken prisoner in 1409.",
    "Merch i farnwr o Faelor oedd Marged Hanmer, a briododd Owain Glyndŵr tua 1383. Yr orau o’r holl wragedd y galwodd Iolo Goch hi. Cadwodd dŷ yn Sycharth ac wedyn yng Nghastell Harlech, lle daliwyd hi’n garcharor yn 1409.",
