@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "Usk Priory", "Priordy Brynbuga",
+     "A new page on Usk Priory, the Benedictine nunnery of St Mary: its nuns and prioresses, the feast of St Radegund, Adam of Usk and his epitaph in Cymraeg, Pwll Melyn, and the church that still stands.",
+     "Tudalen newydd am Briordy Brynbuga, lleiandy Benedictaidd y Santes Fair: ei lleianod a’i phrioresau, gŵyl Santes Radegund, Adda o Frynbuga a’i feddargraff Gymraeg, Pwll Melyn, a’r eglwys sy’n sefyll o hyd.",
+     "place-usk-priory.html"),
+    ("2026-12-30", "Monmouth Priory", "Priordy Trefynwy",
+     "A new page on Monmouth Priory: Wihenoc's priory of St Mary, the book of the saints of Wales written there, Geoffrey of Monmouth and Geoffrey's window.",
+     "Tudalen newydd am Briordy Trefynwy: priordy’r Santes Fair a sefydlodd Wihenoc, llyfr seintiau Cymru a ysgrifennwyd yno, Sieffre o Fynwy a ffenestr Sieffre.",
+     "place-monmouth-priory.html"),
     ("2026-12-30", 'Dylife: the Lead Village on the Mountain', 'Dylife: y Pentref Plwm ar y Mynydd',
      "Dylife: the Lead Village on the Mountain: the Roman fortlet, the Red Wheel of 1851, Cobden and Bright's company, and the village of a thousand people near Staylittle that emptied when the lead gave out.",
      'Dylife: y Pentref Plwm ar y Mynydd: y gaer Rufeinig fach, Rhod Goch 1851, cwmni Cobden a Bright, a phentref o fil o bobl ger Penffordd-las a wagiodd pan ballodd y plwm.',
