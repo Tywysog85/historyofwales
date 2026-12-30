@@ -838,7 +838,7 @@ cy/erthyglau/abergwesyn	7652	28	0	0	0	461	6	1	63	51
 cy/erthyglau/abergynolwyn-a-bryneglwys	7799	27	0	0	0	496	6	1	61	62
 cy/erthyglau/acton-griscom-a-sieffre	4279	25	0	0	0	166	6	1	36	10
 cy/erthyglau/adelina-patti-craig-y-nos	5755	28	0	0	0	168	9	1	28	14
-cy/erthyglau/aer-lingus-st-kevin-eryri-1952	5067	19	0	0	0	387	4	1	64	39
+cy/erthyglau/aer-lingus-st-kevin-eryri-1952	5172	20	0	0	0	387	5	1	64	39
 cy/erthyglau/agatha-christie-cymru	4219	22	0	0	0	407	7	1	63	41
 cy/erthyglau/ai-ffugiwr-oedd-iolo	8020	47	0	0	0	423	6	1	61	44
 cy/erthyglau/ailgodi-mawr-eglwysi-cymru	6317	22	0	0	0	162	9	1	20	17
@@ -2608,6 +2608,8 @@ cy/oesoedd/britons	7212	66	0	0	7	19	167	1	1	3
 cy/oesoedd/glyndwr	17098	107	0	0	9	565	116	1	46	79
 cy/oesoedd/industrial	14926	220	0	0	6	132	262	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
+cy/oesoedd/medieval	10597	118	0	0	10	9	307	1	1	1
+cy/oesoedd/modern	14959	258	0	0	7	9	294	1	1	1
 cy/oesoedd/medieval	10645	118	0	0	10	9	309	1	1	1
 cy/oesoedd/medieval	10660	118	0	0	10	9	310	1	1	1
 cy/oesoedd/modern	14657	256	0	0	7	9	292	1	1	1
@@ -2977,6 +2979,7 @@ cy/pobl/goronwy-ab-ednyfed	4851	23	0	0	4	253	13	1	36	27
 cy/pobl/goronwy-owen	4814	28	2	0	5	149	19	1	36	7
 cy/pobl/goscombe-john	7261	23	0	0	3	397	19	1	66	37
 cy/pobl/grace-williams	6214	23	0	0	1	439	17	1	42	68
+cy/pobl/graham-price	7858	26	1	0	7	489	19	1	29	88
 cy/pobl/gredfyw	3102	17	2	0	1	114	10	1	24	8
 cy/pobl/gredifael	5989	21	1	0	1	241	13	1	29	28
 cy/pobl/griffith-john	7170	23	0	0	3	400	18	1	83	27
@@ -3185,6 +3188,7 @@ cy/pobl/katherine-jenkins	6431	22	0	0	1	404	28	1	40	58
 cy/pobl/keir-hardie	6434	26	0	0	4	286	20	1	38	34
 cy/pobl/kelly-jones	6476	21	0	0	1	375	16	1	28	61
 cy/pobl/ken-follett	6270	23	0	0	1	335	16	1	48	35
+cy/pobl/ken-jones-rugby	8401	28	1	0	7	452	19	1	26	83
 cy/pobl/kyffin-williams	2982	26	0	0	1	109	17	1	20	9
 cy/pobl/lady-charlotte-guest	7131	48	0	0	5	153	87	1	21	17
 cy/pobl/lady-llanover	6633	33	0	0	4	309	30	1	43	34
@@ -4165,7 +4169,7 @@ cy/trefi/bethesda	6729	36	0	0	4	391	25	1	47	46
 cy/trefi/betws-y-coed	6400	27	0	0	4	331	18	1	47	36
 cy/trefi/blackwood	6081	30	0	0	4	250	18	1	38	24
 cy/trefi/blaenau-ffestiniog	7493	28	0	0	4	412	18	1	55	44
-cy/trefi/blaenavon	6350	26	0	0	4	375	16	1	49	43
+cy/trefi/blaenavon	6546	28	0	0	4	375	17	1	49	43
 cy/trefi/bodelwyddan	5434	26	0	0	4	269	18	1	44	26
 cy/trefi/borth	5641	25	1	0	4	241	13	1	39	23
 cy/trefi/brecon	5475	46	0	0	4	185	25	1	32	16
@@ -4330,7 +4334,7 @@ cy/trefi/pontarddulais	5210	28	0	0	4	232	18	1	33	25
 cy/trefi/pontrhydfendigaid	6283	32	0	0	4	338	22	1	43	41
 cy/trefi/pontrhydyfen	5915	27	0	0	4	293	17	1	47	28
 cy/trefi/pontyberem	5276	25	0	0	4	217	17	1	29	24
-cy/trefi/pontypool	5660	36	0	0	4	275	16	1	50	22
+cy/trefi/pontypool	5942	37	0	0	4	275	17	1	50	22
 cy/trefi/pontypridd	8776	43	0	0	4	417	23	1	52	49
 cy/trefi/port-eynon	7027	32	0	0	4	340	15	1	42	39
 cy/trefi/port-talbot	7148	38	0	0	4	349	17	1	48	37
@@ -4424,6 +4428,8 @@ en/ages/britons	7681	66	0	0	7	19	167	1	1	3
 en/ages/glyndwr	18366	107	0	0	9	574	116	1	47	80
 en/ages/industrial	15161	220	0	0	6	132	262	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
+en/ages/medieval	11128	118	0	0	10	9	307	1	1	1
+en/ages/modern	14875	258	0	0	7	9	294	1	1	1
 en/ages/medieval	11176	118	0	0	10	9	309	1	1	1
 en/ages/medieval	11189	118	0	0	10	9	310	1	1	1
 en/ages/modern	14574	256	0	0	7	9	292	1	1	1
@@ -5772,7 +5778,7 @@ en/long-reads/abergynolwyn-bryn-eglwys	7970	27	0	0	0	496	6	1	61	62
 en/long-reads/aberystwyth-storm-1938	4974	19	0	0	0	463	5	1	70	48
 en/long-reads/acton-griscom-geoffrey	4698	25	0	0	0	166	6	1	36	10
 en/long-reads/adelina-patti-craig-y-nos	6029	28	0	0	0	168	9	1	28	14
-en/long-reads/aer-lingus-st-kevin-eryri-1952	5138	19	0	0	0	387	4	1	64	39
+en/long-reads/aer-lingus-st-kevin-eryri-1952	5245	20	0	0	0	387	5	1	64	39
 en/long-reads/agatha-christie-wales	4366	22	0	0	0	407	7	1	63	41
 en/long-reads/alan-david-actor	5536	22	0	0	0	479	6	1	61	56
 en/long-reads/albion-colliery-cilfynydd-1894	7278	28	0	0	0	435	6	1	85	35
@@ -6656,6 +6662,7 @@ en/people/goronwy-ab-ednyfed	5543	23	0	0	4	253	13	1	36	27
 en/people/goronwy-owen	5219	28	2	0	5	149	19	1	36	7
 en/people/goscombe-john	7573	23	0	0	3	397	19	1	66	37
 en/people/grace-williams	6706	23	0	0	1	439	17	1	42	68
+en/people/graham-price	7775	26	1	0	7	489	19	1	29	88
 en/people/gredfyw	3291	17	2	0	1	114	10	1	24	8
 en/people/gredifael	6472	21	1	0	1	241	13	1	29	28
 en/people/griffith-john	7768	23	0	0	3	400	18	1	83	27
@@ -6864,6 +6871,7 @@ en/people/katherine-jenkins	6692	22	0	0	1	404	28	1	40	58
 en/people/keir-hardie	6754	26	0	0	4	286	20	1	38	34
 en/people/kelly-jones	6504	21	0	0	1	375	16	1	28	61
 en/people/ken-follett	6440	23	0	0	1	335	16	1	48	35
+en/people/ken-jones-rugby	8537	28	1	0	7	452	19	1	26	83
 en/people/kyffin-williams	3326	26	0	0	1	109	17	1	20	9
 en/people/lady-charlotte-guest	7534	48	0	0	5	153	87	1	21	17
 en/people/lady-llanover	7136	33	0	0	4	309	30	1	43	34
@@ -8553,7 +8561,7 @@ en/towns/bethesda	7375	36	0	0	4	391	25	1	47	46
 en/towns/betws-y-coed	6863	27	0	0	4	331	18	1	47	36
 en/towns/blackwood	6354	30	0	0	4	250	18	1	38	24
 en/towns/blaenau-ffestiniog	7638	28	0	0	4	412	18	1	55	44
-en/towns/blaenavon	6894	26	0	0	4	375	16	1	49	43
+en/towns/blaenavon	7095	28	0	0	4	375	17	1	49	43
 en/towns/bodelwyddan	6181	26	0	0	4	269	18	1	44	26
 en/towns/borth	5916	25	1	0	4	241	13	1	39	23
 en/towns/brecon	5900	46	0	0	4	185	25	1	32	16
@@ -8718,7 +8726,7 @@ en/towns/pontarddulais	5605	28	0	0	4	232	18	1	33	25
 en/towns/pontrhydfendigaid	6757	32	0	0	4	338	22	1	43	41
 en/towns/pontrhydyfen	6311	27	0	0	4	293	17	1	47	28
 en/towns/pontyberem	5403	25	0	0	4	217	17	1	29	24
-en/towns/pontypool	5897	36	0	0	4	275	16	1	50	22
+en/towns/pontypool	6193	37	0	0	4	275	17	1	50	22
 en/towns/pontypridd	9094	43	0	0	4	417	23	1	52	49
 en/towns/port-eynon	7361	32	0	0	4	340	15	1	42	39
 en/towns/port-talbot	7511	38	0	0	4	349	17	1	48	37
