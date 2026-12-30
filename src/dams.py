@@ -46,6 +46,8 @@ PLACES = [
  ("llyn-fawr", "Llyn Fawr, Rhigos", "Llyn Fawr, y Rhigos", "modern", 51.7305, -3.5585, "1909", "arches", "", "A natural glacial lake under Craig y Llyn, made a reservoir for the Rhondda from 1909, whose peat gave up the hoard that names the Llyn Fawr phase of the Iron Age.", "Llyn rhewlifol naturiol dan Graig y Llyn, a wnaed yn gronfa ddŵr i’r Rhondda o 1909, ac y rhoddodd ei fawn y celc sy’n enwi cyfnod Llyn Fawr yn Oes yr Haearn."),
  ("ystradfellte-reservoir", "Ystradfellte Reservoir", "Cronfa Ystradfellte", "modern", 51.8434, -3.5330, "1914", "arches", "", "An earth dam built 1907–1914 by the Neath Rural District Council at the head of the Afon Dringarth in Fforest Fawr, sending mountain water down to the Vale of Neath.", "Argae pridd a godwyd 1907–1914 gan Gyngor Dosbarth Gwledig Castell-nedd ym mhen afon Dringarth yn Fforest Fawr, yn anfon dŵr y mynydd i lawr i Gwm Nedd."),
  ("lluest-wen", "Lluest-wen Reservoir", "Cronfa Lluest-wen", "industrial", 51.7035, -3.5210, "1890s", "arches", "", "An earth dam of the 1890s at the head of the Rhondda Fach above Maerdy, whose near failure in 1969–1970 led to emergency works across the valley and the checking of every old dam in Wales.", "Argae pridd o’r 1890au ym mhen y Rhondda Fach uwchben Maerdy, y bu bron iddo dorri yn 1969–1970, gan arwain at waith brys ar draws y cwm ac archwilio pob hen argae yng Nghymru."),
+ ("llanishen-lisvane", "Llanishen and Lisvane Reservoirs", "Cronfeydd Llanisien a Llys-faen", "industrial", 51.5261, -3.1743, "1886", "arches", "", "Two reservoirs in north Cardiff: Lisvane, built by the town’s first water company in the 1860s, and Llanishen, built by the Corporation in 1884–1886 at the end of the Taf Fawr pipeline, saved by a long local campaign and reopened in 2023.", "Dwy gronfa yng ngogledd Caerdydd: Llys-faen, a godwyd gan gwmni dŵr cyntaf y dref yn y 1860au, a Llanisien, a godwyd gan y Gorfforaeth yn 1884–1886 ym mhen pibell Taf Fawr, a achubwyd gan ymgyrch leol hir ac a ailagorwyd yn 2023."),
+ ("eglwys-nunydd", "Eglwys Nunydd Reservoir", "Cronfa Ddŵr Eglwys Nunydd", "modern", 51.5510, -3.7370, "1963", "arches", "", "A shallow lake walled in on the Margam marshes in 1963 by the Steel Company of Wales to cool the steel of the Abbey Works, on the old grange of Margam Abbey.", "Llyn bas a godwyd ar gorsydd Margam yn 1963 gan Gwmni Dur Cymru i oeri dur Gwaith yr Abaty, ar hen faenor Abaty Margam."),
 ]
 
 _DRV = ("story-drowned-valleys.html", "Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn",
@@ -99,6 +101,10 @@ LINKS = {
                             ("place-maen-llia-standing-stone.html", "Maen Llia", "Maen Llia"), ("story-great-forest-of-brecknock.html", "The Great Forest of Brecknock", "Fforest Fawr Brycheiniog")],
  "lluest-wen": [_HUB, ("town-ferndale.html", "Ferndale", "Glynrhedynog"), ("town-porth.html", "Porth", "Y Porth"), ("story-aberfan.html", "Aberfan", "Aberfan"),
                 ("place-eigiau.html", "Llyn Eigiau and the Dolgarrog Dam Disaster", "Llyn Eigiau a Thrychineb Argae Dolgarrog"), ("place-llyn-fawr.html", "Llyn Fawr, Rhigos", "Llyn Fawr, y Rhigos")],
+ "llanishen-lisvane": [_HUB, ("town-cardiff.html", "Cardiff", "Caerdydd"), ("place-taf-fawr.html", "The Taf Fawr reservoirs", "Cronfeydd Taf Fawr"),
+                       ("place-cardiff-bay-barrage.html", "Cardiff Bay Barrage", "Morglawdd Bae Caerdydd"), ("story-cholera-in-wales.html", "Cholera in Wales", "Y Colera yng Nghymru")],
+ "eglwys-nunydd": [_HUB, ("town-port-talbot.html", "Port Talbot", "Port Talbot"), ("town-margam.html", "Margam", "Margam"),
+                   ("place-margam.html", "Margam", "Margam"), ("event-the-abbey-works.html", "The Abbey Works", "Gwaith yr Abaty")],
 }
 PEOPLE = {"brianne": ["twm-sion-cati", "henry-richard"]}
 
@@ -143,6 +149,12 @@ FIGS = {
  "lluest-wen": ("Lluest-wen Reservoir - geograph.org.uk - 1017776.jpg", "Graham Horn", *_SA2,
                 "Lluest-wen Reservoir at the head of the Rhondda Fach above Maerdy",
                 "Cronfa Lluest-wen ym mhen y Rhondda Fach uwchben Maerdy", 640, 427),
+ "llanishen-lisvane": ("Lisvane and Llanishen Reservoirs (geograph 7554247).jpg", "Gareth James", *_SA2,
+                       "The Lisvane and Llanishen reservoirs in north Cardiff",
+                       "Cronfeydd Llys-faen a Llanisien yng ngogledd Caerdydd", 4000, 3000),
+ "eglwys-nunydd": ("Eglwys Nunydd Reservoir - geograph.org.uk - 5346218.jpg", "Alan Hughes", *_SA2,
+                   "Eglwys Nunydd Reservoir on the Margam marshes",
+                   "Cronfa Ddŵr Eglwys Nunydd ar gorsydd Margam", 2592, 1627),
  "lliw-reservoirs": ("The embankment of Lower Lliw reservoir (geograph 3005144).jpg", "john bristow", *_SA2,
                      "The embankment of the Lower Lliw reservoir above Felindre",
                      "Arglawdd cronfa Lliw Isaf uwchben Felindre", 1785, 1151),

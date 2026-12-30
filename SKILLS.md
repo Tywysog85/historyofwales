@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Correcting a shared wrong fact** (30 Dec 2026, dams): when a checker finds a source wrong (e.g. Port Talbot Blast Furnace 4 "late 1950s"; Tata says completed January 1954), `grep -rn` the phrase in `src/` and fix every page and cite note in the same PR, adding the better cite key.
 - **29 Dec, flow** (full text archive lines 4036–4048): pages read like a book: paragraphs of 120–220 words, quotes woven in, one cite at each paragraph end; `src/flow.py` joins short paragraphs and stops a new or grown page still in scraps (old ones listed in `src/flow_todo.tsv`).
 - **29 Dec, build:** a name told inside another page gets a search entry in `search_index()` (`build.py`); a hacked website is cited by name with `url=None` or switched off in `OFF_SITES` (`src/linkfix.py`); before a sport cite prefix, `grep -rl '"sp-<prefix>-' src/`; shared `ENTRY` texts (`src/visit.py`) and picture captions (`CAPTION`, `src/pictures.py`) need their own key; Edmund Mortimer namesakes via `wrong_mortimer()`.
 - **28–29 Dec, audits and names:** `python3 tools/audit_apply.py REPORT.txt <id>` (dry run, then `--write`); Cymraeg names kept on English pages by `KEEP_BEFORE`/`KEEP_AFTER` (`src/placename_rule.py`); "Read next" skips long reads already under "The full story".
