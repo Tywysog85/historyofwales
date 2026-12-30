@@ -611,6 +611,7 @@ LONG["town-dyserth"] = dict(rich=True, en=[
     "In older days the castle rock was known as Dincolyn, Castell y Ffaidon and Castell Ceri, and it is held to have been the last of the chain of British strongholds on the Clwydian hills.[[cite:g25-morgan-placenames]]",
     "## Scott’s restoration",
     "The nave roof of the church carries the date 1579, and Sir Gilbert Scott restored the church in 1873–5, rebuilding the west wall and adding the porch, the north transept and the vestry.[[cite:g25-lb-dyserth-church]]",
+    "-> story-john-houghton-dyserth.html | John Houghton of Dyserth, who led the world’s first climate reports",
 ], cy=[
     "Mae Diserth yn cadw enw Sant Cwyfan, y cysegrwyd iddo ei heglwys a hen ffynnon, ac enwir ei heglwys yn Llyfr Domesday yn 1086.[[cite:g25-lb-dyserth-church]] Yn 1263 gwarchaeodd Llywelyn ap Gruffudd ar gastell y brenin yma, ei gipio drwy ymosodiad a’i ddinistrio.[[cite:g25-lloyd-diserth]]",
     "|| Codi’r castell | 1241[[cite:g25-lloyd-diserth]]",
@@ -624,6 +625,7 @@ LONG["town-dyserth"] = dict(rich=True, en=[
     "Gynt adwaenid craig y castell fel Dincolyn, Castell y Ffaidon a Chastell Ceri, a dywedir mai hi oedd yr olaf yng nghadwyn amddiffynfeydd y Brythoniaid ar fryniau Clwyd.[[cite:g25-morgan-placenames]]",
     "## Adferiad Scott",
     "Mae to corff yr eglwys yn dwyn y dyddiad 1579, ac adferodd Syr Gilbert Scott yr eglwys yn 1873–5, gan ailgodi’r mur gorllewinol ac ychwanegu’r porth, y transept gogleddol a’r festri.[[cite:g25-lb-dyserth-church]]",
+    "-> story-john-houghton-dyserth.html | John Houghton o Ddiserth, a arweiniodd adroddiadau hinsawdd cyntaf y byd",
 ])
 
 LONG["town-bodelwyddan"] = dict(rich=True, en=[

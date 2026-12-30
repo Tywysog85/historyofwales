@@ -104,6 +104,8 @@ for _k, _a in _five.adds("event").items():
         _at = _hs[-1] if _hs and _p[_hs[-1]][3:] in ("Read more", "Darllen mwy", "Darllen rhagor", "Find out more", "Dysgu rhagor") else len(_p)
         LONG[_k] = dict(LONG[_k], **{_lang: _p[:_at] + list(_a[_lang]) + _p[_at:]})
 _five.weave(LONG, "event", "src/event_long*.py")  # pages rewoven into one story (src/woven_*.py)
+import woven_v31b as _wv31b  # noqa: E402  McKinley tariff pictures in the text (night run v31; five.weave carries no figs)
+LONG["The McKinley tariff"]["figs"] = dict(LONG["The McKinley tariff"].get("figs") or {}, **_wv31b.FIGS)
 
 
 def check(events):

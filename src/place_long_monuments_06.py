@@ -333,6 +333,8 @@ LONG["stones-of-efailwen-and-the-taf"] = _page([
      "-> story-rebecca-riots.html | Helyntion Beca"),
     ("-> story-great-stone-tombs-of-wales.html | The Great Stone Tombs of Wales",
      "-> story-great-stone-tombs-of-wales.html | Beddau Mawr Carreg Cymru"),
+    ("-> place-carantacus-stone-llandissilio.html | The Carantacus Stone, Llandissilio",
+     "-> place-carantacus-stone-llandissilio.html | Carreg Carantacus, Llandysilio"),
 ])
 
 

@@ -274,3 +274,5 @@ en/places/hafod | citations 403->387, claims 51->50, sources 50->47 | 2026-12-29
 cy/lleoedd/hafod | citations 403->387, claims 51->50, sources 50->47 | 2026-12-29 | audit W29-131: the leftover note "[Dileer y paragraff hwn.]" taken out; its three sources now stand by the grant sentence
 en/people/harry-secombe | citations 597->594, claims 50->49 | 2026-12-29 | audit W29-131: the leftover note "[Delete this paragraph.]" taken out; its source still stands by the paragraph before
 cy/pobl/harry-secombe | citations 597->594, claims 50->49 | 2026-12-29 | audit W29-131: the leftover note "[Dileer y paragraff hwn.]" taken out; its source still stands by the paragraph before
+en/events/the-life-of-saint-david | source k3-rhyg2-dwb | 2026-12-30 | same DWB Rhygyfarch article (s-RHYG-YFA-1056) still cited under ki-rhyg-dwb; grown page, night v31
+cy/digwyddiadau/the-life-of-saint-david | source k3-rhyg2-dwb | 2026-12-30 | same DWB Rhygyfarch article (s-RHYG-YFA-1056) still cited under ki-rhyg-dwb; grown page, night v31

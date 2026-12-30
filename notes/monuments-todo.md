@@ -657,7 +657,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Inscribed Stone at Llangwarran Farm (Scleddau; Inscribed Stone; SAM PE145; 51.94282,-5.01349) [B]
 - [x] Inscribed Stone in Churchyard (Cilgerran; Inscribed Stone; SAM PE144; 52.05628,-4.64052) [B]
 - [x] Inscribed Stone in Churchyard (Wolfscastle; Inscribed Stone; SAM PE152; 51.91333,-4.95469) [B]
-- [ ] Inscribed Stone in outer face of wall of St Michael's Church (now in Llandissilio Church) (Llandissilio West; Cross-marked stone; SAM CM068; 51.86298,-4.73241) [B]
+- [x] Inscribed Stone in outer face of wall of St Michael's Church (now in Llandissilio Church) (Llandissilio West; Cross-marked stone; SAM CM068; 51.86298,-4.73241) [B]
 - [x] Inscribed Stone near Glan-Dwr Independent Chapel (Crymych; Inscribed Stone; SAM PE147; 51.92626,-4.63241) [B]
 - [x] Inscribed Stones outside Ruined Church of St Teilo (now in Maenclochog Church). (Maenclochog; Cross-marked stone; SAM PE146; 51.91194,-4.78828) [B]
 - [x] Llanwnwr Cross-Slab (Pencaer; Cross-marked stone; SAM PE072; 52.02282,-5.06918) [A]
@@ -713,7 +713,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] St Bride's Major Churchyard Cross (St. Bride's Major; Cross; SAM GM174; 51.46326,-3.59304) [B]
 
 ### Wrexham
-- [ ] Hanmer Churchyard Cross (Hanmer; Cross; SAM FL098; 52.95208,-2.81313) [B]
+- [x] Hanmer Churchyard Cross (Hanmer; Cross; SAM FL098; 52.95208,-2.81313) [B]
 
 ## Holy wells (14)
 
@@ -722,7 +722,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] St Ffraed's Well, Cynhawdre (Ystrad Meurig; Holy Well; SAM CD157; 52.28563,-3.94484) [A]
 
 ### Conwy
-- [ ] St George's Well, Abergele (Abergele; Holy Well; SAM DE186; 53.26804,-3.53626) [A]
+- [x] St George's Well, Abergele (Abergele; Holy Well; SAM DE186; 53.26804,-3.53626) [A]
 
 ### Denbighshire
 - [x] Ffynnon Fair (Well), Cefn (Cefnmeiriadog; Holy Well; SAM DE038; 53.22777,-3.45572) [A] /en/places/tyddyn-bleiddyn-and-ffynnon-fair-cefn (shared page)
