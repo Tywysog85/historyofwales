@@ -600,7 +600,7 @@ cy/digwyddiadau/tertullian-britons-subject-to-christ	3727	24	1	0	2	190	12	1	19	2
 cy/digwyddiadau/tewdrig-at-tintern	6776	32	0	0	4	372	13	1	47	47
 cy/digwyddiadau/that-try	3193	23	0	0	2	150	12	1	20	17
 cy/digwyddiadau/the-1868-election	4425	27	0	0	4	225	13	1	27	26
-cy/digwyddiadau/the-abbey-works	6359	28	0	0	2	381	11	1	52	44
+cy/digwyddiadau/the-abbey-works	6428	28	0	0	2	386	11	1	52	45
 cy/digwyddiadau/the-aberfan-tribunal-reports	5901	43	0	0	3	248	14	1	39	24
 cy/digwyddiadau/the-abergele-martyrs	5789	39	0	0	4	290	13	1	50	26
 cy/digwyddiadau/the-act-of-uniformity	5135	39	0	0	3	214	13	1	40	17
@@ -1618,6 +1618,7 @@ cy/lleoedd/dyserth-castle	7215	32	0	0	10	353	11	1	63	30
 cy/lleoedd/early-crosses-of-llangennith-llanmadoc-and-llangyfelach	7376	27	0	0	7	295	12	1	35	37
 cy/lleoedd/east-orchard-castle	6296	28	0	0	9	409	10	1	58	48
 cy/lleoedd/eglwys-gwyddelod-and-the-stones-of-tywyn	6498	33	0	0	7	337	11	1	35	46
+cy/lleoedd/eglwys-nunydd	6813	35	0	0	7	451	8	1	62	53
 cy/lleoedd/eigiau	4443	36	0	0	7	236	10	1	44	18
 cy/lleoedd/elan	7695	35	0	0	6	392	17	1	41	54
 cy/lleoedd/electric-mountain	6198	35	0	0	7	474	8	1	64	55
@@ -1733,6 +1734,7 @@ cy/lleoedd/llangollen	7847	35	1	0	7	438	13	1	48	57
 cy/lleoedd/llangorse-crannog	7898	41	0	0	7	396	15	1	61	40
 cy/lleoedd/llangynwyd-castle	6251	31	0	0	10	302	9	1	55	25
 cy/lleoedd/llanilltud	6705	56	0	0	7	266	37	1	27	36
+cy/lleoedd/llanishen-lisvane	10040	34	0	0	6	636	8	1	87	73
 cy/lleoedd/llanllugan-llanllyr	6133	33	1	0	10	371	9	1	60	37
 cy/lleoedd/llanmelin	6924	40	0	0	7	307	13	1	43	33
 cy/lleoedd/llanrhaeadr	7596	32	0	0	4	398	19	1	51	47
@@ -2595,10 +2597,10 @@ cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8800	42	0	0	6	284	98	1	28	36
 cy/oesoedd/britons	7212	66	0	0	7	19	167	1	1	3
 cy/oesoedd/glyndwr	17098	107	0	0	9	565	116	1	46	79
-cy/oesoedd/industrial	14926	220	0	0	6	132	262	1	13	17
+cy/oesoedd/industrial	14945	220	0	0	6	132	263	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
 cy/oesoedd/medieval	10597	118	0	0	10	9	307	1	1	1
-cy/oesoedd/modern	14657	256	0	0	7	9	292	1	1	1
+cy/oesoedd/modern	14681	256	0	0	7	9	293	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	27426	392	0	0	7	0	428	1	0	0
@@ -4321,7 +4323,7 @@ cy/trefi/pontyberem	5276	25	0	0	4	217	17	1	29	24
 cy/trefi/pontypool	5660	36	0	0	4	275	16	1	50	22
 cy/trefi/pontypridd	8776	43	0	0	4	417	23	1	52	49
 cy/trefi/port-eynon	7027	32	0	0	4	340	15	1	42	39
-cy/trefi/port-talbot	7148	38	0	0	4	349	17	1	48	37
+cy/trefi/port-talbot	7259	38	0	0	4	354	17	1	48	38
 cy/trefi/porth	6115	29	0	0	4	338	15	1	46	38
 cy/trefi/porthcawl	7347	36	0	0	4	346	15	1	39	43
 cy/trefi/porthmadog	6682	31	0	0	4	327	19	1	49	31
@@ -4410,10 +4412,10 @@ en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8981	42	0	0	6	292	98	1	29	37
 en/ages/britons	7681	66	0	0	7	19	167	1	1	3
 en/ages/glyndwr	18366	107	0	0	9	574	116	1	47	80
-en/ages/industrial	15161	220	0	0	6	132	262	1	13	17
+en/ages/industrial	15181	220	0	0	6	132	263	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
 en/ages/medieval	11128	118	0	0	10	9	307	1	1	1
-en/ages/modern	14574	256	0	0	7	9	292	1	1	1
+en/ages/modern	14597	256	0	0	7	9	293	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29648	392	0	0	7	0	428	1	0	0
@@ -4998,7 +5000,7 @@ en/events/tertullian-britons-subject-to-christ	3943	24	1	0	2	190	12	1	19	26
 en/events/tewdrig-at-tintern	7197	32	0	0	4	372	13	1	47	47
 en/events/that-try	3188	23	0	0	2	150	12	1	20	17
 en/events/the-1868-election	4642	27	0	0	4	225	13	1	27	26
-en/events/the-abbey-works	6546	28	0	0	2	381	11	1	52	44
+en/events/the-abbey-works	6611	28	0	0	2	386	11	1	52	45
 en/events/the-aberfan-tribunal-reports	6173	43	0	0	3	248	14	1	39	24
 en/events/the-abergele-martyrs	5957	39	0	0	4	290	13	1	50	26
 en/events/the-act-of-uniformity	5561	39	0	0	3	214	13	1	40	17
@@ -7537,6 +7539,7 @@ en/places/dyserth-castle	7628	32	0	0	10	353	11	1	63	30
 en/places/early-crosses-of-llangennith-llanmadoc-and-llangyfelach	7392	27	0	0	7	295	12	1	35	37
 en/places/east-orchard-castle	6633	28	0	0	9	409	10	1	58	48
 en/places/eglwys-gwyddelod-and-the-stones-of-tywyn	6778	33	0	0	7	337	11	1	35	46
+en/places/eglwys-nunydd	6938	35	0	0	7	451	8	1	62	53
 en/places/eigiau	4528	36	0	0	7	236	10	1	44	18
 en/places/elan	7766	35	0	0	6	392	17	1	41	54
 en/places/electric-mountain	6255	35	0	0	7	474	8	1	64	55
@@ -7652,6 +7655,7 @@ en/places/llangollen	8208	35	1	0	7	438	13	1	48	57
 en/places/llangorse-crannog	8440	41	0	0	7	396	15	1	61	40
 en/places/llangynwyd-castle	6724	31	0	0	10	302	9	1	55	25
 en/places/llanilltud	7207	56	0	0	7	266	37	1	27	36
+en/places/llanishen-lisvane	10181	34	0	0	6	636	8	1	87	73
 en/places/llanllugan-llanllyr	6457	33	1	0	10	375	9	1	60	38
 en/places/llanmelin	7277	40	0	0	7	307	13	1	43	33
 en/places/llanrhaeadr	8029	32	0	0	4	398	19	1	51	47
@@ -8697,7 +8701,7 @@ en/towns/pontyberem	5403	25	0	0	4	217	17	1	29	24
 en/towns/pontypool	5897	36	0	0	4	275	16	1	50	22
 en/towns/pontypridd	9094	43	0	0	4	417	23	1	52	49
 en/towns/port-eynon	7361	32	0	0	4	340	15	1	42	39
-en/towns/port-talbot	7511	38	0	0	4	349	17	1	48	37
+en/towns/port-talbot	7611	38	0	0	4	354	17	1	48	38
 en/towns/porth	6260	29	0	0	4	338	15	1	46	38
 en/towns/porthcawl	7512	36	0	0	4	346	15	1	39	43
 en/towns/porthmadog	6872	31	0	0	4	327	19	1	49	31
