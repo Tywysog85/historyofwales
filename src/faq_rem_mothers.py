@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Mothers, Birth and Children: Cures from Myddfai (30 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-remedies-mothers-birth-and-children.html": [
+        ("What did the Physicians of Myddfai give to a woman who hoped for a child?",
+         "The Red Book of Hergest gives lettuce, hot tallow and pepper, under the Cymraeg heading ‘Y beri plant y wreic’, and says that ‘It is good for women who desire children to eat leeks’. The later book adds: ‘When a couple are childless, let the wife, if young, use rosemary.’",
+         "Beth a roddai Meddygon Myddfai i wraig a obeithiai am blentyn?",
+         "Mae Llyfr Coch Hergest yn rhoi letys, gwêr brwd a phupur, dan y pennawd ‘Y beri plant y wreic’, ac yn dweud ei bod yn dda i’r gwragedd ‘a uynno kael plant’ fwyta cennin yn fynych. Ychwanega’r llyfr diweddarach: ‘O’r bydd gwr neu wraig heb gael plant … arfered o’r rhosmari.’"),
+        ("How did the Physicians help a woman in labour?",
+         "For a hard labour the Red Book bound mugwort to the woman’s left thigh, with a warning that it must be ‘instantly removed when she has been delivered, lest there should be hemorrhage’. The later book gave the juice of savory in water ‘To hasten a tedious labour’.",
+         "Sut y cynorthwyai’r Meddygon wraig wrth esgor?",
+         "At esgor caled rhwymai’r Llyfr Coch ddail y ganwraidd wrth forddwyd aswy’r wraig, gyda rhybudd i’w tynnu ymaith ar unwaith wedi’r esgor rhag colli gwaed. Rhoddai’r llyfr diweddarach sudd y sewyrllys mewn dŵr ‘I wraig a fo yn ffaelu esgor’."),
+        ("Why does the Cymraeg text call the womb ‘y fam’?",
+         "In the later book of Myddfai the womb is often ‘y fam’, the mother: a cure for its pain is headed ‘Rhag gwayw’r fam’, an ointment ‘I ostwng y fam’, and Rhiwallon’s charm addresses ‘y fam ddolurus’. Another heading calls it ‘the vessel in which nature lies’.",
+         "Pam y geilw’r testun Cymraeg y groth yn ‘y fam’?",
+         "Yn llyfr diweddarach Myddfai ‘y fam’ yw’r groth yn aml: mae meddyginiaeth at ei phoen dan y pennawd ‘Rhag gwayw’r fam’, eli ‘I ostwng y fam’, ac mae swyn Rhiwallon yn annerch ‘y fam ddolurus’. Mae pennawd arall yn ei galw’n ‘llestr yn yr honn y gorwedd naturiaeth’."),
+        ("Who was Gwyrfyl in the Physicians of Myddfai?",
+         "Gwyrfyl is named in the heading of a prayer that Rhiwallon the Physician gave her against pain of the womb. The Cymraeg heading names her ‘Gwyrfyl ferch Rhys ab Gruffudd ab Rhys ab Tewdwr’, the line of the Lord Rhys, whose son Rhys Gryg the physicians served.",
+         "Pwy oedd Gwyrfyl yn llyfr Meddygon Myddfai?",
+         "Enwir Gwyrfyl ym mhennawd gweddi a roddodd Rhiwallon Feddyg iddi rhag poen y groth. Mae’r pennawd Cymraeg yn ei henwi’n ‘Gwyrfyl ferch Rhys ab Gruffudd ab Rhys ab Tewdwr’, llinach yr Arglwydd Rhys, y gwasanaethai’r meddygon ei fab Rhys Gryg."),
+        ("How were sick children treated by the Physicians of Myddfai?",
+         "A weeping babe was anointed with hart’s marrow. For fever the later book gave cinquefoil boiled in milk as the child’s only drink, roasted crab apples with honey, or a spoonful of cinquefoil in cow’s milk every hour for three days, ‘by God’s help’. A weak child’s back was rubbed with oil of turpentine and olive oil night and morning.",
+         "Sut y triniai Meddygon Myddfai blant sâl?",
+         "Irid baban a wylai â mêr hydd. At dwymyn rhoddai’r llyfr diweddarach y pumbys wedi’i ferwi mewn llaeth yn unig ddiod i’r plentyn, afalau surion wedi’u rhostio gyda mêl, neu lwyaid o’r pumbys mewn llaeth buwch bob awr am dridiau, ‘gyda Duw’. Irid cefn plentyn gwan ag olew twrpant ac olew olewydd nos a bore."),
+        ("What were the Welsh country cures for whooping cough?",
+         "Elias Owen (1896) records children taken to a seventh son, who gave them a cake to eat, three visits in all. J. Ceredig Davies (1911) records milk in which a live trout had swum, and mothers sending their children to drink at St Teilo’s Well. Marie Trevelyan (1909) records children drawn three times through a hawthorn hedge.",
+         "Beth oedd meddyginiaethau cefn gwlad Cymru at y pas?",
+         "Mae Elias Owen (1896) yn cofnodi mynd â phlant at seithfed mab, a roddai deisen iddynt i’w bwyta, deirgwaith i gyd. Mae J. Ceredig Davies (1911) yn cofnodi llaeth y nofiodd brithyll byw ynddo, a mamau’n anfon eu plant i yfed yn Ffynnon Deilo. Mae Marie Trevelyan (1909) yn cofnodi tynnu plant deirgwaith drwy berth ddraenen wen."),
+    ],
+}

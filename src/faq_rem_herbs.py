@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Herbs of the Physicians: The Plants of Myddfai and Their Virtues (30 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-remedies-herbs-of-the-physicians.html": [
+        ("Which herbs did the Physicians of Myddfai use most?",
+         "Plantain, sage, betony, rue, fennel, vervain, mugwort, wormwood and centaury run through both their books. The later book of Howel the Physician gives sage, betony, fennel and vervain long entries of their own among ‘the virtues and properties of various medicinal herbs useful to man’ (§§ 785–798), and the Red Book names seven herbs, led by mugwort, for a summer fever (§ 12).",
+         "Pa lysiau a ddefnyddiai Meddygon Myddfai amlaf?",
+         "Mae llydan y ffordd, y geidwad, cribau Sant Ffraid, y rhuw, y ffunel, y dderwen fendigaid, y ganwraidd lwyd, y wermod a’r ganrhif yn rhedeg drwy’r ddau lyfr. Mae llyfr diweddarach Hywel Feddyg yn rhoi adrannau hir i’r geidwad, cribau Sant Ffraid, y ffunel a’r dderwen fendigaid ymhlith ‘rhinweddau a chyferddonau amrafaelion o lysiau er meddyginiaethu dyn’ (§§ 785–798), ac mae’r Llyfr Coch yn enwi saith llysewyn, a’r ganwraidd lwyd yn gyntaf, at dwymyn yr haf (§ 12)."),
+        ("What is the list of herbs in the Physicians of Myddfai?",
+         "Near the end of the later book is a list, from A to Z, of ‘the names of the herbs, fruits, and vegetable substances, which every Physician ought to know and use’, each in Latin with its Cymraeg names: llydan y ffordd for plantain, cribau sanffred for betony, y geidwad for sage, y dderwen fendigaid for vervain, bustl y ddaiar for centaury. It begins on page 281 of the Cymraeg text of 1861; Pughe left it out of his English because the English names ‘are not properly translations of the Welsh terms’.",
+         "Beth yw’r rhestr o lysiau ym Meddygon Myddfai?",
+         "Tua diwedd y llyfr diweddarach mae rhestr, o A hyd Z, o ‘enwau y llysiau, a’r ffrwythau, a’r defnyddiau Llyseugael ag eraill a ddylai pob meddyg eu gwybod ag ymarfer a nhwy’, pob un yn Lladin gyda’i enwau Cymraeg: llydan y ffordd, cribau sanffred, y geidwad, y dderwen fendigaid, bustl y ddaiar. Mae’n dechrau ar dudalen 281 o destun Cymraeg 1861; gadawodd Pughe hi allan o’i Saesneg am nad oedd yr enwau Saesneg yn gyfieithiadau cywir o’r termau Cymraeg."),
+        ("Did the Physicians of Myddfai grow their own herbs?",
+         "Yes. The book says the herbs, ‘as many as possible of them, ought to be grown by every Physician in his garden and orchards, in a plot of good land, sheltered, and facing the sun’. Among the ‘Essentials of a Physician’ is a garden for plants that do not grow everywhere and for ‘foreign trees and plants, which require shelter and culture before they will thrive in Wales’, with dried herbs, roots, seeds and barks kept for winter.",
+         "A dyfai Meddygon Myddfai eu llysiau eu hunain?",
+         "Do. Medd y llyfr y dylai pob meddyg gadw’r llysiau, ‘y nifer a aller o honynt’, ‘mewn gardd yn lledfegin, ag mewn perllanau, a hynny mewn parel o dir a fo da’r ddaear, ag yn wasgodig, a cherwyneb haul’. Ymhlith ‘anhepgorion Meddyg’ mae gardd ar gyfer planhigion nas ceir ym mhob man ac ar gyfer ‘coed a llysiau pellenigion o wledydd a ofynont wasgawd a thrinaeth arnynt cyn y tyfont yn gadwedig yng Nghymru’, gyda llysiau, gwreiddiau, hadau a rhisglau sychion at y gaeaf."),
+        ("What did the Physicians say sage was good for?",
+         "Sage, y geidwad in Cymraeg, would ‘strengthen the nerves’, help the lungs with honey and draw the venom from a poisoned wound. The book adds: ‘It is a good thing for those in health to drink half a draught in the morning fasting of this potion, in order to preserve health, and prolong life’ (§ 785). Boiled in wine it was given for pain under the rib (§ 792).",
+         "Beth oedd y geidwad yn dda ato, yn ôl y Meddygon?",
+         "Roedd y geidwad yn dda ‘ar les y giau’, i’r ysgyfaint gyda mêl, ac i dynnu’r gwenwyn o frathiad gwenwynig. Ychwanega’r llyfr: ‘a da iawn yw i’r iach yfed y ddiod honn banner llwnc syched y bore yn wag er cynnal iechyd a hwyhau bywyd ag einioes’ (§ 785). Wedi’i ferwi mewn gwin fe’i rhoddid rhag gwayw dan yr asen (§ 792)."),
+        ("When did the Physicians gather their herbs?",
+         "Herbs were gathered ‘in spring and summer’, dried ‘by the morning sun’ and brought in at night, never left out ‘in foggy muggy weather’, and kept in an oak chest or a basket of wheaten straw (§ 795). Mistletoe was best ‘from the feast of St. Andrews to Candlemas’ (§ 796), oak leaves ‘in August or September’ (§ 797), pennyroyal on Whit Sunday or St John’s Eve (§ 634), and vervain whole ‘when in seed’, every herb ‘in the name of God’ (§ 798).",
+         "Pryd y casglai’r Meddygon eu llysiau?",
+         "Casglid y llysiau ‘yn y gwanwyn a’r haf’, eu sychu ‘mewn haul bore’ a’u cymryd dan do gyda’r nos, byth eu gadael allan ‘ar grwybr a niwl’, a’u cadw mewn cistiau derw neu gawelli gwellt gwenith (§ 795). Roedd yr uchelfar orau ‘o wyl Andras i wyl Fair y Canhwyllau’ (§ 796), dail y deri ‘ym mis Awst neu fis Medi’ (§ 797), y brymlys y Sul Gwyn neu nos Wyl Ieuan (§ 634), a’r dderwen fendigaid yn gyfan ‘yn amser ei had’, a phob llysewyn ‘yn enw Duw’ (§ 798)."),
+        ("Why is betony called St Bride’s comb?",
+         "Its Cymraeg name in the Physicians of Myddfai is cribau Saint Ffraid, St Bride’s combs, and in 1909 Marie Trevelyan still wrote that ‘Betony is known in Welsh as “St. Bride’s comb.”’ The later book says its juice helped the deaf and its powder in honey eased a cough, and that taken before the ague came, ‘it will not attack a man that year’ (§ 788).",
+         "Pam y gelwir y llysewyn yn gribau Sant Ffraid?",
+         "Cribau Saint Ffraid yw ei enw ym Meddygon Myddfai, ac yn 1909 roedd Marie Trevelyan yn dal i ysgrifennu mai dyna’i enw Cymraeg. Medd y llyfr diweddarach fod ei sudd yn dda i’r byddar a’i bowdr mewn mêl rhag y peswch, ac ‘os cymmerir cyn y del y cryd, ni ddaw y flwyddyn honno’ (§ 788)."),
+    ],
+}

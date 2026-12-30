@@ -1123,6 +1123,7 @@ cy/erthyglau/llyfrau-cyfraith-lladin	5384	25	1	0	0	199	9	1	35	17
 cy/erthyglau/llyfrgell-gladstone-penarlag	4787	25	0	0	0	314	7	1	51	30
 cy/erthyglau/llyfrgell-hengwrt	5782	27	0	0	0	315	10	1	73	16
 cy/erthyglau/llyr-a-i-ferched	5079	24	0	0	0	234	8	1	44	20
+cy/erthyglau/llysiau-meddygon-myddfai	6614	27	0	0	0	197	5	1	32	17
 cy/erthyglau/llythrennau-coll-y-gymraeg	5689	26	0	0	0	377	12	1	47	46
 cy/erthyglau/llythyr-pennal	6207	30	0	0	0	335	9	1	45	37
 cy/erthyglau/llywelyn-a-choncwest-edward	13962	34	2	0	0	665	12	1	80	80
@@ -1152,6 +1153,7 @@ cy/erthyglau/meddyginiaethau-clwyfau	6101	25	0	0	0	222	5	1	34	20
 cy/erthyglau/meddyginiaethau-croen-gwallt-a-doluriau	5935	25	0	0	0	171	5	1	29	15
 cy/erthyglau/meddyginiaethau-cymalau-gowt-a-chwlwm-gwythi	5834	26	0	0	0	162	5	1	28	13
 cy/erthyglau/meddyginiaethau-llygaid	5711	25	0	0	0	175	5	1	30	15
+cy/erthyglau/meddyginiaethau-mamau-geni-a-phlant	6073	26	0	0	0	185	5	1	31	17
 cy/erthyglau/meddyginiaethau-ocsimel	5909	28	0	0	0	215	6	1	36	18
 cy/erthyglau/meddyginiaethau-pen-a-chwsg	6031	25	0	0	0	190	6	1	28	18
 cy/erthyglau/meddyginiaethau-stumog-a-choluddion	6431	27	0	0	0	220	5	1	36	20
@@ -3269,7 +3271,7 @@ cy/pobl/math	4392	36	0	0	5	93	73	1	17	7
 cy/pobl/matholwch	5352	37	0	0	5	140	73	1	25	13
 cy/pobl/maurice-turnbull	6727	31	2	0	1	552	17	1	50	87
 cy/pobl/max-boyce	6021	30	1	0	1	330	19	1	43	39
-cy/pobl/meddygon-myddfai	8107	45	0	0	3	276	27	1	35	32
+cy/pobl/meddygon-myddfai	8310	47	0	0	3	276	29	1	35	32
 cy/pobl/medrawd	7588	50	1	0	5	195	89	1	25	23
 cy/pobl/medwy	5777	26	2	0	7	266	8	1	34	31
 cy/pobl/megan-lloyd-george	6349	27	1	0	1	334	21	1	32	49
@@ -3316,7 +3318,7 @@ cy/pobl/neville-southall	3918	21	0	0	1	250	24	1	25	36
 cy/pobl/nicole-cooke	6793	24	0	0	1	471	27	1	61	53
 cy/pobl/nidan	3074	19	1	0	1	97	10	1	17	9
 cy/pobl/noethon	2926	16	1	0	1	90	14	1	12	10
-cy/pobl/non	4011	25	0	0	5	141	32	1	19	16
+cy/pobl/non	4105	27	0	0	5	141	33	1	19	16
 cy/pobl/non-evans	7966	29	12	0	5	668	18	1	101	74
 cy/pobl/nudd-hael	7775	31	0	0	7	341	52	1	40	42
 cy/pobl/olwen	6761	44	0	0	4	156	146	1	19	19
@@ -3396,7 +3398,7 @@ cy/pobl/rhys-ap-maredudd	7727	30	2	0	7	409	17	1	58	45
 cy/pobl/rhys-ap-tewdwr	10473	51	0	0	5	321	83	1	27	49
 cy/pobl/rhys-ap-thomas	5766	31	0	0	4	233	33	1	37	24
 cy/pobl/rhys-davies	6967	25	0	0	1	418	16	1	47	54
-cy/pobl/rhys-gryg	8160	45	4	0	6	342	64	1	41	43
+cy/pobl/rhys-gryg	8261	46	4	0	6	342	65	1	41	43
 cy/pobl/rhys-gwilym-ap-tudur	9243	31	0	0	11	515	16	1	46	75
 cy/pobl/rhys-prichard	3415	26	1	0	3	134	21	1	17	16
 cy/pobl/richard-amerike	3814	25	0	0	4	160	27	1	18	21
@@ -3587,7 +3589,7 @@ cy/pobl/william-salesbury	6057	37	2	0	4	270	36	1	31	35
 cy/pobl/william-wroth	4148	29	1	0	4	155	21	1	19	18
 cy/pobl/wynford-vaughan-thomas	8505	31	0	0	4	406	15	1	78	30
 cy/pobl/ynyr-gwent	6174	33	3	0	1	232	16	1	37	23
-cy/pobl/yr-arglwydd-rhys	9665	58	0	0	5	232	108	1	23	32
+cy/pobl/yr-arglwydd-rhys	9791	59	0	0	5	232	109	1	23	32
 cy/pobl/ysbaddaden	7872	46	0	0	4	198	70	1	28	20
 cy/pobl/ystyffan	6902	34	0	0	1	364	14	1	46	41
 cy/pobl/zephaniah-williams	5335	34	3	0	6	244	23	1	45	21
@@ -6120,8 +6122,10 @@ en/long-reads/remedies-ears-teeth-and-throat	7823	27	0	0	0	207	5	1	33	18
 en/long-reads/remedies-eyes	7180	25	0	0	0	175	5	1	30	15
 en/long-reads/remedies-fevers-agues-and-plague	7639	27	0	0	0	184	5	1	28	17
 en/long-reads/remedies-head-and-sleep	7324	25	0	0	0	190	6	1	28	18
+en/long-reads/remedies-herbs-of-the-physicians	7831	27	0	0	0	197	5	1	32	17
 en/long-reads/remedies-joints-gout-and-cramp	7358	26	0	0	0	162	5	1	28	13
 en/long-reads/remedies-liver-kidneys-and-stone	7725	26	0	0	0	234	5	1	39	21
+en/long-reads/remedies-mothers-birth-and-children	7323	26	0	0	0	185	5	1	31	17
 en/long-reads/remedies-oxymel	6822	28	0	0	0	215	6	1	36	18
 en/long-reads/remedies-skin-hair-and-sores	7428	25	0	0	0	171	5	1	29	15
 en/long-reads/remedies-stomach-and-bowels	8073	27	0	0	0	220	5	1	36	20
@@ -6941,7 +6945,7 @@ en/people/math	4788	36	0	0	5	93	73	1	17	7
 en/people/matholwch	5898	37	0	0	5	140	73	1	25	13
 en/people/maurice-turnbull	6658	31	2	0	1	552	17	1	50	87
 en/people/max-boyce	6109	30	1	0	1	330	19	1	43	39
-en/people/meddygon-myddfai	8787	45	0	0	3	276	27	1	35	32
+en/people/meddygon-myddfai	9006	47	0	0	3	276	29	1	35	32
 en/people/medrawd	8135	50	1	0	5	195	89	1	25	23
 en/people/medwy	7167	26	2	0	7	266	8	1	34	31
 en/people/megan-lloyd-george	6768	27	1	0	1	334	21	1	32	49
@@ -6988,7 +6992,7 @@ en/people/neville-southall	3945	21	0	0	1	250	24	1	25	36
 en/people/nicole-cooke	6768	24	0	0	1	471	27	1	61	53
 en/people/nidan	3303	19	1	0	1	97	10	1	17	9
 en/people/noethon	3172	16	1	0	1	90	14	1	12	10
-en/people/non	4256	25	0	0	5	141	32	1	19	16
+en/people/non	4360	27	0	0	5	141	33	1	19	16
 en/people/non-evans	7810	29	12	0	5	668	18	1	101	74
 en/people/nudd-hael	8580	31	0	0	7	341	52	1	40	42
 en/people/olwen	7235	44	0	0	4	156	146	1	19	19
@@ -7068,7 +7072,7 @@ en/people/rhys-ap-maredudd	8390	30	2	0	7	409	17	1	58	45
 en/people/rhys-ap-tewdwr	11418	51	0	0	5	321	83	1	27	49
 en/people/rhys-ap-thomas	6116	31	0	0	4	233	33	1	37	24
 en/people/rhys-davies	7061	25	0	0	1	418	16	1	47	54
-en/people/rhys-gryg	8786	45	4	0	6	342	64	1	41	43
+en/people/rhys-gryg	8904	46	4	0	6	342	65	1	41	43
 en/people/rhys-gwilym-ap-tudur	9701	31	0	0	11	515	16	1	46	75
 en/people/rhys-prichard	3693	26	1	0	3	134	21	1	17	16
 en/people/richard-amerike	3908	25	0	0	4	160	27	1	18	21
@@ -7259,7 +7263,7 @@ en/people/william-salesbury	6490	37	2	0	4	270	36	1	31	35
 en/people/william-wroth	4520	29	1	0	4	155	21	1	19	18
 en/people/wynford-vaughan-thomas	9146	31	0	0	4	406	15	1	78	30
 en/people/ynyr-gwent	6709	33	3	0	1	232	16	1	37	23
-en/people/yr-arglwydd-rhys	10458	58	0	0	5	232	108	1	23	32
+en/people/yr-arglwydd-rhys	10585	59	0	0	5	232	109	1	23	32
 en/people/ysbaddaden	8670	46	0	0	4	198	70	1	28	20
 en/people/ystyffan	7496	34	0	0	1	364	14	1	46	41
 en/people/zephaniah-williams	5733	34	3	0	6	244	23	1	45	21

@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "Herbs of the Physicians: The Plants of Myddfai and Their Virtues", "Llysiau Meddygon Myddfai: Y Planhigion a’u Rhinweddau",
+     "A new long read in the Welsh Remedies section: the herbs of the Physicians of Myddfai, their list of herbs every physician ought to know, the garden facing the sun, and what the books say of plantain, sage, betony, rue, fennel, vervain, mugwort, wormwood and centaury.",
+     "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: llysiau Meddygon Myddfai, eu rhestr o lysiau y dylai pob meddyg eu gwybod, yr ardd a’i hwyneb at yr haul, a’r hyn a ddywed y llyfrau am lydan y ffordd, y geidwad, cribau Sant Ffraid, y rhuw, y ffunel, y dderwen fendigaid, y ganwraidd lwyd, y wermod a’r ganrhif.",
+     "story-remedies-herbs-of-the-physicians.html"),
+    ("2026-12-30", "Mothers, Birth and Children: Cures from Myddfai", "Mamau, Geni a Phlant: Meddyginiaethau Myddfai",
+     "A new long read in the Welsh Remedies section: the Physicians of Myddfai’s cures for a childless home, the hour of birth, the mother’s milk and the feverish child, Rhiwallon’s prayer for Gwyrfyl of the line of the Lord Rhys, and the cradle, christening and holy-well customs of later Welsh country life.",
+     "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: meddyginiaethau Meddygon Myddfai at aelwyd ddi-blant, awr y geni, llaeth y fam a’r plentyn twymynol, gweddi Rhiwallon i Wyrfyl o linach yr Arglwydd Rhys, ac arferion y crud, y bedydd a’r ffynhonnau sanctaidd yng nghefn gwlad Cymru yn ddiweddarach.",
+     "story-remedies-mothers-birth-and-children.html"),
     ("2026-12-29", "New Page: Dominic Dale", "Tudalen Newydd: Dominic Dale", "The snooker player from Neath, ‘The Spaceman’, who won the 1997 Grand Prix as a 100–1 outsider and the 2007 Shanghai Masters in an all-Welsh final, reached two Crucible quarter-finals and became one of the best-known voices of the game.", "Y chwaraewr snwcer o Gastell-nedd, ‘The Spaceman’, a enillodd y Grand Prix yn 1997 ar 100–1 a Meistri Shanghai yn 2007 mewn rownd derfynol rhwng dau Gymro, a gyrhaeddodd ddwy rownd go-gynderfynol yn y Crucible ac a ddaeth yn un o leisiau mwyaf adnabyddus y gêm.", "person-dominic-dale.html"),
     ("2026-12-29", "W. W. Price, the Aberdare Schoolmaster Who Saved a Valley’s Past", "W. W. Price, yr Ysgolfeistr a Achubodd Hanes Cwm Cynon",
      "A new long read: the collier’s son from Aberaman who taught the Cynon Valley for thirty years, rescued the Bacon sisters’ drawings of 1827–28, wrote the lives of the makers of Hen Wlad fy Nhadau and left an index of 40,000 cards on the people of Wales.",
