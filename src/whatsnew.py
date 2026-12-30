@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "Usk Priory", "Priordy Brynbuga",
+     "A new page on Usk Priory, the Benedictine nunnery of St Mary: its nuns and prioresses, the feast of St Radegund, Adam of Usk and his epitaph in Cymraeg, Pwll Melyn, and the church that still stands.",
+     "Tudalen newydd am Briordy Brynbuga, lleiandy Benedictaidd y Santes Fair: ei lleianod a’i phrioresau, gŵyl Santes Radegund, Adda o Frynbuga a’i feddargraff Gymraeg, Pwll Melyn, a’r eglwys sy’n sefyll o hyd.",
+     "place-usk-priory.html"),
+    ("2026-12-30", "Monmouth Priory", "Priordy Trefynwy",
+     "A new page on Monmouth Priory: Wihenoc's priory of St Mary, the book of the saints of Wales written there, Geoffrey of Monmouth and Geoffrey's window.",
+     "Tudalen newydd am Briordy Trefynwy: priordy’r Santes Fair a sefydlodd Wihenoc, llyfr seintiau Cymru a ysgrifennwyd yno, Sieffre o Fynwy a ffenestr Sieffre.",
+     "place-monmouth-priory.html"),
     ("2026-12-29", "New Page: Dominic Dale", "Tudalen Newydd: Dominic Dale", "The snooker player from Neath, ‘The Spaceman’, who won the 1997 Grand Prix as a 100–1 outsider and the 2007 Shanghai Masters in an all-Welsh final, reached two Crucible quarter-finals and became one of the best-known voices of the game.", "Y chwaraewr snwcer o Gastell-nedd, ‘The Spaceman’, a enillodd y Grand Prix yn 1997 ar 100–1 a Meistri Shanghai yn 2007 mewn rownd derfynol rhwng dau Gymro, a gyrhaeddodd ddwy rownd go-gynderfynol yn y Crucible ac a ddaeth yn un o leisiau mwyaf adnabyddus y gêm.", "person-dominic-dale.html"),
     ("2026-12-29", "W. W. Price, the Aberdare Schoolmaster Who Saved a Valley’s Past", "W. W. Price, yr Ysgolfeistr a Achubodd Hanes Cwm Cynon",
      "A new long read: the collier’s son from Aberaman who taught the Cynon Valley for thirty years, rescued the Bacon sisters’ drawings of 1827–28, wrote the lives of the makers of Hen Wlad fy Nhadau and left an index of 40,000 cards on the people of Wales.",
