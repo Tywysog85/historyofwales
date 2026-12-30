@@ -1,0 +1,8 @@
+"""In Brief boxes for Kenneth Williams: src/lr_kenneth_williams.py."""
+BRIEF = {
+    "story-kenneth-williams-welsh-roots.html": dict(
+        en="Kenneth Williams, the actor of the Carry On films, was born in London on 22 February 1926 to Welsh parents. His mother was a Morgan from Pontnewydd and his father was from Port Talbot, he said in 1968, and he spoke of his hiraeth. His first big break came in 1950 with the Welsh Company at the Grand Theatre in Swansea, where he was understudy to Richard Burton. He became famous on the radio in Hancock’s Half Hour, Round the Horne and Just a Minute, and read sixty-nine books on Jackanory. Carry On Up the Khyber, with Williams as the Khasi, was filmed in Eryri in 1968. He died in 1988. His diaries are in the British Library.",
+        cy="Yn Llundain ar 22 Chwefror 1926, i rieni o Gymru, y ganed Kenneth Williams, actor y ffilmiau Carry On. Morgan o Bontnewydd oedd ei fam ac o Bort Talbot y daeth ei dad, meddai yn 1968, a soniodd am ei hiraeth. Daeth ei gyfle mawr cyntaf yn 1950 gyda’r Cwmni Cymreig yn Theatr y Grand yn Abertawe, lle’r oedd yn ddirprwy i Richard Burton. Daeth yn enwog ar y radio yn Hancock’s Half Hour, Round the Horne a Just a Minute, a darllenodd naw llyfr a thrigain ar Jackanory. Yn Eryri yn 1968 y ffilmiwyd Carry On Up the Khyber, gyda Williams yn chwarae’r Khasi. Bu farw yn 1988. Yn y Llyfrgell Brydeinig y mae ei ddyddiaduron.",
+        about=dict(jobTitle="Actor", events=[("The Welsh Company at the Grand Theatre", "1950", "Swansea")],
+                   alternateName=["Kenneth Charles Williams"], homeLocation="London")),
+}

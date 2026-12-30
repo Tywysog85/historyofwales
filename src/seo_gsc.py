@@ -6487,6 +6487,12 @@ D29A = {'person-john-ap-john.html': 'The Ruabon Puritan who met George Fox in 16
 DC29A = {'person-john-ap-john.html': 'Piwritan o Riwabon a gyfarfu â George Fox yn 1653, a bregethodd drwy Gymru yn Gymraeg, a garcharwyd am ei ffydd ac a helpodd i ennill y Rhandir Cymreig.', 'person-katherine-jenkins.html': 'Y mezzo-soprano o Gastell-nedd: merch côr Cymru, ysgolhaig yr Academi Frenhinol, masgot tîm rygbi Cymru, cariad y lluoedd a seren glasurol sy’n torri recordiau.'}
 assert all(len(v) <= 65 for v in list(T29A.values()) + list(TC29A.values()))
 T.update(T29A); TC.update(TC29A); D.update(D29A); DC.update(DC29A)
+T29B = {'person-t-e-lawrence.html': 'T. E. Lawrence, Born at Tremadog: Lawrence of Arabia and Wales', 'person-john-barnard-jenkins.html': 'John Jenkins: The Army Sergeant Who Led MAC for Wales', 'place-coleg-cymraeg-cenedlaethol.html': 'Coleg Cymraeg Cenedlaethol: Higher Learning in Cymraeg Since 2011', 'era-medieval.html': 'The Age of the Welsh Princes, 1100–1282: Castles, Poets and Kings'}
+TC29B = {'person-t-e-lawrence.html': 'T. E. Lawrence, a aned yn Nhremadog: Lawrence o Arabia a Chymru', 'person-john-barnard-jenkins.html': 'John Jenkins: y rhingyll a arweiniodd MAC dros Gymru'}
+D29B = {'person-t-e-lawrence.html': 'Lawrence of Arabia was born at Tremadog in 1888. His Welsh birth took him to Jesus College, Oxford, and on to Carchemish, Aqaba and Damascus.'}
+DC29B = {'person-t-e-lawrence.html': 'Ganed Lawrence o Arabia yn Nhremadog yn 1888. Aeth ei eni yng Nghymru ag ef i Goleg Iesu, Rhydychen, ac ymlaen i Garchemish, Aqaba a Damascus.'}
+assert all(len(v) <= 65 for v in list(T29B.values()) + list(TC29B.values()))
+T.update(T29B); TC.update(TC29B); D.update(D29B); DC.update(DC29B)
 
 # Mared ferch Gruffudd, sister of Llywelyn ap Gruffudd (new page, 28 December 2026; src/people2md.py)
 TMD = {"person-mared-ferch-gruffudd.html": "Mared, Sister of Llywelyn the Last and Lady of Bromfield"}

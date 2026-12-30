@@ -38,8 +38,8 @@ Every new page: a 10-minute read (2,200+ English words) in English and Cymraeg, 
 - [x] Upper and Lower Lliw (1860s–1890s, for Swansea)
 - [x] Ystradfellte Reservoir (1914)
 - [x] Lluest-wen and the Rhondda reservoirs (and the worry after Aberfan)
-- [ ] Llanishen and Lisvane, Cardiff (1880s; the local campaign to save them)
-- [ ] Eglwys Nunydd (1967, for the Port Talbot steelworks)
+- [x] Llanishen and Lisvane, Cardiff (1880s; the local campaign to save them)
+- [x] Eglwys Nunydd (1963, for the Port Talbot steelworks)
 - [ ] Llyn y Fan Fach as a reservoir (for Llanelli; link to the legend page)
 
 ### Tier 3: the north and Anglesey

@@ -1,0 +1,25 @@
+"""FAQ for Kenneth Williams: src/lr_kenneth_williams.py."""
+FAQ = {
+    "story-kenneth-williams-welsh-roots.html": [
+        ("Was Kenneth Williams Welsh?",
+         "He said so himself. He was born in London on 22 February 1926 to Welsh parents, and on television in 1986 he said, ‘I’m not English, I’m Welsh.’",
+         "Ai Cymro oedd Kenneth Williams?",
+         "Ie, meddai ef ei hun. Yn Llundain ar 22 Chwefror 1926, i rieni o Gymru, y ganed ef, ac ar y teledu yn 1986 dywedodd nad Sais mohono, ond Cymro."),
+        ("Where in Wales did Kenneth Williams’s family come from?",
+         "His mother was a Morgan from Pontnewydd, now a part of Cwmbran, and his father was from Port Talbot. He told the story in an interview in Eryri in 1968.",
+         "O ble yng Nghymru y daeth teulu Kenneth Williams?",
+         "Morgan o Bontnewydd, sydd heddiw’n rhan o Gwmbrân, oedd ei fam, ac o Bort Talbot y daeth ei dad. Adroddodd yr hanes mewn cyfweliad yn Eryri yn 1968."),
+        ("Did Kenneth Williams speak Cymraeg?",
+         "He used some on television. On Wogan on 23 April 1986 he said, ‘Mymryn bach o Gymru, Cymru fydd, Cymru sydd, Cymru am byth!’ In 1968 he used the word hiraeth for what he felt on coming back to Wales.",
+         "A oedd Kenneth Williams yn siarad Cymraeg?",
+         "Defnyddiodd beth ar y teledu. Ar Wogan ar 23 Ebrill 1986 dywedodd, ‘Mymryn bach o Gymru, Cymru fydd, Cymru sydd, Cymru am byth!’ Yn 1968 defnyddiodd y gair hiraeth am yr hyn a deimlai wrth ddod yn ôl i Gymru."),
+        ("What did Kenneth Williams do in Swansea?",
+         "In 1950 he joined the Welsh Company at the Grand Theatre, under Clifford Evans. He was understudy to Richard Burton in The Seagull and played the Dauphin in Saint Joan.",
+         "Beth a wnaeth Kenneth Williams yn Abertawe?",
+         "Yn 1950 ymunodd â’r Cwmni Cymreig yn Theatr y Grand, dan Clifford Evans. Bu’n ddirprwy i Richard Burton yn Yr Wylan a chwaraeodd y Dauphin yn Saint Joan."),
+        ("Where in Wales was Carry On Up the Khyber filmed?",
+         "In Eryri, on the lower part of the Watkin Path up Yr Wyddfa, in 1968. The path was the Khyber Pass, and Kenneth Williams played the Khasi of Kalabar. A plaque has marked the place since 2005.",
+         "Ble yng Nghymru y ffilmiwyd Carry On Up the Khyber?",
+         "Yn Eryri, ar ran isaf Llwybr Watkin i fyny’r Wyddfa, yn 1968. Y llwybr oedd Bwlch Khyber, a Kenneth Williams a chwaraeai’r Khasi o Kalabar. Mae plac yn nodi’r lle er 2005."),
+    ],
+}

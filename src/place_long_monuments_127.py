@@ -251,6 +251,8 @@ LONG["ffynnon-gybi-holy-well-llangybi"] = _page([
      "-> place-ffynnon-gwenfaen-and-ffynnon-allgo.html | Ffynnon Gwenfaen a Ffynnon Allgo: Ffynhonnau Sanctaidd Môn"),
     ("-> place-holy-wells-of-gwent-angoeron-cybi-and-the-virtuous-well.html | Holy Wells of Gwent: Angoeron, Cybi and the Virtuous Well",
      "-> place-holy-wells-of-gwent-angoeron-cybi-and-the-virtuous-well.html | Ffynhonnau Sanctaidd Gwent: Angoeron, Cybi a’r Ffynnon Rinweddol"),
+    ("-> place-st-georges-well-abergele.html | St George’s Well, Abergele",
+     "-> place-st-georges-well-abergele.html | Ffynnon Sain Siôr, Abergele"),
 
     ("## The Well of Cybi Lân",
      "## Ffynnon Cybi Lân"),
