@@ -67,6 +67,7 @@ LONG["town-swansea"] = dict(rich=True, en=[
     "-> story-john-sparkes-comedian.html | John Sparkes, from Siadwel to Peppa Pig",
     "-> story-terry-williams-drummer.html | Terry Williams, the drummer behind Money for Nothing",
     "-> story-kenny-morgans-munich.html | Kenny Morgans of Swansea and Munich",
+    "-> story-joan-curran-swansea.html | Joan Curran of Swansea, who ran the first trials of Window",
 ], cy=[
     "Abertawe, aber afon Tawe, yw ail ddinas fwyaf Cymru. Yn yr 1800au hi oedd prif ganolfan toddi copr y byd, a ganed Dylan Thomas yma yn 1914.[[cite:g08-bbc-swcity,swansea-copper,pm-dyth-dwb]]",
     "|| Seren Gomer | 1814, y wythnosolyn Cymraeg cyntaf[[cite:k8-seren-nlw]]",
@@ -89,6 +90,7 @@ LONG["town-swansea"] = dict(rich=True, en=[
     "-> story-john-sparkes-comedian.html | John Sparkes, o Siadwel i Peppa Pig",
     "-> story-terry-williams-drummer.html | Terry Williams, y drymiwr a agorodd Money for Nothing",
     "-> story-kenny-morgans-munich.html | Kenny Morgans o Abertawe a Munich",
+    "-> story-joan-curran-swansea.html | Joan Curran o Abertawe, a gynhaliodd brofion cyntaf Window",
 ])
 
 LONG["town-mumbles"] = dict(rich=True, en=[
@@ -490,7 +492,7 @@ LONG["town-port-talbot"] = dict(rich=True, en=[
     "Steel came to the town with the new century. The first Port Talbot Steel Works, named after C. R. M. Talbot, was built in 1901–5 and closed in 1961.[[cite:g08-coflein-ptsteel]] Steelmaking on the great scale began with Baldwins’ iron and steel works at Margam, opened in 1920 and finished in the years that followed.[[cite:g15-ulas-margam,g15-coflein-abbeyworks]] After the Second World War Baldwins became part of the Steel Company of Wales, which rebuilt the Margam furnaces and raised the Abbey Works on land reclaimed to the south, with two new blast furnaces in the 1950s.[[cite:g15-ulas-margam]]",
     "The Abbey Works was planned in 1947 and opened in 1951, and by the 1960s it was the largest steelworks in Europe.[[cite:g08-coflein-abbeyworks,g15-coflein-abbeyworks]] With Llanwern, the works made up to 3.5 million tonnes of hot-rolled strip a year, which went by rail to Shotton for coating, to Trostre for tinplate, to Ebbw Vale, or straight to the motor works of the Midlands. The company was nationalised in 1967 and became part of British Steel.[[cite:g15-coflein-abbeyworks]] The works drew people from all over south Wales,[[cite:g15-bbc-ptslides]] and in its heyday in the 1960s more than 18,000 people worked at the Abbey; Tata bought it in 2007.[[cite:g35-pa-portalbot2024]]",
     "## The last iron",
-    "On the afternoon of 30 September 2024 Blast Furnace No. 4, built in the late 1950s, made its last iron, ending more than a hundred years of traditional steelmaking at Port Talbot; No. 5 had closed in July.[[cite:g35-tce-portalbot2024]] Nearly 2,000 jobs were to go, and steel is to be made again in the town in a new electric arc furnace costing £1.25 billion.[[cite:g35-pa-portalbot2024]] The town that had made steel for Britain for a century is set to make it again in a new way.",
+    "On the afternoon of 30 September 2024 Blast Furnace No. 4, completed in January 1954, made its last iron, ending more than a hundred years of traditional steelmaking at Port Talbot; No. 5 had closed in July.[[cite:g35-tce-portalbot2024,en-tata-bf4]] Nearly 2,000 jobs were to go, and steel is to be made again in the town in a new electric arc furnace costing £1.25 billion.[[cite:g35-pa-portalbot2024]] The town that had made steel for Britain for a century is set to make it again in a new way.",
     "## Dic Penderyn",
     "The people of Aberafan have given Wales more than iron and steel. Richard Lewis, Dic Penderyn, was a native of the Aberafan neighbourhood, said to be the son of Lewis Lewis of a cottage called Penderyn in the parish of Pyle. In 1831 he was a married man working as a miner in Merthyr, and when the soldiers of the 93rd Highlanders fired into the crowd outside the Castle Inn during the Merthyr Rising, he was charged with wounding one of them, Donald Black.[[cite:pi-dpen-dwb]]",
     "There was great doubt whether it was he who had done it, and the soldier himself freely admitted he did not know who had wounded him. A petition said to carry 11,000 names asked for his life, and the Quaker Joseph Tregelles Price of Neath, sure he was innocent, won him a respite of two weeks, but the sentence stood. Dic was put to death at Cardiff gaol on the morning of Saturday 13 August 1831, said to be 23 years old. The next day his funeral procession grew to a great size as it crossed the Vale of Glamorgan, and he was laid to rest in St Mary’s churchyard, Aberafan, where his brother-in-law, the Rev. Morgan Howells, spoke to the crowd outside the churchyard wall in a scene of great emotion. In 1874 a man in America confessed on his deathbed that it was he who had wounded Donald Black.[[cite:pi-dpen-dwb]] Wales has remembered Dic Penderyn ever since as a martyr.",
@@ -502,6 +504,7 @@ LONG["town-port-talbot"] = dict(rich=True, en=[
     "At Easter 2011 Sheen came home to co-direct The Passion and play its lead as it was performed across the town for 72 hours; he had been inspired by watching Passion plays in Port Talbot as a child.[[cite:g08-nation-passion,g08-yp-sheen]] Written by Owen Sheers for National Theatre Wales and Wildworks, it began on Aberafan beach on Good Friday and ended on the seafront on Easter Sunday. More than a thousand people of the town took part as cast and crew, more than 25,000 came to watch, Sheen played the Teacher, and the Last Supper was held in the Seaside Social Club.[[cite:t3c-nation-passion]]",
     "It was a fitting picture of the town. The portreeve who hid the charter in a block of oak, the burgesses who shared their ninety-nine acres, the dockers, the furnacemen and the crowds who followed Dic Penderyn home: Port Talbot has always been a place where people stand together, and for three days in 2011 the whole town became the stage.",
     "-> story-morfa-colliery-explosion-1870.html | The Morfa Colliery explosions, Port Talbot",
+    "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams and his Welsh roots",
 ], cy=[
     "Tyfodd Port Talbot o gwmpas Aberafan wrth aber yr Afan. Mae’n cymryd ei henw oddi wrth Gwmni Port Talbot 1836, yr agorodd ei ddoc yn 1837 gyda Christopher Rice Mansel Talbot o Fargam yn brif noddwr. Yma y magwyd Richard Burton, a ganed Anthony Hopkins ym Margam gerllaw.[[cite:g08-tna-ptco,g08-coflein-ptsteel,pm-rbur-dwb,g08-bbc-hopkins]]",
     "|| Cwmni Port Talbot | 1836[[cite:g08-tna-ptco]]",
@@ -540,7 +543,7 @@ LONG["town-port-talbot"] = dict(rich=True, en=[
     "Daeth dur i’r dref gyda’r ganrif newydd. Codwyd Gwaith Dur Port Talbot cyntaf, a enwyd ar ôl C. R. M. Talbot, yn 1901–5, a chaeodd yn 1961.[[cite:g08-coflein-ptsteel]] Dechreuodd gwneud dur ar raddfa fawr gyda gwaith haearn a dur Baldwins ym Margam, a agorwyd yn 1920 ac a orffennwyd yn y blynyddoedd a ddilynodd.[[cite:g15-ulas-margam,g15-coflein-abbeyworks]] Wedi’r Ail Ryfel Byd daeth Baldwins yn rhan o Gwmni Dur Cymru, a ailgododd ffwrneisi Margam a chodi Gwaith yr Abaty ar dir a adenillwyd i’r de, gyda dwy ffwrnais chwyth newydd yn y 1950au.[[cite:g15-ulas-margam]]",
     "Cynlluniwyd Gwaith yr Abaty yn 1947 ac fe’i hagorwyd yn 1951, ac erbyn y 1960au hwn oedd gwaith dur mwyaf Ewrop.[[cite:g08-coflein-abbeyworks,g15-coflein-abbeyworks]] Gyda Llanwern, gwnâi’r gwaith hyd at 3.5 miliwn tunnell o stribed wedi’i rolio’n boeth y flwyddyn, a âi ar y rheilffordd i Shotton i’w orchuddio, i Drostre at dunplat, i Lynebwy, neu’n syth i weithfeydd moduron canolbarth Lloegr. Gwladolwyd y cwmni yn 1967 a daeth yn rhan o British Steel.[[cite:g15-coflein-abbeyworks]] Tynnai’r gwaith bobl o bob rhan o dde Cymru,[[cite:g15-bbc-ptslides]] ac yn ei anterth yn y 1960au roedd mwy na 18,000 o bobl yn gweithio yn yr Abaty; prynodd Tata ef yn 2007.[[cite:g35-pa-portalbot2024]]",
     "## Yr haearn olaf",
-    "Ar brynhawn 30 Medi 2024 gwnaeth Ffwrnais Chwyth Rhif 4, a godwyd ddiwedd y 1950au, ei haearn olaf, gan ddod â mwy na chan mlynedd o wneud dur traddodiadol ym Mhort Talbot i ben; roedd Rhif 5 wedi cau ym mis Gorffennaf.[[cite:g35-tce-portalbot2024]] Roedd bron i 2,000 o swyddi i fynd, ac mae dur i’w wneud eto yn y dref mewn ffwrnais arc drydan newydd sy’n costio £1.25 biliwn.[[cite:g35-pa-portalbot2024]] Mae’r dref a wnaeth ddur i Brydain am ganrif ar fin ei wneud eto mewn ffordd newydd.",
+    "Ar brynhawn 30 Medi 2024 gwnaeth Ffwrnais Chwyth Rhif 4, a gwblhawyd ym mis Ionawr 1954, ei haearn olaf, gan ddod â mwy na chan mlynedd o wneud dur traddodiadol ym Mhort Talbot i ben; roedd Rhif 5 wedi cau ym mis Gorffennaf.[[cite:g35-tce-portalbot2024,en-tata-bf4]] Roedd bron i 2,000 o swyddi i fynd, ac mae dur i’w wneud eto yn y dref mewn ffwrnais arc drydan newydd sy’n costio £1.25 biliwn.[[cite:g35-pa-portalbot2024]] Mae’r dref a wnaeth ddur i Brydain am ganrif ar fin ei wneud eto mewn ffordd newydd.",
     "## Dic Penderyn",
     "Mae pobl Aberafan wedi rhoi mwy na haearn a dur i Gymru. Brodor o gyffiniau Aberafan oedd Richard Lewis, Dic Penderyn, y dywedir ei fod yn fab i Lewis Lewis o fwthyn o’r enw Penderyn ym mhlwyf y Pîl. Yn 1831 roedd yn ŵr priod yn gweithio’n löwr ym Merthyr, a phan daniodd milwyr y 93rd Highlanders i’r dyrfa y tu allan i’r Castle Inn yn ystod Gwrthryfel Merthyr, fe’i cyhuddwyd o glwyfo un ohonynt, Donald Black.[[cite:pi-dpen-dwb]]",
     "Roedd amheuaeth fawr ai ef a’i gwnaeth, a chyfaddefodd y milwr ei hun yn rhwydd nad oedd yn gwybod pwy a’i clwyfodd. Gofynnodd deiseb y dywedid bod 11,000 o enwau arni am ei fywyd, a chafodd y Crynwr Joseph Tregelles Price o Gastell-nedd, a oedd yn sicr ei fod yn ddieuog, bythefnos o ohiriad iddo, ond safodd y ddedfryd. Rhoddwyd Dic i farwolaeth yng ngharchar Caerdydd fore Sadwrn 13 Awst 1831, yn 23 oed meddid. Drannoeth tyfodd ei orymdaith angladdol yn fawr wrth groesi Bro Morgannwg, ac fe’i rhoddwyd i orffwys ym mynwent y Santes Fair, Aberafan, lle siaradodd ei frawd-yng-nghyfraith, y Parch. Morgan Howells, â’r dyrfa y tu allan i fur y fynwent mewn golygfa deimladwy iawn. Yn 1874 cyfaddefodd dyn yn America ar ei wely angau mai ef a glwyfodd Donald Black.[[cite:pi-dpen-dwb]] Mae Cymru wedi cofio Dic Penderyn byth ers hynny fel merthyr.",
@@ -552,6 +555,7 @@ LONG["town-port-talbot"] = dict(rich=True, en=[
     "Adeg y Pasg 2011 daeth Sheen adref i gyd-gyfarwyddo The Passion a chwarae’r brif ran wrth iddi gael ei pherfformio ar draws y dref am 72 awr; roedd wedi cael ei ysbrydoli wrth wylio dramâu’r Dioddefaint ym Mhort Talbot yn blentyn.[[cite:g08-nation-passion,g08-yp-sheen]] Wedi’i hysgrifennu gan Owen Sheers i National Theatre Wales a Wildworks, dechreuodd ar draeth Aberafan ar Ddydd Gwener y Groglith a gorffen ar lan y môr ar Sul y Pasg. Cymerodd mwy na mil o bobl y dref ran fel cast a chriw, daeth mwy na 25,000 i wylio, chwaraeodd Sheen yr Athro, a chynhaliwyd y Swper Olaf yng Nghlwb Cymdeithasol Glan y Môr.[[cite:t3c-nation-passion]]",
     "Roedd yn ddarlun addas o’r dref. Y porthfaer a guddiodd y siarter mewn boncyff derw, y bwrdeisiaid a rannodd eu naw deg naw erw, y docwyr, y ffwrneiswyr a’r tyrfaoedd a ddilynodd Dic Penderyn adref: bu Port Talbot erioed yn lle mae pobl yn sefyll gyda’i gilydd, ac am dri diwrnod yn 2011 daeth y dref gyfan yn llwyfan.",
     "-> story-morfa-colliery-explosion-1870.html | Tanchwaoedd Glofa Morfa, Port Talbot",
+    "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams a’i wreiddiau Cymreig",
 ])
 
 LONG["town-pontardawe"] = dict(rich=True, en=[
@@ -2401,6 +2405,7 @@ LONG["town-cwmbran"] = dict(rich=True, en=[
     "## Cwmbran Stadium",
     "Colin Jackson, world champion and world record holder over the 110 metres hurdles, set Welsh all-comers’ records at Cwmbran in 1986 and again in 1987.[[cite:g09-wshof-jackson]]",
     "-> story-kenny-morgans-munich.html | Kenny Morgans of Swansea and Munich",
+    "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams and his Welsh roots",
 ], cy=[
     "Ar 4 Tachwedd 1949 enwyd Cwmbrân, rhwng Casnewydd a Phont-y-pŵl, yn dref newydd, y gyntaf yng Nghymru, i roi cartrefi i weithwyr diwydiannau’r cwm.[[cite:mb-cwmbran-council]]",
     "|| Abaty Llantarnam | 22 Gorffennaf 1179[[cite:g09-monwales-llantarnam]]",
@@ -2415,6 +2420,7 @@ LONG["town-cwmbran"] = dict(rich=True, en=[
     "## Stadiwm Cwmbrân",
     "Gosododd Colin Jackson, pencampwr y byd a deiliad record y byd dros 110 metr dros y clwydi, recordiau agored Cymru yng Nghwmbrân yn 1986 ac eto yn 1987.[[cite:g09-wshof-jackson]]",
     "-> story-kenny-morgans-munich.html | Kenny Morgans o Abertawe a Munich",
+    "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams a’i wreiddiau Cymreig",
 ])
 
 # ---------- Monmouthshire and Newport ----------

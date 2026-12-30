@@ -200,6 +200,7 @@ LONG["edward-bowen"] = dict(
         "He was made a CBE in 1962 and a Fellow of the Royal Society in 1975, was vice-president of the Australian Academy of Science and chairman of the Anglo-Australian Telescope Board, and was made a Fellow of the University College of Swansea. He told his story in Radar Days in 1987.[[cite:pm-ebow-dwb]]",
         "## Home and family",
         "In 1938 he married Enid Vesta Williams of Neath, and they had three sons. Edward Bowen died in Sydney on 12 August 1991, aged eighty.[[cite:pm-ebow-dwb]]",
+    "-> story-joan-curran-swansea.html | Joan Curran of Swansea, who ran the first trials of Window",
     ],
     cy=[
         "Mab i weithiwr dur o’r Cocyd yn Abertawe oedd Edward George Bowen, ‘Taffy’ i’w gydweithwyr, a roddodd radar mewn awyrennau. Helpodd ei waith ar radar i ennill Brwydr Prydain, helpodd ei radar awyr i ennill Brwydr yr Iwerydd, cariodd gyfrinach y magnetron ceudod i America yn 1940, ac yn Awstralia cododd y telesgop radio mawr yn Parkes a ddaeth â’r rhan fwyaf o daith Apollo 11 ar y Lleuad i setiau teledu’r byd.[[cite:pm-ebow-dwb,g55-aas-ebow,g55-bbc-ebow,r2-csiro-apollo]]",
@@ -230,6 +231,7 @@ LONG["edward-bowen"] = dict(
         "Gwnaed ef yn CBE yn 1962 ac yn Gymrawd y Gymdeithas Frenhinol yn 1975, bu’n is-lywydd Academi Wyddoniaeth Awstralia ac yn gadeirydd Bwrdd y Telesgop Eingl-Awstralaidd, a gwnaed ef yn Gymrawd Coleg y Brifysgol, Abertawe. Adroddodd ei hanes yn Radar Days yn 1987.[[cite:pm-ebow-dwb]]",
         "## Cartref a theulu",
         "Yn 1938 priododd Enid Vesta Williams o Gastell-nedd, a chawsant dri mab. Bu farw Edward Bowen yn Sydney ar 12 Awst 1991, yn wyth deg oed.[[cite:pm-ebow-dwb]]",
+    "-> story-joan-curran-swansea.html | Joan Curran o Abertawe, a gynhaliodd brofion cyntaf Window",
     ],
     refs=[ENCYC],
 )

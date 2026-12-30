@@ -79,7 +79,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
-- **30 Dec, pictures in the text:** one Commons API call with `titles=File:A|File:B…` (up to 50) gives size, maker, licence and date and works when searches answer 429 or "too busy"; then `generator=categorymembers`. A 330-wide fetched copy: remove its line from `src/photo_files.json` and fetch again. Test `AT` phrases on `person_long.LONG` after `grow()`, not before.
+- **Event pages take woven pictures through a hook in src/event_long.py** (30 Dec): five.weave carries no figs for events either; after the `_five.weave` line add `LONG["<Event title>"]["figs"] = dict(... **_wvXX.FIGS)`, as battle_long.py and person_long.py do. tertullian.org shows a check page; the same ANF translations load from ccel.org.
+- **Correcting a shared wrong fact** (30 Dec 2026, dams): when a checker finds a source wrong (e.g. Port Talbot Blast Furnace 4 "late 1950s"; Tata says completed January 1954), `grep -rn` the phrase in `src/` and fix every page and cite note in the same PR, adding the better cite key.
 - **Pounds rule reads docstrings too** (30 Dec 2026): `src/pounds_rule.py` stops on any `$` sum or "N dollars to the pound" anywhere in a src file, a module docstring included; write sums as "about £10 (fifty dollars)". Test before building with `python3 -c "import sys;sys.path.insert(0,'src');import pounds_rule;print(pounds_rule.find('.'))"`.
 - **New long reads and src/flow.py** (30 Dec 2026): write paragraphs of 70+ words and sections of 150+ words, no set-apart quotes; the build line "Pages that read broken up … 0 of them new" confirms a new page passes.
 - **29 Dec, flow** (full text archive lines 4036–4048): pages read like a book: paragraphs of 120–220 words, quotes woven in, one cite at each paragraph end; `src/flow.py` joins short paragraphs and stops a new or grown page still in scraps (old ones listed in `src/flow_todo.tsv`).
@@ -94,6 +95,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 The full wording of everything below: archive from line 3938 to its end ("New skills section as of 26 December 2026"), and older sections through `notes/skills-index.md`.
 
 
+- **30 Dec, pictures in the text:** one Commons API call with `titles=File:A|File:B…` (up to 50) gives size, maker, licence and date and works when searches answer 429 or "too busy"; then `generator=categorymembers`. A 330-wide fetched copy: remove its line from `src/photo_files.json` and fetch again. Test `AT` phrases on `person_long.LONG` after `grow()`, not before.
 - **Fetch pictures before the build** (26 Dec 2026): list Commons file names one a line in `tools/photos_wanted.txt` (not in git) and run `python3 tools/fetch_photos.py` against the last `_site`, so the first build passes; on a 429 wait 2 minutes and retry one file. If a build stops only at the last step (shared names), check with `cd src && python3 -c "import shared_names as S; S.check('../_site')"`, but rebuild before merging: `keep_save()` runs after it.
 
 **Standing: Five savings (Ifan, 8 Dec 2026).** The SAVING line, pasted into every scheduled task prompt and every send_later a run books for itself: "SAVING (Ifan 8 Dec): one build, then test, open and fact-check only the pages this run changed (no whole-site checks); briefs one page, on disk in /mnt/project-files/<job>/; pictures, photos, audio, research fetches and stats go to the PC job queue (tools/pc_jobs.json); one PR; resolve the thread when the work is live." Builds stay in the cloud, one per job.

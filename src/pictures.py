@@ -600,6 +600,16 @@ EXTRA = {
            "Margam Sands, Port Talbot", "Traeth Margam, Port Talbot"),
     "Grays Colliery, Abertillery (4641438).jpg": ("Martin Ridley, National Library of Wales", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "Grays Colliery, Abertillery", "Glofa Grays, Abertyleri"),
+    "Dyserth - geograph.org.uk - 5767053.jpg": ("Stephen McKay", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The village of Dyserth, near Rhyl", "Pentref Diserth, ger y Rhyl"),
+    "Resurgam II sketch.jpg": ("George Garrett", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "George Garrett’s early pencil sketch for the submarine Resurgam", "Braslun pensil cynnar George Garrett ar gyfer llong danfor y Resurgam"),
+    "Grand Theatre - geograph.org.uk - 1485009.jpg": ("Colin Smith", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The Grand Theatre, Swansea", "Theatr y Grand, Abertawe"),
+    "Denbigh Library (geograph 4696820).jpg": ("Jeff Buck", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The old hall in the middle of Denbigh, now the library", "Yr hen neuadd yng nghanol Dinbych, y llyfrgell erbyn hyn"),
+    "Window - Lancaster Dropping Window.jpg": ("Royal Air Force official photographer", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "A Lancaster dropping ‘Window’ in March 1945. The strips of foil make the pale cloud on the left", "Lancaster yn gollwng ‘Window’ ym mis Mawrth 1945. Y stribedi ffoil yw’r cwmwl golau ar y chwith"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -704,8 +714,8 @@ EXTRA = {
            "Ymwelwyr wedi ymgasglu wrth y Pump House yn Rock Park, Llandrindod, yn yr 1920au"),
     # Welsh Journals pages of 8 Dec 2026 (src/lr_hiring_fairs.py, lr_brecknock_agricultural_society.py)
     "Old Market Hall, Llanidloes, Powys.jpg": ("Rosser1954", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
-           "The Old Market Hall in Llanidloes, the town where the ballad of the farm servants and their hiring fairs was printed",
-           "Yr Hen Neuadd Farchnad yn Llanidloes, y dref lle’r argraffwyd baled y gweision fferm a’u ffeiriau cyflogi"),
+           "The Old Market Hall in the middle of Llanidloes",
+           "Yr Hen Neuadd Farchnad yng nghanol Llanidloes"),
     "Brecknockshire Shire Hall, Brecon.jpg": ("Peterjamesb", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
            "The Shire Hall at Brecon, built in 1842, in the county town where the Brecknockshire Agricultural Society was founded in 1755",
            "Neuadd y Sir yn Aberhonddu, a godwyd yn 1842, yn nhref y sir lle sefydlwyd Cymdeithas Amaethyddol Sir Frycheiniog yn 1755"),
@@ -817,8 +827,8 @@ EXTRA = {
            "Beddrod canopi yr offeiriad Dafydd yn eglwys Tremeirchion, a gedwir yn y plwyf yn feddrod Dafydd Ddu Hiraddug"),
     # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day8/hen-dre-wire.txt)
     "View of the Rhondda from Penrhys, Rhondda Cynon Taf, Wales.jpg": ("Rosser1954", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0",
-           "The Rhondda Fawr from Penrhys, the valley of steep sides and high flat-topped hills where Hen Dre’r Gelli lies",
-           "Y Rhondda Fawr o Benrhys, cwm y llethrau serth a’r bryniau uchel gwastad lle gorwedd Hen Dre’r Gelli"),
+           "The Rhondda Fawr from Penrhys, a valley of steep sides and high flat-topped hills",
+           "Y Rhondda Fawr o Benrhys, cwm y llethrau serth a’r bryniau uchel gwastad"),
     # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day8/holy-wells-wire.txt)
     "St Winefride's Well, Wales - Ffynnon Gwenffrewi, Treffynnon, Sir y Fflint 52.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
            "St Winefride’s Well at Holywell, the well chapel and bathing pool below the parish church",
@@ -2009,6 +2019,10 @@ EXTRA["Pont Calzaghe, Newbridge - geograph.org.uk - 6788361.jpg"] = ("M J Roscoe
 PAGE["person-john-dawes.html"] = "c:Pont Calzaghe, Newbridge - geograph.org.uk - 6788361.jpg@50% 50%"
 EXTRA["Dominic Dale at Snooker German Masters (Martin Rulsch) 2014-01-30 05.jpg"] = ("Martin Rulsch", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "Dominic Dale at the German Masters in Berlin, January 2014, the season he won the Snooker Shoot Out and reached the Crucible quarter-finals for the second time", "Dominic Dale yn y German Masters yn Berlin, Ionawr 2014, y tymor yr enillodd y Shoot Out Snwcer a chyrraedd rownd go-gynderfynol y Crucible am yr eildro")
 PAGE["person-dominic-dale.html"] = "c:Dominic Dale at Snooker German Masters (Martin Rulsch) 2014-01-30 05.jpg@50% 25%"
+EXTRA["Pontypool Rugby Ground - geograph.org.uk - 1760922.jpg"] = ("David Roberts", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Pontypool rugby ground in Pontypool Park, the home of Graham Price’s club, where he played 567 games and formed the famous front row with Bobby Windsor and Charlie Faulkner", "Maes rygbi Pont-y-pŵl ym Mharc Pont-y-pŵl, cartref clwb Graham Price, lle chwaraeodd 567 o gemau a ffurfio’r rheng flaen enwog gyda Bobby Windsor a Charlie Faulkner")
+PAGE["person-graham-price.html"] = "c:Pontypool Rugby Ground - geograph.org.uk - 1760922.jpg@50% 65%"
+EXTRA["Statue of Ken Jones - geograph.org.uk - 6924917.jpg"] = ("Philip Halling", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The statue of Ken Jones in Blaenavon, the town where he was born in 1921; it was raised by public subscription and unveiled in 2013, with his widow Irene and son Philip present", "Cerflun Ken Jones ym Mlaenafon, y dref lle ganed ef yn 1921; fe’i codwyd drwy gasgliad cyhoeddus a’i ddadorchuddio yn 2013, gyda’i weddw Irene a’i fab Philip yno")
+PAGE["person-ken-jones-rugby.html"] = "c:Statue of Ken Jones - geograph.org.uk - 6924917.jpg@50% 30%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

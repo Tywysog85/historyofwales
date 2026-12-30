@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read The Wales Act 2014 (30 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-wales-act-2014.html": [
+        ("What was the Wales Act 2014?",
+         "An Act of the UK Parliament, given Royal Assent on 17 December 2014, that gave Wales devolved taxes and new borrowing powers. It devolved taxes on land transactions and landfill, opened a route to Welsh rates of income tax, made Assembly terms five years, and renamed the Welsh Assembly Government the Welsh Government, or Llywodraeth Cymru.",
+         "Beth oedd Deddf Cymru 2014?",
+         "Deddf gan Senedd y DU, a gafodd Gydsyniad Brenhinol ar 17 Rhagfyr 2014, a roddodd i Gymru drethi datganoledig a phwerau benthyca newydd. Datganolodd drethi ar drafodiadau tir a thirlenwi, agorodd ffordd at gyfraddau Cymreig treth incwm, gwnaeth dymor y Cynulliad yn bum mlynedd, ac ailenwodd Lywodraeth Cynulliad Cymru yn Llywodraeth Cymru."),
+        ("What was the Silk Commission?",
+         "The Commission on Devolution in Wales, set up by the UK Government in October 2011 and chaired by Paul Silk, a former Clerk to the Assembly, with representatives of the four parties in the Assembly and two independent members. Its unanimous first report, in November 2012, made 33 recommendations on tax and borrowing; its second, in March 2014, made 61 on the Assembly’s powers, led by a reserved powers model.",
+         "Beth oedd Comisiwn Silk?",
+         "Y Comisiwn ar Ddatganoli yng Nghymru, a sefydlwyd gan Lywodraeth y DU ym mis Hydref 2011 dan gadeiryddiaeth Paul Silk, cyn-Glerc y Cynulliad, gyda chynrychiolwyr y pedair plaid yn y Cynulliad a dau aelod annibynnol. Gwnaeth ei adroddiad cyntaf unfrydol, ym mis Tachwedd 2012, 33 o argymhellion ar drethu a benthyca; gwnaeth yr ail, ym mis Mawrth 2014, 61 ar bwerau’r Cynulliad, gyda model cadw pwerau ar eu blaen."),
+        ("Which taxes did the 2014 Act devolve?",
+         "A tax on land transactions in Wales, to replace stamp duty land tax, and a tax on disposals to landfill, to replace landfill tax. The Assembly made them law as land transaction tax and landfill disposals tax, and the Welsh Revenue Authority has collected them since 1 April 2018. New devolved taxes can be added by Order in Council.",
+         "Pa drethi a ddatganolodd Deddf 2014?",
+         "Treth ar drafodiadau tir yng Nghymru, yn lle treth dir y dreth stamp, a threth ar warediadau i safleoedd tirlenwi, yn lle’r dreth dirlenwi. Gwnaeth y Cynulliad hwy’n gyfraith fel y dreth trafodiadau tir a’r dreth gwarediadau tirlenwi, ac mae Awdurdod Cyllid Cymru wedi’u casglu ers 1 Ebrill 2018. Gellir ychwanegu trethi datganoledig newydd drwy Orchymyn yn y Cyfrin Gyngor."),
+        ("How do Welsh rates of income tax work?",
+         "The 2014 Act let the Assembly set Welsh basic, higher and additional rates each year: each UK rate is cut by 10 percentage points for Welsh taxpayers and the Welsh rate added back. The Act first required a referendum; the Wales Act 2017 removed that requirement, and the Welsh rates began in April 2019. HM Revenue and Customs still collects the tax.",
+         "Sut y mae cyfraddau Cymreig treth incwm yn gweithio?",
+         "Gadawodd Deddf 2014 i’r Cynulliad osod cyfraddau sylfaenol, uwch ac ychwanegol Cymreig bob blwyddyn: gostyngir pob cyfradd DU 10 pwynt canran i drethdalwyr Cymreig ac ychwanegir y gyfradd Gymreig yn ôl. Roedd y Ddeddf ar y dechrau’n gofyn am refferendwm; dileodd Deddf Cymru 2017 y gofyniad hwnnw, a dechreuodd y cyfraddau Cymreig ym mis Ebrill 2019. Cyllid a Thollau EF sy’n casglu’r dreth o hyd."),
+        ("What did the Act change about Assembly elections?",
+         "It made ordinary Assembly elections every five years instead of four, so that they would not clash with Westminster elections; it ended the ban on standing for a constituency and a regional list at the same election; and it barred members of the House of Commons from also sitting in the Assembly.",
+         "Beth a newidiodd y Ddeddf am etholiadau’r Cynulliad?",
+         "Gwnaeth etholiadau cyffredin y Cynulliad bob pum mlynedd yn lle pedair, fel na fyddent yn gwrthdaro ag etholiadau San Steffan; daeth â’r gwaharddiad ar sefyll mewn etholaeth ac ar restr ranbarthol yn yr un etholiad i ben; a rhwystrodd aelodau Tŷ’r Cyffredin rhag eistedd yn y Cynulliad hefyd."),
+        ("What was the St David’s Day agreement?",
+         "Powers for a Purpose (Cm 9020), published on 27 February 2015 by the Secretary of State for Wales, Stephen Crabb, after talks with the four main parties in Wales on the second Silk report. It promised a reserved powers model, powers over Assembly elections and the Assembly’s name, energy consents up to 350MW, bonds for capital borrowing, and a floor in the funding given to the Welsh Government. The Wales Act 2017 put much of it into law.",
+         "Beth oedd cytundeb Dydd Gŵyl Dewi?",
+         "Pwerau at Bwrpas (Cm 9020), a gyhoeddwyd ar 27 Chwefror 2015 gan Ysgrifennydd Gwladol Cymru, Stephen Crabb, wedi trafodaethau gyda’r pedair prif blaid yng Nghymru ar ail adroddiad Silk. Addawodd fodel cadw pwerau, pwerau dros etholiadau’r Cynulliad a’i enw, cydsyniadau ynni hyd at 350MW, bondiau ar gyfer benthyca cyfalaf, a llawr yn y cyllid a roddir i Lywodraeth Cymru. Rhoddodd Deddf Cymru 2017 lawer ohono mewn cyfraith."),
+    ],
+}
