@@ -300,7 +300,8 @@ SEE = {
     "gwladus-ddu": ["llywelyn-fawr", "gruffudd-ap-llywelyn-fawr", "edmund-mortimer"],
     "mared-ferch-gruffudd": ["llywelyn-ap-gruffudd", "gruffudd-ap-llywelyn-fawr", "gruffudd-ap-madog", "dafydd-ap-gruffudd", "gwenllian-ferch-llywelyn"],   # src/people2md.py (28 Dec 2026)
     "edmund-mortimer": ["catrin-glyndwr", "owain-glyndwr", "gwladus-ddu", "adam-of-usk", "llywelyn-fawr"],   # src/people2edm.py (29 Dec 2026)
-    "catrin-glyndwr": ["edmund-mortimer", "owain-glyndwr"],
+    "catrin-glyndwr": ["margaret-hanmer", "edmund-mortimer", "owain-glyndwr"],
+    "margaret-hanmer": ["owain-glyndwr", "catrin-glyndwr", "edmund-mortimer", "iolo-goch", "adam-of-usk"],   # src/people2mhan.py (30 Dec 2026)
     "llywelyn-fawr": ["gwladus-ddu"],
     "john-wynn-gwydir": ["william-morgan", "arthur-prince-of-wales"],
     "gareth-jones": ["paul-robeson", "lloyd-george"],

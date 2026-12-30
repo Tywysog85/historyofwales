@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Hanmer and Sycharth sources** (30 Dec 2026): Lord Hanmer's Memorial of the Parish and Family of Hanmer (1877, `amemorialparish00hanmgoog`) and Gweithiau Iolo Goch (Ashton, 1896, `gweithiauiologoc00iolouoft`) are full text on archive.org. Wikimedia Commons refuses the cloud with "too many requests": reuse photos already credited on the site.
 - **30 Dec, joining thin sections:** `python3 src/joined.py event "<key>"` lists a page's sections by number; a plan in `src/joined.py` (`JOIN`, `MOVE`, `FIX`) regroups them under fewer headings, English and Cymraeg at once, with no text rewritten; the build stops if a section is missed.
 - **30 Dec, shared names:** the shared-names stop is the last check before `keep_save()`, so a stop there means a full rebuild; when a new page links a shared name (e.g. `/en/people/caratacus`), add both the `en/places/...` and `cy/lleoedd/...` lines to `src/shared_names_ok.txt` before the first build (the check may flag only one language).
 - **Event pages take woven pictures through a hook in src/event_long.py** (30 Dec): five.weave carries no figs for events either; after the `_five.weave` line add `LONG["<Event title>"]["figs"] = dict(... **_wvXX.FIGS)`, as battle_long.py and person_long.py do. tertullian.org shows a check page; the same ANF translations load from ccel.org.
