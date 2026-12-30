@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Two people with one name** (30 Dec 2026): give the second a slug like `gruffudd-llwyd-poet`, a title with "(poet)" / "(bardd)", one plain line saying who he is not, and confirm new links in `src/shared_names_ok.txt`.
 - **Hanmer and Sycharth sources** (30 Dec 2026): Lord Hanmer's Memorial of the Parish and Family of Hanmer (1877, `amemorialparish00hanmgoog`) and Gweithiau Iolo Goch (Ashton, 1896, `gweithiauiologoc00iolouoft`) are full text on archive.org. Wikimedia Commons refuses the cloud with "too many requests": reuse photos already credited on the site.
 - **30 Dec, joining thin sections:** `python3 src/joined.py event "<key>"` lists a page's sections by number; a plan in `src/joined.py` (`JOIN`, `MOVE`, `FIX`) regroups them under fewer headings, English and Cymraeg at once, with no text rewritten; the build stops if a section is missed.
 - **30 Dec, shared names:** the shared-names stop is the last check before `keep_save()`, so a stop there means a full rebuild; when a new page links a shared name (e.g. `/en/people/caratacus`), add both the `en/places/...` and `cy/lleoedd/...` lines to `src/shared_names_ok.txt` before the first build (the check may flag only one language).
