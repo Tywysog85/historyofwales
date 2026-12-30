@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "Siôn Llewelyn: The Blacksmith Poet of Cefn Coed", "Siôn Llewelyn: Gof a Bardd Cefncoedycymer",
+     "A new long read: the smith of Cefn Coed-y-Cymmer who knew no English, worshipped in the hidden meeting house at Cwm-y-glo, became the first deacon of Hen Dŷ Cwrdd in 1747, gave the children of Wales his songs in Difyrrwch Diniwaid and died on New Year’s Day 1776.",
+     "Erthygl newydd: gof Cefncoedycymer na wyddai Saesneg, a addolai yn y tŷ cwrdd cudd yng Nghwm-y-glo, a ddaeth yn ddiacon cyntaf yr Hen Dŷ Cwrdd yn 1747, a roddodd ei ganeuon i blant Cymru yn Difyrrwch Diniwaid ac a fu farw ar Ddydd Calan 1776.",
+     "story-sion-llewelyn.html"),
     ("2026-12-30", "Margaret Hanmer, Wife of Owain Glyndŵr", "Marged Hanmer, gwraig Owain Glyndŵr",
      "A new page on the judge’s daughter whom Iolo Goch called the best of all wives: her welcome at Sycharth, the three brothers who joined Owain’s war, the court at Harlech and her years a prisoner in London.",
      "Tudalen newydd am ferch i farnwr, yr orau o’r holl wragedd yn ôl Iolo Goch: ei chroeso yn Sycharth, y tri brawd a ymunodd â rhyfel Owain, y llys yn Harlech a’i blynyddoedd yn garcharor yn Llundain.",
