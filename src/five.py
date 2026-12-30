@@ -140,6 +140,8 @@ def weave(long, kind, where):
             if key not in long:
                 raise SystemExit(f"src/woven_*.py: {kind} '{key}' has no write-up in {where}")
             long[key] = dict(long[key], en=list(v["en"]), cy=list(v["cy"]), **({"refs": v["refs"]} if v.get("refs") else {}))
+    import joined   # thin sections joined into full chapters (src/joined.py, Ifan 29 Dec 2026)
+    joined.apply(long, kind)
 
 
 def append(long, kind, where):
