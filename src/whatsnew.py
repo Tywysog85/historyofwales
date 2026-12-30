@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "New Long Read: The Penal Laws Against the Welsh, 1401–1402", "Erthygl Newydd: Y Deddfau Penyd yn Erbyn y Cymry, 1401–1402",
+     "The laws Henry IV’s Parliaments made against the Welsh while Owain Glyndŵr’s war spread, clause by clause from the statutes, from Bryn Glas to the charters of Henry VII and their repeal in 1624.",
+     "Y deddfau a wnaeth Seneddau Harri IV yn erbyn y Cymry wrth i ryfel Owain Glyndŵr ledu, cymal wrth gymal o’r statudau, o Fryn Glas hyd siarteri Harri VII a’u diddymu yn 1624.",
+     "story-penal-laws-1402.html"),
+    ("2026-12-30", "New Long Read: The Wales Act 2014", "Erthygl Newydd: Deddf Cymru 2014",
+     "How the Silk Commission led to the Wales Act 2014: the first Welsh taxes, borrowing powers, five-year terms and the name Welsh Government written into law.",
+     "Sut yr arweiniodd Comisiwn Silk at Ddeddf Cymru 2014: y trethi Cymreig cyntaf, pwerau benthyca, tymhorau pum mlynedd a’r enw Llywodraeth Cymru yn y gyfraith.",
+     "story-wales-act-2014.html"),
     ("2026-12-29", "New Page: Dominic Dale", "Tudalen Newydd: Dominic Dale", "The snooker player from Neath, ‘The Spaceman’, who won the 1997 Grand Prix as a 100–1 outsider and the 2007 Shanghai Masters in an all-Welsh final, reached two Crucible quarter-finals and became one of the best-known voices of the game.", "Y chwaraewr snwcer o Gastell-nedd, ‘The Spaceman’, a enillodd y Grand Prix yn 1997 ar 100–1 a Meistri Shanghai yn 2007 mewn rownd derfynol rhwng dau Gymro, a gyrhaeddodd ddwy rownd go-gynderfynol yn y Crucible ac a ddaeth yn un o leisiau mwyaf adnabyddus y gêm.", "person-dominic-dale.html"),
     ("2026-12-29", "W. W. Price, the Aberdare Schoolmaster Who Saved a Valley’s Past", "W. W. Price, yr Ysgolfeistr a Achubodd Hanes Cwm Cynon",
      "A new long read: the collier’s son from Aberaman who taught the Cynon Valley for thirty years, rescued the Bacon sisters’ drawings of 1827–28, wrote the lives of the makers of Hen Wlad fy Nhadau and left an index of 40,000 cards on the people of Wales.",
