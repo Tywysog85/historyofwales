@@ -68,6 +68,10 @@ NOT_AFTER = {"person-ceiriog.html": r"(?:\b(?:[Tt]he|[GgNn]*[Ll]yn|[DdNn]+[yh]*f
 # Names in one story checked against its own text (same audit): story -> {page the bare name would open: the right page, or None
 # for plain text}. The William Salesbury of Rug who held Denbigh Castle is not the translator of 1567, and so on.
 STORY = {
+    # Sir William Morgan of Pencoed, of the Tredegar family: the castle near Llanmartin and the house by Newport, not the towns (29 Dec 2026, W29-159)
+    "story-the-van-and-the-lewises.html": {"town-pencoed.html": "place-pencoed-castle.html", "town-tredegar.html": "place-tredegar-house.html"},
+    "story-manor-of-roath-keynsham.html": {"town-pencoed.html": "place-pencoed-castle.html", "town-tredegar.html": "place-tredegar-house.html"},
+    "story-royal-graves-of-glamorgan.html": {"town-pencoed.html": None},   # the manor house of Pencoed at Llaniltern (W29-167)
     "story-elizabethan-pembrokeshire.html": {"person-john-penry.html": None},   # a Haverfordwest juror of 1559, not the preacher
     "story-rhosnesni-hoard.html": {"town-bangor.html": None},   # Bangor-on-Dee
     "story-civil-war-north-wales.html": {"person-william-salesbury.html": None, "person-robert-ap-gwilym-ddu.html": None},

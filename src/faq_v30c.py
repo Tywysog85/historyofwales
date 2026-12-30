@@ -35,9 +35,9 @@ FAQ = {
          "Pam y’i gelwir yn gariad y lluoedd?",
          "Yn chwedegfed pen-blwydd Diwrnod VE yn Sgwâr Trafalgar, trosglwyddodd y Fonesig Vera Lynn y fantell honno iddi. Canodd i tua 8,000 o filwyr yn Basra adeg Nadolig 2005, aeth i Affganistan gyda’r British Forces Foundation, a’i gwnaed yn OBE yn Anrhydeddau’r Flwyddyn Newydd 2014."),
         ("What record does she hold?",
-         "On 30 May 2019 Guiding Light became her thirteenth number one on the classical albums chart, a Guinness world record for a woman, and Cinema Paradiso made it fourteen.",
+         "On 30 May 2019 Guiding Light became her thirteenth number one on the UK’s Official Classical Artist Albums Chart, a Guinness world record for a woman, and Cinema Paradiso made it fourteen.",
          "Pa record sydd ganddi?",
-         "Ar 30 Mai 2019 daeth Guiding Light yn drydydd rhif un ar ddeg iddi ar siart yr albymau clasurol, record byd Guinness i fenyw, a gwnaeth Cinema Paradiso hi’n bedwar ar ddeg."),
+         "Ar 30 Mai 2019 daeth Guiding Light yn drydydd rhif un ar ddeg iddi ar Siart Albymau Artistiaid Clasurol Swyddogol y DU, record byd Guinness i fenyw. Cinema Paradiso oedd ei phedwerydd albwm ar ddeg i gyrraedd brig y siart."),
     ],
     "person-karl-jenkins.html": [
         ("Where did Karl Jenkins grow up?",

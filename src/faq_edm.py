@@ -5,9 +5,9 @@ src/person_long_edm.py."""
 FAQ = {
     "person-edmund-mortimer.html": [
         ("Why did Edmund Mortimer join Owain Glyndŵr?",
-         "He was captured at Bryn Glas in June 1402, and Henry IV would not let his family ransom him and took his silver and jewels. By December he had married Owain’s daughter Catrin. He wrote that Owain’s quarrel was ‘good and reasonable’, and that he had agreed ‘to aid and maintain it’.",
+         "He was captured at Bryn Glas in June 1402. Henry IV would not let his family ransom him, and seized his silver and jewels. By December he had married Owain’s daughter Catrin. He wrote that Owain’s quarrel was ‘good and reasonable’, and that he had agreed ‘to aid and maintain it’.",
          "Pam ymunodd Edmund Mortimer ag Owain Glyndŵr?",
-         "Fe’i daliwyd ym Mryn Glas ym mis Mehefin 1402, ac ni adawai Harri IV i’w deulu ei bridwerthu a chymerodd ei arian a’i dlysau. Erbyn Rhagfyr roedd wedi priodi Catrin, merch Owain. Ysgrifennodd fod achos Owain yn dda ac yn rhesymol, a’i fod wedi cytuno i’w gynorthwyo a’i gynnal."),
+         "Fe’i daliwyd ym Mryn Glas ym mis Mehefin 1402. Ni chaniataodd Harri IV i’w deulu ei ryddhau drwy dalu pridwerth, a chipiodd ei arian a’i dlysau. Erbyn Rhagfyr roedd wedi priodi Catrin, merch Owain. Ysgrifennodd fod achos Owain yn dda ac yn rhesymol, a’i fod wedi cytuno i’w gynorthwyo a’i gynnal."),
         ("Who did Edmund Mortimer marry?",
          "Catrin, a daughter of Owain Glyndŵr and Margaret Hanmer, about 30 November 1402. They had a son, Lionel, and three daughters, and lived at Harlech Castle. Catrin died in London in 1413 and was buried in St Swithin’s Church.",
          "Pwy briododd Edmund Mortimer?",

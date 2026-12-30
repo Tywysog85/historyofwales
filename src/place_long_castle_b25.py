@@ -791,7 +791,7 @@ _s("cb25-lloyd-morgan", "Lloyd, History of Wales", "Lloyd, History of Wales", "A
 
 LONG["castell-glas"] = dict(
     en=[
-        "Castell Glas, ‘the Green Castle’, is a low castle mound at Maesglas, on the west bank of the river Ebbw in Newport, overlooking the lowest crossing of the river.[[cite:cb25-cadw-glas]] For centuries a fine house stood beside it, called Greenfield, the Cymraeg name turned into English. In 1586 a poet praised it as ‘A goodly seate, a tower, a princely pile’.[[cite:cb25-cadw-glas,cb25-coxe-glas]] Today the mound is all that is left, in a children’s playground on the Maesglas estate.[[cite:cb25-gh-glas]]",
+        "Castell Glas, ‘the Green Castle’, is a low castle mound at Maesglas, on the west bank of the river Ebbw in Newport, overlooking the lowest crossing of the river.[[cite:cb25-cadw-glas]] For centuries a fine house stood beside it, called Greenfield, the Cymraeg name turned into English. In 1586 a poet praised it as ‘A goodly seate, a tower, a princely pile’.[[cite:cb25-cadw-glas,cb25-coxe-glas]] Today the mound is all that is left, beside a children’s playground on the Maesglas estate.[[cite:cb25-gh-glas]]",
         "|| Stands | Maesglas, Newport, on the west bank of the Ebbw[[cite:cb25-cadw-glas]]",
         "|| Medieval manor | Ebboth, in the lordship of Gwynllŵg[[cite:cb25-cadw-glas]]",
         "|| Praised | 1586, by Thomas Churchyard[[cite:cb25-cadw-glas,cb25-coxe-glas]]",
@@ -831,7 +831,7 @@ LONG["castell-glas"] = dict(
         "-> castles.html | The castles of Wales",
     ],
     cy=[
-        "Twmpath castell isel ym Maesglas, ar lan orllewinol afon Ebwy yng Nghasnewydd, yn edrych dros groesfan isaf yr afon, yw Castell Glas.[[cite:cb25-cadw-glas]] Am ganrifoedd safai tŷ hardd wrth ei ymyl o’r enw Greenfield, sef yr enw Cymraeg wedi’i droi i’r Saesneg. Yn 1586 canmolodd bardd ef fel ‘A goodly seate, a tower, a princely pile’.[[cite:cb25-cadw-glas,cb25-coxe-glas]] Heddiw dim ond y twmpath sydd ar ôl, mewn maes chwarae i blant ar ystad Maesglas.[[cite:cb25-gh-glas]]",
+        "Twmpath castell isel ym Maesglas, ar lan orllewinol afon Ebwy yng Nghasnewydd, yn edrych dros groesfan isaf yr afon, yw Castell Glas.[[cite:cb25-cadw-glas]] Am ganrifoedd safai tŷ hardd wrth ei ymyl o’r enw Greenfield, sef yr enw Cymraeg wedi’i droi i’r Saesneg. Yn 1586 canmolodd bardd ef fel ‘A goodly seate, a tower, a princely pile’.[[cite:cb25-cadw-glas,cb25-coxe-glas]] Heddiw dim ond y twmpath sydd ar ôl, wrth ymyl maes chwarae i blant ar ystad Maesglas.[[cite:cb25-gh-glas]]",
         "|| Saif | Maesglas, Casnewydd, ar lan orllewinol afon Ebwy[[cite:cb25-cadw-glas]]",
         "|| Maenor ganoloesol | Ebboth, yn arglwyddiaeth Gwynllŵg[[cite:cb25-cadw-glas]]",
         "|| Canmolwyd | 1586, gan Thomas Churchyard[[cite:cb25-cadw-glas,cb25-coxe-glas]]",

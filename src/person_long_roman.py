@@ -376,7 +376,7 @@ LONG["coel-hen"] = dict(
         "|| Fe’i cofir yn | Kyle yn Swydd Ayr, a thwmpath yn Coilsfield",
         "## Yr Amddiffynnydd",
         "Mae’r tair fersiwn gynharaf o’i ach yn ei alw’n Coel Hen fab Godebog, ac mae rhai diweddarach yn gwneud Godebog yn ail enw iddo ef ei hun. Epithet Brythonaidd yw Godebog, Guotepauc yn yr hen orgraff, a gyfieithodd yr ysgolhaig Idris Foster yn ‘cysgodwr, amddiffynnwr’, ac mae Gododdin Aneirin yn sôn am ryfelwyr a amddiffynnai eu tir rhag ‘meibion Godebawc’.[[cite:g62-wcd-coel]]",
-        "## Pennaeth Rhufeinig olaf y gogledd?",
+        "## Cadlywydd Rhufeinig olaf y gogledd?",
         "Mae ei ddisgynyddion yn dangos ei fod yn dywysog mawr yn y Gogledd, yn llywodraethu’r Brythoniaid yno wrth i rym Rhufain gilio, ac mae’r achau’n awgrymu iddo gael ei eni tua’r flwyddyn 370. Yn ôl un ach roedd ei wraig yn wyres i Eudaf Hen, tad Elen, a’i blant oedd Ceneu, Garbanion, Dyfrwr a merch, Gwawl.[[cite:g62-wcd-coel]]",
         "## Cyndad yr Hen Ogledd",
         "Cymaint oedd ei fri fel yr hawliodd llawer o dai brenhinol y gogledd eu bod yn disgyn ohono. Ym Monedd Gwŷr y Gogledd, mae ei linach yn rhedeg drwy ei fab Ceneu at Urien Rheged, arglwydd Taliesin; at y brodyr Gwrgi a Pheredur; ac at Glydno Eiddin o Gaeredin; ac roedd Gwallog fab Lleenog o’i hil yntau. Mae’r Bonedd yn cofio ‘tri chant gwaywffon y Coeling’ ochr yn ochr â chleddyfau a thariannau teuluoedd eraill y gogledd.[[cite:ho-bonedd,g62-wcd-coel,g45-lbs-dwywai]]",

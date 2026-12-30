@@ -790,7 +790,13 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var q = /^#(ev-\d+|era-(\w+))$/.exec(location.hash);
     /* #era-<id> shows that age with its heading at the top. The heading is in the page from the start now (build.py), so the
        browser's own jump to it comes before this and no longer after: scroll to it here (Ifan, 18 Dec 2026) */
-    if (q && HAS_TL) { if (q[2] && ERA[q[2]]) { setTlEra(q[2]); } else if (tlEra !== "all") setTlEra("all"); setTimeout(function () { var h = document.getElementById(q[1]); if (q[2]) { if (h) h.scrollIntoView(); else window.scrollTo(0, 0); } else goTo(h, "center"); }, 60); }
+    if (q && HAS_TL) {
+      /* the list keeps every event, as a tap on the ages bar does: filtering it to the one age threw away and drew the rows again,
+         and the page jumped after the visitor had begun reading (audit, 29 Dec 2026). The jump is made only if the browser has not made it. */
+      if (tlEra !== "all" || (q[2] && tlTopic)) { tlTopic = q[2] ? "" : tlTopic; setTlEra("all"); }
+      if (q[2]) agesMark(q[2]);
+      setTimeout(function () { var h = document.getElementById(q[1]); if (!q[2]) { goTo(h, "center"); return; } if (h && Math.abs(h.getBoundingClientRect().top - (parseFloat(getComputedStyle(h).scrollMarginTop) || 0)) > 40) h.scrollIntoView(); }, 0);
+    }
     var p = /^#lle-([\w-]+)/.exec(location.hash); if (p && PLACE[p[1]]) { setMode("sites"); selectPlace(p[1]); setTimeout(function () { goTo($("#map")); }, 50); }
   }
   window.addEventListener("hashchange", route);

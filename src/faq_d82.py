@@ -194,7 +194,7 @@ FAQ = {
         ('Who were the sons of Cunobelinus?',
          'His son Adminius went over to the Romans in the days of Caligula. When the Romans came in AD 43 Cunobelinus was dead, and their general Plautius had to fight first his son Caratacus, Caradog, and then his son Togodumnus.',
          'Pwy oedd meibion Cunobelinus?',
-         'Aeth ei fab Adminius drosodd at y Rhufeiniaid yn nyddiau Caligula. Pan ddaeth y Rhufeiniaid yn 43 OC roedd Cunobelinus wedi marw, a bu’n rhaid i’w cadfridog Plautius ymladd yn gyntaf ei fab Caradog, ac yna ei fab Togodumnus.'),
+         'Aeth ei fab Adminius drosodd at y Rhufeiniaid yn nyddiau Caligula. Pan ddaeth y Rhufeiniaid yn 43 OC roedd Cunobelinus wedi marw, a bu’n rhaid i’w cadfridog Plautius ymladd yn gyntaf â’i fab Caradog ac yna â’i fab Togodumnus.'),
         ('What did Britain trade in his reign?',
          'His reign was a time of wealth and trade: he brought in wine, fine metalwork and pottery from the Roman empire in exchange for British goods. Strabo listed what Britain sent out: grain, cattle, gold, silver and iron, hides and hunting dogs.',
          'Beth a fasnachai Prydain yn ystod ei deyrnasiad?',

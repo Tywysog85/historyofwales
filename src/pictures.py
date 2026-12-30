@@ -429,6 +429,7 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Dylife from Penycrocbren - geograph.org.uk - 2470720.jpg": ("David Purchase", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Dylife and its old lead workings, seen from Penycrocbren, the hill of the Roman fortlet and the gibbet", "Dylife a’i hen weithfeydd plwm, o Benycrocbren, bryn y gaer Rufeinig fach a’r grocbren"),
     "GVT waiting room at Pontfadog - geograph.org.uk - 1307484.jpg": ("Richard Green", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The Glyn Valley Tramway waiting room of 1893 at Pontfadog, restored by the Glyn Valley Tramway Group", "Ystafell aros Tramffordd Dyffryn Glyn o 1893 ym Mhontfadog, wedi’i hadfer gan y Glyn Valley Tramway Group"),
     "Limestone cliffs, Loggerheads - geograph.org.uk - 35455.jpg": ("David Medcalf", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "Limestone cliffs above the gorge of the river Alyn in Loggerheads Country Park, near Mold, where the Leete was cut for the Mold Mines in 1824", "Clogwyni calchfaen uwchben ceunant afon Alun ym Mharc Gwledig Loggerheads, ger yr Wyddgrug, lle torrwyd y Leete i Fwynfeydd yr Wyddgrug yn 1824"),
     "Mabinogion_-_Peredur_and_the_bloody_spear.jpg": ("S. Williams", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -1314,8 +1315,10 @@ def _bi(en, cy):
     return f'<span class="l-en" lang="en">{en}</span><span class="l-cy" lang="cy">{cy}</span>'
 
 
-def credit(ref):
+def credit(ref, own=None):
     p = _parse(ref)
+    if own:
+        p["en"], p["cy"] = own
     who = _esc(p["by"]) if p["by"] else ""
     lic = f'<a href="{_esc(p["licu"])}" target="_blank" rel="noopener license">{_esc(p["lic"])}</a>' if p["lic"] else ""
     bits = ", ".join(x for x in (who, lic) if x)
@@ -1324,8 +1327,10 @@ def credit(ref):
             f'{" · " + bits if bits else ""} · <a href="{COMMONS}File:{_q(p["file"].replace(" ", "_"), safe="")}" target="_blank" rel="noopener">Wikimedia Commons</a></p>')
 
 
-def hero_img(ref, frame=False):
+def hero_img(ref, frame=False, own=None):
     p = _parse(ref)
+    if own:
+        p["en"], p["cy"] = own
     real = SH.size(p["src"])
     if real:
         p["w"], p["h"] = real
@@ -1367,6 +1372,13 @@ _ART = re.compile(r'<div class="hero-art">.*?</svg></div>', re.S)
 _ILL = re.compile(r'<svg class="ill"[^>]*>.*?</svg>', re.S)
 
 
+# A picture shared by two pages can carry its own caption on one of them: page: (English, Cymraeg)
+CAPTION = {
+    "story-first-post-bus-llanidloes.html": ("The Old Market Hall in Llanidloes, the town where Britain’s Post Bus service began on 20 February 1967",
+                                             "Yr Hen Neuadd Farchnad yn Llanidloes, y dref lle dechreuodd gwasanaeth Bws Post Prydain ar 20 Chwefror 1967"),
+}
+
+
 def dress(path, era, html):
     """Put the page's picture at the top of the page, in place of the drawn scene, with its credit."""
     m = _HDR.search(html)
@@ -1388,7 +1400,8 @@ def dress(path, era, html):
     if not ref:
         MISSING.append(path)
         return html
-    pic = hero_img(ref, frame=framed(path, ref))
+    cred = credit(ref, CAPTION.get(path))
+    pic = hero_img(ref, frame=framed(path, ref), own=CAPTION.get(path))
     pic, cut, frame = pic.partition('<img class="hero-frame')
     frame = cut + frame
     pic = f'<div class="hero-art{" framed" if frame else ""}">{pic}</div>'
@@ -1400,9 +1413,9 @@ def dress(path, era, html):
     k = seg.rfind("</div>")
     if frame:   # the picture stands beside the words with its details straight under it (Ifan, 22 December 2026)
         w = seg.index('<div class="wrap">') + len('<div class="wrap">')
-        seg = f'{seg[:w]}<div class="hero-words">{seg[w:k]}</div><div class="hero-fig">{frame}{credit(ref)}</div>{seg[k:]}'
+        seg = f'{seg[:w]}<div class="hero-words">{seg[w:k]}</div><div class="hero-fig">{frame}{cred}</div>{seg[k:]}'
     else:
-        seg = seg[:k] + credit(ref) + seg[k:]
+        seg = seg[:k] + cred + seg[k:]
     return html[:m.start()] + seg + html[end:]
 
 
@@ -1994,6 +2007,8 @@ PAGE["person-non-evans.html"] = "c:Pontarddulais, St Teilo Street - geograph.org
 EXTRA["Pont Calzaghe, Newbridge - geograph.org.uk - 6788361.jpg"] = ("M J Roscoe", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
     "Newbridge in the Ebbw valley, home of the club where John Dawes began his first-class career", "Trecelyn yng Nghwm Ebwy, cartref y clwb lle dechreuodd John Dawes ei yrfa dosbarth cyntaf")
 PAGE["person-john-dawes.html"] = "c:Pont Calzaghe, Newbridge - geograph.org.uk - 6788361.jpg@50% 50%"
+EXTRA["Dominic Dale at Snooker German Masters (Martin Rulsch) 2014-01-30 05.jpg"] = ("Martin Rulsch", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "Dominic Dale at the German Masters in Berlin, January 2014, the season he won the Snooker Shoot Out and reached the Crucible quarter-finals for the second time", "Dominic Dale yn y German Masters yn Berlin, Ionawr 2014, y tymor yr enillodd y Shoot Out Snwcer a chyrraedd rownd go-gynderfynol y Crucible am yr eildro")
+PAGE["person-dominic-dale.html"] = "c:Dominic Dale at Snooker German Masters (Martin Rulsch) 2014-01-30 05.jpg@50% 25%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
@@ -2164,3 +2179,13 @@ EXTRA.update({
         "Sir William ap Thomas and Gwladys ferch Dafydd Gam, the star of Abergavenny, on their tomb in St Mary’s Priory Church", "Syr Wiliam ap Thomas a Gwladys ferch Dafydd Gam, seren y Fenni, ar eu bedd yn Eglwys Priordy’r Santes Fair"),
 })
 PAGE["place-abergavenny-priory.html"] = "c:Abergavenny, St. Mary's Priory Church, Sir William ap Thomas (d.1446) and his wife, Gwladys memorial - geograph.org.uk - 7056808.jpg"
+
+# Abbeys night 7 (30 Dec 2026): Usk Priory and Monmouth Priory (src/place_long_cathedral_<id>.py)
+EXTRA.update({
+    "Usk Priory Church, from the Castle.jpg": ("WelshDave", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+        "The priory church of St Mary at Usk, seen from the castle", "Eglwys priordy’r Santes Fair ym Mrynbuga, o’r castell"),
+    "Geoffrey of Monmouth, Historia regum Britanniae, dedication.jpg": ("Unknown medieval scribe", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+        "The opening of the History of the Kings of Britain by Geoffrey of Monmouth, the town's most famous son, in a manuscript now at Bern", "Dechrau Hanes Brenhinoedd Prydain gan Sieffre o Fynwy, mab enwocaf y dref, mewn llawysgrif sydd yn awr yn Bern"),
+})
+PAGE["place-usk-priory.html"] = "c:Usk Priory Church, from the Castle.jpg"
+PAGE["place-monmouth-priory.html"] = "c:Geoffrey of Monmouth, Historia regum Britanniae, dedication.jpg@50% 30%"

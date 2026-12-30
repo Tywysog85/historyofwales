@@ -25,7 +25,7 @@ FAQ = {
         ("Why is Ron Davies called the architect of devolution?",
          "As Secretary of State for Wales from May 1997 he led the Yes campaign in the referendum of 18 September 1997 and steered the Government of Wales Act through Parliament. It became law on 31 July 1998 and set up the National Assembly for Wales, Cynulliad Cenedlaethol Cymru.",
          "Pam y gelwir Ron Davies yn bensaer datganoli?",
-         "Fel Ysgrifennydd Gwladol Cymru o fis Mai 1997 arweiniodd ymgyrch Ie yn refferendwm 18 Medi 1997 a llywio Deddf Llywodraeth Cymru drwy’r Senedd. Daeth yn gyfraith ar 31 Gorffennaf 1998 a sefydlu Cynulliad Cenedlaethol Cymru."),
+         "Fel Ysgrifennydd Gwladol Cymru o fis Mai 1997 arweiniodd ymgyrch Ie yn refferendwm 18 Medi 1997 a llywiodd Ddeddf Llywodraeth Cymru drwy’r Senedd. Daeth yn gyfraith ar 31 Gorffennaf 1998 a sefydlu Cynulliad Cenedlaethol Cymru."),
         ("How close was the 1997 referendum?",
          "Yes won with 50.3 per cent of those who voted, a margin of 6,721 votes out of more than 1.1 million, on a turnout of just over 50 per cent. The strongest Yes votes came in Gwynedd and Carmarthenshire.",
          "Pa mor agos oedd refferendwm 1997?",

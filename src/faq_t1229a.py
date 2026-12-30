@@ -6,7 +6,7 @@ FAQ = {
         ("What does the name Risca mean?",
          "The Cymraeg name is Rhisga, written Ryseley in the 1600s and Rhysga in the 1700s. In 1887 T. Morgan gave the explanations known in his day, rhisg, ‘bark’, yr hesg-gae, ‘the sedgy field’, and is-y-cae, ‘below the field’, and added his own, Isca, the Latin name of the Usk.",
          "Beth yw ystyr yr enw Rhisga?",
-         "Ysgrifennid yr enw yn Ryseley yn yr 1600au ac yn Rhysga yn yr 1700au. Yn 1887 rhoddodd T. Morgan yr esboniadau a adwaenid yn ei ddydd, rhisg, rhisgl y coed, yr hesg-gae, y cae hesg, ac is-y-cae, islaw’r cae, ac ychwanegu ei esboniad ei hun, Isca, enw Lladin yr Wysg."),
+         "Ysgrifennid yr enw yn Ryseley yn yr 1600au ac yn Rhysga yn yr 1700au. Yn 1887 rhoddodd T. Morgan yr esboniadau a adwaenid yn ei ddydd, rhisg, rhisgl y coed, yr hesg-gae, y cae hesg, ac is-y-cae, islaw’r cae, Ychwanegodd ei esboniad ei hun: Isca, enw Lladin afon Wysg."),
         ("What happened at the Black Vein Colliery in 1860?",
          "On 1 December 1860 an explosion at the Black Vein Colliery, Risca, killed 142 men and boys. Twelve who could not be identified were buried together on the mountainside above the town, and the owner John Russell sold his home at Piercefield to make a fund for the families.",
          "Beth ddigwyddodd yng Nglofa’r Black Vein yn 1860?",

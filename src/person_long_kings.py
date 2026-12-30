@@ -115,7 +115,7 @@ CITES["pk-cyngen-dwb"] = dwb("cyngen", "Cyngen (died 855), prince", "John Edward
 LONG["cyngen"] = dict(
     en=[
         "Cyngen ap Cadell was king of Powys for nearly fifty years, from 808 until he died on pilgrimage in Rome in 854 or 855. He was the last king of the ancient line of Powys, the line of Brochwel Ysgithrog, and he raised the Pillar of Eliseg near Llangollen, a cross of the greatest significance and unusually fully inscribed, in honour of his great-grandfather Elisedd.[[cite:pk-cyngen-dwb,g50-lloyd1-powys,g10-cadw-eliseg]]",
-        "|| When | King 808 to 854",
+        "|| When | King from 808 to 854 or 855",
         "|| Kingdom | Powys",
         "|| Father | Cadell ap Brochfael",
         "|| Sister | Nest, mother of Rhodri Mawr",
@@ -133,7 +133,7 @@ LONG["cyngen"] = dict(
     ],
     cy=[
         "Roedd Cyngen ap Cadell yn frenin Powys am bron i hanner can mlynedd, o 808 nes iddo farw ar bererindod yn Rhufain yn 854 neu 855. Ef oedd brenin olaf hen linach Powys, llinach Brochwel Ysgithrog, a chododd Biler Eliseg ger Llangollen, croes o’r arwyddocâd mwyaf ac arni arysgrif anarferol o lawn, er anrhydedd i’w hen daid Elisedd.[[cite:pk-cyngen-dwb,g50-lloyd1-powys,g10-cadw-eliseg]]",
-        "|| Pryd | Brenin 808 i 854",
+        "|| Pryd | Brenin o 808 hyd 854 neu 855",
         "|| Teyrnas | Powys",
         "|| Ei dad | Cadell ap Brochfael",
         "|| Ei chwaer | Nest, mam Rhodri Mawr",

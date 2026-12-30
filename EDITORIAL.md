@@ -62,9 +62,20 @@ Every long read ends with a short list of further reading and references (`src/r
 - Cite only works that really exist, with the right author, title, publisher and year. Never invent one; if a detail can't be checked, leave it out.
 - Give the title as published, even when it uses a word the site avoids (for example "The Atlantic Celts"). The note in our own words follows the site's rules.
 
+## Pages read like a book, never broken up
+
+Ifan, 29 December 2026: "i dont want pages broken up so much", "fix this page and all other pages like this. i dont want to see it again in the future", "make sure the better layout applies to future pages too". On every page, new or grown, in English and Cymraeg:
+
+- **Full paragraphs**, usually 70 to 140 words, each carrying its thought through. Never a run of one- and two-sentence ones.
+- **Full sections.** A heading needs a real chapter under it, 150 words or more. Join thin sections under one heading.
+- **Few set-apart quotes** ("> " lines): two or three on a page, never two close together. Put the others inside the paragraph, in quotation marks, with the speaker's name.
+- **One source mark for a run of sentences** from the same source, at the end of the run: `[[cite:a,b]]`. Every claim keeps its source. (On a page already live keep the marks it has: the build counts them.)
+
+The layout is shared, so every page gets it by itself: `src/flow.py` joins short neighbouring paragraphs, and `src/flow.css` keeps sources to a small § and quotes to the size of the text. The build stops on a new or grown page that is still written in scraps.
+
 ## Sources beside the claims
 
-Ifan asked on 12 November 2026 for the source to sit right beside the claim it supports, not only in the list at the bottom. A small chip with a § (for example "§ Antiquity, 2019 +2") follows the sentence; tap it and a card shows each source, who wrote it, what it shows, and a link. How to add one is at the top of `src/cites.py`.
+Ifan asked on 12 November 2026 for the source to sit right beside the claim it supports, not only in the list at the bottom. A small raised § follows the sentence (the source's name showed there too until 29 December 2026, when Ifan had it taken out because it broke up the reading); tap it and a card shows each source, who wrote it, what it shows, and a link. How to add one is at the top of `src/cites.py`.
 
 - Start with what the site features and what readers will question: the facts on the home page, superlatives ("largest", "first", "oldest") and traditional stories.
 - Give the claim's own evidence where there is any: the archaeological paper, the museum or archive that holds the find, the old text itself. Open and read each source before it goes in.
@@ -108,7 +119,7 @@ Ifan's rule (7 December 2026), for every new page and every page that is grown:
 4. **A modern authority too** (Ifan, 8 December 2026). Besides the writer's own sources, the checker tests every date, figure and "first/only/largest" against at least one modern authority (Coflein, Cadw, the Dictionary of Welsh Biography, the National Library, Museum Wales, Hansard or legislation.gov.uk).
 5. **A reliable source means no change** (Ifan, 8 December 2026). If a reliable source backs what the page says, it stays, even where another source, an outside review or the checker would put it differently.
 6. **A full read-through** (Ifan, 21 December 2026). After the facts, the checker reads the whole page, English and Cymraeg, from start to finish as a reader would, and fixes repeated lines, wording that makes no sense, belittling words (such as "chieftains" for princes), empty dramatic lines, and anything that clashes with the site's own story (Llywelyn betrayed near Builth, Arthur, Brutus, Iolo). This applies to every new or grown page before merge and to every page the nightly recheck covers. Brief: `/mnt/project-files/fact-check/checker-brief.md`, "Full read-through".
-7. **Outside audits** (15 December 2026; whole site, 50 page pairs a run from 23 December). Ifan's weekly outside-audit prompt is `/mnt/project-files/audit-prompt/master-weekly-audit-prompt-2026-12-28.txt`; every new choice he makes on an audit item goes into its PREVIOUS EDITORIAL DECISIONS list, so it is never raised again.
+7. **Outside audits** (15 December 2026; whole site, 50 page pairs a run from 23 December). Ifan's weekly outside-audit prompt is `/mnt/project-files/audit-prompt/master-weekly-audit-prompt-2026-12-29.txt`; every new choice he makes on an audit item goes into its PREVIOUS EDITORIAL DECISIONS list, so it is never raised again.
 
 The checker fixes wrong facts. It never adds doubt: no "historians debate", "legend has it" or two-sided tables, and every rule above (Arthur and Brutus, Iolo, the Cymry, Llywelyn's death) still holds.
 

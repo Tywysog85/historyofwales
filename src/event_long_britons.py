@@ -951,7 +951,7 @@ LONG["The peoples of Wales"] = dict(
         "These peoples were Britons. Their language was Brittonic, the language of the ancient Britons, from which Cymraeg grew, and their hillforts, their farms and their holy places are all over Wales to this day. When Rome left, kingdoms rose in their lands, and the land of the Demetae became Dyfed. The Cymry are their children.",
     ],
     cy=[
-        "Ddwy fil o flynyddoedd yn ôl Cymru oedd gwlad pedair o bobloedd mawr y Brythoniaid. Yn y de-ddwyrain (Gwent a Morgannwg) trigai’r Silwriaid, ym mynyddoedd canolbarth a gogledd Cymru yr Ordofigiaid, yn y de-orllewin y Demetiaid, ac yn y gogledd-ddwyrain y Decangli. Gwyddom eu henwau oherwydd i awduron Rhufain eu cofnodi, ac am fod rhai ohonynt yn dal wedi’u hysgrifennu yn y tir.[[cite:g31-lloyd-tribes]]",
+        "Ddwy fil o flynyddoedd yn ôl Cymru oedd gwlad pedair o bobloedd mawr y Brythoniaid. Yn y de-ddwyrain (Gwent a Morgannwg) trigai’r Silwriaid, ym mynyddoedd canolbarth a gogledd Cymru yr Ordofigiaid, yn y de-orllewin y Demetiaid, ac yn y gogledd-ddwyrain y Decangli. Mae eu henwau’n hysbys oherwydd i awduron Rhufain eu cofnodi, ac am fod rhai ohonynt yn dal wedi’u hysgrifennu yn y tir.[[cite:g31-lloyd-tribes]]",
         "|| Y Silwriaid | Y de-ddwyrain: Gwent a Morgannwg",
         "|| Yr Ordofigiaid | Y gogledd-orllewin a chanol Cymru",
         "|| Y Demetiaid | Y de-orllewin: y wlad a ddaeth yn Ddyfed",
@@ -965,7 +965,7 @@ LONG["The peoples of Wales"] = dict(
         "## Yr Ordofigiaid",
         "Daliai’r Ordofigiaid fynyddoedd canolbarth a gogledd Cymru. Daw eu henw, meddai J. E. Lloyd, o hen wreiddyn sy’n golygu gordd neu forthwyl: gwŷr y morthwyl oeddent. Gwnaeth Caradog ei safiad olaf yn eu gwlad, ac yn y 70au OC dinistriasant sgwadron o wŷr meirch Rhufain, fel y bu’n rhaid i’r llywodraethwr Agricola orymdeithio yn eu herbyn i fyny i’r bryniau ac yna croesi i Fôn.[[cite:g31-lloyd-tribes,ro-annals12,ro-agricola]]",
         "## Y Demetiaid a’r Decangli",
-        "Trigai’r Demetiaid yn y de-orllewin pell, ac mae eu henw’n fyw o hyd: daeth gwlad y Demetiaid yn Ddyfed. Daliai’r Decangli y gogledd-ddwyrain, gwlad o blwm, a stampiwyd eu henw ar y moch plwm a ddaeth oddi yno dan Rufain. Roedd eu plwm yn cael ei gloddio o fewn ychydig flynyddoedd i sefydlu Caer, tra ymladdai’r Ordofigiaid a’r Silwriaid ymlaen.[[cite:g31-lloyd-tribes]]",
+        "Trigai’r Demetiaid yn y de-orllewin pell, ac mae eu henw’n fyw o hyd: daeth gwlad y Demetiaid yn Ddyfed. Daliai’r Decangli y gogledd-ddwyrain, gwlad o blwm, a stampiwyd eu henw ar y moch plwm a ddaeth oddi yno dan Rufain. Roedd eu plwm yn cael ei gloddio o fewn ychydig flynyddoedd i sefydlu Caer, tra daliai’r Ordofigiaid a’r Silwriaid ati i ymladd.[[cite:g31-lloyd-tribes]]",
         "## Cyndadau’r Cymry",
         "Brythoniaid oedd y bobloedd hyn. Eu hiaith oedd y Frythoneg y tyfodd y Gymraeg ohoni, ac mae eu bryngaerau, eu ffermydd a’u lleoedd sanctaidd ledled Cymru hyd heddiw. Pan ymadawodd Rhufain, cododd teyrnasoedd yn eu tiroedd, a daeth gwlad y Demetiaid yn Ddyfed. Eu plant hwy yw’r Cymry.",
     ],

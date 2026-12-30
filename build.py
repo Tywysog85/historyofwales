@@ -29,6 +29,8 @@ import pounds_rule as POUNDS  # noqa: E402  (pounds, never dollars, for money: s
 POUNDS.check(ROOT)  # stops at once if a dollar sign before a number has crept into page text
 import feelings_rule as FEEL  # noqa: E402  (no feelings in the site's own voice, Ifan 8 Dec 2026: src/feelings_rule.py)
 FEEL.warn(ROOT)  # warns only: lines where 'I' says how I feel
+import leftover_rule  # noqa: E402
+leftover_rule.check(ROOT)  # stops: an editor's instruction left in the text (audit, 29 Dec 2026)
 import acts_date_rule as ACTSD  # noqa: E402  (Laws in Wales Acts dated 1535 and 1542: src/acts_date_rule.py, Ifan 7 Dec 2026)
 ACTSD.check(ROOT)
 import wide_text_rule as WIDE  # noqa: E402  (PC reading text widens with the browser, Ifan 1 Dec 2026: src/wide_text_rule.py)
@@ -1977,7 +1979,7 @@ def same_time_section(p):
     row = same_time(p)
     if not row:
         return ""
-    lead = bi(f"In order of birth, with {p[3]} among them.", f"Yn nhrefn eu geni, gyda {_llaes(p[4])} yn eu plith.")
+    lead = bi(f"In order of birth, with {p[3]} among them.", f"Yn nhrefn eu geni, {"gydag" if p[4][:1] in "AEIOUWYÂÊÎÔÛŴŶ" else "gyda"} {_llaes(p[4])} yn eu plith.")
     return section(f'<div class="same-time"><p class="st-lead">{lead}</p><div class="st-row">{"".join(time_chip(x, x[0] == p[0]) for x in row)}</div></div>',
                    "Lived at the same time", "Yn fyw yr un pryd")
 
@@ -2696,11 +2698,11 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "first-home", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith", "empress-helen-true-cross", "linus-son-of-caradog", "british-church-said-no", "brecon-priory-monasteries", "royal-college-of-the-christians"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid", "llywelyn-and-the-conquest", "brycheiniog-holds-on", "moated-manor-sites", "teulu-and-llu", "fields-hafod-and-hendre", "welsh-in-flanders-1297", "history-of-gruffudd-ap-cynan", "morgan-norman-era", "welsh-medieval-towns", "chronicler-of-cwmhir", "welsh-art-of-war", "origins-of-hay"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "cad-goddeu", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "the-leek", "the-daffodil", "the-welsh-harp", "lovespoons", "mari-lwyd", "welsh-costume", "male-voice-choirs", "the-carol-at-caerwys", "calennig", "the-awen", "iolo", "was-iolo-a-forger", "coelbren", "peniarth-28-and-the-four-ancient-books", "topic-music", "trail-song", "gerald-description-of-wales", "brut-chronicles-of-england", "enwogion-cymru-1852", "poets-of-brycheiniog", "crwth-and-pibgorn", "relicks-of-the-welsh-bards", "cambria-triumphans", "four-branches-read-anew", "cymru-fu-eryri-nant-gwrtheyrn", "wynne-history-of-wales", "thirteen-shires-in-verse", "evan-jones-tyn-y-pant", "penillion-and-cerdd-dant"]),
-    ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots", "revolution-1688-william-lloyd"]),
-    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "llandovery-college", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science", "brecknock-abergavenny-canal", "clydach-ironworks", "workhouses-of-wales", "corris-railway", "merthyr-and-dowlais-1849", "truck-system", "b-l-coombes", "lost-railway-stations", "window-tax", "tithe-war", "what-if-wales-kept-its-wealth", "scotch-cattle", "shipwrecks-wreckers-smugglers", "lifeboat-rescues", "tredegar-and-ebbw-1850", "swansea-copper-1850", "brecon-priory-woollen-mill", "gilwern-llanelly-hill", "corris-aberllefenni", "cholera-in-wales"]),
+    ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots", "revolution-1688-william-lloyd", "rowland-gwynne-first-whig"]),
+    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "llandovery-college", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science", "brecknock-abergavenny-canal", "clydach-ironworks", "workhouses-of-wales", "corris-railway", "merthyr-and-dowlais-1849", "truck-system", "b-l-coombes", "lost-railway-stations", "window-tax", "tithe-war", "what-if-wales-kept-its-wealth", "scotch-cattle", "shipwrecks-wreckers-smugglers", "lifeboat-rescues", "tredegar-and-ebbw-1850", "swansea-copper-1850", "brecon-priory-woollen-mill", "gilwern-llanelly-hill", "corris-aberllefenni", "cholera-in-wales", "brynmawr-rubber-factory"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "welsh-presidents", "madog", "pen-gwyn", "david-samwell", "tryweryn", "drowned-valleys", "llanwddyn", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "welsh-at-cassino", "researching-the-war", "topic-abroad", "topic-sport", "long-road-to-the-senedd", "wales-water-and-power", "independence-big-questions", "grand-slam-years-1970s", "gwenllian-morgan", "deiniol-williams", "prisoners-of-war-in-wales", "breconshire-home-front"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "welsh-surnames", "tolkien-and-cymraeg", "lost-letters", "welsh-dictionaries", "welsh-and-hebrew", "nation-of-readers", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "town-place-name-map", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites", "cymraeg-in-breconshire", "cymraeg-and-sanskrit"]),
-    ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "traditional-welsh-food", "welsh-recipes", "goose-blood-tart", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches", "vaulted-halls-pembrokeshire", "timber-houses-powys", "snowdonia-house", "great-forest-of-brecknock", "farmsteads-of-bannau-brycheiniog", "adelina-patti-craig-y-nos", "remedies-oxymel", "remedies-wounds", "remedies-bites-and-burns", "remedies-eyes", "remedies-ears-teeth-and-throat", "remedies-head-and-sleep", "remedies-chest-and-heart", "remedies-stomach-and-bowels", "remedies-liver-kidneys-and-stone", "remedies-fevers-agues-and-plague", "remedies-skin-hair-and-sores", "remedies-joints-gout-and-cramp", "william-ouseley-crickhowell", "penderyn-rectors"]),
+    ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "traditional-welsh-food", "welsh-recipes", "goose-blood-tart", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches", "vaulted-halls-pembrokeshire", "timber-houses-powys", "snowdonia-house", "great-forest-of-brecknock", "farmsteads-of-bannau-brycheiniog", "adelina-patti-craig-y-nos", "remedies-oxymel", "remedies-wounds", "remedies-bites-and-burns", "remedies-eyes", "remedies-ears-teeth-and-throat", "remedies-head-and-sleep", "remedies-chest-and-heart", "remedies-stomach-and-bowels", "remedies-liver-kidneys-and-stone", "remedies-fevers-agues-and-plague", "remedies-skin-hair-and-sores", "remedies-joints-gout-and-cramp", "remedies-mothers-birth-and-children", "remedies-herbs-of-the-physicians", "william-ouseley-crickhowell", "penderyn-rectors", "buffalo-bill-builth-wells"]),
 ]
 import defenders as _DFS  # the more defenders of the old records (src/defenders.py WIRE) go on their shelf
 for _k, _w in _DFS.WIRE.items():
@@ -6792,7 +6794,7 @@ index_head = re.sub(r"<title>.*?</title>\n", "", index_head, count=1)
 index_head = re.sub(r'<meta name="description"[^>]*>\n', "", index_head, count=1)
 _bare_head = index_head
 index_head = (head_tags("History of Wales: Welsh history from the first people to today",
-                        "The history of Wales in full from the first people to today: over 8,000 pages in English and Cymraeg, told from the original records with sources.",
+                        "The history of Wales in full from the first people to today: over 9,000 pages in English and Cymraeg, told from the original records with sources.",
                         "", "website", card_for("index.html", "Cymru", "")) + SEO.ld_script(SEO.home_ld(BASE_URL)) + "\n" + index_head)
 _body_filled = (body.replace("__WALES__", geo["outline"]).replace("__WELSHV__", str(WELSH_JS_VER)).replace("__PNV__", PN_VER)
                 .replace("__DATA__", json.dumps(DATA, ensure_ascii=False, separators=(",", ":")))
@@ -7379,7 +7381,7 @@ def castles_page():
     legend = "".join(f'<li style="--gc:{g["col"]}"><i></i><span>{bi(g["en"], g["cy"])}</span><small>{bi(g["sumEn"], g["sumCy"])}</small></li>' for g in CS.GROUPS)
     tool = (f'<div class="cm-tools">'
             f'<div class="cm-search"><label class="sr-only" for="cm-q">{bi("Find a castle", "Chwilio am gastell")}</label>'
-            f'<input id="cm-q" type="search" autocomplete="off" placeholder="Find a castle…" data-ph-cy="Chwilio am gastell…" data-ph-en="Find a castle…">'
+            f'<input id="cm-q" type="search" autocomplete="off" placeholder="Find a castle…‖Chwilio am gastell…" data-ph-cy="Chwilio am gastell…" data-ph-en="Find a castle…">'
             f'<ul id="cm-res" class="cm-res" role="listbox" hidden></ul></div>'
             f'<div class="cm-btns"><button type="button" class="btn" id="cm-near">{bi("Castles near me", "Cestyll yn agos ataf")}</button>'
             f'<button type="button" class="btn ghost" id="cm-rand">{bi("Surprise me", "Synnwch fi")}</button></div>'
@@ -8079,6 +8081,7 @@ style += VS.CSS
 style += RP.REF_CSS + RP.TOWN_CSS + RP.BATTLE_CSS + RP.DOC_CSS + RP.TOPIC_CSS + RP.MAP_CSS
 style += read("a11y.css")  # 44 px tap targets on phones, the skip link (src/a11y.css); kept last so it wins
 style += read("reading.css")  # bigger phone buttons (src/reading.css, 30 Nov 2026; the ivory page was tried and taken off the same day, Ifan)
+style += read("flow.css")  # sources as a small raised mark, quotes the size of the text (Ifan, 29 Dec 2026: src/flow.css)
 style += read("wide_text.css")  # PC text and fact tables widen with the browser; must stay LAST (Ifan, 1 Dec 2026: src/wide_text_rule.py)
 
 
@@ -8335,6 +8338,8 @@ def main():
         print("\n".join("  " + h for h in hidden[:200]))
         if os.environ.get("ALLOW_HIDDEN_PAGES") != "1":
             sys.exit(1)
+    import flow as FLOW   # pages read like a book: short neighbouring paragraphs become one (src/flow.py, Ifan 29 Dec 2026); after the sitemap, so no page's "Last updated" date moves
+    files = {name: FLOW.join(text) if isinstance(text, str) and name.endswith(".html") and FLOW.wanted(name) else text for name, text in files.items()}
     for name, text in files.items():
         write(os.path.join(out, name), text)
     for name, text in shared_files.items():
@@ -8474,6 +8479,7 @@ def main():
     SCHK.restamp(out)  # the ?v= of the scripts the build makes, from their finished text (src/site_checks.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
     import keep_info as KEEP; keep_save = KEEP.check(out, defer=True)  # no page loses words, poem lines, quotes, references, citations, pictures or credits against src/page_keep.tsv (src/keep_info.py, Ifan 18 Dec 2026)
+    FLOW.check(out)  # no new or grown page is written in scraps (src/flow.py, Ifan 29 Dec 2026)
     AUDIT.check(out)  # the 5 Dec 2026 audit's checks: A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years, long reads, Cymraeg pairs (src/audit_checks.py)
     SRCCHK.leftover(out)
     import release_checks as RELC; RELC.check(out)  # release checks: search marks, promoted pages in search, structured data, section/map links, castle years, print (src/release_checks.py, 7 Dec 2026)

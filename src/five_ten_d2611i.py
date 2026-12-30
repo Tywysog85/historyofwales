@@ -77,7 +77,7 @@ ADD["person:david-edward-hughes"] = dict(
         "!! place-ybala",
         "## What He Left Behind",
         "That simple way of life explains the greatest gift of all, which came only after his death. When he died he left a large sum to hospitals and to scientific bodies.[[cite:pi-deh-dwb,td2611i-graces]] Most of his fortune went to four London hospitals, and further bequests went to scientific institutions to found scholarships and prizes.[[cite:td2611i-eb1911]] The man who had made his instruments from pill-boxes and sealing-wax had saved his wealth to care for the sick of the city where he made his home.",
-        "One of those gifts still bears his name in every year of science: the Hughes Medal of the Royal Society, given for outstanding work in the field of energy.[[cite:g33-rs-hughesmedal]]",
+        "One of those gifts still bears his name: the Hughes Medal of the Royal Society, awarded for outstanding contributions in the field of energy.[[cite:g33-rs-hughesmedal]]",
         "The Electrician had called on the nation to ‘raise a suitable memorial to him now that he is dead’.[[cite:td2611i-electrician]] In 1991 English Heritage put up a blue plaque at 94 Great Portland Street, on the same street where he had walked up and down with his receiver in 1879. It reads: ‘David Edward Hughes 1831–1900 Scientist and inventor of the microphone lived and worked here’.[[cite:td2611i-eh-plaque,f4c-fahie-hughes]] Behind every telephone call made with a carbon microphone, behind the telegraphs of Europe and behind the first signals heard through the air of a London street, stands the son of a Bala family, a music teacher who thought with his hands and gave what he found to the world.[[cite:pi-deh-dwb,td2611i-electrician]]",
     ],
     cy=[
@@ -97,7 +97,7 @@ ADD["person:david-edward-hughes"] = dict(
         "!! place-ybala",
         "## Yr hyn a adawodd ar ei ôl",
         "Mae’r ffordd syml honno o fyw yn egluro’r rhodd fwyaf oll, na ddaeth ond wedi ei farw. Pan fu farw gadawodd swm mawr i ysbytai ac i gyrff gwyddonol.[[cite:pi-deh-dwb,td2611i-graces]] Aeth y rhan fwyaf o’i ffortiwn i bedwar ysbyty yn Llundain, ac aeth cymynroddion eraill i sefydliadau gwyddonol i sefydlu ysgoloriaethau a gwobrau.[[cite:td2611i-eb1911]] Roedd y dyn a wnaeth ei offerynnau o focsys pils a chwyr selio wedi cynilo ei gyfoeth i ofalu am gleifion y ddinas lle gwnaeth ei gartref.",
-        "Mae un o’r rhoddion hynny’n dal i ddwyn ei enw ym mhob blwyddyn o wyddoniaeth: Medal Hughes y Gymdeithas Frenhinol, a roddir am gyfraniadau rhagorol ym maes ynni.[[cite:g33-rs-hughesmedal]]",
+        "Mae un o’r rhoddion hynny’n dal i ddwyn ei enw: Medal Hughes y Gymdeithas Frenhinol, a ddyfernir am gyfraniadau rhagorol ym maes ynni.[[cite:g33-rs-hughesmedal]]",
         "Roedd The Electrician wedi galw ar y genedl i godi cofeb deilwng iddo yn awr ac yntau wedi marw.[[cite:td2611i-electrician]] Yn 1991 cododd English Heritage blac glas yn 94 Great Portland Street, ar yr un stryd lle cerddodd i fyny ac i lawr gyda’i dderbynnydd yn 1879. Mae’n darllen: ‘David Edward Hughes 1831–1900 Scientist and inventor of the microphone lived and worked here’.[[cite:td2611i-eh-plaque,f4c-fahie-hughes]] Y tu ôl i bob galwad ffôn a wnaed â meicroffon carbon, y tu ôl i delegraffau Ewrop a’r tu ôl i’r signalau cyntaf a glywyd drwy aer stryd yn Llundain, saif mab teulu o’r Bala, athro cerdd a feddyliai â’i ddwylo ac a roddodd yr hyn a ganfu i’r byd.[[cite:pi-deh-dwb,td2611i-electrician]]",
     ],
 )

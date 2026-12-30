@@ -217,7 +217,7 @@ WOVEN["event:Dafydd, Prince of Wales"] = _w([
 # ---------------------------------------------------------------- Ron Davies
 WOVEN["person:ron-davies"] = _w([
     ("Ron Davies of Machen is remembered as the architect of devolution. As Secretary of State for Wales he led the Yes campaign of 1997 and steered through Parliament the law that created the National Assembly for Wales.[[cite:g17-bbc-davies-quits,g17-senedd-20quotes]]",
-     "Cofir Ron Davies o Fachen fel pensaer datganoli. Fel Ysgrifennydd Gwladol Cymru arweiniodd ymgyrch Ie 1997 a llywio drwy’r Senedd y gyfraith a greodd Gynulliad Cenedlaethol Cymru.[[cite:g17-bbc-davies-quits,g17-senedd-20quotes]]"),
+     "Cofir Ron Davies o Fachen fel pensaer datganoli. Fel Ysgrifennydd Gwladol Cymru arweiniodd ymgyrch Ie 1997 a llywiodd drwy’r Senedd y gyfraith a greodd Gynulliad Cenedlaethol Cymru.[[cite:g17-bbc-davies-quits,g17-senedd-20quotes]]"),
     ("|| Born | 1946, Machen[[cite:g59-bbc-rdavies-1998,g59-bbc-rdavies-2002]]", "|| Ganed | 1946, Machen[[cite:g59-bbc-rdavies-1998,g59-bbc-rdavies-2002]]"),
     ("|| Offices | MP for Caerphilly from 1983; Secretary of State for Wales from 1997; Assembly Member for Caerphilly from 1999[[cite:g17-bbc-davies-quits,g16-bbc-devo20]]",
      "|| Swyddi | Aelod Seneddol Caerffili o 1983; Ysgrifennydd Gwladol Cymru o 1997; Aelod Cynulliad Caerffili o 1999[[cite:g17-bbc-davies-quits,g16-bbc-devo20]]"),

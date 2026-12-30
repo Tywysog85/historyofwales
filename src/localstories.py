@@ -69,6 +69,7 @@ STORIES = [
     ("pontypool-folly", "torfaen"),
     ("point-of-ayr-talacre", "flintshire"),
     ("nine-mile-point-stay-down", "caerphilly"),
+    ("dylife-lead-village", "powys"),
     ("glyn-valley-tramway", "wrexham"),
     ("loggerheads-and-the-leete", "denbighshire"),
     ("moel-famau-jubilee-tower", "denbighshire"),
