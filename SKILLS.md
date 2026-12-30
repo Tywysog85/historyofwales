@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Correcting a shared wrong fact** (30 Dec 2026, dams): when a checker finds a source wrong (e.g. Port Talbot Blast Furnace 4 "late 1950s"; Tata says completed January 1954), `grep -rn` the phrase in `src/` and fix every page and cite note in the same PR, adding the better cite key.
 - **Pounds rule reads docstrings too** (30 Dec 2026): `src/pounds_rule.py` stops on any `$` sum or "N dollars to the pound" anywhere in a src file, a module docstring included; write sums as "about £10 (fifty dollars)". Test before building with `python3 -c "import sys;sys.path.insert(0,'src');import pounds_rule;print(pounds_rule.find('.'))"`.
 - **New long reads and src/flow.py** (30 Dec 2026): write paragraphs of 70+ words and sections of 150+ words, no set-apart quotes; the build line "Pages that read broken up … 0 of them new" confirms a new page passes.
 - **29 Dec, flow** (full text archive lines 4036–4048): pages read like a book: paragraphs of 120–220 words, quotes woven in, one cite at each paragraph end; `src/flow.py` joins short paragraphs and stops a new or grown page still in scraps (old ones listed in `src/flow_todo.tsv`).

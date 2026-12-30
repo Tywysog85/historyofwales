@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "Two reservoirs: Llanishen and Lisvane, and Eglwys Nunydd", "Dwy gronfa: Llanisien a Llys-faen, ac Eglwys Nunydd",
+     "Two new ten-minute pages in English and Cymraeg: the Llanishen and Lisvane reservoirs in north Cardiff, built in the 1860s and 1880s and saved by their neighbours’ long campaign before reopening in 2023, and Eglwys Nunydd near Margam, walled in on the old grange of Margam Abbey in 1963 to cool the steel of the Abbey Works.",
+     "Dwy dudalen deg munud newydd yn Saesneg a Chymraeg: cronfeydd Llanisien a Llys-faen yng ngogledd Caerdydd, a godwyd yn y 1860au a’r 1880au ac a achubwyd gan ymgyrch hir eu cymdogion cyn ailagor yn 2023, ac Eglwys Nunydd ger Margam, a godwyd ar hen faenor Abaty Margam yn 1963 i oeri dur Gwaith yr Abaty.",
+     "place-llanishen-lisvane.html"),
     ("2026-12-30", "New Long Read: The Penal Laws Against the Welsh, 1401–1402", "Erthygl Newydd: Y Deddfau Penyd yn Erbyn y Cymry, 1401–1402",
      "The laws Henry IV’s Parliaments made against the Welsh while Owain Glyndŵr’s war spread, clause by clause from the statutes, from Bryn Glas to the charters of Henry VII and their repeal in 1624.",
      "Y deddfau a wnaeth Seneddau Harri IV yn erbyn y Cymry wrth i ryfel Owain Glyndŵr ledu, cymal wrth gymal o’r statudau, o Fryn Glas hyd siarteri Harri VII a’u diddymu yn 1624.",
@@ -6341,6 +6345,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-30|place-llanishen-lisvane.html": ['places/llanishen-lisvane', 'places/eglwys-nunydd'],
     "story-buffalo-bill-builth-wells.html": ['long-reads/buffalo-bill-builth-wells', 'long-reads/rowland-gwynne-first-whig', 'long-reads/brynmawr-rubber-factory'],
     "2026-12-29|person-ceidio.html": ['people/ceidio', 'people/saints-of-ceredigion', 'people/nidan', 'people/cyndeyrn-ab-cyngar', 'people/cadfan'],
     '2026-12-28|person-morgan-ap-maredudd.html': ['people/goronwy-ab-ednyfed', 'people/morgan-ap-maredudd', 'people/john-of-wales', 'people/einion-offeiriad', 'places/portmeirion', 'places/bodnant'],
