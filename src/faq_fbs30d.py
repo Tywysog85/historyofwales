@@ -1,0 +1,25 @@
+"""FAQ for Joan Curran of Swansea (26 February): src/lr_joan_curran.py."""
+FAQ = {
+    "story-joan-curran-swansea.html": [
+        ("Who was Joan Curran?",
+         "A physicist, born Joan Strothers in Swansea on 26 February 1916, the daughter of an optician. She ran the trials of Window, the strips of foil that hid British bombers from German radar. She died in Glasgow on 10 February 1999.",
+         "Pwy oedd Joan Curran?",
+         "Ffisegydd, a aned yn Joan Strothers yn Abertawe ar 26 Chwefror 1916, yn ferch i optegydd. Hi a gynhaliodd brofion Window, y stribedi ffoil a guddiai awyrennau bomio Prydain rhag radar yr Almaen. Bu farw yn Glasgow ar 10 Chwefror 1999."),
+        ("Did Joan Curran invent Window?",
+         "She made it work. R. V. Jones had the idea of false echoes in 1937. In late 1941 and early 1942 she ran the trials at Swanage, under Robert Cockburn, trying wires and leaflets until they settled on a strip of foil about ten inches long. Her husband wrote that she carried out the first experiment in person.",
+         "Ai Joan Curran a ddyfeisiodd Window?",
+         "Hi a’i cafodd i weithio. R. V. Jones a gafodd syniad yr adlais ffug yn 1937. Ddiwedd 1941 a dechrau 1942 hi a gynhaliodd y profion yn Swanage, dan Robert Cockburn, gan roi cynnig ar wifrau a thaflenni nes dewis stribed o ffoil tua deng modfedd o hyd. Ysgrifennodd ei gŵr mai hi ei hun a wnaeth yr arbrawf cyntaf."),
+        ("How did Window hide aircraft from radar?",
+         "Each strip was half as long as the radar wave, and so it threw back a strong echo. A few hundred of them sent back as much as a whole Lancaster bomber. The leading aircraft threw out packets every minute or so, and the screens filled up with false echoes.",
+         "Sut y cuddiai Window awyrennau rhag radar?",
+         "Roedd pob stribed yn hanner hyd ton y radar, ac felly taflai adlais cryf yn ôl. Anfonai ychydig gannoedd ohonynt gymaint yn ôl â Lancaster gyfan. Taflai’r awyrennau blaen becynnau allan bob rhyw funud, a llanwai’r sgriniau ag adleisiau ffug."),
+        ("Why did Cambridge not give Joan Curran a degree?",
+         "Because she was a woman. She finished an honours course in physics in 1937, but Cambridge did not begin to give degrees to women until 1948. The University of Strathclyde made her an honorary doctor in 1987.",
+         "Pam na roddodd Caergrawnt radd i Joan Curran?",
+         "Am mai merch oedd hi. Gorffennodd gwrs anrhydedd mewn ffiseg yn 1937, ond ni ddechreuodd Caergrawnt roi graddau i ferched tan 1948. Gwnaeth Prifysgol Strathclyde hi’n ddoethur er anrhydedd yn 1987."),
+        ("What did Joan Curran do after the war?",
+         "She lived in Glasgow, where she and her husband were among the founders of the society for children with learning disabilities that is now called Enable. She sat on the Greater Glasgow Health Board, helped disabled students to get to university, and raised funds for students from overseas.",
+         "Beth a wnaeth Joan Curran ar ôl y rhyfel?",
+         "Yn Glasgow y bu’n byw, lle’r oedd hi a’i gŵr ymhlith sylfaenwyr y gymdeithas i blant ag anableddau dysgu a elwir yn awr yn Enable. Eisteddai ar Fwrdd Iechyd Glasgow Fwyaf, helpai fyfyrwyr anabl i gyrraedd y brifysgol, a chododd arian i fyfyrwyr o wledydd tramor."),
+    ],
+}

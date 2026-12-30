@@ -146,7 +146,8 @@ P_EN = _own([a for a, _ in _BOTH])
 P_CY = _own([b for _, b in _BOTH])
 
 STORY = dict(id="graham-sutton-weather", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("place-twmbarlwm.html", "Twmbarlwm", "Twmbarlwm"), ("town-aberystwyth.html", "Aberystwyth", "Aberystwyth")],
+  links=[("story-john-houghton-dyserth.html", "John Houghton of Dyserth, who led the world’s first climate reports", "John Houghton o Ddiserth, a arweiniodd adroddiadau hinsawdd cyntaf y byd"),
+         ("place-twmbarlwm.html", "Twmbarlwm", "Twmbarlwm"), ("town-aberystwyth.html", "Aberystwyth", "Aberystwyth")],
   en=TITLE, cy=TITLE_CY,
   sumEn="Graham Sutton, a headmaster’s son from Cwmcarn, worked out how smoke spreads in the wind. He helped to clear the air of Britain’s towns, and as head of the Meteorological Office he saw in the television forecast and the computer.",
   sumCy="Mab i brifathro o Gwmcarn oedd Graham Sutton, a weithiodd allan sut y mae mwg yn lledu yn y gwynt. Helpodd i lanhau aer trefi Prydain, ac yn bennaeth y Swyddfa Dywydd gwelodd ddyfod y rhagolwg teledu a’r cyfrifiadur.",

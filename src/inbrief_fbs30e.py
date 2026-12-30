@@ -1,0 +1,8 @@
+"""In Brief box for Enid Charles of Denbigh: src/lr_enid_charles.py."""
+BRIEF = {
+    "story-enid-charles-denbigh.html": dict(
+        en="Enid Charles was born at Denbigh in 1894, the daughter of the Rev. James Charles, minister of Swan Lane. She studied at Newnham College, Cambridge, and took a doctorate in physiology at Cape Town. In The Twilight of Parenthood (1934), issued again as The Menace of Under-Population, she showed that many countries no longer had enough children to replace themselves, and she was among the first demographers to challenge eugenics. She studied the families of Canada for its Bureau of Statistics from 1940 to 1946, worked in Birmingham, and from 1953 worked for the World Health Organization in South-East Asia. She died at Exeter on 26 March 1972.",
+        cy="Yn Ninbych yn 1894 y ganed Enid Charles, yn ferch i’r Parch. James Charles, gweinidog Lôn Swan. Astudiodd yng Ngholeg Newnham, Caergrawnt, ac enillodd ddoethuriaeth mewn ffisioleg yn Cape Town. Yn The Twilight of Parenthood (1934), a gyhoeddwyd eto fel The Menace of Under-Population, dangosodd nad oedd gan lawer o wledydd ddigon o blant mwyach i gymryd lle’r rhieni, ac roedd ymhlith y demograffwyr cyntaf i herio ewgeneg. Astudiodd deuluoedd Canada i’w Swyddfa Ystadegau o 1940 hyd 1946, bu’n gweithio yn Birmingham, ac o 1953 gweithiodd i Sefydliad Iechyd y Byd yn ne-ddwyrain Asia. Bu farw yng Nghaerwysg ar 26 Mawrth 1972.",
+        about=dict(jobTitle="Statistician and demographer", events=[("The Twilight of Parenthood is published", "1934", "London"), ("The Changing Size of the Family in Canada is published", "1948", "Ottawa")],
+                   alternateName=["Dorothy Enid Charles", "Dr Enid Charles"], homeLocation="Denbigh")),
+}

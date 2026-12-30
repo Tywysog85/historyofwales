@@ -1,0 +1,25 @@
+"""FAQ for Enid Charles of Denbigh: src/lr_enid_charles.py."""
+FAQ = {
+    "story-enid-charles-denbigh.html": [
+        ("Who was Enid Charles?",
+         "She was a statistician who studied births and families, born at Denbigh in 1894. Her father was the Rev. James Charles, minister of Swan Lane chapel. She worked in London, Canada, Birmingham and South-East Asia.",
+         "Pwy oedd Enid Charles?",
+         "Ystadegydd a astudiai enedigaethau a theuluoedd, a aned yn Ninbych yn 1894. Ei thad oedd y Parch. James Charles, gweinidog capel Lôn Swan. Bu’n gweithio yn Llundain, Canada, Birmingham a de-ddwyrain Asia."),
+        ("What was The Twilight of Parenthood about?",
+         "It came out in 1934 and showed that in many countries too few girls were being born to take the place of their mothers. It was issued again in 1936 as The Menace of Under-Population.",
+         "Am beth yr oedd The Twilight of Parenthood?",
+         "Daeth allan yn 1934 a dangos bod rhy ychydig o ferched yn cael eu geni mewn llawer o wledydd i gymryd lle eu mamau. Cyhoeddwyd ef eto yn 1936 fel The Menace of Under-Population."),
+        ("What did Enid Charles say about eugenics?",
+         "She took the arguments of the eugenists to pieces in a long chapter of her book. Worry over the quality of the people, she wrote, was ‘without sufficient basis’. The Royal Statistical Society says that she was among the first demographers to challenge eugenics. Even so, her book of 1934 accepted some eugenic ideas itself.",
+         "Beth a ddywedodd Enid Charles am ewgeneg?",
+         "Tynnodd ddadleuon yr ewgenegwyr yn ddarnau mewn pennod hir o’i llyfr. Nid oedd sail ddigonol, ysgrifennodd, i’r pryder am ansawdd y bobl. Dywed y Gymdeithas Ystadegol Frenhinol ei bod ymhlith y demograffwyr cyntaf i herio ewgeneg. Er hynny, derbyniai ei llyfr yn 1934 rai syniadau ewgenig ei hun."),
+        ("What did Enid Charles do in Canada?",
+         "She worked at the Dominion Bureau of Statistics in Ottawa from 1940 to 1946. She studied the answers that married women gave to three new questions in the census of 1941, and wrote The Changing Size of the Family in Canada, printed in 1948.",
+         "Beth a wnaeth Enid Charles yng Nghanada?",
+         "Bu’n gweithio yn y Dominion Bureau of Statistics yn Ottawa o 1940 hyd 1946. Astudiodd atebion gwragedd priod i dri chwestiwn newydd yng nghyfrifiad 1941, ac ysgrifennodd The Changing Size of the Family in Canada, a argraffwyd yn 1948."),
+        ("When did Enid Charles work for the World Health Organization?",
+         "She began in 1953 and worked in many of the countries of South-East Asia. She retired in 1959, and went on advising the organization until 1962.",
+         "Pryd y bu Enid Charles yn gweithio i Sefydliad Iechyd y Byd?",
+         "Dechreuodd yn 1953 a gweithio mewn llawer o wledydd de-ddwyrain Asia. Ymddeolodd yn 1959, a dal i gynghori’r sefydliad hyd 1962."),
+    ],
+}
