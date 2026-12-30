@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "Three More Castles: Tomen Cefn Glaniwrch, Tomen Llanio and Tomen y Bala", "Tri Chastell Arall: Tomen Cefn Glaniwrch, Tomen Llanio a Thomen y Bala",
+     "Five-minute reads in English and Cymraeg: Tomen Cefn Glaniwrch above the Iwrch in Mochnant Is Rhaeadr, in the land of the princes of Powys; Tomen Llanio in the Teifi valley, about a mile and a half from the Roman fort of Bremia; and Tomen y Bala, the great mound in the heart of Bala in Penllyn, won by Llywelyn ab Iorwerth in 1202.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Tomen Cefn Glaniwrch uwchben Iwrch ym Mochnant Is Rhaeadr, yn nhir tywysogion Powys; Tomen Llanio yn nyffryn Teifi, tua milltir a hanner o gaer Rufeinig Bremia; a Thomen y Bala, y domen fawr yng nghanol y Bala ym Mhenllyn, a enillwyd gan Lywelyn ab Iorwerth yn 1202.",
+     "place-tomen-y-bala.html"),
     ("2026-12-30", "Herbs of the Physicians: The Plants of Myddfai and Their Virtues", "Llysiau Meddygon Myddfai: Y Planhigion a’u Rhinweddau",
      "A new long read in the Welsh Remedies section: the herbs of the Physicians of Myddfai, their list of herbs every physician ought to know, the garden facing the sun, and what the books say of plantain, sage, betony, rue, fennel, vervain, mugwort, wormwood and centaury.",
      "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: llysiau Meddygon Myddfai, eu rhestr o lysiau y dylai pob meddyg eu gwybod, yr ardd a’i hwyneb at yr haul, a’r hyn a ddywed y llyfrau am lydan y ffordd, y geidwad, cribau Sant Ffraid, y rhuw, y ffunel, y dderwen fendigaid, y ganwraidd lwyd, y wermod a’r ganrhif.",
@@ -6361,6 +6365,7 @@ GROUPS = {
     "2026-12-22|person-melangell.html": ['people/melangell', 'people/gwynllyw'],
     '2026-12-21|person-iorwerth-drwyndwn.html': ['people/iorwerth-drwyndwn', 'people/rhodri-ab-owain-gwynedd', 'people/morgan-ab-owain', 'places/tudor-merchants-house-tenby', 'places/llanerchaeron'],
     "2026-12-21|text-padarn.html": ['texts/demensuris', 'texts/march', 'texts/padarn', 'texts/oil', 'texts/eiri', 'texts/crane', 'texts/bardic', 'texts/auguries', 'texts/braint', 'texts/mostyn', 'texts/branhorn', 'texts/peirian', 'texts/elaeth', 'texts/coronog', 'texts/bidiau', 'texts/amlyn', 'texts/troelus'],
+    "2026-12-30|place-tomen-y-bala.html|Three More Castles: Tomen Cefn Glaniwrch, Tomen Llanio and Tomen y Bala": ['places/tomen-cefn-glaniwrch', 'places/tomen-llanio', 'places/tomen-y-bala'],
     "2026-12-28|place-ystrad-meurig-castle.html|Three More Castles: Ystrad Meurig, Trefilan and Tredustan": ['places/ystrad-meurig-castle', 'places/trefilan-castle', 'places/tredustan-motte'],
     "2026-12-25|place-tinboeth-castle.html|Three More Castles: St Illtyd’s Motte, Tinboeth and Upton": ['places/st-illtyds-motte', 'places/tinboeth-castle', 'places/upton-castle'],
     "2026-12-21|place-plas-baglan.html|Three More Castles: Plas Baglan, Prestatyn and Rudbaxton Rath": ['places/plas-baglan', 'places/prestatyn-castle', 'places/rudbaxton-rath'],
