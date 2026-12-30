@@ -1629,7 +1629,7 @@ cy/lleoedd/drumau	5120	28	0	0	7	181	11	1	29	17
 cy/lleoedd/dryslwyn	6888	37	0	0	10	475	9	1	64	55
 cy/lleoedd/dyffryn-ardudwy-chambered-tomb	7040	28	0	0	6	369	11	1	57	36
 cy/lleoedd/dyffryn-circle-and-the-stones-of-puncheston	8682	33	0	0	7	506	10	1	62	59
-cy/lleoedd/dyffryn-gardens	4963	29	0	0	6	164	8	0	23	18
+cy/lleoedd/dyffryn-gardens	4995	29	0	0	6	164	9	1	23	18
 cy/lleoedd/dyfi-furnace	5475	42	0	0	4	287	11	1	47	28
 cy/lleoedd/dyserth-castle	7215	32	0	0	10	353	11	1	63	30
 cy/lleoedd/early-crosses-of-llangennith-llanmadoc-and-llangyfelach	7376	27	0	0	7	295	12	1	35	37
@@ -3008,7 +3008,7 @@ cy/pobl/gruffudd-ap-nicolas	7160	24	0	0	4	381	18	1	67	34
 cy/pobl/gruffudd-ap-rhys	8421	38	0	0	5	317	72	1	31	45
 cy/pobl/gruffudd-gryg	4205	21	0	0	3	195	15	1	27	23
 cy/pobl/gruffudd-llwyd	6242	27	0	0	5	296	19	1	59	21
-cy/pobl/gruffudd-llwyd-poet	4988	20	0	0	3	214	13	0	27	26
+cy/pobl/gruffudd-llwyd-poet	5019	20	0	0	3	214	15	1	27	26
 cy/pobl/gruffudd-young	6923	33	1	0	6	369	20	1	57	37
 cy/pobl/gruffydd-robert	5029	25	0	0	4	215	18	1	44	16
 cy/pobl/gus-risman	7158	30	4	0	1	588	18	1	70	79
@@ -3249,7 +3249,7 @@ cy/pobl/llywelyn-ap-gruffudd-fychan	10121	31	0	0	5	523	18	1	62	66
 cy/pobl/llywelyn-ap-seisyll	6995	34	0	0	3	242	57	1	30	28
 cy/pobl/llywelyn-bren	9508	40	1	0	6	468	29	1	59	58
 cy/pobl/llywelyn-fawr	14124	65	1	0	7	486	136	1	40	71
-cy/pobl/llywelyn-goch-ap-meurig-hen	3945	20	0	0	3	177	14	0	27	18
+cy/pobl/llywelyn-goch-ap-meurig-hen	3979	20	0	0	3	177	16	1	27	18
 cy/pobl/llywelyn-sant	3557	13	2	0	1	135	13	1	16	16
 cy/pobl/llywelyn-sion	4314	24	2	0	3	173	20	1	39	10
 cy/pobl/lord-davies-llandinam	5047	27	4	0	7	268	16	1	48	24
@@ -6701,7 +6701,7 @@ en/people/gruffudd-ap-nicolas	7896	24	0	0	4	381	18	1	67	34
 en/people/gruffudd-ap-rhys	9332	38	0	0	5	317	72	1	31	45
 en/people/gruffudd-gryg	4706	21	0	0	3	195	15	1	27	23
 en/people/gruffudd-llwyd	6597	27	0	0	5	296	19	1	59	21
-en/people/gruffudd-llwyd-poet	5401	20	0	0	3	214	13	0	27	26
+en/people/gruffudd-llwyd-poet	5435	20	0	0	3	214	15	1	27	26
 en/people/gruffudd-young	7498	33	1	0	6	369	20	1	57	37
 en/people/gruffydd-robert	5364	25	0	0	4	215	18	1	44	16
 en/people/gus-risman	7623	30	4	0	1	588	18	1	70	79
@@ -6942,7 +6942,7 @@ en/people/llywelyn-ap-gruffudd-fychan	10590	31	0	0	5	523	18	1	62	66
 en/people/llywelyn-ap-seisyll	7834	34	0	0	3	242	57	1	30	28
 en/people/llywelyn-bren	10099	40	1	0	6	468	29	1	59	58
 en/people/llywelyn-fawr	15362	65	1	0	7	486	136	1	40	71
-en/people/llywelyn-goch-ap-meurig-hen	4319	20	0	0	3	177	14	0	27	18
+en/people/llywelyn-goch-ap-meurig-hen	4350	20	0	0	3	177	16	1	27	18
 en/people/llywelyn-sant	3849	13	2	0	1	135	13	1	16	16
 en/people/llywelyn-sion	4599	24	2	0	3	173	20	1	39	10
 en/people/lord-davies-llandinam	5400	27	4	0	7	268	16	1	48	24
@@ -7588,7 +7588,7 @@ en/places/drumau	5438	28	0	0	7	181	11	1	29	17
 en/places/dryslwyn	7301	37	0	0	10	475	9	1	64	55
 en/places/dyffryn-ardudwy-chambered-tomb	7265	28	0	0	6	369	11	1	57	36
 en/places/dyffryn-circle-and-the-stones-of-puncheston	8825	33	0	0	7	509	10	1	63	59
-en/places/dyffryn-gardens	5144	29	0	0	6	164	8	0	23	18
+en/places/dyffryn-gardens	5177	29	0	0	6	164	9	1	23	18
 en/places/dyfi-furnace	5531	42	0	0	4	287	11	1	47	28
 en/places/dyserth-castle	7628	32	0	0	10	353	11	1	63	30
 en/places/early-crosses-of-llangennith-llanmadoc-and-llangyfelach	7392	27	0	0	7	295	12	1	35	37

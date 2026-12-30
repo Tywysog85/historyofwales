@@ -1603,7 +1603,7 @@ cy/lleoedd/drumau	p1aeba9e3 p5699941e s0d3a9be3 s58d2ba69 s5e6ec41c s6f500d5e s7
 cy/lleoedd/dryslwyn	s0390e77f s104f0aa5 s2eda7aee s46b7b42d s47f0289a s56d7d990 s583da183 s5a4bc26f s5ae0c8a1 s5cb89092 s5f6cb5cf s62e30b8d s63d002a7 s88ada1bd s98706525 sac82fc23 sb1dace89 sb5cf585d sbae33099 sc664ceda scd18365a sd4f616b5 sed685ea0
 cy/lleoedd/dyffryn-ardudwy-chambered-tomb	p3a48de9c p8d31e471 peaa4b5e7 s0c21a671 s1883cbd9 s22c19196 s3064456b s370fa5ec s45c8dd5e s5682edea s62a133fe s66c49940 s6bdd8e93 s6cdfee82 s78b4d0ff s828d57e2 s8b0e9101 sa06ea204 sa256e25f sb10a7cdf sb21e3bcc sbf10757a se1dc03d4 se7032216 sebb69154 sedca585f
 cy/lleoedd/dyffryn-circle-and-the-stones-of-puncheston	p8731121d s181b92f9 s1bb01f45 s240ea2b7 s2664cf28 s3fd8060b s4073e10c s5366d1c0 s684491dd s7afed7ac s7ca00f9f s84dfe819 s885a5efe s9fff0915 saefc2060 sb2fdbf22 sbbcc44b9 sc799fb8a sde0fd75a se0670a23 se3008846 sff79f244
-cy/lleoedd/dyffryn-gardens	p67038d57 s18d614f3 s51a4b41e s8598e99c sa7581d7d sdc43f063 sf12fa8d2
+cy/lleoedd/dyffryn-gardens	p4d925799 s18d614f3 s51a4b41e s8598e99c sa7581d7d sdc43f063 sf12fa8d2
 cy/lleoedd/dyfi-furnace	pe30254b2 s05ddd1ca s1c85e364 s3c607a1d s3c739fef s5a371a2e s5edf4972 s60a91d3b s79205b68 s7ce3450b s9af7ce32 sbd121038 sc494a258 se0201fd3
 cy/lleoedd/dyserth-castle	p21d7f7f5 s0f1dd285 s35d97a95 s37cd5f60 s4b5ffcf8 s5f835227 s768b0277 s86372fd3 s8d061157 s93a02270 s9b4cce46 s9e6d64b1 sa68b4f37 sb6860c15 sc096eb3d sce991c91 sde9b7c75 se0dd57d2 sf373ec0b
 cy/lleoedd/early-crosses-of-llangennith-llanmadoc-and-llangyfelach	pafb021f5 pe474602e pfb615017 s3971ca25 s51c1295f s6c557e87 s76aa4714 s795efeca s7a0ccb76 s8809ee87 s90753812 s9a5bd8df sc83ad147 se3c32647
@@ -2488,7 +2488,7 @@ cy/pobl/gruffudd-ap-nicolas	p8a927c0b pa940fa1a pae58abef s078ffefe s0ec45754 s2
 cy/pobl/gruffudd-ap-rhys	p6a17379f pb035bd61 s16aab3ee s1e094d17 s462ef52b s4e61baca s588e4069 s68888512 s731d95ca s76feb52b s79cc1dae s96ea324a s9c7e2d06 s9e247ddb sbffec509 sc976eebf sc98870da scbe759d2 sd9d763ab sfc451818
 cy/pobl/gruffudd-gryg	pc9dc4775 s15b82b23 s2b3384da s46acb8b0 s532af047 s58364590 sb2501b10 sccacfe81 se97997e9 sef287e85
 cy/pobl/gruffudd-llwyd	p2c2190db p9cda4a4b pa876b39b pff4f493e s0c339622 s25a0127d s2aea19e7 s346af814 s3e31e8f8 s42e2bbf7 s4d9a074b s5b938abe s6083f557 s7d5fa4e3 s7de5c59b s82135e17 s90eb0869 sada4bc00 sc325e546 sddbd61aa
-cy/pobl/gruffudd-llwyd-poet	pe4c68599 s115e6a12 s2b3384da s2f808b48 s37831658 s3b47d147 s48b8a452 s4ed38a22 s59a090c3 s9975c834 sab0a99c5 sb02ebeb0 sdcad2206 sdf67bfe0
+cy/pobl/gruffudd-llwyd-poet	p23f78dda s115e6a12 s2b3384da s2f808b48 s37831658 s3b47d147 s48b8a452 s4ed38a22 s59a090c3 s9975c834 sab0a99c5 sb02ebeb0 sdcad2206 sdf67bfe0
 cy/pobl/gruffudd-young	p17c52e61 p4f9902b8 p625d5727 p76c0d1fb s120a50da s151db7f5 s22f2304c s310c5a4f s46f145cd s56c4a8ad s631490df s70d93f85 s7ba2851e s982b9ba3 s9ea2200a sa3d72dd6 sa557718e sb36a460b sc815367e sd4e351e8 sdb413572 sdcad2206 seb93a052 sef4b9427 sfaf0c1e4 sfb711353
 cy/pobl/gruffydd-robert	p1b89e570 p5f972012 pf33b9c5e s41e41633 s4e80fce5 s5210ac4d s8a1ac0e6 sd82a1c37 sea72df13
 cy/pobl/gus-risman	p0a8c1403 p38b77ca6 p4aee776a pea9fb1af s040a407f s07db8ef2 s0acc6626 s0c2a9fc7 s19f980a5 s2fd07583 s60cc11b2 s83fee286 s9d7cbcf6 sb170b6fd sd70673fb sd944a8c5 se25b6147 se2d43e98 sf621a810
@@ -2729,7 +2729,7 @@ cy/pobl/llywelyn-ap-gruffudd-fychan	pcbf97eb8 s05f8b3cf s0e7f2354 s1703b466 s17c
 cy/pobl/llywelyn-ap-seisyll	p1b902c9d p2d6ff52e pb76f9429 s1ec33d0c s25a53d9a s2b71e03a s325eb69c s5eb42704 s7092f937 s75770eb7 s89086fde sb93f7be2 sbfae578d sc2329eeb sc87bb179 sd0ae4e75 sd2f4b05b sd41049c0 sd41d0aae se7c91c37
 cy/pobl/llywelyn-bren	p6b9cf0ca s046e9dad s3a47185b s4efa5d81 s6e0f1e2a s74a00171 s7e73678d s995fbbec sa9a765c7 sbc2476ba sbd2c3ab5 sbd97a933 sc26b5d25 sc6e7a48f sd407f485 sdd9b10a1 se8b3519c se8b62d3a see33cc7b sf2addc94 sfb675cba sffecc760
 cy/pobl/llywelyn-fawr	p21ac2352 pd991de15 s0bdf0df7 s0c339622 s12b1c26d s186fd5a9 s18d19b4c s26a58420 s30ab30a4 s344b98dd s3ceb093a s4415a059 s47461cb1 s4a69a666 s4f4c5b3d s5751dea6 s5ea15527 s603c3606 s627d6c41 s649c2147 s682b08f1 s7881ee3e s79d25f3b s7f7e78b8 s81f99abd s86e8991b s8fc31bde s9e6c5ecb sa2cfde52 sa3b23451 sa3c59000 sa41a508b sa600e314 sa6f9819f sad95582c saf0e6ac2 scc00694e sd18c6ca1 sd6d64bb8 sd870eb22 se74e9b8d se74fccf9 se8220eb6 sea5a4795 see93c233
-cy/pobl/llywelyn-goch-ap-meurig-hen	p5e42e3f3 s2b3384da s4ed38a22 s58364590 s64286849 s75c5a219 s9975c834 saaa83add sae350e45 sb1e84309
+cy/pobl/llywelyn-goch-ap-meurig-hen	p8dd9b7b9 s2b3384da s4ed38a22 s58364590 s64286849 s75c5a219 s9975c834 saaa83add sae350e45 sb1e84309
 cy/pobl/llywelyn-sant	s7ab9b4ec s927835f1 sa1c0e962 sa37a0455 safc80dbe scf3b7781 sd329754c sd3e367ee sd4931310 sea132a06 sf4dc2aa2
 cy/pobl/llywelyn-sion	p079a37ce p4046b27a s11aa1956 s17926cdf s7748e7ee s902b8e72 s941361cb sd33f86de sdc1c2e91
 cy/pobl/lord-davies-llandinam	p06911481 s405b054f s46090844 s66fd26cc s7506cbdd s7f654ce7 saa97bd74 sde7408e9
@@ -5663,7 +5663,7 @@ en/people/gruffudd-ap-nicolas	p8a927c0b pa940fa1a pae58abef s078ffefe s0ec45754 
 en/people/gruffudd-ap-rhys	p6a17379f pb035bd61 s16aab3ee s1e094d17 s462ef52b s4e61baca s588e4069 s68888512 s731d95ca s76feb52b s79cc1dae s96ea324a s9c7e2d06 s9e247ddb sbffec509 sc976eebf sc98870da scbe759d2 sd9d763ab sfc451818
 en/people/gruffudd-gryg	pc9dc4775 s15b82b23 s2b3384da s46acb8b0 s532af047 s58364590 sb2501b10 sccacfe81 se97997e9 sef287e85
 en/people/gruffudd-llwyd	p2c2190db p9cda4a4b pa876b39b pff4f493e s0c339622 s25a0127d s2aea19e7 s346af814 s3e31e8f8 s42e2bbf7 s4d9a074b s5b938abe s6083f557 s7d5fa4e3 s7de5c59b s82135e17 s90eb0869 sada4bc00 sc325e546 sddbd61aa
-en/people/gruffudd-llwyd-poet	pe4c68599 s115e6a12 s2b3384da s2f808b48 s37831658 s3b47d147 s48b8a452 s4ed38a22 s59a090c3 s9975c834 sab0a99c5 sb02ebeb0 sdcad2206 sdf67bfe0
+en/people/gruffudd-llwyd-poet	p23f78dda s115e6a12 s2b3384da s2f808b48 s37831658 s3b47d147 s48b8a452 s4ed38a22 s59a090c3 s9975c834 sab0a99c5 sb02ebeb0 sdcad2206 sdf67bfe0
 en/people/gruffudd-young	p17c52e61 p4f9902b8 p625d5727 p76c0d1fb s120a50da s151db7f5 s22f2304c s310c5a4f s46f145cd s56c4a8ad s631490df s70d93f85 s7ba2851e s982b9ba3 s9ea2200a sa3d72dd6 sa557718e sb36a460b sc815367e sd4e351e8 sdb413572 sdcad2206 seb93a052 sef4b9427 sfaf0c1e4 sfb711353
 en/people/gruffydd-robert	p1b89e570 p5f972012 pf33b9c5e s41e41633 s4e80fce5 s5210ac4d s8a1ac0e6 sd82a1c37 sea72df13
 en/people/gus-risman	p0a8c1403 p38b77ca6 p4aee776a pea9fb1af s040a407f s07db8ef2 s0acc6626 s0c2a9fc7 s19f980a5 s2fd07583 s60cc11b2 s83fee286 s9d7cbcf6 sb170b6fd sd70673fb sd944a8c5 se25b6147 se2d43e98 sf621a810
@@ -5904,7 +5904,7 @@ en/people/llywelyn-ap-gruffudd-fychan	pcbf97eb8 s05f8b3cf s0e7f2354 s1703b466 s1
 en/people/llywelyn-ap-seisyll	p1b902c9d p2d6ff52e pb76f9429 s1ec33d0c s25a53d9a s2b71e03a s325eb69c s5eb42704 s7092f937 s75770eb7 s89086fde sb93f7be2 sbfae578d sc2329eeb sc87bb179 sd0ae4e75 sd2f4b05b sd41049c0 sd41d0aae se7c91c37
 en/people/llywelyn-bren	p6b9cf0ca s046e9dad s3a47185b s4efa5d81 s6e0f1e2a s74a00171 s7e73678d s995fbbec sa9a765c7 sbc2476ba sbd2c3ab5 sbd97a933 sc26b5d25 sc6e7a48f sd407f485 sdd9b10a1 se8b3519c se8b62d3a see33cc7b sf2addc94 sfb675cba sffecc760
 en/people/llywelyn-fawr	p21ac2352 pd991de15 s0bdf0df7 s0c339622 s12b1c26d s186fd5a9 s18d19b4c s26a58420 s30ab30a4 s344b98dd s3ceb093a s4415a059 s47461cb1 s4a69a666 s4f4c5b3d s5751dea6 s5ea15527 s603c3606 s627d6c41 s649c2147 s682b08f1 s7881ee3e s79d25f3b s7f7e78b8 s81f99abd s86e8991b s8fc31bde s9e6c5ecb sa2cfde52 sa3b23451 sa3c59000 sa41a508b sa600e314 sa6f9819f sad95582c saf0e6ac2 scc00694e sd18c6ca1 sd6d64bb8 sd870eb22 se74e9b8d se74fccf9 se8220eb6 sea5a4795 see93c233
-en/people/llywelyn-goch-ap-meurig-hen	p5e42e3f3 s2b3384da s4ed38a22 s58364590 s64286849 s75c5a219 s9975c834 saaa83add sae350e45 sb1e84309
+en/people/llywelyn-goch-ap-meurig-hen	p8dd9b7b9 s2b3384da s4ed38a22 s58364590 s64286849 s75c5a219 s9975c834 saaa83add sae350e45 sb1e84309
 en/people/llywelyn-sant	s7ab9b4ec s927835f1 sa1c0e962 sa37a0455 safc80dbe scf3b7781 sd329754c sd3e367ee sd4931310 sea132a06 sf4dc2aa2
 en/people/llywelyn-sion	p079a37ce p4046b27a s11aa1956 s17926cdf s7748e7ee s902b8e72 s941361cb sd33f86de sdc1c2e91
 en/people/lord-davies-llandinam	p06911481 s405b054f s46090844 s66fd26cc s7506cbdd s7f654ce7 saa97bd74 sde7408e9
@@ -6550,7 +6550,7 @@ en/places/drumau	p1aeba9e3 p5699941e s0d3a9be3 s58d2ba69 s5e6ec41c s6f500d5e s7b
 en/places/dryslwyn	s0390e77f s104f0aa5 s2eda7aee s46b7b42d s47f0289a s56d7d990 s583da183 s5a4bc26f s5ae0c8a1 s5cb89092 s5f6cb5cf s62e30b8d s63d002a7 s88ada1bd s98706525 sac82fc23 sb1dace89 sb5cf585d sbae33099 sc664ceda scd18365a sd4f616b5 sed685ea0
 en/places/dyffryn-ardudwy-chambered-tomb	p3a48de9c p8d31e471 peaa4b5e7 s0c21a671 s1883cbd9 s22c19196 s3064456b s370fa5ec s45c8dd5e s5682edea s62a133fe s66c49940 s6bdd8e93 s6cdfee82 s78b4d0ff s828d57e2 s8b0e9101 sa06ea204 sa256e25f sb10a7cdf sb21e3bcc sbf10757a se1dc03d4 se7032216 sebb69154 sedca585f
 en/places/dyffryn-circle-and-the-stones-of-puncheston	p8731121d s181b92f9 s1bb01f45 s240ea2b7 s2664cf28 s3fd8060b s4073e10c s5366d1c0 s684491dd s7afed7ac s7ca00f9f s84dfe819 s885a5efe s9fff0915 saefc2060 sb2fdbf22 sbbcc44b9 sc799fb8a sde0fd75a se0670a23 se3008846 sff79f244
-en/places/dyffryn-gardens	p67038d57 s18d614f3 s51a4b41e s8598e99c sa7581d7d sdc43f063 sf12fa8d2
+en/places/dyffryn-gardens	p4d925799 s18d614f3 s51a4b41e s8598e99c sa7581d7d sdc43f063 sf12fa8d2
 en/places/dyfi-furnace	pe30254b2 s05ddd1ca s1c85e364 s3c607a1d s3c739fef s5a371a2e s5edf4972 s60a91d3b s79205b68 s7ce3450b s9af7ce32 sbd121038 sc494a258 se0201fd3
 en/places/dyserth-castle	p21d7f7f5 s0f1dd285 s35d97a95 s37cd5f60 s4b5ffcf8 s5f835227 s768b0277 s86372fd3 s8d061157 s93a02270 s9b4cce46 s9e6d64b1 sa68b4f37 sb6860c15 sc096eb3d sce991c91 sde9b7c75 se0dd57d2 sf373ec0b
 en/places/early-crosses-of-llangennith-llanmadoc-and-llangyfelach	pafb021f5 pe474602e pfb615017 s3971ca25 s51c1295f s6c557e87 s76aa4714 s795efeca s7a0ccb76 s8809ee87 s90753812 s9a5bd8df sc83ad147 se3c32647
