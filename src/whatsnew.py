@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "Three More Castles: Tomen Cefn Glaniwrch, Tomen Llanio and Tomen y Bala", "Tri Chastell Arall: Tomen Cefn Glaniwrch, Tomen Llanio a Thomen y Bala",
+     "Five-minute reads in English and Cymraeg: Tomen Cefn Glaniwrch above the Iwrch in Mochnant Is Rhaeadr, in the land of the princes of Powys; Tomen Llanio in the Teifi valley, about a mile and a half from the Roman fort of Bremia; and Tomen y Bala, the great mound in the heart of Bala in Penllyn, won by Llywelyn ab Iorwerth in 1202.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Tomen Cefn Glaniwrch uwchben Iwrch ym Mochnant Is Rhaeadr, yn nhir tywysogion Powys; Tomen Llanio yn nyffryn Teifi, tua milltir a hanner o gaer Rufeinig Bremia; a Thomen y Bala, y domen fawr yng nghanol y Bala ym Mhenllyn, a enillwyd gan Lywelyn ab Iorwerth yn 1202.",
+     "place-tomen-y-bala.html"),
     ("2026-12-29", "New Page: Dominic Dale", "Tudalen Newydd: Dominic Dale", "The snooker player from Neath, ‘The Spaceman’, who won the 1997 Grand Prix as a 100–1 outsider and the 2007 Shanghai Masters in an all-Welsh final, reached two Crucible quarter-finals and became one of the best-known voices of the game.", "Y chwaraewr snwcer o Gastell-nedd, ‘The Spaceman’, a enillodd y Grand Prix yn 1997 ar 100–1 a Meistri Shanghai yn 2007 mewn rownd derfynol rhwng dau Gymro, a gyrhaeddodd ddwy rownd go-gynderfynol yn y Crucible ac a ddaeth yn un o leisiau mwyaf adnabyddus y gêm.", "person-dominic-dale.html"),
     ("2026-12-29", "W. W. Price, the Aberdare Schoolmaster Who Saved a Valley’s Past", "W. W. Price, yr Ysgolfeistr a Achubodd Hanes Cwm Cynon",
      "A new long read: the collier’s son from Aberaman who taught the Cynon Valley for thirty years, rescued the Bacon sisters’ drawings of 1827–28, wrote the lives of the makers of Hen Wlad fy Nhadau and left an index of 40,000 cards on the people of Wales.",
@@ -6353,6 +6357,7 @@ GROUPS = {
     "2026-12-22|person-melangell.html": ['people/melangell', 'people/gwynllyw'],
     '2026-12-21|person-iorwerth-drwyndwn.html': ['people/iorwerth-drwyndwn', 'people/rhodri-ab-owain-gwynedd', 'people/morgan-ab-owain', 'places/tudor-merchants-house-tenby', 'places/llanerchaeron'],
     "2026-12-21|text-padarn.html": ['texts/demensuris', 'texts/march', 'texts/padarn', 'texts/oil', 'texts/eiri', 'texts/crane', 'texts/bardic', 'texts/auguries', 'texts/braint', 'texts/mostyn', 'texts/branhorn', 'texts/peirian', 'texts/elaeth', 'texts/coronog', 'texts/bidiau', 'texts/amlyn', 'texts/troelus'],
+    "2026-12-30|place-tomen-y-bala.html|Three More Castles: Tomen Cefn Glaniwrch, Tomen Llanio and Tomen y Bala": ['places/tomen-cefn-glaniwrch', 'places/tomen-llanio', 'places/tomen-y-bala'],
     "2026-12-28|place-ystrad-meurig-castle.html|Three More Castles: Ystrad Meurig, Trefilan and Tredustan": ['places/ystrad-meurig-castle', 'places/trefilan-castle', 'places/tredustan-motte'],
     "2026-12-25|place-tinboeth-castle.html|Three More Castles: St Illtyd’s Motte, Tinboeth and Upton": ['places/st-illtyds-motte', 'places/tinboeth-castle', 'places/upton-castle'],
     "2026-12-21|place-plas-baglan.html|Three More Castles: Plas Baglan, Prestatyn and Rudbaxton Rath": ['places/plas-baglan', 'places/prestatyn-castle', 'places/rudbaxton-rath'],
