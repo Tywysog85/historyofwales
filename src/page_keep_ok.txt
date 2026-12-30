@@ -274,3 +274,24 @@ en/places/hafod | citations 403->387, claims 51->50, sources 50->47 | 2026-12-29
 cy/lleoedd/hafod | citations 403->387, claims 51->50, sources 50->47 | 2026-12-29 | audit W29-131: the leftover note "[Dileer y paragraff hwn.]" taken out; its three sources now stand by the grant sentence
 en/people/harry-secombe | citations 597->594, claims 50->49 | 2026-12-29 | audit W29-131: the leftover note "[Delete this paragraph.]" taken out; its source still stands by the paragraph before
 cy/pobl/harry-secombe | citations 597->594, claims 50->49 | 2026-12-29 | audit W29-131: the leftover note "[Dileer y paragraff hwn.]" taken out; its source still stands by the paragraph before
+# 30 Dec 2026: thin sections joined under fewer headings (src/joined.py); no text, source, picture or link taken out
+en/people/morgan-hen | headings 39->33 | 2026-12-30 | thin sections joined (src/joined.py)
+cy/pobl/morgan-hen | headings 39->33 | 2026-12-30 | thin sections joined (src/joined.py)
+en/people/morgan-mwynfawr | headings 50->41 | 2026-12-30 | thin sections joined (src/joined.py)
+cy/pobl/morgan-mwynfawr | headings 50->41 | 2026-12-30 | thin sections joined (src/joined.py)
+en/people/hopcyn-ap-tomos | headings 51->44 | 2026-12-30 | thin sections joined (src/joined.py)
+cy/pobl/hopcyn-ap-tomos | headings 51->44 | 2026-12-30 | thin sections joined (src/joined.py)
+en/events/wales-beat-the-all-blacks-1953 | headings 40->31 | 2026-12-30 | thin sections joined (src/joined.py)
+cy/digwyddiadau/wales-beat-the-all-blacks-1953 | headings 40->31 | 2026-12-30 | thin sections joined (src/joined.py)
+en/events/glyndwrs-rising | headings 48->39 | 2026-12-30 | thin sections joined (src/joined.py)
+cy/digwyddiadau/glyndwrs-rising | headings 48->39 | 2026-12-30 | thin sections joined (src/joined.py)
+en/events/the-book-of-aneirin | headings 38->31 | 2026-12-30 | thin sections joined (src/joined.py)
+cy/digwyddiadau/the-book-of-aneirin | headings 38->31 | 2026-12-30 | thin sections joined (src/joined.py)
+en/events/wales-and-france-make-a-treaty | headings 49->33 | 2026-12-30 | thin sections joined (src/joined.py)
+cy/digwyddiadau/wales-and-france-make-a-treaty | headings 49->33 | 2026-12-30 | thin sections joined (src/joined.py)
+en/events/victory-at-moel-y-don | headings 42->31 | 2026-12-30 | thin sections joined (src/joined.py)
+cy/digwyddiadau/victory-at-moel-y-don | headings 42->31 | 2026-12-30 | thin sections joined (src/joined.py)
+en/events/the-penrhyn-lockout | headings 43->36 | 2026-12-30 | thin sections joined (src/joined.py)
+cy/digwyddiadau/the-penrhyn-lockout | headings 43->36 | 2026-12-30 | thin sections joined (src/joined.py)
+en/texts/benfras-mab-duw | headings 23->20 | 2026-12-30 | thin sections joined (src/joined.py)
+cy/testunau/benfras-mab-duw | headings 23->20 | 2026-12-30 | thin sections joined (src/joined.py)
