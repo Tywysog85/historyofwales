@@ -928,7 +928,7 @@ cy/erthyglau/castell-tomen-fforest-clud	6737	23	0	0	0	426	8	1	65	44
 cy/erthyglau/castles	6691	20	0	0	0	379	5	1	44	46
 cy/erthyglau/catrodau-cymru-1944	7527	26	0	0	0	392	11	1	52	41
 cy/erthyglau/cau-tiroedd-comin-brycheiniog	4989	23	0	0	0	131	7	1	26	9
-cy/erthyglau/cecil-griffiths-castell-nedd	4933	20	0	0	0	498	7	1	74	54
+cy/erthyglau/cecil-griffiths-castell-nedd	5050	20	0	0	0	514	7	1	75	57
 cy/erthyglau/celc-langstone	6845	22	0	0	0	409	11	1	54	49
 cy/erthyglau/celc-llangwyllog	6150	24	0	0	0	261	10	1	61	13
 cy/erthyglau/celc-rhosnesni	5100	24	0	0	0	174	9	1	42	8
@@ -1011,6 +1011,7 @@ cy/erthyglau/elen-a-r-wir-groes	5173	25	0	0	0	135	8	1	31	7
 cy/erthyglau/elidir-war	5415	24	0	0	0	248	7	1	58	13
 cy/erthyglau/elizabeth-mortimer-brynbuga	6722	21	0	0	0	427	7	1	63	46
 cy/erthyglau/emral-a-theulu-puleston	7297	23	1	0	0	442	9	1	64	50
+cy/erthyglau/enid-charles-dinbych	4934	24	0	0	0	380	6	1	69	35
 cy/erthyglau/enwau-lleoedd-2026	4529	23	2	0	0	157	7	1	25	14
 cy/erthyglau/enwogion-cymru-1852	5442	23	0	0	0	171	11	1	33	13
 cy/erthyglau/epynt	8071	28	1	0	0	367	16	1	46	43
@@ -1086,8 +1087,10 @@ cy/erthyglau/iolo	3181	30	2	0	0	0	6	1	0	0
 cy/erthyglau/ivor-the-engine-cymru	5061	23	0	0	0	390	8	1	58	43
 cy/erthyglau/jack-anthony-joci-grand-national	4730	21	0	0	0	560	4	1	68	71
 cy/erthyglau/jerry-the-tyke-y-ci-cartwn	4531	22	0	0	0	256	9	1	51	20
+cy/erthyglau/joan-curran-abertawe	6165	23	0	0	0	505	7	1	48	74
 cy/erthyglau/joe-erskine-bocsiwr	5849	20	0	0	0	654	6	1	86	79
 cy/erthyglau/john-graham-chambers-rheolau-bocsio	5177	22	0	0	0	393	5	1	73	32
+cy/erthyglau/john-houghton-diserth	5590	21	0	0	0	536	5	1	67	64
 cy/erthyglau/john-lewis-llynwene-a-hanes-prydain-fawr	4353	26	0	0	0	144	5	1	25	12
 cy/erthyglau/john-morris-ac-oes-arthur	4830	25	0	0	0	248	7	1	38	24
 cy/erthyglau/john-sparkes-comedian	4840	22	0	0	0	433	7	1	59	49
@@ -1096,6 +1099,7 @@ cy/erthyglau/john-williams-ystrad-meurig	6332	24	0	0	0	397	7	1	72	34
 cy/erthyglau/jonathan-rogers-croes-sior	5320	20	0	0	0	553	5	1	68	71
 cy/erthyglau/joseph	3509	26	1	0	0	33	7	1	7	2
 cy/erthyglau/ken-rees-y-dihangiad-mawr	5372	25	0	0	0	508	7	1	69	62
+cy/erthyglau/kenneth-williams-gwreiddiau-cymreig	5373	19	0	0	0	469	7	1	62	54
 cy/erthyglau/kenny-morgans-munich	4879	20	0	0	0	451	7	1	78	43
 cy/erthyglau/language	7303	23	0	0	0	384	7	1	46	42
 cy/erthyglau/learning	7395	23	0	0	0	354	6	1	42	39
@@ -1114,6 +1118,7 @@ cy/erthyglau/llif-tynewydd-1877	9005	30	0	0	0	531	6	1	80	56
 cy/erthyglau/llinach-arthur-ym-morgannwg	6673	25	0	0	0	215	9	1	29	25
 cy/erthyglau/llinach-y-greal-sanctaidd	4849	25	0	0	0	138	9	1	27	10
 cy/erthyglau/llong-casnewydd	8217	27	1	0	0	504	10	1	73	56
+cy/erthyglau/llong-danfor-resurgam-y-rhyl	5458	25	0	0	0	542	7	1	76	64
 cy/erthyglau/llongddrylliad-wdig	4058	23	1	0	0	188	9	1	44	10
 cy/erthyglau/llongddrylliadau-a-smyglwyr	5881	26	0	0	0	216	5	1	36	20
 cy/erthyglau/llwyau-caru	4549	23	0	0	0	152	8	1	26	14
@@ -2605,8 +2610,7 @@ cy/oesoedd/britons	7212	66	0	0	7	19	167	1	1	3
 cy/oesoedd/glyndwr	17098	107	0	0	9	565	116	1	46	79
 cy/oesoedd/industrial	14926	220	0	0	6	132	262	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
-cy/oesoedd/medieval	10645	118	0	0	10	9	309	1	1	1
-cy/oesoedd/medieval	10660	118	0	0	10	9	310	1	1	1
+cy/oesoedd/medieval	10706	118	0	0	10	9	312	1	1	1
 cy/oesoedd/modern	14657	256	0	0	7	9	292	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
@@ -4421,8 +4425,7 @@ en/ages/britons	7681	66	0	0	7	19	167	1	1	3
 en/ages/glyndwr	18366	107	0	0	9	574	116	1	47	80
 en/ages/industrial	15161	220	0	0	6	132	262	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
-en/ages/medieval	11176	118	0	0	10	9	309	1	1	1
-en/ages/medieval	11189	118	0	0	10	9	310	1	1	1
+en/ages/medieval	11240	118	0	0	10	9	312	1	1	1
 en/ages/modern	14574	256	0	0	7	9	292	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
@@ -5833,7 +5836,7 @@ en/long-reads/caradog	4549	29	6	0	0	0	7	1	0	0
 en/long-reads/cardiff-last-trolleybus-1970	5397	22	0	0	0	508	6	1	71	55
 en/long-reads/cartoons-made-in-wales	5725	23	0	0	0	363	11	1	58	35
 en/long-reads/castles	7016	20	0	0	0	379	5	1	44	46
-en/long-reads/cecil-griffiths-neath	5044	20	0	0	0	498	7	1	74	54
+en/long-reads/cecil-griffiths-neath	5159	20	0	0	0	514	7	1	75	57
 en/long-reads/celts	4341	24	1	0	0	75	6	1	13	6
 en/long-reads/ceredigion-lead-ingots	4528	23	0	0	0	204	10	1	46	12
 en/long-reads/cerniw-courts-of-arthur	6398	25	0	0	0	171	8	1	29	16
@@ -5900,6 +5903,7 @@ en/long-reads/elizabethan-pembrokeshire	8353	24	0	0	0	270	9	1	58	18
 en/long-reads/empress-helen-true-cross	5529	25	0	0	0	135	8	1	31	7
 en/long-reads/emral-and-the-pulestons	8824	23	1	0	0	442	9	1	64	50
 en/long-reads/end-of-the-drove	6233	22	0	0	0	348	9	1	47	36
+en/long-reads/enid-charles-denbigh	5115	24	0	0	0	380	6	1	69	35
 en/long-reads/enwogion-cymru-1852	5823	23	0	0	0	171	11	1	33	13
 en/long-reads/eo-gordon-prehistoric-london	4852	26	0	0	0	171	6	1	26	17
 en/long-reads/epynt	8248	28	1	0	0	367	16	1	46	43
@@ -5983,8 +5987,10 @@ en/long-reads/iron-and-tinplate	8099	23	0	0	0	451	12	1	52	55
 en/long-reads/ivor-the-engine-wales	5179	23	0	0	0	390	8	1	58	43
 en/long-reads/jack-anthony-grand-national-jockey	4846	21	0	0	0	560	4	1	68	71
 en/long-reads/jerry-the-tyke	4630	22	0	0	0	256	9	1	51	20
+en/long-reads/joan-curran-swansea	6277	23	0	0	0	505	7	1	48	74
 en/long-reads/joe-erskine-boxer	5981	20	0	0	0	654	6	1	86	79
 en/long-reads/john-graham-chambers	5493	22	0	0	0	393	5	1	73	32
+en/long-reads/john-houghton-dyserth	5751	21	0	0	0	536	5	1	67	64
 en/long-reads/john-lewis-history-of-great-britain	5208	26	0	0	0	144	5	1	25	12
 en/long-reads/john-morris-age-of-arthur	5218	25	0	0	0	248	7	1	38	24
 en/long-reads/john-sparkes-comedian	5052	22	0	0	0	433	7	1	59	49
@@ -5994,6 +6000,7 @@ en/long-reads/jonathan-rogers-gc	5437	20	0	0	0	553	5	1	68	71
 en/long-reads/joseph	3827	26	1	0	0	33	7	1	7	2
 en/long-reads/ken-rees-great-escape	5403	25	0	0	0	508	7	1	69	62
 en/long-reads/kenfig-under-the-sand	8253	26	0	0	0	349	6	1	65	28
+en/long-reads/kenneth-williams-welsh-roots	5515	19	0	0	0	469	7	1	62	54
 en/long-reads/kenny-morgans-munich	4895	20	0	0	0	451	7	1	78	43
 en/long-reads/kerry-hill-dykes	8889	23	0	0	0	273	10	1	44	26
 en/long-reads/king-of-africa-lost-city	6162	25	0	0	0	179	8	1	30	16
@@ -6141,6 +6148,7 @@ en/long-reads/remedies-stomach-and-bowels	8073	27	0	0	0	220	5	1	36	20
 en/long-reads/remedies-wounds	7339	25	0	0	0	222	5	1	34	20
 en/long-reads/renaissance-houses-glamorgan-gwent	6693	25	0	0	0	202	8	1	29	23
 en/long-reads/researching-the-war	5608	30	0	0	0	288	7	1	37	31
+en/long-reads/resurgam-submarine-rhyl	5531	25	0	0	0	542	7	1	76	64
 en/long-reads/revival	10888	21	0	0	0	583	10	1	72	65
 en/long-reads/revolution-1688-william-lloyd	5377	26	0	0	0	163	7	1	28	14
 en/long-reads/rhayader-coldest-night-1940	4763	21	0	0	0	359	6	1	56	36
