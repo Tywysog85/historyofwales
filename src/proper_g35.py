@@ -32,8 +32,8 @@ CITES["g35-pa-portalbot2024"] = dict(
 CITES["g35-tce-portalbot2024"] = dict(
     short=("The Chemical Engineer", "The Chemical Engineer"), t="‘Poignant day for the British Steel industry’ as Port Talbot’s last blast furnace closes",
     by=("Aniqah Majid, The Chemical Engineer, 30 September 2024", "Aniqah Majid, The Chemical Engineer, 30 Medi 2024"),
-    note=("Blast Furnace 4, built in the late 1950s, was to make its last iron on the afternoon of 30 September 2024, ending more than a hundred years of traditional steelmaking at Port Talbot; Blast Furnace 5 had closed in July; Tata said the electric arc furnace to replace them would begin construction by August 2025 and be working by 2028.",
-          "Roedd Ffwrnais Chwyth 4, a godwyd ar ddiwedd y 1950au, i wneud ei haearn olaf brynhawn 30 Medi 2024, gan ddod â mwy na chan mlynedd o wneud dur traddodiadol ym Mhort Talbot i ben; roedd Ffwrnais Chwyth 5 wedi cau ym mis Gorffennaf; dywedodd Tata y byddai’r gwaith o godi’r ffwrnais arc drydan i gymryd eu lle yn dechrau erbyn Awst 2025 ac y byddai’n gweithio erbyn 2028."),
+    note=("Blast Furnace 4 was to make its last iron on the afternoon of 30 September 2024, ending more than a hundred years of traditional steelmaking at Port Talbot; Blast Furnace 5 had closed in July; Tata said the electric arc furnace to replace them would begin construction by August 2025 and be working by 2028.",
+          "Roedd Ffwrnais Chwyth 4 i wneud ei haearn olaf brynhawn 30 Medi 2024, gan ddod â mwy na chan mlynedd o wneud dur traddodiadol ym Mhort Talbot i ben; roedd Ffwrnais Chwyth 5 wedi cau ym mis Gorffennaf; dywedodd Tata y byddai’r gwaith o godi’r ffwrnais arc drydan i gymryd eu lle yn dechrau erbyn Awst 2025 ac y byddai’n gweithio erbyn 2028."),
     url="https://www.thechemicalengineer.com/news/poignant-day-for-the-british-steel-industry-as-port-talbot-s-last-blast-furnace-closes/", lang="en")
 
 CITES["g35-bbc-parkhospital"] = dict(
