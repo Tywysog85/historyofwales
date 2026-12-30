@@ -11,6 +11,9 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", 'Four Poets After the Princes, and Dyffryn and Chirk Aqueduct', 'Pedwar Bardd wedi’r Tywysogion, a Dyffryn a Thraphont Ddŵr y Waun',
+     'Four poets of the age after the princes: Dafydd Ddu Athro o Hiraddug of the bardic grammar, Gruffudd Gryg of Anglesey, Dafydd ap Gwilym’s rival, Llywelyn Goch ap Meurig Hen of the elegy for Lleucu Llwyd, and Gruffudd Llwyd, poet of Owain Glyndŵr’s day; and two new places: Dyffryn House and Gardens in the Vale of Glamorgan, the grandest Edwardian gardens in Wales, and Chirk Aqueduct, Thomas Telford’s ten stone arches over the Ceiriog, with the Horseshoe Falls that feed the Llangollen Canal.',
+     'Pedwar bardd o’r oes wedi’r tywysogion: Dafydd Ddu Athro o Hiraddug a’r gramadeg barddol, Gruffudd Gryg o Fôn, gwrthwynebydd Dafydd ap Gwilym, Llywelyn Goch ap Meurig Hen a marwnad Lleucu Llwyd, a Gruffudd Llwyd, bardd oes Owain Glyndŵr; a dau le newydd: Tŷ a Gerddi Dyffryn ym Mro Morgannwg, y gerddi Edwardaidd mwyaf mawreddog yng Nghymru, a Thraphont Ddŵr y Waun, deg bwa carreg Thomas Telford dros Geiriog, gyda Rhaeadr y Bedol sy’n bwydo Camlas Llangollen.', 'person-gruffudd-gryg.html'),
     ("2026-12-30", "Siôn Llewelyn: The Blacksmith Poet of Cefn Coed", "Siôn Llewelyn: Gof a Bardd Cefncoedycymer",
      "A new long read: the smith of Cefn Coed-y-Cymmer who knew no English, worshipped in the hidden meeting house at Cwm-y-glo, became the first deacon of Hen Dŷ Cwrdd in 1747, gave the children of Wales his songs in Difyrrwch Diniwaid and died on New Year’s Day 1776.",
      "Erthygl newydd: gof Cefncoedycymer na wyddai Saesneg, a addolai yn y tŷ cwrdd cudd yng Nghwm-y-glo, a ddaeth yn ddiacon cyntaf yr Hen Dŷ Cwrdd yn 1747, a roddodd ei ganeuon i blant Cymru yn Difyrrwch Diniwaid ac a fu farw ar Ddydd Calan 1776.",
@@ -6435,6 +6438,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    '2026-12-30|person-gruffudd-gryg.html': ['people/dafydd-ddu-hiraddug', 'people/gruffudd-gryg', 'people/llywelyn-goch-ap-meurig-hen', 'people/gruffudd-llwyd-poet', 'places/dyffryn-gardens', 'places/chirk-aqueduct'],
     "2026-12-30|place-llanishen-lisvane.html": ['places/llanishen-lisvane', 'places/eglwys-nunydd'],
     "story-buffalo-bill-builth-wells.html": ['long-reads/buffalo-bill-builth-wells', 'long-reads/rowland-gwynne-first-whig', 'long-reads/brynmawr-rubber-factory'],
     "2026-12-29|person-ceidio.html": ['people/ceidio', 'people/saints-of-ceredigion', 'people/nidan', 'people/cyndeyrn-ab-cyngar', 'people/cadfan'],

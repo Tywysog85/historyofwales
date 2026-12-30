@@ -404,6 +404,7 @@ _EIN = [
      "Mae’r un rheolau’n galw’r mesurau hynaf yn ‘Pump Kadair Kerdd davod’, ac yn dweud mai Taliesin a’u gwnaeth: Toddaid, Gwawdodyn byr, Cyhydedd hir, Cyhydedd fer a Rhupunt byr. Dilynodd pedwar arall, yn eu plith Clogyrnach, a elwir ganddynt yn ‘Dull Kynddelw’.[[cite:pt1224q-dosparth-mesur]]"),
     ("-> text-red-gramadeg.html | The grammar of the master poets, in the Red Book of Hergest", "-> text-red-gramadeg.html | Gramadeg y penceirddiaid, yn Llyfr Coch Hergest"),
     ("-> story-tremeirchion-and-dafydd-ddu.html | Tremeirchion and Dafydd Ddu of Hiraddug", "-> story-tremeirchion-and-dafydd-ddu.html | Tremeirchion a Dafydd Ddu o Hiraddug"),
+    ("-> person-dafydd-ddu-hiraddug.html | Dafydd Ddu Athro o Hiraddug", "-> person-dafydd-ddu-hiraddug.html | Dafydd Ddu Athro o Hiraddug"),
     ("## Dafydd Ddu of Hiraddug", "## Dafydd Ddu o Hiraddug"),
     ("The grammar has always gone with two names. Dafydd Ddu took his from Hiraddug, the hill of Moel Hiraddug near Rhuddlan, and Peniarth MS 20 names him as the man of the grammar, as three early manuscripts name Einion as the framer of three metres.[[cite:pt1221a-dwb-dafyddddu]]",
      "Mae’r gramadeg wedi mynd gyda dau enw erioed. O Hiraddug, bryn Moel Hiraddug ger Rhuddlan, y cafodd Dafydd Ddu ei enw, ac mae Llawysgrif Peniarth 20 yn ei enwi’n ŵr y gramadeg, fel y mae tair llawysgrif gynnar yn enwi Einion yn lluniwr tri mesur.[[cite:pt1221a-dwb-dafyddddu]]"),

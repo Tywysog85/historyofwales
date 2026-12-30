@@ -537,6 +537,7 @@ LONG["chirk"] = dict(
         "In 1978 the castle was bought for the nation through the National Land Fund. The Welsh Office repaired it, and in 1981 it passed to the National Trust.[[cite:g75-dp-chirk]] The Myddeltons still kept a home in the castle after that, until at last, after four hundred years, the family left their apartment, because so many visitors came, some 80,000 a year.[[cite:g75-dp-chirk]]",
         "Visitors still come in by the white iron gates of the Davies brothers. The castle and garden are open for a fee, and the estate, with its stretch of Offa’s Dyke, is free to walk.[[cite:pl-nt-chirk]] Below in the valley, by the old oak at the Gate of the Dead, the road still runs where Owain’s men waited in the woods.[[cite:g24-pcw-oak]]",
         "-> town-chirk.html | The town of Chirk",
+        "-> place-chirk-aqueduct.html | Chirk Aqueduct and the Horseshoe Falls",
     ],
     cy=[
         "Saif Castell y Waun ar glogwyn uchel uwchben afon Ceiriog, lle daw cefnau hir y Berwyn i lawr at y ffin. Dywedodd Thomas Pennant fod ganddo ‘lawer i ymffrostio ynddo yn ei olwg eang dros ddwy sir ar bymtheg’.[[cite:cb01-pennant-chirk]] Fe’i dechreuwyd yn y 1290au yn gastell i arglwyddiaeth newydd yn y Mers, ar dir a fu’n eiddo i arglwyddi Cymreig gogledd Powys, a thyfodd yn blasty mawr, yn gartref i un teulu am fwy na phedwar can mlynedd.[[cite:cb01-cadw-chirk,pl-nt-chirk]]",
@@ -602,6 +603,7 @@ LONG["chirk"] = dict(
         "Yn 1978 prynwyd y castell i’r genedl trwy’r Gronfa Dir Genedlaethol. Fe’i hatgyweiriwyd gan y Swyddfa Gymreig, ac yn 1981 aeth i ofal yr Ymddiriedolaeth Genedlaethol.[[cite:g75-dp-chirk]] Daliodd teulu Myddelton i gadw cartref yn y castell wedi hynny, nes o’r diwedd, wedi pedwar can mlynedd, i’r teulu adael eu fflat, am fod cymaint o ymwelwyr yn dod, tua 80,000 y flwyddyn.[[cite:g75-dp-chirk]]",
         "Mae ymwelwyr yn dal i ddod i mewn trwy gatiau haearn gwyn y brodyr Davies. Mae tâl am y castell a’r ardd, ac mae’r ystad, gyda’i darn o Glawdd Offa, yn rhydd i gerdded ynddi.[[cite:pl-nt-chirk]] I lawr yn y dyffryn, wrth yr hen dderwen yn Adwy’r Beddau, mae’r ffordd yn dal i redeg lle bu gwŷr Owain yn aros yn y coed.[[cite:g24-pcw-oak]]",
         "-> town-chirk.html | Tref y Waun",
+        "-> place-chirk-aqueduct.html | Traphont Ddŵr y Waun a Rhaeadr y Bedol",
     ])
 
 

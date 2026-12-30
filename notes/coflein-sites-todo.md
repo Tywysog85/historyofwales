@@ -118,10 +118,10 @@ Done entries (with live addresses) moved word for word to `notes/archive/coflein
 - [x] Portmeirion (Gwynedd): village by Clough Williams-Ellis (/en/places/portmeirion, 28 Dec)
 - [x] Bodelwyddan Castle and the Marble Church (Denbighshire): house and church (/en/places/bodelwyddan-castle, 28 Dec (page already there))
 - [x] Bodnant (Conwy): garden (/en/places/bodnant, 28 Dec)
-- [ ] Dyffryn Gardens (Vale of Glamorgan): gardens
+- [x] Dyffryn Gardens (Vale of Glamorgan): gardens (/en/places/dyffryn-gardens, 30 Dec)
 - [ ] Fonmon Castle (Vale of Glamorgan): castle
 - [ ] St Donat's Castle (Vale of Glamorgan): castle
-- [ ] Chirk Aqueduct and Horseshoe Falls (Wrexham): canal works
+- [x] Chirk Aqueduct and Horseshoe Falls (Wrexham): canal works (/en/places/chirk-aqueduct, 30 Dec)
 - [ ] Monmouthshire and Brecon Canal (Powys): canal
 - [ ] Britannia Bridge (Anglesey): railway bridge
 - [ ] Conwy Suspension Bridge (Conwy): bridge

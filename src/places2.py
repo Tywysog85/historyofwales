@@ -466,7 +466,15 @@ MORE_PLACES = [
     "Y pentref a gododd Clough Williams-Ellis o 1925 ar ystad Aber Iâ ar benrhyn Penrhyndeudraeth, uwchben tywod y Traeth Bach: gwesty a agorodd yn 1926, y Campanile, y Pantheon a Neuadd y Dref sy’n dal nenfwd Iagobeaidd Neuadd Emral, mewn gardd wrth goed y Gwyllt a’u rhododendronau, ger craig castell Tywysogion Gwynedd."),
  _p("bodnant", "Bodnant Garden", "Gardd Bodnant", "industrial", 53.232, -3.801, "1874", "house", "",
     "The best known garden in north Wales, on the east side of the Conwy valley at Tal-y-cafn: Colonel Forbes’s house and beeches of 1792, Henry Pochin’s Pinetum in the Dell from 1876, and the five granite terraces of 1905–14 and the rhododendrons of his grandson Henry Duncan McLaren, the second Lord Aberconway, with the Pin Mill brought from Gloucestershire in 1938–39; Grade I.",
-    "Yr ardd enwocaf yng ngogledd Cymru, ar ochr ddwyreiniol dyffryn Conwy yn Nhal-y-cafn: tŷ a ffawydd y Cyrnol Forbes o 1792, Pinetwm Henry Pochin yn y Dell o 1876, a phum teras gwenithfaen 1905–14 a rhododendronau ei ŵyr Henry Duncan McLaren, yr ail Arglwydd Aberconwy, â’r Pin Mill a ddaeth o swydd Gaerloyw yn 1938–39; Gradd I.")
+    "Yr ardd enwocaf yng ngogledd Cymru, ar ochr ddwyreiniol dyffryn Conwy yn Nhal-y-cafn: tŷ a ffawydd y Cyrnol Forbes o 1792, Pinetwm Henry Pochin yn y Dell o 1876, a phum teras gwenithfaen 1905–14 a rhododendronau ei ŵyr Henry Duncan McLaren, yr ail Arglwydd Aberconwy, â’r Pin Mill a ddaeth o swydd Gaerloyw yn 1938–39; Gradd I."),
+ # day 17 (30 December 2026), from the Coflein and Cadw records in _research/day17/ (text in src/place_long_revival_f.py);
+ # lat/lon converted from the Coflein grid references (OSGB36 to WGS84, Helmert transform)
+ _p("dyffryn-gardens", "Dyffryn House and Gardens", "Tŷ a Gerddi Dyffryn", "industrial", 51.443, -3.303, "1891", "house", "",
+    "The grandest Edwardian gardens in Wales, south of St Nicholas in the Vale of Glamorgan: John Cory’s house of 1891–93, and the terraces, great lawn, canal, garden rooms and arboretum laid out by Thomas Mawson for Reginald Cory, the plantsman, in 1906–14, beside an older walled garden; Grade I.",
+    "Y gerddi Edwardaidd mwyaf mawreddog yng Nghymru, i’r de o Sain Nicolas ym Mro Morgannwg: tŷ John Cory o 1891–93, a’r terasau, y lawnt fawr, y gamlas, yr ystafelloedd gardd a’r goedardd a osododd Thomas Mawson i Reginald Cory, y planhigydd, yn 1906–14, wrth ardd furiog hŷn; Gradd I."),
+ _p("chirk-aqueduct", "Chirk Aqueduct and the Horseshoe Falls", "Traphont Ddŵr y Waun a Rhaeadr y Bedol", "industrial", 52.928, -3.062, "1801", "arches", "",
+    "Thomas Telford’s stone aqueduct of ten arches, carrying the Llangollen Canal 68 feet above the Ceiriog valley at Chirk and on into England, begun in 1797 and finished in 1801, with the Horseshoe Falls at Llantysilio, the curving weir on the Dee that feeds the canal; part of the Pontcysyllte World Heritage Site.",
+    "Traphont ddŵr garreg Thomas Telford â deg bwa, sy’n cario Camlas Llangollen 68 troedfedd uwchben dyffryn Ceiriog yn y Waun ac ymlaen i Loegr, a ddechreuwyd yn 1797 ac a orffennwyd yn 1801, gyda Rhaeadr y Bedol yn Llantysilio, y gored grom ar Ddyfrdwy sy’n bwydo’r gamlas; rhan o Safle Treftadaeth y Byd Pontcysyllte.")
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as

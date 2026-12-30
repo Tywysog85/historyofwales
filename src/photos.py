@@ -198,6 +198,9 @@ PLACE_PHOTOS.update({
     # day 16 (28 December 2026): the gardens (src/place_long_revival_e.py), pictures from _research/day16/pictures.json
     "portmeirion": ("Central Piazza, Portmeirion - geograph.org.uk - 7102401.jpg", "The Central Piazza at Portmeirion, the public garden at the heart of Clough Williams-Ellis’s village", "Y Piazza Canolog ym Mhortmeirion, yr ardd gyhoeddus yng nghanol pentref Clough Williams-Ellis", "David Dixon, CC BY-SA 2.0"),
     "bodnant": ("At Bodnant Garden 2020 019.jpg", "Bodnant Garden in the Conwy valley", "Gardd Bodnant yn nyffryn Conwy", "Mike Peel (www.mikepeel.net), CC BY-SA 4.0"),
+    # day 17 (30 December 2026): the gardens and the aqueduct (src/place_long_revival_f.py), pictures from _research/day17/pictures.json
+    "dyffryn-gardens": ("Dyffryn House, Dyffryn Gardens - geograph.org.uk - 5058183.jpg", "Dyffryn House seen across Dyffryn Gardens, south of St Nicholas in the Vale of Glamorgan", "Tŷ Dyffryn ar draws Gerddi Dyffryn, i’r de o Sain Nicolas ym Mro Morgannwg", "M J Roscoe, CC BY-SA 2.0"),
+    "chirk-aqueduct": ("Chirk Aqueduct.jpg", "Chirk Aqueduct, Thomas Telford’s ten stone arches over the Ceiriog valley", "Traphont Ddŵr y Waun, deg bwa carreg Thomas Telford dros ddyffryn Ceiriog", "DeFacto, CC BY-SA 4.0"),
 })
 
 # Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}

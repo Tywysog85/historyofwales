@@ -114,6 +114,8 @@ import people2zm as _ZM
 ALL = ALL + _ZM.PEOPLE  # Elidir Sais, Llygad Gŵr, Bleddyn Fardd, Anian bishop of Bangor, 25 December 2026 (src/people2zm.py)
 import people2zn as _ZN
 ALL = ALL + _ZN.PEOPLE  # Goronwy ab Ednyfed, Morgan ap Maredudd, John of Wales, Einion Offeiriad, 28 December 2026 (src/people2zn.py)
+import people2zo as _ZO
+ALL = ALL + _ZO.PEOPLE  # Dafydd Ddu Athro o Hiraddug, Gruffudd Gryg, Llywelyn Goch ap Meurig Hen, Gruffudd Llwyd the poet, 30 December 2026 (src/people2zo.py)
 import people2am1a as _AM1A
 ALL = ALL + _AM1A.PEOPLE  # Amlawdd Wledig and Gwrfoddw Hen, 22 December 2026 (src/people2am1a.py)
 import people2am1b as _AM1B

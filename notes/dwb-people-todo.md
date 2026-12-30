@@ -28,10 +28,10 @@ Done entries (with live addresses) moved word for word to `notes/archive/dwb-peo
 - [x] Morgan ap Maredudd (fl. 1294): leader in Glamorgan in 1294 (/en/people/morgan-ap-maredudd, 28 Dec)
 - [x] John of Wales (Johannes Wallensis) (d. c. 1285): Franciscan scholar (/en/people/john-of-wales, 28 Dec)
 - [x] Einion Offeiriad (d. 1349): author of the bardic grammar (/en/people/einion-offeiriad, 28 Dec)
-- [ ] Dafydd Ddu Hiraddug (d. 1371): poet and grammarian
-- [ ] Gruffudd Gryg (fl. 1340–1380): poet
-- [ ] Llywelyn Goch ap Meurig Hen (fl. 1350–1390): poet
-- [ ] Gruffudd Llwyd (poet) (fl. 1380–1410): poet of Glyndŵr's time
+- [x] Dafydd Ddu Hiraddug (d. 1371): poet and grammarian (/en/people/dafydd-ddu-hiraddug, 30 Dec)
+- [x] Gruffudd Gryg (fl. 1340–1380): poet (/en/people/gruffudd-gryg, 30 Dec)
+- [x] Llywelyn Goch ap Meurig Hen (fl. 1350–1390): poet (/en/people/llywelyn-goch-ap-meurig-hen, 30 Dec)
+- [x] Gruffudd Llwyd (poet) (fl. 1380–1410): poet of Glyndŵr's time (/en/people/gruffudd-llwyd-poet, 30 Dec)
 - [ ] Rhys Goch Eryri (fl. 1385–1448): poet
 - [ ] Llywelyn ab y Moel (d. 1440): poet and soldier
 - [ ] Tudur ap Gruffudd (d. 1405): brother of Owain Glyndŵr
