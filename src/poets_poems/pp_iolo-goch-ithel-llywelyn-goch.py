@@ -29,6 +29,7 @@ P = dict(
           "Llawysgrif Glanyrafon B, Llawysgrifau Ychwanegol y Llyfrgell Brydeinig 14,964, 14,970 a 14,976, Llawysgrif Coleg Iesu C. 101 a chopïau eraill; argraffwyd yn Gweithiau Iolo Goch, 1896"),
     links=[("text-claddu-ithel.html", "Iolo Goch’s poem on the burial of Ithel ap Robert", "Cerdd Iolo Goch ar gladdu Ithel ap Robert"),
            ("text-lleucu-llwyd.html", "Llywelyn Goch’s elegy for Lleucu Llwyd", "Marwnad Lleucu Llwyd gan Lywelyn Goch"),
+           ("person-llywelyn-goch-ap-meurig-hen.html", "Llywelyn Goch ap Meurig Hen", "Llywelyn Goch ap Meurig Hen"),
            ("town-caerwys.html", "Caerwys", "Caerwys"),
            ("town-denbigh.html", "Denbigh", "Dinbych"),
            ("text-iolo-goch-st-asaph.html", "Iolo Goch’s poems for the churchmen of St Asaph", "Cerddi Iolo Goch i wŷr eglwys Llanelwy")],
