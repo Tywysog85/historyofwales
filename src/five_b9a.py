@@ -144,7 +144,7 @@ _c("f9a-leg-1997", ("legislation.gov.uk", "legislation.gov.uk"),
 _c("f9a-cm-grace", ("BBC Music Magazine", "BBC Music Magazine"),
    "Grace Williams: the Welsh composer with steel in her soul",
    ("Geraint Lewis, classical-music.com", "Geraint Lewis, classical-music.com"),
-   ("BBC cameras filmed one of her daily walks on the Barry coast to Cold Knapp, where she came each day to measure her "
+   ("BBC cameras filmed one of her daily walks on the Barry coast to Cold Knap, where she came each day to measure her "
     "music against the waves; Barry held the National Eisteddfod in 1920; Elizabeth Maconchy was her closest friend at "
     "the Royal College; her school was evacuated to Grantham in 1939, where the Fantasia of 1940 was written, recorded by "
     "the LSO in 1949; Sea Sketches is dedicated to her parents ‘who had the good sense to set up home on the coast of "
@@ -155,7 +155,7 @@ _c("f9a-cm-grace", ("BBC Music Magazine", "BBC Music Magazine"),
     "Morgan’s Bible of 1588; players called her ‘Williams the Trumpet’; the BBC recorded her revised Second Symphony for "
     "her 70th birthday in 1976, and it was played at her memorial concert in Cardiff City Hall in 1977; Rhiannon "
     "Mathias’s book of 2012 began a full revival.",
-    "Ffilmiodd camerâu’r BBC un o’i theithiau cerdded beunyddiol ar arfordir y Barri at Cold Knapp, lle deuai bob dydd i "
+    "Ffilmiodd camerâu’r BBC un o’i theithiau cerdded beunyddiol ar arfordir y Barri at Cold Knap, lle deuai bob dydd i "
     "fesur ei cherddoriaeth yn erbyn y tonnau; cynhaliodd y Barri’r Eisteddfod Genedlaethol yn 1920; Elizabeth Maconchy "
     "oedd ei ffrind pennaf yn y Coleg Brenhinol; symudwyd ei hysgol i Grantham yn 1939, lle ysgrifennwyd Fantasia 1940, "
     "a recordiwyd gan yr LSO yn 1949; cyflwynir Sea Sketches i’w rhieni; gwrthododd gynnig Britten i fod yn gynorthwy-ydd "
@@ -661,10 +661,10 @@ ADD["event:Counties with Welsh names"] = dict(
 # ---------------------------------------------------------------- Grace Williams
 ADD["person:grace-williams"] = dict(
     en=[
-        "## The Sea at Cold Knapp",
+        "## The Sea at Cold Knap",
         "Barry gave Grace Williams more than a home: it gave her the sea. In later life BBC television filmed one of "
         "her daily morning walks along the Barry coast. She did not head for the sands of Barry Island but for the "
-        "grey pebbles of Cold Knapp, where she came every day to measure her music and weigh its proportions against "
+        "grey pebbles of Cold Knap, where she came every day to measure her music and weigh its proportions against "
         "the regular splash of the waves.[[cite:f9a-cm-grace]]",
         "The town shaped her from the start. Barry held the National Eisteddfod in 1920, when she was a girl in her "
         "teens, and the experience stayed with her. At the Royal College of Music her closest friend was the composer "
@@ -700,10 +700,10 @@ ADD["person:grace-williams"] = dict(
         "music.[[cite:f9a-nation-gracefest]]",
     ],
     cy=[
-        "## Y môr yn Cold Knapp",
+        "## Y môr yn Cold Knap",
         "Rhoddodd y Barri fwy na chartref i Grace Williams: rhoddodd iddi’r môr. Yn ddiweddarach yn ei bywyd ffilmiodd "
         "teledu’r BBC un o’i theithiau cerdded boreol beunyddiol ar hyd arfordir y Barri. Nid am draeth tywodlyd Ynys y "
-        "Barri yr anelai ond am gerrig llwyd Cold Knapp, lle deuai bob dydd i fesur ei cherddoriaeth a phwyso ei "
+        "Barri yr anelai ond am gerrig llwyd Cold Knap, lle deuai bob dydd i fesur ei cherddoriaeth a phwyso ei "
         "chyfrannau yn erbyn sŵn cyson y tonnau.[[cite:f9a-cm-grace]]",
         "Lluniodd y dref hi o’r dechrau. Cynhaliodd y Barri’r Eisteddfod Genedlaethol yn 1920, pan oedd hi’n ferch yn ei "
         "harddegau, ac arhosodd y profiad gyda hi. Yn y Coleg Cerdd Brenhinol ei ffrind pennaf oedd y gyfansoddwraig "
