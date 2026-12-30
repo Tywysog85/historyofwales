@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read The Penal Laws Against the Welsh, 1401–1402 (30 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-penal-laws-1402.html": [
+        ("What were the penal laws against the Welsh?",
+         "Statutes made by Henry IV’s Parliaments in 1401 and 1402, while Owain Glyndŵr’s war spread. They kept Welshmen from buying land in England and the English towns of Wales, from office, from castles and from arms, and banned assemblies without licence and the cymorth gathered for poets and minstrels.",
+         "Beth oedd y deddfau penyd yn erbyn y Cymry?",
+         "Statudau a wnaed gan Seneddau Harri IV yn 1401 a 1402, wrth i ryfel Owain Glyndŵr ledu. Cadwasant Gymry rhag prynu tir yn Lloegr ac yn nhrefi Seisnig Cymru, rhag swyddi, cestyll ac arfau, a gwahardd cynulliadau heb drwydded a’r cymorth a gesglid i feirdd a chlerwyr."),
+        ("What did the law of 1401 say?",
+         "Chapter 12 of 2 Henry IV forbade any Welshman born in Wales of Welsh parents to buy land in Chester, Shrewsbury, Ludlow, Hereford, Gloucester, Worcester and other border towns, or to be made a burgess there. Chapter 20 forbade any Welshman to buy land anywhere in England or in the English towns of Wales.",
+         "Beth a ddywedai cyfraith 1401?",
+         "Gwaharddodd pennod 12 o 2 Harri IV yr un Cymro a aned yng Nghymru o rieni Cymreig rhag prynu tir yng Nghaer, Amwythig, Llwydlo, Henffordd, Caerloyw, Caerwrangon a threfi eraill y ffin, na’i wneud yn fwrdais yno. Gwaharddodd pennod 20 yr un Cymro rhag prynu tir yn unman yn Lloegr nac yn nhrefi Seisnig Cymru."),
+        ("What did the laws of 1402 forbid?",
+         "Chapters 26 to 34 of 4 Henry IV forbade Welshmen to hold any office in Wales, keep a castle or defensible house, go armed to towns, churches or highways, or meet in council without licence. They banned the poets’ cymorth, kept the garrisons English, stopped food and arms going into Wales without licence, and barred Englishmen married to Welshwomen from office.",
+         "Beth a waharddodd deddfau 1402?",
+         "Gwaharddodd penodau 26 i 34 o 4 Harri IV Gymry rhag dal unrhyw swydd yng Nghymru, cadw castell neu dŷ amddiffynnol, mynd yn arfog i drefi, eglwysi neu briffyrdd, neu ymgynnull i gymryd cyngor heb drwydded. Gwaharddwyd cymorth y beirdd, cadwyd y garsiynau’n Seisnig, ataliwyd bwyd ac arfau rhag mynd i Gymru heb drwydded, a chaewyd Saeson a briododd Gymraësau allan o swyddi."),
+        ("Why were the poets and minstrels banned?",
+         "The Commons’ petition of 1402 said that the wasters, rhymers and minstrels, by their divinations, lies and incitements, were a cause of the rising in Wales. Chapter 27 forbade them to be kept in Wales to gather cymorth from the people.",
+         "Pam y gwaharddwyd y beirdd a’r clerwyr?",
+         "Dywedodd deiseb y Cyffredin yn 1402 fod yr ofera, y rhigymwyr a’r clerwyr, drwy eu daroganau, eu celwyddau a’u cymell, yn un o achosion y gwrthryfel yng Nghymru. Gwaharddodd pennod 27 eu cynnal yng Nghymru i gasglu cymorth gan y bobl."),
+        ("How did the battle of Bryn Glas lead to the laws of 1402?",
+         "On 22 June 1402 Owain defeated Sir Edmund Mortimer at Bryn Glas near Pilleth, and the king’s campaign that September failed in storms. The Parliament that met on 30 September 1402 answered with the statute of chapters 26 to 34.",
+         "Sut yr arweiniodd brwydr Bryn Glas at ddeddfau 1402?",
+         "Ar 22 Mehefin 1402 trechodd Owain Syr Edmund Mortimer ym Mryn Glas ger Pyllalai, a methodd ymgyrch y brenin y mis Medi hwnnw mewn stormydd. Atebodd y Senedd a gyfarfu ar 30 Medi 1402 â statud penodau 26 i 34."),
+        ("How long did the penal laws last?",
+         "Parliament confirmed all statutes against the Welsh in 1447. Henry VII’s charters, among them the charter to North Wales of 3 March 1507, freed many Welshmen from them, the Laws in Wales Acts 1535 and 1542 gave the people of Wales the same liberties as those of England, and the statutes were repealed in 1624.",
+         "Am ba hyd y parhaodd y deddfau penyd?",
+         "Cadarnhaodd y Senedd bob statud yn erbyn y Cymry yn 1447. Rhyddhaodd siarteri Harri VII, yn eu plith siarter Gogledd Cymru ar 3 Mawrth 1507, lawer o Gymry ohonynt, rhoddodd Deddfau Cyfreithiau yng Nghymru 1535 a 1542 yr un rhyddid i bobl Cymru ag i bobl Lloegr, a diddymwyd y statudau yn 1624."),
+    ],
+}

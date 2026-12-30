@@ -72,6 +72,9 @@ import woven_sd16a as _wsd16a  # noqa: E402  Gwerthrynion pictures in the text
 LONG["gwerthrynion1202"]["figs"] = dict(LONG["gwerthrynion1202"].get("figs") or {}, **_wsd16a.FIGS)
 import woven_sd16b as _wsd16b  # noqa: E402  Painscastle pictures in the text
 LONG["painscastle"]["figs"] = dict(LONG["painscastle"].get("figs") or {}, **{k: v for k, v in _wsd16b.FIGS.items() if k in ("sd16b-haycastle", "sd16b-painscastle")})
+import woven_v31b as _wv31b  # noqa: E402  Minden and Waterloo pictures in the text (night run v31)
+for _k in ("minden1759", "waterloo1815"):
+    LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_wv31b.FIGS)
 
 
 def check(by_id):

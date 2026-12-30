@@ -1,0 +1,25 @@
+"""FAQ for Sir John Houghton of Dyserth (30 December): src/lr_john_houghton.py."""
+FAQ = {
+    "story-john-houghton-dyserth.html": [
+        ("Who was Sir John Houghton?",
+         "He was a climate scientist, born at Dyserth on 30 December 1931. He measured the air from satellites, was head of the Met Office from 1983 to 1991, and led the scientific work of the first three IPCC reports on the climate.",
+         "Pwy oedd Syr John Houghton?",
+         "Gwyddonydd hinsawdd, a aned yn Niserth ar 30 Rhagfyr 1931. Mesurodd yr aer o loerennau, bu’n bennaeth y Swyddfa Dywydd o 1983 hyd 1991, ac arweiniodd waith gwyddonol tri adroddiad cyntaf yr IPCC ar yr hinsawdd."),
+        ("Did John Houghton win the Nobel Peace Prize?",
+         "The prize for 2007 was shared in two equal parts, by the IPCC as a whole and by Al Gore. It was not given to any one scientist. John Houghton was one of those who accepted it on behalf of the panel.",
+         "A enillodd John Houghton Wobr Heddwch Nobel?",
+         "Rhannwyd gwobr 2007 yn ddwy ran gyfartal, rhwng yr IPCC cyfan ac Al Gore. Ni roddwyd hi i’r un gwyddonydd unigol. Roedd John Houghton yn un o’r rhai a’i derbyniodd ar ran y panel."),
+        ("What did John Houghton’s instrument on Nimbus 4 do?",
+         "It took the temperature of the air from space, in six layers, up to a height of thirty-seven miles. It was called the Selective Chopper Radiometer, and it was launched on 8 April 1970.",
+         "Beth a wnâi offeryn John Houghton ar Nimbus 4?",
+         "Mesurai dymheredd yr aer o’r gofod, mewn chwe haen, hyd at uchder o 37 milltir. Y Selective Chopper Radiometer oedd ei enw, a lansiwyd ef ar 8 Ebrill 1970."),
+        ("What is the Hadley Centre?",
+         "It is the Met Office’s centre for the study of the climate. John Houghton founded it, and Margaret Thatcher opened it at Bracknell on 25 May 1990. It is named after George Hadley, who explained the trade winds in the 1730s.",
+         "Beth yw Canolfan Hadley?",
+         "Canolfan y Swyddfa Dywydd ar gyfer astudio’r hinsawdd. John Houghton a’i sefydlodd, ac agorwyd hi gan Margaret Thatcher yn Bracknell ar 25 Mai 1990. Enwyd hi ar ôl George Hadley, a esboniodd y gwyntoedd masnach yn yr 1730au."),
+        ("Where did John Houghton live in Wales?",
+         "He was born at Dyserth and grew up in Rhyl. He and his wife bought a house at Aberdyfi in 1989 and moved there in 1995. He spent his last three years at Tywyn, and he is buried at Aberdyfi.",
+         "Ble yng Nghymru y bu John Houghton yn byw?",
+         "Ganed ef yn Niserth a magwyd ef yn y Rhyl. Prynodd ef a’i wraig dŷ yn Aberdyfi yn 1989, a symud yno yn 1995. Treuliodd ei dair blynedd olaf yn Nhywyn, ac yn Aberdyfi y claddwyd ef."),
+    ],
+}

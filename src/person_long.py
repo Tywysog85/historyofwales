@@ -55,7 +55,7 @@ for _c in CASTLES:
         if _err.name != "person_long_castle_" + _c:
             raise
 FILES.append(importlib.import_module("person_long_fishlock"))  # Jess Fishlock, full ten-minute page (14 Dec 2026)
-for _sp in ("gerald_davies", "liza_burgess", "billy_boston", "ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton", "mervyn_davies", "jonathan_davies", "gareth_thomas_rugby", "ieuan_evans", "neil_jenkins", "arthur_gould", "leigh_halfpenny", "phil_woosnam", "jim_sullivan", "scott_gibbs", "george_north", "jasmine_joyce", "carwyn_james", "bleddyn_williams", "jj_williams", "gus_risman", "dan_biggar", "colin_charvis", "jonathan_thomas_rugby", "rob_howley", "adam_jones_rugby", "lewis_jones_rugby", "jamie_roberts", "gethin_jenkins", "haydn_tanner", "non_evans", "john_dawes", "dominic_dale"):  # top Welsh sportspeople, night 1 (15 Dec 2026; /mnt/project-files/sports/list.md)
+for _sp in ("gerald_davies", "liza_burgess", "billy_boston", "ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton", "mervyn_davies", "jonathan_davies", "gareth_thomas_rugby", "ieuan_evans", "neil_jenkins", "arthur_gould", "leigh_halfpenny", "phil_woosnam", "jim_sullivan", "scott_gibbs", "george_north", "jasmine_joyce", "carwyn_james", "bleddyn_williams", "jj_williams", "gus_risman", "dan_biggar", "colin_charvis", "jonathan_thomas_rugby", "rob_howley", "adam_jones_rugby", "lewis_jones_rugby", "jamie_roberts", "gethin_jenkins", "haydn_tanner", "non_evans", "john_dawes", "dominic_dale", "graham_price", "ken_jones_rugby"):  # top Welsh sportspeople, night 1 (15 Dec 2026; /mnt/project-files/sports/list.md)
     FILES.append(importlib.import_module("person_long_sport_" + _sp))
 FILES.append(importlib.import_module("person_long_fychan"))  # Llywelyn ap Gruffudd Fychan as one story (Ifan, 4 Dec 2026)
 FILES.append(importlib.import_module("person_long_rf"))  # Rhirid Flaidd, lord in Penllyn, patron of Cynddelw (23 Dec 2026; entry src/people2rf.py)
@@ -197,6 +197,8 @@ def grow(short):
     import woven_d27u as _wd27u  # Owain Tudur, W. H. Davies, Pryce Pryce-Jones pictures in the text (night batch 27 Dec)
     for _k in ("owain-tudur", "w-h-davies", "pryce-pryce-jones"):
         LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_wd27u.FIGS)
+    import woven_v31b as _wv31b  # T. E. Lawrence: Jesus College founder and Merthyr Mawr pictures in the text (night run v31)
+    LONG["t-e-lawrence"]["figs"] = dict(LONG["t-e-lawrence"].get("figs") or {}, **_wv31b.FIGS)
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people

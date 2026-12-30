@@ -19,6 +19,9 @@ GROUPS = [  # (heading EN, heading CY, cards: (page, title EN, title CY, year, l
         ("event-statute-of-rhuddlan.html", "The Statute of Rhuddlan", "Statud Rhuddlan", "1284",
          "Edward I’s law for the lands of the princes after 1282, which kept Welsh law for land and family.",
          "Cyfraith Edward I i diroedd y tywysogion wedi 1282, a gadwodd gyfraith Cymru ar gyfer tir a theulu."),
+        ("story-penal-laws-1402.html", "The Penal Laws Against the Welsh", "Y Deddfau Penyd yn Erbyn y Cymry", "1401–1402",
+         "The laws Henry IV’s Parliaments made against the Welsh during Owain Glyndŵr’s war, which stood on the statute book until 1624.",
+         "Y deddfau a wnaeth Seneddau Harri IV yn erbyn y Cymry yn ystod rhyfel Owain Glyndŵr, a safodd ar lyfr y statudau hyd 1624."),
         ("story-laws-in-wales-acts.html", "The Laws in Wales Acts", "Y Deddfau Cyfreithiau yng Nghymru", "1535 and 1542",
          "The Acts that made the shires of Wales, sent Welsh members to Parliament and set up the Great Sessions.",
          "Y Deddfau a greodd siroedd Cymru, a anfonodd aelodau o Gymru i’r Senedd ac a sefydlodd y Sesiwn Fawr."),
@@ -43,6 +46,9 @@ GROUPS = [  # (heading EN, heading CY, cards: (page, title EN, title CY, year, l
         ("story-government-of-wales-act-2006.html", "The Government of Wales Act 2006", "Deddf Llywodraeth Cymru 2006", "2006",
          "The Act that split the Assembly from the Welsh Government, gave Wales Measures, and opened the road to full law-making in 2011.",
          "Y Ddeddf a wahanodd y Cynulliad oddi wrth Lywodraeth Cymru, a roddodd Fesurau i Gymru, ac a agorodd y ffordd i bwerau deddfu llawn yn 2011."),
+        ("story-wales-act-2014.html", "The Wales Act 2014", "Deddf Cymru 2014", "2014",
+         "The Act that gave Wales its first tax powers, borrowing powers, and the name Welsh Government in law.",
+         "Y Ddeddf a roddodd i Gymru ei phwerau trethu cyntaf, pwerau benthyca, a’r enw Llywodraeth Cymru yn y gyfraith."),
     ]),
     ("The Votes That Built the Senedd", "Y Pleidleisiau a Adeiladodd y Senedd", [
         ("event-yes-to-devolution.html", "The Vote for Devolution", "Y Bleidlais dros Ddatganoli", "1997",
@@ -111,6 +117,8 @@ STORY_CY = [
 # (review list 9, no. 209) a small label beside each card's date: what kind of law or vote it is
 KIND = {
     "event-statute-of-rhuddlan.html": ("Medieval statute", "Statud ganoloesol"),
+    "story-penal-laws-1402.html": ("Medieval statutes", "Statudau canoloesol"),
+    "story-wales-act-2014.html": ("Act of Parliament", "Deddf Seneddol"),
     "story-laws-in-wales-acts.html": ("Acts of Parliament", "Deddfau Seneddol"),
     "event-sunday-closing-act.html": ("Act of Parliament", "Deddf Seneddol"),
     "event-the-church-in-wales.html": ("Act of Parliament", "Deddf Seneddol"),
