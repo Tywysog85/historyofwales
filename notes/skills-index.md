@@ -730,3 +730,8 @@ Line numbers are fixed: the archive does not change except for entries added at 
 
 - Pages that flow like a book, flow.py, snooker sources, site search for names inside pages, Glyndŵr's war sources and Mortimer namesakes, hacked source websites, sport cite prefixes and WRU, BBC Wales and Classic FM, Bartrum, audit traps, audit_apply.py, Cymraeg names on English pages, the same card twice: lines 4036–4048
 - SKILLS.md short forms of 27–28 Dec: lines 4052–4057
+
+**New skills as of 30 December 2026, evening (word for word)**
+
+- Two people with one name, Hanmer and Sycharth sources, joining thin sections (joined.py), shared names, woven pictures on event pages, correcting a shared wrong fact, pounds rule and docstrings, new long reads and flow.py, castle pages and unique cite keys, editing notes, namesakes, Commons titles= call: lines 4061–4072
+- SKILLS.md short forms of 28–29 Dec: lines 4076–4080
