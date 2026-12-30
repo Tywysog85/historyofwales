@@ -1,0 +1,27 @@
+# -*- coding: utf-8 -*-
+"""Questions and answers for the new Ken Jones page (30 December 2026), in English and Cymraeg."""
+
+FAQ = {
+    "person-ken-jones-rugby.html": [
+        ("Where was Ken Jones from?",
+         "He was born in Blaenavon, Monmouthshire, on 30 December 1921, and went to West Monmouth Grammar School in Pontypool, where he captained the school side. He played for Talywain and Blaenavon before joining Newport in 1946. In 2013 his home town unveiled a statue of him by the sculptor Laury Dizengremel, and the chairman of Blaenavon RFC called him ‘Blaenavon’s most famous son’.",
+         "O ble roedd Ken Jones yn dod?",
+         "Fe’i ganed ym Mlaenafon, Sir Fynwy, ar 30 Rhagfyr 1921, ac aeth i Ysgol Ramadeg Gorllewin Mynwy ym Mhont-y-pŵl, lle bu’n gapten tîm yr ysgol. Chwaraeodd i Dalywain a Blaenafon cyn ymuno â Chasnewydd yn 1946. Yn 2013 dadorchuddiodd ei dref enedigol gerflun ohono gan y cerflunydd Laury Dizengremel, a galwodd cadeirydd Clwb Rygbi Blaenafon ef yn ‘Blaenavon’s most famous son’."),
+        ("How many caps did Ken Jones win for Wales?",
+         "He won 44 caps between 1947 and 1957. From his first cap against England in January 1947 he played in every Welsh international until March 1956, 43 matches in a row, and he won his 44th on his recall in 1957. He scored 17 tries, equalling the Welsh record of his day, helped Wales to the Grand Slam in 1950 and 1952, and captained Wales once, against Scotland in 1954. His 44 caps stood as the Welsh record for some twenty years.",
+         "Faint o gapiau a enillodd Ken Jones dros Gymru?",
+         "Enillodd 44 cap rhwng 1947 a 1957. O’i gap cyntaf yn erbyn Lloegr ym mis Ionawr 1947 chwaraeodd ym mhob gêm ryngwladol Cymru hyd Fawrth 1956, 43 gêm yn olynol, ac enillodd ei 44ain pan alwyd ef yn ôl yn 1957. Sgoriodd 17 cais, yn gyfartal â record Cymru yn ei ddydd, helpodd Gymru i ennill y Gamp Lawn yn 1950 a 1952, a bu’n gapten ar Gymru unwaith, yn erbyn yr Alban yn 1954. Safodd ei 44 cap yn record Cymru am ryw ugain mlynedd."),
+        ("What did Ken Jones win at the 1948 Olympics?",
+         "At the London Games he ran the anchor leg for Great Britain’s 4 × 100 metres relay team of Jack Archer, Jack Gregory, Alastair McCorquodale and himself. They finished second in the final on 7 August 1948 in 41.3 seconds, behind the United States. The Americans were at first disqualified for a faulty baton change, but three days later film showed the change was legal, and Britain took the silver medal. He also reached the semi-finals of the 100 metres, and he named those Games, the semi-final and the relay silver together, as the highlight of his whole career.",
+         "Beth a enillodd Ken Jones yng Ngemau Olympaidd 1948?",
+         "Yng Ngemau Llundain rhedodd gymal olaf tîm cyfnewid 4 × 100 metr Prydain, gyda Jack Archer, Jack Gregory ac Alastair McCorquodale. Gorffennodd y tîm yn ail yn y rownd derfynol ar 7 Awst 1948 mewn 41.3 eiliad, y tu ôl i’r Unol Daleithiau. Diarddelwyd yr Americanwyr i ddechrau am newid baton gwallus, ond dridiau’n ddiweddarach dangosodd ffilm fod y newid yn gyfreithlon, a chafodd Prydain y fedal arian. Cyrhaeddodd hefyd rownd gynderfynol y 100 metr, a dewisodd y Gemau hynny, y rownd gynderfynol a’r fedal arian gyda’i gilydd, yn uchafbwynt ei holl yrfa."),
+        ("How did Ken Jones score the try that beat New Zealand in 1953?",
+         "On 19 December 1953 at Cardiff Arms Park the scores were level at 8–8 with about five minutes left. The flanker Clem Thomas kicked across the field, and Ken Jones took the ball on the bounce and beat Ron Jarden and Bob Scott in a dash for the line. Gwyn Rowlands converted and Wales won 13–8. The New Zealand commentator Winston McCarthy called it ‘A try, a winning try’. It stood as Wales’s last win over the All Blacks until 14 November 2026.",
+         "Sut y sgoriodd Ken Jones y cais a gurodd Seland Newydd yn 1953?",
+         "Ar 19 Rhagfyr 1953 ym Mharc yr Arfau roedd y sgôr yn gyfartal 8–8 gyda thua phum munud yn weddill. Ciciodd y blaenasgellwr Clem Thomas ar draws y cae, a daliodd Ken Jones y bêl ar yr adlam a churo Ron Jarden a Bob Scott mewn ras am y llinell. Trosodd Gwyn Rowlands ac enillodd Cymru 13–8. Galwodd sylwebydd Seland Newydd, Winston McCarthy, ef yn ‘A try, a winning try’. Safodd fel buddugoliaeth olaf Cymru dros y Crysau Duon hyd 14 Tachwedd 2026."),
+        ("What did Ken Jones do with the 1950 Lions?",
+         "He toured New Zealand and Australia with the 1950 British Isles team, the first to wear the red jersey, and scored 16 tries in 17 games, three of them Tests against the All Blacks. In the fourth Test at Eden Park on 29 July 1950 he took a pass from Lewis Jones, side-stepped the full-back Bob Scott and ran 75 metres to score. The New Zealand journalist Terry McLean called it ‘the greatest try of all’, and the New Zealand Rugby Almanac named him one of its five Players of the Year.",
+         "Beth a wnaeth Ken Jones gyda Llewod 1950?",
+         "Teithiodd Seland Newydd ac Awstralia gyda thîm Ynysoedd Prydain 1950, y cyntaf i wisgo’r crys coch, a sgoriodd 16 cais mewn 17 gêm, tair ohonynt yn gemau prawf yn erbyn y Crysau Duon. Yn y bedwaredd gêm brawf ym Mharc Eden ar 29 Gorffennaf 1950 cymerodd bàs gan Lewis Jones, ochrgamodd heibio i’r cefnwr Bob Scott a rhedeg 75 metr i sgorio. Galwodd y newyddiadurwr o Seland Newydd Terry McLean ef yn ‘the greatest try of all’, ac enwodd Almanac Rygbi Seland Newydd ef yn un o’i bum Chwaraewr y Flwyddyn."),
+    ],
+}

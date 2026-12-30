@@ -116,6 +116,7 @@ LONG["thomas-gee"] = dict(
         "Gee stood with the tenant farmers of Wales. In the election of 1868 he sent a correspondent round Wales to expose landlords who turned out tenants for voting against them, and he pressed for the secret ballot, which came in 1872. In the tithe war he urged the farmers to refuse to pay, and in 1886 he founded the Welsh Land League to fight for their rights.[[cite:g48-ruthin-gee]]",
         "## The great funeral",
         "Thomas Gee died at Denbigh on 28 September 1898 and was buried in the town’s new cemetery. His son Howel carried on Y Faner, and in 1913 T. Gwynn Jones published his life, Cofiant Thomas Gee.[[cite:pi-gee-dwb]]",
+    "-> story-enid-charles-denbigh.html | Enid Charles of Denbigh, who counted the families of nations",
     ],
     cy=[
         "Thomas Gee o Ddinbych oedd cawr cyhoeddi Cymraeg y bedwaredd ganrif ar bymtheg. O’i wasg ef y daeth Y Traethodydd, deg cyfrol y Gwyddoniadur, y gwyddoniadur Cymraeg mawr, a Baner ac Amserau Cymru, y papur newydd y bu ganddo drwyddo ddylanwad mawr ar fywyd gwleidyddol, cymdeithasol a chrefyddol Cymru am gyfnod maith. Yn bregethwr, yn gyhoeddwr ac yn ymladdwr dros Ryddfrydiaeth a diwygio, cymerodd ran flaenllaw, ar y llwyfan ac mewn pwyllgorau, ym mudiadau gwleidyddol, addysgol a chrefyddol ei ddydd.[[cite:pi-gee-dwb]]",
@@ -142,6 +143,7 @@ LONG["thomas-gee"] = dict(
         "Safai Gee gyda ffermwyr tenant Cymru. Yn etholiad 1868 anfonodd ohebydd o gwmpas Cymru i ddinoethi meistri tir a drôi denantiaid allan am bleidleisio yn eu herbyn, a phwysodd am y bleidlais gudd, a ddaeth yn 1872. Yn rhyfel y degwm anogodd y ffermwyr i wrthod talu, ac yn 1886 sefydlodd Gynghrair Tir Cymru i ymladd dros eu hawliau.[[cite:g48-ruthin-gee]]",
         "## Yr angladd mawr",
         "Bu farw Thomas Gee yn Ninbych ar 28 Medi 1898 a’i gladdu yn y gladdfa newydd yno. Parhaodd ei fab Howel â’r Faner, ac yn 1913 cyhoeddodd T. Gwynn Jones ei gofiant, Cofiant Thomas Gee.[[cite:pi-gee-dwb]]",
+    "-> story-enid-charles-denbigh.html | Enid Charles o Ddinbych, a gyfrifodd deuluoedd y cenhedloedd",
     ],
     refs=[JOHN_DAVIES, ENCYC],
 )

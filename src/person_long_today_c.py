@@ -367,6 +367,7 @@ LONG["michael-sheen"] = dict(
         "In 2011 he directed and starred in The Passion for National Theatre Wales. In 2024 he played Aneurin Bevan in Nye, and directed and acted in The Way, a BBC series set in his home town.[[cite:g08-nation-passion,g67-gov-msh,g53-playbill-nye,g67-bbc-msh-way]]",
         "## A theatre for Wales",
         "When the old National Theatre of Wales closed at the end of 2024, he founded the Welsh National Theatre at the start of 2025, as its artistic director, guaranteeing its first shows with his own money. Based in Swansea, it opened with Our Town set in Wales, and he planned to play Owain Glyndŵr in Owain & Henry. The Stage named him the most influential person in British theatre.[[cite:g67-bbc-msh-wnt]]",
+    "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams and his Welsh roots",
     ],
     cy=[
         "Mae Michael Sheen o Bort Talbot yn enwog am ddod â phobl go iawn yn fyw: Tony Blair, David Frost, Brian Clough, Kenneth Williams. Gartref mae wedi creu The Passion i Theatr Genedlaethol Cymru, chwarae Aneurin Bevan yn Nye, ac yn 2025 sefydlu Theatr Genedlaethol Gymreig gyda’i arian ei hun.[[cite:g67-gov-msh,g08-nation-passion,g53-playbill-nye,g67-bbc-msh-wnt]]",
@@ -384,6 +385,7 @@ LONG["michael-sheen"] = dict(
         "Yn 2011 cyfarwyddodd a serennodd yn The Passion i Theatr Genedlaethol Cymru. Yn 2024 chwaraeodd Aneurin Bevan yn Nye, a chyfarwyddo ac actio yn The Way, cyfres i’r BBC a osodwyd yn ei dref.[[cite:g08-nation-passion,g67-gov-msh,g53-playbill-nye,g67-bbc-msh-way]]",
         "## Theatr i Gymru",
         "Pan gaeodd yr hen Theatr Genedlaethol Cymru ddiwedd 2024, sefydlodd y Welsh National Theatre ddechrau 2025, yn gyfarwyddwr artistig iddi, gan warantu ei sioeau cyntaf gyda’i arian ei hun. A’i chartref yn Abertawe, agorodd gydag Our Town wedi’i gosod yng Nghymru, a bwriadai chwarae Owain Glyndŵr yn Owain & Henry. Enwodd The Stage ef y person mwyaf dylanwadol ym myd y theatr ym Mhrydain.[[cite:g67-bbc-msh-wnt]]",
+    "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams a’i wreiddiau Cymreig",
     ],
     refs=[ENCYC],
 )
