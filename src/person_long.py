@@ -62,6 +62,7 @@ FILES.append(importlib.import_module("person_long_rf"))  # Rhirid Flaidd, lord i
 FILES.append(importlib.import_module("person_long_gr"))  # Gwenllian ferch Rhys, wife of Ednyfed Fychan (23 Dec 2026; entry src/people2gr.py)
 FILES.append(importlib.import_module("person_long_md"))  # Mared ferch Gruffudd, sister of Llywelyn ap Gruffudd (28 Dec 2026; entry src/people2md.py)
 FILES.append(importlib.import_module("person_long_edm"))  # Sir Edmund Mortimer, Owain Glyndŵr's son-in-law (29 Dec 2026; entry src/people2edm.py)
+FILES.append(importlib.import_module("person_long_mhan"))  # Margaret Hanmer, Owain Glyndŵr's wife (30 Dec 2026; entry src/people2mhan.py)
 FILES.append(importlib.import_module("saintpages"))  # every Welsh saint with a page (src/saintpages.py)
 
 LONG, CITES = {}, {}
@@ -197,6 +198,8 @@ def grow(short):
     import woven_d27u as _wd27u  # Owain Tudur, W. H. Davies, Pryce Pryce-Jones pictures in the text (night batch 27 Dec)
     for _k in ("owain-tudur", "w-h-davies", "pryce-pryce-jones"):
         LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_wd27u.FIGS)
+    import woven_v31b as _wv31b  # T. E. Lawrence: Jesus College founder and Merthyr Mawr pictures in the text (night run v31)
+    LONG["t-e-lawrence"]["figs"] = dict(LONG["t-e-lawrence"].get("figs") or {}, **_wv31b.FIGS)
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people

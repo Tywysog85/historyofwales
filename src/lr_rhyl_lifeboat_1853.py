@@ -223,7 +223,8 @@ P_EN = _own([a for a, b in _T])
 P_CY = _own([b for a, b in _T])
 
 STORY = dict(id="rhyl-lifeboat-disaster-1853", era="industrial", art="ship", mins=11, figs=FIGS, people=[], places=[],
-  links=[("town-rhyl.html", "Rhyl", "Y Rhyl"), ("story-lifeboat-rescues.html", "The Lifeboat Crews of Wales", "Criwiau Badau Achub Cymru"),
+  links=[("story-resurgam-submarine-rhyl.html", "The submarine Resurgam, lost off Rhyl in 1880", "Llong danfor y Resurgam, a gollwyd ger y Rhyl yn 1880"),
+         ("town-rhyl.html", "Rhyl", "Y Rhyl"), ("story-lifeboat-rescues.html", "The Lifeboat Crews of Wales", "Criwiau Badau Achub Cymru"),
          ("event-the-royal-charter-storm.html", "The Royal Charter Storm", "Storm y Royal Charter")],
   en=TITLE, cy=TITLE_CY,
   sumEn="On 22 January 1853 nine men of Rhyl went out in the lifeboat Gwylan-y-Môr to a wreck on the sandbanks of the Dee. Six were drowned a quarter of a mile from the shore. The story of the crew, the boat that failed them, and the lifeboats that Rhyl has sent out since.",

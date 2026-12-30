@@ -426,6 +426,7 @@ LONG["richard-burton"] = dict(
         "He named his home in Switzerland Le Pays de Galles, Wales. In 1972 he starred in the film of Dylan Thomas’s Under Milk Wood, filmed at Fishguard. In interviews he charmed audiences with his enchanting voice and his witty stories.[[cite:pm-rbur-dwb,g35-fhw-milkwood]]",
         "## Remembered",
         "Richard Burton died in Geneva on 5 August 1984. To Welsh eyes, says the Dictionary of Welsh Biography, he was a proud Welshman who overcame every obstacle to become one of the world’s greatest film stars. His archive and diaries are at Swansea University, a theatre at the Royal Welsh College of Music and Drama in Cardiff bears his name, and in 2013 he was given a star on the Hollywood Walk of Fame.[[cite:pm-rbur-dwb]]",
+    "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams and his Welsh roots",
     ],
     cy=[
         "Daeth Richard Burton, a aned yn Richard Jenkins, mab i löwr o Bontrhydyfen, yn un o sêr ffilm mwyaf y byd, ac yn actor Shakespeare yr enillodd ei berfformiadau yn yr Old Vic ganmoliaeth eithriadol. Yn Gymro Cymraeg ar hyd ei oes, nid anghofiodd ei wlad, ac fe’i galwyd efallai yn llysgennad gorau Cymru yn yr ugeinfed ganrif.[[cite:pm-rbur-dwb]]",
@@ -451,6 +452,7 @@ LONG["richard-burton"] = dict(
         "Galwodd ei gartref yn y Swistir yn Le Pays de Galles, Cymru. Yn 1972 serennodd yn ffilm Under Milk Wood Dylan Thomas, a ffilmiwyd yn Abergwaun. Mewn cyfweliadau swynai gynulleidfaoedd â’i lais hudolus a’i straeon ffraeth.[[cite:pm-rbur-dwb,g35-fhw-milkwood]]",
         "## Ei gofio",
         "Bu farw Richard Burton yng Ngenefa ar 5 Awst 1984. I lygaid Cymreig, medd y Bywgraffiadur Cymreig, roedd yn Gymro balch a orchfygodd bob rhwystr i ddod yn un o sêr ffilm mwyaf y byd. Mae ei archif a’i ddyddiaduron ym Mhrifysgol Abertawe, mae theatr yng Ngholeg Brenhinol Cerdd a Drama Cymru yng Nghaerdydd yn dwyn ei enw, ac yn 2013 cafodd seren ar Rodfa Enwogion Hollywood.[[cite:pm-rbur-dwb]]",
+    "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams a’i wreiddiau Cymreig",
     ],
     refs=[ENCYC],
 )
