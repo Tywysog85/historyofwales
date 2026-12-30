@@ -13,6 +13,12 @@ def setup(build_globals):
 
 # (link, label EN, label CY, title EN, title CY, line EN, line CY), newest first
 CURES = [
+    ("story-remedies-herbs-of-the-physicians.html", "Long read", "Erthygl", "Herbs of the Physicians", "Llysiau Meddygon Myddfai",
+     "The herbs every physician ought to know, the garden facing the sun, and plantain, sage, betony, rue and fennel.",
+     "Y llysiau y dylai pob meddyg eu gwybod, yr ardd a’i hwyneb at yr haul, a llydan y ffordd, y geidwad, cribau Sant Ffraid, y rhuw a’r ffunel."),
+    ("story-remedies-mothers-birth-and-children.html", "Long read", "Erthygl", "Mothers, Birth and Children", "Mamau, Geni a Phlant",
+     "Cures for a childless home, the hour of birth, the mother’s milk and the feverish child.",
+     "Meddyginiaethau at aelwyd ddi-blant, awr y geni, llaeth y fam a’r plentyn twymynol."),
     ("story-remedies-joints-gout-and-cramp.html", "Long read", "Erthygl", "Joints, Gout and Cramp", "Cymalau, Gowt a Chwlwm Gwythi",
      "Pain in the joints, the gout they called y gwst mawr, and the cramp they called y clwm gwythi.",
      "Gwayw’r cymalau, y gwst mawr a’r clwm gwythi."),
