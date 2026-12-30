@@ -84,13 +84,13 @@ CITES["lln-mw-usk"] = src(
     "Richard de Clare settled Benedictine nuns at Usk before 1135; famed for its shrine of St Radegund and a place of "
     "pilgrimage; five nuns at first, later thirteen; Adam of Usk said that only maidens of noble birth were received, "
     "and several of his relatives took the veil there; 1404, Adam asked the pope for indulgences to bring alms to St "
-    "Radegund’s chapel, wasted by war; 1440, Adam of Usk buried at the priory; c. 1535, net income £55; surveyed in June "
+    "Radegund’s chapel, wasted by war; 1430, Adam of Usk buried at the priory; c. 1535, net income £55; surveyed in June "
     "1536 and dissolved on 29 August 1536, when the prioress Ellen Williams lived there with five other nuns; the nave "
     "and north aisle of the priory church have served as the parish church since, and the gatehouse survives.",
     "Gosododd Richard de Clare leianod Benedictaidd ym Mrynbuga cyn 1135; enwog am gysegrfa Santes Radegund ac yn gyrchfan "
     "pererinion; pump o leianod ar y dechrau, tair ar ddeg wedyn; dywedai Adda o Frynbuga mai dim ond merched o waed "
     "bonheddig a dderbynnid, a chymerodd rhai o’i berthnasau’r wisg yno; 1404, gofynnodd Adda i’r pab am "
-    "faddeuebau i ddenu elusen i gapel Radegund, a ddifrodwyd gan ryfel; 1440, claddu Adda o Frynbuga yn y priordy; tua "
+    "faddeuebau i ddenu elusen i gapel Radegund, a ddifrodwyd gan ryfel; 1430, claddu Adda o Frynbuga yn y priordy; tua "
     "1535, incwm clir £55; ei arolygu ym Mehefin 1536 a’i ddiddymu ar 29 Awst 1536, pan oedd y briores Ellen Williams yn "
     "byw yno gyda phump o leianod eraill; mae corff ac eil ogleddol eglwys y priordy yn eglwys blwyf byth oddi ar hynny, "
     "ac mae’r porthdy wedi goroesi.",
@@ -373,7 +373,7 @@ LONG["llanllugan-llanllyr"] = dict(
         "1135. Their priory of St Mary was famed for its shrine of St Radegund and drew pilgrims; it began with five nuns "
         "and grew to thirteen.[[cite:lln-mw-usk]] The chronicler Adam of Usk wrote that only maidens of noble birth were "
         "received there, and several of his own kinswomen took the veil at Usk. In 1404, when war had wasted St "
-        "Radegund’s chapel, Adam asked the pope for indulgences to bring in alms for it, and in 1440 he was buried at the "
+        "Radegund’s chapel, Adam asked the pope for indulgences to bring in alms for it, and in 1430 he was buried at the "
         "priory.[[cite:lln-mw-usk]] Usk was surveyed in June 1536 and closed on 29 August that year, when the prioress, "
         "Ellen Williams, lived there with five other nuns. The nave and north aisle of the priory church are still the "
         "parish church of Usk, and its gatehouse stands.[[cite:lln-mw-usk]]",
@@ -516,7 +516,7 @@ LONG["llanllugan-llanllyr"] = dict(
         "pererinion; dechreuodd gyda phump o leianod a thyfu i dair ar ddeg.[[cite:lln-mw-usk]] Ysgrifennodd y "
         "croniclydd Adda o Frynbuga mai dim ond merched o waed bonheddig a dderbynnid yno, a chymerodd sawl un o’i "
         "berthnasau ei hun y wisg ym Mrynbuga. Yn 1404, wedi i ryfel ddifrodi capel Radegund, gofynnodd Adda i’r pab am "
-        "faddeuebau i ddenu elusen ato, ac yn 1440 fe’i claddwyd yn y priordy.[[cite:lln-mw-usk]] Arolygwyd Brynbuga ym "
+        "faddeuebau i ddenu elusen ato, ac yn 1430 fe’i claddwyd yn y priordy.[[cite:lln-mw-usk]] Arolygwyd Brynbuga ym "
         "Mehefin 1536 a’i gau ar 29 Awst y flwyddyn honno, pan oedd y briores, Ellen Williams, yn byw yno gyda phump o "
         "leianod eraill. Corff ac eil ogleddol eglwys y priordy yw eglwys blwyf Brynbuga o hyd, ac mae ei phorthdy’n "
         "sefyll.[[cite:lln-mw-usk]]",

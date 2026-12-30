@@ -1,0 +1,25 @@
+"""FAQ for the submarine Resurgam (25 February): src/lr_resurgam_submarine.py."""
+FAQ = {
+    "story-resurgam-submarine-rhyl.html": [
+        ("What was the Resurgam?",
+         "A steam submarine built at Birkenhead in 1879 by Cochran and Co. She was forty-five feet long, weighed about thirty tons and carried three men. Her name is Latin for ‘I shall rise again’.",
+         "Beth oedd y Resurgam?",
+         "Llong danfor ager a adeiladwyd ym Mhenbedw yn 1879 gan Cochran a’i Gwmni. Roedd yn bum troedfedd a deugain o hyd, yn pwyso tua deg tunnell ar hugain, ac yn cario tri dyn. Lladin am ‘codaf drachefn’ yw ei henw."),
+        ("Who designed the Resurgam?",
+         "The Rev. George William Garrett, a curate from Moss Side in Manchester. He was twenty-seven when she was launched. He later worked on submarines for Thorsten Nordenfelt and became a commander in the Turkish navy.",
+         "Pwy a gynlluniodd y Resurgam?",
+         "Y Parch. George William Garrett, curad o Moss Side ym Manceinion. Saith ar hugain oed oedd ef pan lansiwyd hi. Yn ddiweddarach gweithiodd ar longau tanfor i Thorsten Nordenfelt a daeth yn gomander yn llynges Twrci."),
+        ("How was the Resurgam lost?",
+         "She left Rhyl under tow behind the steam yacht Elphin on the night of 24 February 1880. Her crew went over to help the yacht, and a gale kept them from going back. The hatch could not be shut from outside, and the sea got in. The rope parted at ten in the morning on 25 February, and she sank. Nobody was killed.",
+         "Sut y collwyd y Resurgam?",
+         "Ymadawodd â’r Rhyl ar raff y tu ôl i’r iot ager Elphin ar noson 24 Chwefror 1880. Aeth ei chriw drosodd i helpu’r iot, a rhwystrodd tymestl hwy rhag mynd yn ôl. Ni ellid cau’r hatsh o’r tu allan, ac aeth y môr i mewn. Torrodd y rhaff am ddeg o’r gloch y bore ar 25 Chwefror, a suddodd. Ni laddwyd neb."),
+        ("Where is the wreck of the Resurgam?",
+         "On the seabed about five miles off Rhyl. A trawlerman from Colwyn Bay, Dennis Hunt, caught his nets on her in October 1995, and the diver Keith Hurley went down and found her.",
+         "Ble mae llongddrylliad y Resurgam?",
+         "Ar wely’r môr tua phum milltir o’r Rhyl. Aeth rhwydi Dennis Hunt, pysgotwr treillio o Fae Colwyn, yn sownd ynddi ym mis Hydref 1995, ac aeth y deifiwr Keith Hurley i lawr a dod o hyd iddi."),
+        ("Can you dive on the Resurgam?",
+         "Only with leave from Cadw. She has been a protected wreck since 6 July 1996, and the law covers everything within 300 metres of her. There is a full-size copy on land, at Birkenhead.",
+         "A gaiff rhywun blymio at y Resurgam?",
+         "Dim ond gyda chaniatâd Cadw. Mae’n llongddrylliad gwarchodedig er 6 Gorffennaf 1996, ac mae’r gyfraith yn cwmpasu popeth o fewn 300 metr iddi. Mae copi maint llawn ar y tir, ym Mhenbedw."),
+    ],
+}
