@@ -740,6 +740,7 @@ LONG["town-aberdyfi"] = dict(rich=True, en=[
     "By 1849 the port had a considerable coasting trade, bringing in coal, limestone, bricks and timber and sending out bark, lead ore, slates and timber poles for the collieries, and in 1831 Trinity House fixed two buoys on the bar.[[cite:g23-lewis-aberdovey]] The bard Ieuan Dyfi, of the close of the fifteenth century, was a son of Aberdyfi.[[cite:g23-lewis-aberdovey]]",
     "## Visiting",
     "Today Aberdyfi is a busy centre for sailing and water sports, with a beach of sand and dunes reaching to Tywyn.[[cite:g05-visitwales-aberdyfi]] The Outward Bound Trust opened its very first centre here, and a Time and Tide Bell hangs beneath the jetty.[[cite:g05-countryfile-aberdovey]] The first Outward Bound course ran here in 1941, in the Second World War, to help young merchant seamen survive the Atlantic.[[cite:g23-outwardbound]]",
+    "-> story-john-houghton-dyserth.html | John Houghton of Dyserth, who led the world’s first climate reports",
 ], cy=[
     "Saif Aberdyfi lle mae’r mynyddoedd yn cwrdd â’r môr wrth aber afon Dyfi, gan edrych i’r de tua Cheredigion. Yn 1216 galwodd Llywelyn Fawr dywysogion Cymru a doethion Gwynedd yma, a rhannu tiroedd Deheubarth yn Aberdyfi.[[cite:g05-visitwales-aberdyfi,g07-brut-1216,g05-dwb-llew1]]",
     "|| Cyngor Aberdyfi | 1216[[cite:g07-brut-1216]]",
@@ -753,6 +754,7 @@ LONG["town-aberdyfi"] = dict(rich=True, en=[
     "Erbyn 1849 roedd gan y porthladd fasnach arfordirol sylweddol, yn dod â glo, calch, brics a choed i mewn ac yn anfon allan risgl, mwyn plwm, llechi a pholion coed i’r glofeydd, ac yn 1831 gosododd Trinity House ddau fwi ar y bar.[[cite:g23-lewis-aberdovey]] Mab i Aberdyfi oedd y bardd Ieuan Dyfi, o ddiwedd y bymthegfed ganrif.[[cite:g23-lewis-aberdovey]]",
     "## Ymweld",
     "Heddiw mae Aberdyfi yn ganolfan brysur i hwylio a chwaraeon dŵr, gyda thraeth o dywod a thwyni yn ymestyn i Dywyn.[[cite:g05-visitwales-aberdyfi]] Yma yr agorodd yr Outward Bound Trust ei chanolfan gyntaf un, ac mae Cloch Amser a Llanw yn crogi dan y lanfa.[[cite:g05-countryfile-aberdovey]] Yma, yn 1941, ynghanol yr Ail Ryfel Byd, y cynhaliwyd y cwrs Outward Bound cyntaf, i helpu morwyr ifanc y llynges fasnach i oroesi’r Iwerydd.[[cite:g23-outwardbound]]",
+    "-> story-john-houghton-dyserth.html | John Houghton o Ddiserth, a arweiniodd adroddiadau hinsawdd cyntaf y byd",
 ])
 
 LONG["town-nefyn"] = dict(rich=True, en=[
@@ -1249,6 +1251,7 @@ LONG["town-denbigh"] = dict(rich=True, en=[
     "Thomas Gee was born at Denbigh in 1815 and went into his father’s press, Gwasg Gee, at fourteen. It printed Y Traethodydd, Y Gwyddoniadur Cymreig and Baner ac Amserau Cymru, the paper through which he had a great influence on the political, social and religious life of Wales. In 1935 Kate Roberts and her husband Morris Williams bought the press and made their home in Denbigh for the rest of their lives.[[cite:pi-gee-dwb,pm-krob-dwb]]",
     "## Visiting",
     "The Burgess Gate, the main entrance to the medieval town, still stands on the old walls. Nearby is Leicester’s Church, begun in 1578 and never finished.[[cite:g24-cpat-denbigh,g24-coflein-leicester-church]]",
+    "-> story-enid-charles-denbigh.html | Enid Charles of Denbigh, who counted the families of nations",
 ], cy=[
     "Mae Dinbych yn dringo ei bryn yn Nyffryn Clwyd at y castell a’r muriau ar y copa. Yn y canrifoedd wedyn daeth yn dref argraffu Cymraeg a llên Gymraeg.[[cite:g24-cpat-denbigh,pi-gee-dwb,pm-krob-dwb]]",
     "|| Enw | Dinbych, ‘caer fechan’[[cite:g24-cpat-denbigh]]",
@@ -1264,6 +1267,7 @@ LONG["town-denbigh"] = dict(rich=True, en=[
     "Ganed Thomas Gee yn Ninbych yn 1815 ac aeth i wasg ei dad, Gwasg Gee, yn bedair ar ddeg. Argraffodd Y Traethodydd, Y Gwyddoniadur Cymreig a Baner ac Amserau Cymru, y papur y bu iddo trwyddo ddylanwad mawr ar fywyd gwleidyddol, cymdeithasol a chrefyddol Cymru. Yn 1935 prynodd Kate Roberts a’i gŵr Morris Williams y wasg, a gwneud eu cartref yn Ninbych am weddill eu hoes.[[cite:pi-gee-dwb,pm-krob-dwb]]",
     "## Ymweld",
     "Mae Porth y Bwrdeisiaid, prif fynedfa’r dref ganoloesol, yn dal i sefyll ar yr hen furiau. Gerllaw mae Eglwys Leicester, a ddechreuwyd yn 1578 ac na orffennwyd erioed.[[cite:g24-cpat-denbigh,g24-coflein-leicester-church]]",
+    "-> story-enid-charles-denbigh.html | Enid Charles o Ddinbych, a gyfrifodd deuluoedd y cenhedloedd",
 ])
 
 LONG["town-ruthin"] = dict(rich=True, en=[
@@ -1559,6 +1563,8 @@ LONG["town-rhyl"] = dict(rich=True, en=[
     "## Visiting",
     "The sands still make a fine promenade, with views over the Vale of Clwyd, the Clwydian hills and the Great Orme. Steamers from Liverpool once landed visitors every day at the Foryd pier, near the mouth of the Clwyd.[[cite:g24-lewis-rhyl]]",
     "-> story-rhyl-lifeboat-disaster-1853.html | The Rhyl lifeboat disaster, 1853",
+    "-> story-john-houghton-dyserth.html | John Houghton of Dyserth, who led the world’s first climate reports",
+    "-> story-resurgam-submarine-rhyl.html | The submarine Resurgam, lost off Rhyl in 1880",
 ], cy=[
     "Tyfodd y Rhyl ar yr arfordir ym mhen isaf Dyffryn Clwyd, a daeth yn un o fannau ymdrochi mawr y gogledd. Yma, yn 1956, yr agorodd yr ysgol uwchradd Gymraeg gyntaf yng Nghymru ei drysau.[[cite:g24-lewis-rhyl,g16-bbccy-glanclwyd50]]",
     "|| Cyrchfan glan môr | Tyfodd ar ôl 1826[[cite:g24-lewis-rhyl]]",
@@ -1574,6 +1580,8 @@ LONG["town-rhyl"] = dict(rich=True, en=[
     "## Ymweld",
     "Mae’r traeth yn dal yn bromenâd braf, gyda golygfeydd dros Ddyffryn Clwyd, bryniau Clwyd a’r Gogarth. Ar un adeg byddai llongau stêm o Lerpwl yn glanio ymwelwyr bob dydd ym mhier y Foryd, ger aber y Clwyd.[[cite:g24-lewis-rhyl]]",
     "-> story-rhyl-lifeboat-disaster-1853.html | Trychineb bad achub y Rhyl, 1853",
+    "-> story-john-houghton-dyserth.html | John Houghton o Ddiserth, a arweiniodd adroddiadau hinsawdd cyntaf y byd",
+    "-> story-resurgam-submarine-rhyl.html | Llong danfor y Resurgam, a gollwyd ger y Rhyl yn 1880",
 ])
 
 LONG["town-prestatyn"] = dict(rich=True, en=[

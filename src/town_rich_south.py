@@ -67,6 +67,7 @@ LONG["town-swansea"] = dict(rich=True, en=[
     "-> story-john-sparkes-comedian.html | John Sparkes, from Siadwel to Peppa Pig",
     "-> story-terry-williams-drummer.html | Terry Williams, the drummer behind Money for Nothing",
     "-> story-kenny-morgans-munich.html | Kenny Morgans of Swansea and Munich",
+    "-> story-joan-curran-swansea.html | Joan Curran of Swansea, who ran the first trials of Window",
 ], cy=[
     "Abertawe, aber afon Tawe, yw ail ddinas fwyaf Cymru. Yn yr 1800au hi oedd prif ganolfan toddi copr y byd, a ganed Dylan Thomas yma yn 1914.[[cite:g08-bbc-swcity,swansea-copper,pm-dyth-dwb]]",
     "|| Seren Gomer | 1814, y wythnosolyn Cymraeg cyntaf[[cite:k8-seren-nlw]]",
@@ -89,6 +90,7 @@ LONG["town-swansea"] = dict(rich=True, en=[
     "-> story-john-sparkes-comedian.html | John Sparkes, o Siadwel i Peppa Pig",
     "-> story-terry-williams-drummer.html | Terry Williams, y drymiwr a agorodd Money for Nothing",
     "-> story-kenny-morgans-munich.html | Kenny Morgans o Abertawe a Munich",
+    "-> story-joan-curran-swansea.html | Joan Curran o Abertawe, a gynhaliodd brofion cyntaf Window",
 ])
 
 LONG["town-mumbles"] = dict(rich=True, en=[
@@ -502,6 +504,7 @@ LONG["town-port-talbot"] = dict(rich=True, en=[
     "At Easter 2011 Sheen came home to co-direct The Passion and play its lead as it was performed across the town for 72 hours; he had been inspired by watching Passion plays in Port Talbot as a child.[[cite:g08-nation-passion,g08-yp-sheen]] Written by Owen Sheers for National Theatre Wales and Wildworks, it began on Aberafan beach on Good Friday and ended on the seafront on Easter Sunday. More than a thousand people of the town took part as cast and crew, more than 25,000 came to watch, Sheen played the Teacher, and the Last Supper was held in the Seaside Social Club.[[cite:t3c-nation-passion]]",
     "It was a fitting picture of the town. The portreeve who hid the charter in a block of oak, the burgesses who shared their ninety-nine acres, the dockers, the furnacemen and the crowds who followed Dic Penderyn home: Port Talbot has always been a place where people stand together, and for three days in 2011 the whole town became the stage.",
     "-> story-morfa-colliery-explosion-1870.html | The Morfa Colliery explosions, Port Talbot",
+    "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams and his Welsh roots",
 ], cy=[
     "Tyfodd Port Talbot o gwmpas Aberafan wrth aber yr Afan. Mae’n cymryd ei henw oddi wrth Gwmni Port Talbot 1836, yr agorodd ei ddoc yn 1837 gyda Christopher Rice Mansel Talbot o Fargam yn brif noddwr. Yma y magwyd Richard Burton, a ganed Anthony Hopkins ym Margam gerllaw.[[cite:g08-tna-ptco,g08-coflein-ptsteel,pm-rbur-dwb,g08-bbc-hopkins]]",
     "|| Cwmni Port Talbot | 1836[[cite:g08-tna-ptco]]",
@@ -552,6 +555,7 @@ LONG["town-port-talbot"] = dict(rich=True, en=[
     "Adeg y Pasg 2011 daeth Sheen adref i gyd-gyfarwyddo The Passion a chwarae’r brif ran wrth iddi gael ei pherfformio ar draws y dref am 72 awr; roedd wedi cael ei ysbrydoli wrth wylio dramâu’r Dioddefaint ym Mhort Talbot yn blentyn.[[cite:g08-nation-passion,g08-yp-sheen]] Wedi’i hysgrifennu gan Owen Sheers i National Theatre Wales a Wildworks, dechreuodd ar draeth Aberafan ar Ddydd Gwener y Groglith a gorffen ar lan y môr ar Sul y Pasg. Cymerodd mwy na mil o bobl y dref ran fel cast a chriw, daeth mwy na 25,000 i wylio, chwaraeodd Sheen yr Athro, a chynhaliwyd y Swper Olaf yng Nghlwb Cymdeithasol Glan y Môr.[[cite:t3c-nation-passion]]",
     "Roedd yn ddarlun addas o’r dref. Y porthfaer a guddiodd y siarter mewn boncyff derw, y bwrdeisiaid a rannodd eu naw deg naw erw, y docwyr, y ffwrneiswyr a’r tyrfaoedd a ddilynodd Dic Penderyn adref: bu Port Talbot erioed yn lle mae pobl yn sefyll gyda’i gilydd, ac am dri diwrnod yn 2011 daeth y dref gyfan yn llwyfan.",
     "-> story-morfa-colliery-explosion-1870.html | Tanchwaoedd Glofa Morfa, Port Talbot",
+    "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams a’i wreiddiau Cymreig",
 ])
 
 LONG["town-pontardawe"] = dict(rich=True, en=[
@@ -2401,6 +2405,7 @@ LONG["town-cwmbran"] = dict(rich=True, en=[
     "## Cwmbran Stadium",
     "Colin Jackson, world champion and world record holder over the 110 metres hurdles, set Welsh all-comers’ records at Cwmbran in 1986 and again in 1987.[[cite:g09-wshof-jackson]]",
     "-> story-kenny-morgans-munich.html | Kenny Morgans of Swansea and Munich",
+    "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams and his Welsh roots",
 ], cy=[
     "Ar 4 Tachwedd 1949 enwyd Cwmbrân, rhwng Casnewydd a Phont-y-pŵl, yn dref newydd, y gyntaf yng Nghymru, i roi cartrefi i weithwyr diwydiannau’r cwm.[[cite:mb-cwmbran-council]]",
     "|| Abaty Llantarnam | 22 Gorffennaf 1179[[cite:g09-monwales-llantarnam]]",
@@ -2415,6 +2420,7 @@ LONG["town-cwmbran"] = dict(rich=True, en=[
     "## Stadiwm Cwmbrân",
     "Gosododd Colin Jackson, pencampwr y byd a deiliad record y byd dros 110 metr dros y clwydi, recordiau agored Cymru yng Nghwmbrân yn 1986 ac eto yn 1987.[[cite:g09-wshof-jackson]]",
     "-> story-kenny-morgans-munich.html | Kenny Morgans o Abertawe a Munich",
+    "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams a’i wreiddiau Cymreig",
 ])
 
 # ---------- Monmouthshire and Newport ----------
