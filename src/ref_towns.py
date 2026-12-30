@@ -172,7 +172,7 @@ TOWNS = {
  "Powys": [
   T("Machynlleth", "Machynlleth", "the plain of Cynllaith", "maes Cynllaith",
     "Owain Glyndŵr held his parliament here in 1404, before envoys from France, Scotland and Castile, and was crowned Prince of Wales.",
-    "Cynhaliodd Owain Glyndŵr ei senedd yma yn 1404, gerbron llysgenhadon o Ffrainc, yr Alban a Chastîl, a’i goroni’n Dywysog Cymru.", ["place-machynlleth.html", "person-owain-glyndwr.html", "story-nansi-richards.html"]),
+    "Cynhaliodd Owain Glyndŵr ei senedd yma yn 1404, gerbron llysgenhadon o Ffrainc, yr Alban a Chastîl, a’i goroni’n Dywysog Cymru.", ["place-machynlleth.html", "person-owain-glyndwr.html", "story-nansi-richards.html", "story-dylife-lead-village.html"]),
   T("Brecon", "Aberhonddu", "Welsh: mouth of the river Honddu; English from Brycheiniog, the kingdom of Brychan", "aber afon Honddu; daw Brecon o Frycheiniog, teyrnas Brychan",
     "Brecon stands in the old kingdom of Brycheiniog, named after King Brychan. Bannau Brycheiniog takes its name from the kingdom. Its cathedral was a Norman priory.",
     "Saif Aberhonddu yn hen deyrnas Brycheiniog, a enwyd ar ôl y Brenin Brychan. Mae Bannau Brycheiniog yn cymryd eu henw o’r deyrnas. Priordy Normanaidd oedd ei heglwys gadeiriol.", ["kings-brycheiniog.html", "person-brychan.html", "person-theophilus-jones.html", "story-brecon-forest-tramroad.html", "story-mid-wales-railway.html"]),
@@ -190,7 +190,7 @@ TOWNS = {
     "Lladdwyd Llywelyn ap Gruffudd gerllaw yng Nghilmeri ym mis Rhagfyr 1282. Cynhelir Sioe Frenhinol Cymru yma bob Gorffennaf.", ["place-cilmeri.html", "person-llywelyn-ap-gruffudd.html", "story-builth-longhouses.html", "story-llanafan-fawr.html", "story-erwood.html", "story-epynt-inns.html", "story-valleys-to-the-wells.html", "story-mid-wales-railway.html"]),
   T("Llanidloes", "Llanidloes", "church of Saint Idloes", "llan Idloes",
     "The Chartists took over the town for five days in 1839. Its timber market hall of about 1600 still stands.",
-    "Cymerodd y Siartwyr y dref drosodd am bum diwrnod yn 1839. Mae ei neuadd farchnad bren o tua 1600 yn dal i sefyll.", ["a-z.html#az-chartists", "story-mid-wales-railway.html"]),
+    "Cymerodd y Siartwyr y dref drosodd am bum diwrnod yn 1839. Mae ei neuadd farchnad bren o tua 1600 yn dal i sefyll.", ["a-z.html#az-chartists", "story-mid-wales-railway.html", "story-dylife-lead-village.html"]),
   T("Montgomery", "Trefaldwyn", "Baldwin’s town; English from Roger de Montgomery’s home in Normandy", "tref Baldwin; daw Montgomery o gartref Roger de Montgomery yn Normandi",
     "The Treaty of Montgomery, signed nearby in 1267, recognised Llywelyn ap Gruffudd as Prince of Wales.",
     "Cydnabu Cytundeb Trefaldwyn, a arwyddwyd gerllaw yn 1267, Lywelyn ap Gruffudd yn Dywysog Cymru.", ["documents.html", "a-z.html#az-treaty-montgomery"]),
