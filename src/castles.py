@@ -246,6 +246,15 @@ add("Q2630723", "welsh", "Sir William ap Thomas and his son William Herbert, Ear
 add("Q24660542", "welsh", "The lords of Afan", "Arglwyddi Afan", "12th–13th century",
     "The stone court of the heirs of Iestyn ap Gwrgant above Cwm Baglan.", "Llys carreg etifeddion Iestyn ap Gwrgant uwchben Cwm Baglan.",
     ["place-plas-baglan.html", "story-lords-of-afan.html"])
+add("Q20590470", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "12th–13th century",
+    "A castle mound above the Iwrch in Mochnant Is Rhaeadr, the land of the princes of Powys.", "Tomen castell uwchben Iwrch ym Mochnant Is Rhaeadr, tir tywysogion Powys.",
+    ["place-tomen-cefn-glaniwrch.html", "town-llanrhaeadr-ym-mochnant.html"])
+add("Q13131947", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A castle mound in the Teifi valley near the Roman fort of Bremia at Llanio, in Pennardd.", "Tomen castell yn nyffryn Teifi ger caer Rufeinig Bremia yn Llanio, ym Mhennardd.",
+    ["place-tomen-llanio.html"])
+add("Q13131952", "welsh", "Lords of Penllyn", "Arglwyddi Penllyn", "recorded 1202",
+    "The great mound of the princely court of Penllyn in Bala, won by Llywelyn ab Iorwerth in 1202.", "Tomen fawr llys tywysogaidd Penllyn yn y Bala, a enillwyd gan Lywelyn ab Iorwerth yn 1202.",
+    ["place-tomen-y-bala.html", "town-bala.html"])
 add("Q13126930", "norman", "Gilbert fitz Richard of Clare", "Gilbert fitz Richard o Clare", "about 1110",
     "A castle on the Castle Hill at Ystrad Meurig, fought over for almost a century by the princes of Gwynedd and Deheubarth.", "Castell ar Fryn y Castell yn Ystrad Meurig, yr ymladdodd tywysogion Gwynedd a Deheubarth drosto am bron i ganrif.",
     ["place-ystrad-meurig-castle.html", "place-ystrad-meurig.html"])
