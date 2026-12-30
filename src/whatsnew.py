@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "Siôn Llewelyn: The Blacksmith Poet of Cefn Coed", "Siôn Llewelyn: Gof a Bardd Cefncoedycymer",
+     "A new long read: the smith of Cefn Coed-y-Cymmer who knew no English, worshipped in the hidden meeting house at Cwm-y-glo, became the first deacon of Hen Dŷ Cwrdd in 1747, gave the children of Wales his songs in Difyrrwch Diniwaid and died on New Year’s Day 1776.",
+     "Erthygl newydd: gof Cefncoedycymer na wyddai Saesneg, a addolai yn y tŷ cwrdd cudd yng Nghwm-y-glo, a ddaeth yn ddiacon cyntaf yr Hen Dŷ Cwrdd yn 1747, a roddodd ei ganeuon i blant Cymru yn Difyrrwch Diniwaid ac a fu farw ar Ddydd Calan 1776.",
+     "story-sion-llewelyn.html"),
     ("2026-12-30", "Two reservoirs: Llanishen and Lisvane, and Eglwys Nunydd", "Dwy gronfa: Llanisien a Llys-faen, ac Eglwys Nunydd",
      "Two new ten-minute pages in English and Cymraeg: the Llanishen and Lisvane reservoirs in north Cardiff, built in the 1860s and 1880s and saved by their neighbours’ long campaign before reopening in 2023, and Eglwys Nunydd near Margam, walled in on the old grange of Margam Abbey in 1963 to cool the steel of the Abbey Works.",
      "Dwy dudalen deg munud newydd yn Saesneg a Chymraeg: cronfeydd Llanisien a Llys-faen yng ngogledd Caerdydd, a godwyd yn y 1860au a’r 1880au ac a achubwyd gan ymgyrch hir eu cymdogion cyn ailagor yn 2023, ac Eglwys Nunydd ger Margam, a godwyd ar hen faenor Abaty Margam yn 1963 i oeri dur Gwaith yr Abaty.",
