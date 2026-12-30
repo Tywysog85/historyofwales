@@ -153,3 +153,4 @@ cy/erthyglau/nantlais.html /cy/pobl/lewis-jones-patagonia
 en/long-reads/nantlais.html /en/people/lewis-jones-patagonia
 cy/lleoedd/castell-du-sennybridge.html /cy/lleoedd/castell-coch-ystradfellte
 en/places/castell-du-sennybridge.html /en/places/castell-coch-ystradfellte
+cy/lleoedd/carantacus-stone-llandissilio.html /cy/pobl/caratacus
