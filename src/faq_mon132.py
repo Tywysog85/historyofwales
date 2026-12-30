@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 53, part 132 (30 Dec 2026): the Carantacus Stone,
+Llandissilio, from the page's own text (place_long_monuments_132.py)."""
+
+FAQ = {
+    "place-carantacus-stone-llandissilio.html": [
+        ("Where is the Carantacus Stone?",
+         "The Carantacus Stone is inside St Tysilio’s church at Llandissilio, in Pembrokeshire, mortared into the floor by the north wall of the nave next to the pulpit. Llandissilio is 4.5 miles north of Narberth, on the road towards Cardigan, in Cadw’s community of Llandissilio West. The stone was moved there in January 1960 from St Michael’s church at Egremont, near Clynderwen.",
+         "Ble mae Carreg Carantacus?",
+         "Mae Carreg Carantacus y tu mewn i eglwys Sant Tysilio yn Llandysilio, yn Sir Benfro, wedi’i morteru i’r llawr wrth fur gogleddol corff yr eglwys wrth ymyl y pulpud. Mae Llandysilio 4.5 milltir i’r gogledd o Arberth, ar y ffordd tua Aberteifi, yng nghymuned Llandysilio West yn ôl Cadw. Symudwyd y garreg yno ym mis Ionawr 1960 o eglwys Sant Mihangel yn Egremont, ger Clunderwen."),
+        ("What is written on the Carantacus Stone?",
+         "One Latin name, CARANTACVS, in Roman capitals running in a single vertical line down the stone. Romilly Allen, who read it in 1889, found every letter a capital except the last, a small s, and the first letter, C, very faint. A cross with two horizontal bars was cut over the top of the name. Lewis Morris’s eighteenth-century note, from Mr Lewis of Pant-y-benne, gave the words as ACARANTACULUS HIC IACIT.",
+         "Beth sydd wedi’i ysgrifennu ar Garreg Carantacus?",
+         "Un enw Lladin, CARANTACVS, mewn priflythrennau Rhufeinig yn rhedeg mewn un llinell fertigol i lawr y garreg. Cafodd Romilly Allen, a’i darllenodd yn 1889, fod pob llythyren yn briflythyren ond yr olaf, s fach, a bod y llythyren gyntaf, C, yn wan iawn. Torrwyd croes â dau far llorweddol dros ben yr enw. Rhoddodd nodyn Lewis Morris o’r ddeunawfed ganrif, gan Mr Lewis o Bant-y-benne, y geiriau fel ACARANTACULUS HIC IACIT."),
+        ("How old is the Carantacus Stone?",
+         "Cadw dates the stone probably to the sixth century AD. Of the cross on it, Allen wrote in 1889 that it has every appearance of having been cut over the inscription, and Cadw records that the cross partly overruns the name.",
+         "Pa mor hen yw Carreg Carantacus?",
+         "Mae Cadw yn dyddio’r garreg i’r chweched ganrif OC yn ôl pob tebyg. Am y groes arni, ysgrifennodd Allen yn 1889 ei bod, yn ôl pob golwg, wedi’i thorri dros yr arysgrif, ac mae Cadw yn cofnodi bod y groes yn rhannol dros yr enw."),
+        ("How was the Carantacus Stone found?",
+         "Canon C. Collier made it known in a letter printed in Archaeologia Cambrensis in April 1889: a friend who had a living on the borders of Pembrokeshire had found it set in the west wall of St Michael’s church at Egremont. Romilly Allen visited at Whitsuntide 1889 and found it built into the wall in a niche, evidently placed there on purpose; Cadw records it as built into the blocking of the west door. It was scheduled in 1947 and moved to Llandissilio in 1960.",
+         "Sut y cafwyd hyd i Garreg Carantacus?",
+         "Gwnaeth y Canon C. Collier hi’n hysbys mewn llythyr a argraffwyd yn Archaeologia Cambrensis ym mis Ebrill 1889: roedd cyfaill iddo a gawsai fywoliaeth ar ffiniau Sir Benfro wedi’i chael wedi’i gosod ym mur gorllewinol eglwys Sant Mihangel yn Egremont. Ymwelodd Romilly Allen adeg y Sulgwyn 1889 a’i chael wedi’i chodi i mewn i’r mur mewn cilfach, yn amlwg wedi’i gosod yno o fwriad; mae Cadw yn ei chofnodi wedi’i chodi i mewn i’r gwaith cerrig a gaeodd y drws gorllewinol. Fe’i cofrestrwyd yn 1947 a’i symud i Landysilio yn 1960."),
+        ("Is Carantacus the same man as Caratacus?",
+         "No. Caratacus was the king of the Britons who led the fight against Rome among the Silures and the Ordovices until his defeat in AD 51. Carantacus is the man named on the Egremont stone, which Cadw dates probably to the sixth century. John Rhŷs wrote that the name Carantacus is the one that became Carannog in Cymraeg, as in Llangrannog.",
+         "Ai’r un gŵr yw Carantacus a Charadog?",
+         "Nage. Caradog (Caratacus) oedd y brenin ar y Brythoniaid a arweiniodd y frwydr yn erbyn Rhufain ymhlith y Silwriaid a’r Ordoficiaid nes ei orchfygu yn 51 OC. Carantacus yw’r gŵr a enwir ar garreg Egremont, y mae Cadw yn ei dyddio i’r chweched ganrif yn ôl pob tebyg. Ysgrifennodd John Rhŷs mai Carantacus yw’r enw a ddaeth yn Carannog yn Gymraeg, fel yn Llangrannog."),
+        ("What other early stones are at Llandissilio church?",
+         "In 1915 the Royal Commission found three inscribed stones built into the south wall of the chancel, diabase stones from the slopes of the Preseli hills: the stone of Clutorigus son of Paulinus, dug up by the incumbent in 1827; the rougher stone of Evolenggus son of Litogenus; and a fragment reading -RIAT. A fourth stone, built into the south-west angle of the church, is carved with a circle enclosing five smaller circles, which the Commission judged probably medieval.",
+         "Pa gerrig cynnar eraill sydd yn eglwys Llandysilio?",
+         "Yn 1915 cafodd y Comisiwn Brenhinol dair carreg arysgrifenedig wedi’u codi i mewn i fur deheuol y gangell, cerrig diabas o lethrau’r Preseli: carreg Clutorigus fab Paulinus, a godwyd o’r ddaear gan y periglor yn 1827; carreg arwach Evolenggus fab Litogenus; a darn yn darllen -RIAT. Mae pedwaredd garreg, wedi’i chodi i mewn i gornel dde-orllewinol yr eglwys, wedi’i cherfio â chylch yn amgáu pum cylch llai, a farnai’r Comisiwn yn ganoloesol yn ôl pob tebyg."),
+    ],
+}

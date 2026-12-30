@@ -1,0 +1,31 @@
+# -*- coding: utf-8 -*-
+"""In Brief box for the five place pages grown to ten minutes in batch n30b (30 December 2026): Bronllys Castle,
+Bron Felin Motte, Llyn Brenig, Bodowyr Chambered Tomb and Bleddfa Castle (src/woven_n30b.py)."""
+
+BRIEF = {
+    "place-bronllys-castle.html": dict(
+        en="Bronllys Castle stands on a mound above the Llynfi, just north of Talgarth, in the heart of the old kingdom of Brycheiniog. Raised as a motte and bailey after the Normans came, it was held by the Cliffords, rivals of the Lord Rhys. In 1175 Mahel of Hereford died there when a stone fell from the burning tower. Henry III lodged there in 1223. The round tower, 37 feet across, dates from the early thirteenth century and was repaired in the time of Owain Glyndŵr. Cadw cares for it today.",
+        cy="Saif Castell Bronllys ar domen uwchben Llynfi, ychydig i’r gogledd o Dalgarth, yng nghalon hen deyrnas Brycheiniog. Fe’i codwyd yn fwnt a beili wedi dyfod y Normaniaid, a’r Cliffordiaid, gwrthwynebwyr yr Arglwydd Rhys, a’i daliai. Yn 1175 bu farw Mahel o Henffordd yno pan syrthiodd carreg o’r tŵr ar dân. Lletyodd Harri III yno yn 1223. Mae’r tŵr crwn, 37 troedfedd ar draws, o ddechrau’r drydedd ganrif ar ddeg, a chafodd ei atgyweirio yn oes Owain Glyndŵr. Cadw sy’n gofalu amdano heddiw.",
+        about=dict(jobTitle=None, events=[("Mahel of Hereford killed at Bronllys", "1175", "Bronllys"), ("Henry III lodges at Bronllys", "1223-09-20", "Bronllys")],
+                   alternateName=["Castell Bronllys", "Brenles"], homeLocation=None)),
+    "place-bron-felin-motte.html": dict(
+        en="Bron Felin Motte is a steep castle mound about 30 feet high above the Severn near Caersws, in the old cantref of Arwystli. No record names its builder. Around it lay the Roman fort of Caersws, the court of the commote of Is Coed and the lands of the house of Trahaearn, whose blood ran in Llywelyn the Great. In 1274 Llywelyn ap Gruffudd took Arwystli into his own hands. The Royal Commission described the mound in 1909, and it is now a scheduled monument.",
+        cy="Twmpath castell serth tua 30 troedfedd o uchder uwchben Hafren ger Caersŵs, yn hen gantref Arwystli, yw Tomen Bronfelin. Nid oes cofnod yn enwi ei hadeiladydd. O’i chwmpas roedd caer Rufeinig Caersŵs, llys cwmwd Is Coed a thiroedd tŷ Trahaearn, y rhedai ei waed yn Llywelyn Fawr. Yn 1274 cymerodd Llywelyn ap Gruffudd Arwystli i’w ddwylo ei hun. Disgrifiodd y Comisiwn Brenhinol y domen yn 1909, ac mae bellach yn heneb gofrestredig.",
+        about=dict(jobTitle=None, events=[("Llywelyn ap Gruffudd takes Arwystli", "1274", "Arwystli"), ("The Royal Commission visits the mound", "1909-09-10", "Llandinam")],
+                   alternateName=["Tomen Bronfelin", "Bronfelin"], homeLocation=None)),
+    "place-brenig.html": dict(
+        en="Llyn Brenig is a lake on Mynydd Hiraethog, made between 1973 and 1976 behind an earth dam to keep the River Dee flowing in dry summers. Before the water came, archaeologists dug about fifty sites in the valley, from a hunters’ camp of about 5,700 BC to Bronze Age cairns, the medieval sheep-fold of Hen Ddinbych and the summer houses of the hafotai. Many can be seen on the Brenig Archaeology Trail, about 2.5 miles round.",
+        cy="Llyn ar Fynydd Hiraethog yw Llyn Brenig, a wnaed rhwng 1973 a 1976 y tu ôl i argae pridd i gadw afon Dyfrdwy i lifo mewn hafau sych. Cyn i’r dŵr ddod, cloddiodd archaeolegwyr tua hanner cant o safleoedd yn y dyffryn, o wersyll helwyr tua 5,700 CC i garneddau Oes yr Efydd, corlan ganoloesol Hen Ddinbych a thai haf yr hafotai. Gellir gweld llawer ohonynt ar Lwybr Archaeoleg Brenig, tua 2.5 milltir o hyd.",
+        about=dict(jobTitle=None, events=[("Work begins on the Brenig dam", "1973", "Mynydd Hiraethog"), ("Llyn Brenig completed", "1976", "Mynydd Hiraethog")],
+                   alternateName=["Llyn Brenig", "Brenig"], homeLocation=None)),
+    "place-bodowyr-chambered-tomb.html": dict(
+        en="Bodowyr is a chambered tomb of the first farmers of Anglesey, near Llangaffo, where a mushroom-shaped capstone sits high on slender uprights with Eryri across the water. Cadw thinks it was most likely a passage grave, kin to Bryn Celli Ddu and Barclodiad y Gawres. Its mound has gone, leaving a cromlech, but its floor has never been dug. It lies in the parish of Llanidan, where Henry Rowlands wrote Mona Antiqua Restaurata, published in 1723.",
+        cy="Beddrod siambr ffermwyr cyntaf Môn yw Bodowyr, ger Llangaffo, lle mae maen capan fel madarchen yn eistedd yn uchel ar feini main, ac Eryri dros y dŵr. Cred Cadw mai beddrod cyntedd ydoedd fwyaf tebyg, yn perthyn i Fryn Celli Ddu a Barclodiad y Gawres. Diflannodd ei dwmpath gan adael cromlech, ond ni chloddiwyd ei lawr erioed. Saif ym mhlwyf Llanidan, lle ysgrifennodd Henry Rowlands Mona Antiqua Restaurata, a gyhoeddwyd yn 1723.",
+        about=dict(jobTitle=None, events=[("Agricola conquers Mona", "0078", "Anglesey"), ("Mona Antiqua Restaurata published", "1723", "Dublin")],
+                   alternateName=["Beddrod Siambr Bodowyr", "Bodowyr cromlech"], homeLocation=None)),
+    "place-bleddfa-castle.html": dict(
+        en="Bleddfa Castle is a great oval mound ringed by a ditch in the hills of Radnorshire, a few miles west of Offa’s Dyke, in the old Welsh land of Maelienydd. Its name holds blaidd, the wolf. Cadw first finds the castle named in 1195, the year Roger Mortimer struck at the sons of Cadwallon ap Madog. Before Christmas 1262 Llywelyn ap Gruffudd took it, with Knighton and Presteigne. Close by, at Pilleth in 1402, Glyndŵr’s men won a great victory.",
+        cy="Twmpath hirgrwn mawr mewn ffos ym mryniau Sir Faesyfed yw Castell Bleddfa, ychydig filltiroedd i’r gorllewin o Glawdd Offa, yn hen wlad Gymreig Maelienydd. Mae ei enw’n cynnwys blaidd. Mae Cadw yn cael y castell wedi’i enwi gyntaf yn 1195, y flwyddyn yr ymosododd Roger Mortimer ar feibion Cadwallon ap Madog. Cyn Nadolig 1262 fe’i cipiwyd gan Lywelyn ap Gruffudd, gyda Threfyclo a Llanandras. Gerllaw, ym Mhilalau yn 1402, enillodd gwŷr Glyndŵr fuddugoliaeth fawr.",
+        about=dict(jobTitle=None, events=[("Bleddfa Castle first named", "1195", "Bleddfa"), ("Llywelyn ap Gruffudd takes Bleddfa", "1262", "Bleddfa")],
+                   alternateName=["Castell Bleddfa", "Blaiddfa"], homeLocation=None)),
+}

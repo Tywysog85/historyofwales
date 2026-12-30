@@ -326,6 +326,8 @@ LONG["crosses-of-corwen-derwen-llandrillo-and-llanrhudd"] = _page([
      "-> town-bala.html | Y Bala"),
     ("-> story-inscribed.html | The Early Inscribed Stones of Wales",
      "-> story-inscribed.html | Cerrig Arysgrifenedig Cynnar Cymru"),
+    ("-> place-hanmer-churchyard-cross.html | Hanmer Churchyard Cross",
+     "-> place-hanmer-churchyard-cross.html | Croes Mynwent Hanmer"),
 ])
 
 PLACES = [
