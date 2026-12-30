@@ -429,6 +429,7 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Dylife from Penycrocbren - geograph.org.uk - 2470720.jpg": ("David Purchase", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Dylife and its old lead workings, seen from Penycrocbren, the hill of the Roman fortlet and the gibbet", "Dylife a’i hen weithfeydd plwm, o Benycrocbren, bryn y gaer Rufeinig fach a’r grocbren"),
     "GVT waiting room at Pontfadog - geograph.org.uk - 1307484.jpg": ("Richard Green", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The Glyn Valley Tramway waiting room of 1893 at Pontfadog, restored by the Glyn Valley Tramway Group", "Ystafell aros Tramffordd Dyffryn Glyn o 1893 ym Mhontfadog, wedi’i hadfer gan y Glyn Valley Tramway Group"),
     "Limestone cliffs, Loggerheads - geograph.org.uk - 35455.jpg": ("David Medcalf", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "Limestone cliffs above the gorge of the river Alyn in Loggerheads Country Park, near Mold, where the Leete was cut for the Mold Mines in 1824", "Clogwyni calchfaen uwchben ceunant afon Alun ym Mharc Gwledig Loggerheads, ger yr Wyddgrug, lle torrwyd y Leete i Fwynfeydd yr Wyddgrug yn 1824"),
     "Mabinogion_-_Peredur_and_the_bloody_spear.jpg": ("S. Williams", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -2008,6 +2009,10 @@ EXTRA["Pont Calzaghe, Newbridge - geograph.org.uk - 6788361.jpg"] = ("M J Roscoe
 PAGE["person-john-dawes.html"] = "c:Pont Calzaghe, Newbridge - geograph.org.uk - 6788361.jpg@50% 50%"
 EXTRA["Dominic Dale at Snooker German Masters (Martin Rulsch) 2014-01-30 05.jpg"] = ("Martin Rulsch", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "Dominic Dale at the German Masters in Berlin, January 2014, the season he won the Snooker Shoot Out and reached the Crucible quarter-finals for the second time", "Dominic Dale yn y German Masters yn Berlin, Ionawr 2014, y tymor yr enillodd y Shoot Out Snwcer a chyrraedd rownd go-gynderfynol y Crucible am yr eildro")
 PAGE["person-dominic-dale.html"] = "c:Dominic Dale at Snooker German Masters (Martin Rulsch) 2014-01-30 05.jpg@50% 25%"
+EXTRA["Pontypool Rugby Ground - geograph.org.uk - 1760922.jpg"] = ("David Roberts", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Pontypool rugby ground in Pontypool Park, the home of Graham Price’s club, where he played 567 games and formed the famous front row with Bobby Windsor and Charlie Faulkner", "Maes rygbi Pont-y-pŵl ym Mharc Pont-y-pŵl, cartref clwb Graham Price, lle chwaraeodd 567 o gemau a ffurfio’r rheng flaen enwog gyda Bobby Windsor a Charlie Faulkner")
+PAGE["person-graham-price.html"] = "c:Pontypool Rugby Ground - geograph.org.uk - 1760922.jpg@50% 65%"
+EXTRA["Statue of Ken Jones - geograph.org.uk - 6924917.jpg"] = ("Philip Halling", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The statue of Ken Jones in Blaenavon, the town where he was born in 1921; it was raised by public subscription and unveiled in 2013, with his widow Irene and son Philip present", "Cerflun Ken Jones ym Mlaenafon, y dref lle ganed ef yn 1921; fe’i codwyd drwy gasgliad cyhoeddus a’i ddadorchuddio yn 2013, gyda’i weddw Irene a’i fab Philip yno")
+PAGE["person-ken-jones-rugby.html"] = "c:Statue of Ken Jones - geograph.org.uk - 6924917.jpg@50% 30%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
@@ -2178,3 +2183,13 @@ EXTRA.update({
         "Sir William ap Thomas and Gwladys ferch Dafydd Gam, the star of Abergavenny, on their tomb in St Mary’s Priory Church", "Syr Wiliam ap Thomas a Gwladys ferch Dafydd Gam, seren y Fenni, ar eu bedd yn Eglwys Priordy’r Santes Fair"),
 })
 PAGE["place-abergavenny-priory.html"] = "c:Abergavenny, St. Mary's Priory Church, Sir William ap Thomas (d.1446) and his wife, Gwladys memorial - geograph.org.uk - 7056808.jpg"
+
+# Abbeys night 7 (30 Dec 2026): Usk Priory and Monmouth Priory (src/place_long_cathedral_<id>.py)
+EXTRA.update({
+    "Usk Priory Church, from the Castle.jpg": ("WelshDave", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+        "The priory church of St Mary at Usk, seen from the castle", "Eglwys priordy’r Santes Fair ym Mrynbuga, o’r castell"),
+    "Geoffrey of Monmouth, Historia regum Britanniae, dedication.jpg": ("Unknown medieval scribe", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+        "The opening of the History of the Kings of Britain by Geoffrey of Monmouth, the town's most famous son, in a manuscript now at Bern", "Dechrau Hanes Brenhinoedd Prydain gan Sieffre o Fynwy, mab enwocaf y dref, mewn llawysgrif sydd yn awr yn Bern"),
+})
+PAGE["place-usk-priory.html"] = "c:Usk Priory Church, from the Castle.jpg"
+PAGE["place-monmouth-priory.html"] = "c:Geoffrey of Monmouth, Historia regum Britanniae, dedication.jpg@50% 30%"

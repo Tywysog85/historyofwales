@@ -328,9 +328,9 @@ FAQ = {
     ],
     "event-keir-hardie-for-merthyr.html": [
         ("When was Keir Hardie elected for Merthyr Tydfil?",
-         "Keir Hardie was elected in 1900 for the two-member seat of Merthyr Tydfil and Aberdare, sitting from 1 October 1900. He was the first Labour member of parliament from Wales.",
+         "Keir Hardie was elected at the general election of October 1900 for the two-member seat of Merthyr Tydfil and Aberdare; Merthyr polled on 3 October. He was the first Labour member of parliament from Wales.",
          "Pryd yr etholwyd Keir Hardie dros Ferthyr Tudful?",
-         "Etholwyd Keir Hardie yn 1900 dros sedd Merthyr Tudful ac Aberdâr, a etholai ddau aelod, gan eistedd o 1 Hydref 1900. Ef oedd yr aelod seneddol Llafur cyntaf o Gymru."),
+         "Etholwyd Keir Hardie yn etholiad cyffredinol Hydref 1900 dros sedd Merthyr Tudful ac Aberdâr, a etholai ddau aelod; pleidleisiodd Merthyr ar 3 Hydref. Ef oedd yr aelod seneddol Llafur cyntaf o Gymru."),
         ("How long did Keir Hardie represent Merthyr?",
          "He held the seat for the rest of his life, from 1900 until his death on 26 September 1915. The valleys of Glamorgan chose him as their own, and he stood by them to the end.",
          "Am ba hyd y cynrychiolodd Keir Hardie Ferthyr?",
@@ -450,7 +450,7 @@ FAQ = {
         ("Who were the Beasleys of Llangennech?",
          "Eileen and Trefor Beasley of Llangennech refused to pay an English-only rate bill in the 1950s. They were taken to court many times and bailiffs took their goods, but from 1960 their bills were bilingual, and Saunders Lewis told their story in his lecture.",
          "Pwy oedd y Beasleys o Langennech?",
-         "Gwrthododd Eileen a Trefor Beasley o Langennech dalu bil trethi Saesneg yn unig yn y 1950au. Aed â nhw i’r llys droeon a chymerodd beilïaid eu heiddo, ond o 1960 roedd eu biliau’n ddwyieithog, ac adroddodd Saunders Lewis eu hanes yn ei ddarlith."),
+         "Gwrthododd Eileen a Threfor Beasley o Langennech dalu bil trethi Saesneg yn unig yn y 1950au. Aed â nhw i’r llys droeon a chymerodd beilïaid eu heiddo, ond o 1960 roedd eu biliau’n ddwyieithog, ac adroddodd Saunders Lewis eu hanes yn ei ddarlith."),
     ],
     "person-eliwlod.html": [
         ("Who was Eliwlod?",
