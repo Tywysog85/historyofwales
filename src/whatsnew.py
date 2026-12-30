@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-30", "Siôn Llewelyn: The Blacksmith Poet of Cefn Coed", "Siôn Llewelyn: Gof a Bardd Cefncoedycymer",
+     "A new long read: the smith of Cefn Coed-y-Cymmer who knew no English, worshipped in the hidden meeting house at Cwm-y-glo, became the first deacon of Hen Dŷ Cwrdd in 1747, gave the children of Wales his songs in Difyrrwch Diniwaid and died on New Year’s Day 1776.",
+     "Erthygl newydd: gof Cefncoedycymer na wyddai Saesneg, a addolai yn y tŷ cwrdd cudd yng Nghwm-y-glo, a ddaeth yn ddiacon cyntaf yr Hen Dŷ Cwrdd yn 1747, a roddodd ei ganeuon i blant Cymru yn Difyrrwch Diniwaid ac a fu farw ar Ddydd Calan 1776.",
+     "story-sion-llewelyn.html"),
+    ("2026-12-30", "Margaret Hanmer, Wife of Owain Glyndŵr", "Marged Hanmer, gwraig Owain Glyndŵr",
+     "A new page on the judge’s daughter whom Iolo Goch called the best of all wives: her welcome at Sycharth, the three brothers who joined Owain’s war, the court at Harlech and her years a prisoner in London.",
+     "Tudalen newydd am ferch i farnwr, yr orau o’r holl wragedd yn ôl Iolo Goch: ei chroeso yn Sycharth, y tri brawd a ymunodd â rhyfel Owain, y llys yn Harlech a’i blynyddoedd yn garcharor yn Llundain.",
+     "person-margaret-hanmer.html"),
     ("2026-12-30", "Caer Castell: the Page Has Grown", "Caer Castell: Mae’r Dudalen wedi Tyfu", "The page on Caer Castell has grown: the story of Wentloog, Caradog ap Gruffudd’s battle on the Rhymney in 1072, the Welsh lords of Caerleon and the castle of Rumney.", "Mae’r dudalen ar Gaer Castell wedi tyfu: hanes Gwynllŵg, brwydr Caradog ap Gruffudd ar lan afon Rhymni yn 1072, arglwyddi Cymreig Caerllion a chastell Rhymni.", "place-caer-castell.html"),
     ("2026-12-30", "Bryn Celli Ddu: the Page Has Grown", "Bryn Celli Ddu: Mae’r Dudalen wedi Tyfu", "The page on Bryn Celli Ddu has grown: from Middle Stone Age posts to the henge, the tomb built between 3074 and 2956 BC, the antiquaries Rowlands and Skinner, and W. J. Hemp’s excavation.", "Mae’r dudalen ar Fryn Celli Ddu wedi tyfu: o byst Oes Ganol y Cerrig i’r henge, y beddrod a godwyd rhwng 3074 a 2956 CC, yr hynafiaethwyr Rowlands a Skinner, a chloddio W. J. Hemp.", "place-brynceliddu.html"),
     ("2026-12-30", "Bryn Castell: the Page Has Grown", "Bryn Castell: Mae’r Dudalen wedi Tyfu", "The page on Bryn Castell has grown: the Roman fort at Caerhun, Dial Rhodri, Dafydd ap Llywelyn’s defence of the Conwy in 1245 and the frontier of 1277.", "Mae’r dudalen ar Fryn Castell wedi tyfu: y gaer Rufeinig yng Nghaerhun, Dial Rhodri, amddiffyn afon Conwy gan Ddafydd ap Llywelyn yn 1245 a ffin 1277.", "place-bryn-castell.html"),

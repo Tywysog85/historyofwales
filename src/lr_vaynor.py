@@ -289,7 +289,7 @@ CITES = {
 
 WIRE = {
  "vaynor-taf-fechan": dict(cy_slug="y-faenor", picture="c:The old church at Vaynor - geograph.org.uk - 3718571.jpg",
-   related=["llanwonno", "lost-railway-stations", "cholera-in-wales"], subjects=["faith", "industry", "buildings"], dwb=[],
+   related=["llanwonno", "lost-railway-stations", "cholera-in-wales", "sion-llewelyn"], subjects=["faith", "industry", "buildings"], dwb=[],
    refs=[
    (_B, "Elwyn Bowen", "Vaynor: A Study of the Welsh Countryside", "Foxgate, Merthyr Tydfil, 1992",
     "The full history of the parish, its church, bridges, chapels and farms, which Cadw’s records draw on.",

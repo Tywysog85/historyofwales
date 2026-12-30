@@ -1,0 +1,25 @@
+"""FAQ for the 1 January own page (src/lr_sion_llewelyn.py)."""
+FAQ = {
+    "story-sion-llewelyn.html": [
+        ("Who was Siôn Llewelyn?",
+         "Siôn Llewelyn (1690–1776) was a blacksmith and poet of Cefn Coed-y-Cymmer, in the parish of Vaynor, on the edge of Merthyr Tydfil. He had little schooling and knew no English, but he wrote songs and hymns in Cymraeg that were printed as a book and ran to four or five editions. He was the first deacon of Hen Dŷ Cwrdd, the Old Meeting House at Cefn.",
+         "Pwy oedd Siôn Llewelyn?",
+         "Gof a bardd o Gefncoedycymer, ym mhlwyf y Faenor, ar gwr Merthyr Tudful, oedd Siôn Llewelyn (1690–1776). Ychydig o addysg a gafodd ac ni wyddai Saesneg, ond ysgrifennodd ganeuon ac emynau Cymraeg a argraffwyd yn llyfr a gafodd bedwar neu bump argraffiad. Ef oedd diacon cyntaf yr Hen Dŷ Cwrdd yn y Cefn."),
+        ("When did he die?",
+         "He died on New Year’s Day, 1 January 1776, aged eighty-five, and was buried in the grounds of Hen Dŷ Cwrdd, the chapel he had helped to found. He had been born on 30 November 1690.",
+         "Pryd y bu farw?",
+         "Bu farw ar Ddydd Calan, 1 Ionawr 1776, yn bump a phedwar ugain oed, ac fe’i claddwyd yn nhir yr Hen Dŷ Cwrdd, y capel y bu’n helpu i’w sefydlu. Fe’i ganed ar 30 Tachwedd 1690."),
+        ("What was Difyrrwch Diniwaid?",
+         "It was his book of about sixty pages of songs and hymns for the young. The edition printed at Carmarthen in 1770 held eighteen songs on various subjects, meant to raise children in understanding and religion, and the edition of 1791 added nine godly hymns. It was so popular that it needed four, and possibly five, editions up to 1814.",
+         "Beth oedd Difyrrwch Diniwaid?",
+         "Ei lyfr o ryw drigain tudalen o ganeuon ac emynau i’r ifanc ydoedd. Roedd yn argraffiad Caerfyrddin 1770 ddeunaw cân ar amryw destunau, i godi plant mewn deall a chrefydd, ac ychwanegodd argraffiad 1791 naw o hymnau duwiol. Roedd mor boblogaidd nes bu raid cael pedwar, ac efallai bump, argraffiad hyd 1814."),
+        ("What is Hen Dŷ Cwrdd?",
+         "Hen Dŷ Cwrdd, the Old Meeting House, is the chapel on Old Chapel Road in Cefn Coed-y-Cymmer, founded in 1747 by the Arminian members who left the old cause at Cwm-y-glo under Richard Rees. It became Unitarian, was rebuilt in 1853 and 1895 and restored in 1991–3, and is listed Grade II. Over its door are the words ‘I ni nid oes ond un Duw y Tad’.",
+         "Beth yw’r Hen Dŷ Cwrdd?",
+         "Yr Hen Dŷ Cwrdd yw’r capel ar Old Chapel Road yng Nghefncoedycymer, a sefydlwyd yn 1747 gan yr aelodau Arminaidd a adawodd yr hen achos yng Nghwm-y-glo dan Richard Rees. Trodd yn Undodaidd, fe’i hailgodwyd yn 1853 a 1895 a’i adfer yn 1991–3, ac mae wedi’i restru’n Radd II. Uwchben ei ddrws mae’r geiriau ‘I ni nid oes ond un Duw y Tad’."),
+        ("Who carried on his gift for poetry?",
+         "His grandson William Harri of Garw-dyle, Penderyn, known as Gwilym Garw-dyle (1763–1844), was a weaver and a Unitarian who wrote religious and satirical verse and published Yr Awen Resymol in 1828 and Nodd Awen in 1835. In 1947 a marble tablet to Siôn Llewelyn was unveiled at Hen Dŷ Cwrdd by his descendants.",
+         "Pwy a gariodd ei ddawn farddol ymlaen?",
+         "Roedd ei ŵyr William Harri, Garw-dyle, Penderyn, a adwaenid fel Gwilym Garw-dyle (1763–1844), yn wehydd ac yn Undodwr a ysgrifennai gerddi crefyddol a dychan, a chyhoeddodd Yr Awen Resymol yn 1828 a Nodd Awen yn 1835. Yn 1947 dadorchuddiwyd tabled farmor i Siôn Llewelyn yn yr Hen Dŷ Cwrdd gan ei ddisgynyddion."),
+    ],
+}
