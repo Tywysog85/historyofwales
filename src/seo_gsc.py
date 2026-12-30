@@ -6546,3 +6546,15 @@ DCDD = {"person-dominic-dale.html": "Y chwaraewr snwcer o Gastell-nedd a enillod
 assert all(len(v) <= 65 for v in list(TDD.values()) + list(TCDD.values()))
 assert all(len(v) <= 160 for v in list(DDD.values()) + list(DCDD.values()))
 T.update(TDD); TC.update(TCDD); D.update(DDD); DC.update(DCDD)
+# Ken Jones and Graham Price, new sport pages (30 December 2026)
+TKJGP = {"person-ken-jones-rugby.html": "Ken Jones of Blaenavon: Olympic Sprinter and the Try of 1953",
+         "person-graham-price.html": "Graham Price: Pontypool Prop, Paris Try 1975 and 12 Lions Tests"}
+TCKJGP = {"person-ken-jones-rugby.html": "Ken Jones o Flaenafon: rhedwr Olympaidd a chais 1953",
+          "person-graham-price.html": "Graham Price: prop Pont-y-pŵl, cais Paris 1975 a 12 prawf"}
+DKJGP = {"person-ken-jones-rugby.html": "The Blaenavon wing who won 44 caps, ran in Britain's 1948 Olympic relay silver and scored the try that beat New Zealand in 1953.",
+         "person-graham-price.html": "The Pontypool tight-head who scored in Paris on his 1975 debut, won 41 caps and two Grand Slams, and played 12 Lions Tests in a row."}
+DCKJGP = {"person-ken-jones-rugby.html": "Asgellwr Blaenafon a enillodd 44 cap, arian Olympaidd yn 1948 yn y ras gyfnewid, a sgoriodd y cais a gurodd Seland Newydd yn 1953.",
+          "person-graham-price.html": "Prop pen tynn Pont-y-pŵl a sgoriodd ym Mharis yn 1975, a enillodd 41 cap a dwy Gamp Lawn, a 12 prawf yn olynol i’r Llewod."}
+assert all(len(v) <= 65 for v in list(TKJGP.values()) + list(TCKJGP.values()))
+assert all(len(v) <= 160 for v in list(DKJGP.values()) + list(DCKJGP.values()))
+T.update(TKJGP); TC.update(TCKJGP); D.update(DKJGP); DC.update(DCKJGP)
