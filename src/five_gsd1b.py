@@ -310,7 +310,7 @@ ADD["person:eliwlod"] = dict(
         "Mae’r penillion olaf yn edrych at ddiwedd pob peth. Pwy a farn ar Ddydd Brawd? Duw ei hun a farn. Beth yw ffordd yr enaid? Mae ateb olaf yr eryr yn rheol buchedd mewn tair llinell: y Pader a gweddïau, ympryd ac elusen, a thawelwch enaid hyd angau.[[cite:g1b-el-herbert]]",
         "## Lle cadwyd y gerdd",
         "Mae’r englynion wedi goroesi mewn llawysgrif ganoloesol yng Ngholeg Iesu, Rhydychen, Llawysgrif Coleg Iesu 20, er bod yr ysgolhaig Norris J. Lacy yn barnu bod y gerdd yn llawer hŷn na’r copi hwnnw.[[cite:g1b-el-herbert]]",
-        "Cyraeddasant ddarllenwyr Saesneg gyntaf yn 1836, pan argraffodd Algernon Herbert gyfieithiad yn ei lyfr Britannia After the Romans, a rhoddodd Ifor Williams olygiad ysgolheigaidd o’r testun Cymraeg yn 1925, yn y Bulletin of the Board of Celtic Studies. Geiriau Herbert yw’r Saesneg a ddyfynnir ar y dudalen Saesneg.[[cite:g1b-el-herbert,g1b-el-welsh]]",
+        "Cyrhaeddodd yr englynion ddarllenwyr Saesneg gyntaf yn 1836, pan argraffodd Algernon Herbert gyfieithiad yn ei lyfr Britannia After the Romans, a rhoddodd Ifor Williams olygiad ysgolheigaidd o’r testun Cymraeg yn 1925, yn y Bulletin of the Board of Celtic Studies. Geiriau Herbert yw’r Saesneg a ddyfynnir ar y dudalen Saesneg.[[cite:g1b-el-herbert,g1b-el-welsh]]",
         "## Y tafod aur",
         "O’i darllen yn gyfan, dengys y gerdd pam y cofid Eliwlod ymhlith Tri Marchog Eurdafod llys Arthur. Mae pob un o’i atebion yn fyr, yn blaen ac yn gwrtais, a phob un yn troi meddwl y brenin oddi wrth ei nerth ei hun at nerth Duw: nid oes neb nerthol ond Duw.[[cite:g1b-el-herbert]] Roedd nai a allai siarad felly wrth ben cadau Cernyw, a chael gwrandawiad, wedi ennill ei le ymhlith rhyfelwyr Ynys Prydain.",
     ])

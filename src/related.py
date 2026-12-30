@@ -247,6 +247,8 @@ STORY_SUBJECTS = {
     "remedies-fevers-agues-and-plague": ["books", "faith"],
     "remedies-skin-hair-and-sores": ["books"],
     "remedies-joints-gout-and-cramp": ["books"],
+    "remedies-mothers-birth-and-children": ["books", "faith"],
+    "remedies-herbs-of-the-physicians": ["books"],
     "when-did-wales-become-a-country": ["kings", "modern"],
     "sutton-hoo-british-king": ["britons", "kings"],
     "voice-for-peace": ["modern", "overseas"],
