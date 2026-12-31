@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-31", "Morris Kyffin: The Soldier Who Stood Up for Cymraeg", "Morris Kyffin: Y Milwr a Safodd dros y Gymraeg",
+     "A new long read: the poet and muster officer from near Oswestry, pupil of Wiliam Llŷn and John Dee, whose Deffynniad Ffydd Eglwys Loegr of 1595 is a classic of Welsh prose. Its preface praised William Morgan’s Bible, answered a churchman who wanted no Welsh books printed and called for Psalms the whole church could sing. He died in Ireland on 2 January 1598.",
+     "Erthygl newydd: y bardd a’r swyddog myster o gyffiniau Croesoswallt, disgybl i Wiliam Llŷn a John Dee, y mae ei Deffynniad Ffydd Eglwys Loegr (1595) yn un o glasuron rhyddiaith Gymraeg. Canmolodd ei ragymadrodd Feibl William Morgan, atebodd ŵr eglwysig na fynnai argraffu llyfrau Cymraeg a galwodd am Salmau y gallai’r holl eglwys eu canu. Bu farw yn Iwerddon ar 2 Ionawr 1598.",
+     "story-morris-kyffin.html"),
+    ("2026-12-31", 'Rowan Williams: the Page Has Grown', 'Rowan Williams: y Dudalen wedi Tyfu',
+     'The Swansea Valley roots of Rowan Williams told in full: his family’s roots at Ystradgynlais, Dynevor School, the poets of Wales and his translations of Waldo Williams, the Gorsedd in 2002, the Welsh hymns and harp at his enthronement in Canterbury, and his last day as archbishop on 31 December 2012.',
+     'Gwreiddiau Rowan Williams yng Nghwm Tawe yn llawn: gwreiddiau’r teulu yn Ystradgynlais, Ysgol Dinefwr, beirdd Cymru a’i gyfieithiadau o Waldo Williams, yr Orsedd yn 2002, yr emynau Cymraeg a’r delyn yn ei orseddu yng Nghaergaint, a’i ddiwrnod olaf yn archesgob ar 31 Rhagfyr 2012.',
+     'person-rowan-williams.html'),
     ("2026-12-31", "Deck the Halls Is Welsh: the Story of Nos Galan", "Nos Galan, yr Alaw Gymreig a Ddaeth yn Deck the Halls",
      "A new long read: the tune was a Welsh New Year’s Eve song for a hundred years before the holly. A blind harper printed it, and John Thomas of Bridgend put the English words beside the Cymraeg in 1862.",
      "Erthygl hir newydd: alaw noson olaf y flwyddyn oedd hi am gan mlynedd cyn y celyn. Argraffodd telynor dall hi, a rhoddodd John Thomas o Ben-y-bont y geiriau Saesneg wrth ochr y Gymraeg yn 1862.",
