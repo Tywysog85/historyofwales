@@ -6373,6 +6373,11 @@ T25N = {'book-laws.html': 'The Books of the Law: The Manuscripts of Hywel Dda’
 TC25N = {'book-laws.html': 'Llyfrau’r Gyfraith: Llawysgrifau Cyfraith Hywel Dda', 'book-basingwerk.html': 'Llyfr Du Basing: hanes y Cymry hyd 1461 yn llaw Gutun Owain', 'book-bardd-cwsc.html': 'Gweledigaetheu y Bardd Cwsc, 1703: gwaith Ellis Wynne o’r Lasynys'}
 assert all(len(v) <= 65 for v in list(T25N.values()) + list(TC25N.values()))
 T.update(T25N); TC.update(TC25N)
+# 31 Dec 2026 night run (n31a/b): sharp titles for grown pages from the most-searched-first list
+T31N = {'person-tysul.html': 'Saint Tysul of Llandysul: Bishop of the Line of Cunedda', 'person-morfydd-owen.html': 'Morfydd Owen (1891–1918): Treforest Composer of Gweddi Pechadur', 'person-prydydd-y-moch.html': 'Prydydd y Moch: Chief Poet of Llywelyn the Great', 'person-lifris.html': 'Lifris of Llancarfan: Author of the Life of Saint Cadog'}
+TC31N = {'person-tysul.html': 'Sant Tysul, Llandysul: Esgob o Linach Cunedda', 'person-morfydd-owen.html': 'Morfydd Owen (1891–1918): Cyfansoddwraig Gweddi Pechadur', 'person-prydydd-y-moch.html': 'Prydydd y Moch: Prif Fardd Llywelyn Fawr', 'person-lifris.html': 'Lifris o Lancarfan: Awdur Buchedd Sant Cadog'}
+assert all(len(v) <= 65 for v in list(T31N.values()) + list(TC31N.values()))
+T.update(T31N); TC.update(TC31N)
 
 # Night run v27 (26 Dec 2026): the Plague at Haverfordwest (coordinator, titles thread closed) and two grown pages
 T26A = {'story-plague-at-haverfordwest.html': 'The Plague at Haverfordwest, 1651–52: A County Saves Its Town',

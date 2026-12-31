@@ -385,7 +385,7 @@ cy/digwyddiadau/barti-ddu	3127	28	0	0	3	150	11	1	29	12
 cy/digwyddiadau/battle-of-bryn-glas	6116	43	0	0	3	272	12	1	39	30
 cy/digwyddiadau/battle-of-chester	6322	29	0	0	4	339	12	1	38	45
 cy/digwyddiadau/battle-of-mynydd-carn	7855	32	0	0	4	430	14	1	57	52
-cy/digwyddiadau/battle-of-st-fagans	3113	27	0	0	3	131	13	1	21	11
+cy/digwyddiadau/battle-of-st-fagans	6857	29	0	0	3	394	15	1	36	58
 cy/digwyddiadau/beuno-at-clynnog-fawr	3725	29	0	0	5	180	11	1	24	21
 cy/digwyddiadau/bleddyn-ap-cynfyn	5138	34	0	0	4	241	14	1	24	32
 cy/digwyddiadau/bomb-at-the-temple-of-peace	7026	31	0	0	3	409	14	1	60	44
@@ -634,7 +634,7 @@ cy/digwyddiadau/the-castles-become-world-heritage	7369	39	0	0	2	388	12	1	41	52
 cy/digwyddiadau/the-church-in-wales	5423	27	0	0	4	286	11	1	47	26
 cy/digwyddiadau/the-circulating-schools	5592	29	0	0	3	272	13	1	43	27
 cy/digwyddiadau/the-clearing-of-epynt	5862	41	0	0	3	313	15	1	48	31
-cy/digwyddiadau/the-coal-exchange-opens	3247	29	0	0	4	212	12	1	31	23
+cy/digwyddiadau/the-coal-exchange-opens	6216	30	0	0	4	328	13	1	47	35
 cy/digwyddiadau/the-corwen-eisteddfod	3216	28	0	0	3	124	13	1	23	10
 cy/digwyddiadau/the-council-at-aberdyfi	9452	37	0	0	3	578	10	1	62	76
 cy/digwyddiadau/the-council-at-ludlow-falls-silent	3346	23	0	0	3	119	12	1	20	10
@@ -825,7 +825,7 @@ cy/digwyddiadau/welsh-in-the-courts	4468	29	0	0	4	182	14	1	24	20
 cy/digwyddiadau/welsh-language-act	8226	30	0	0	4	510	15	1	61	64
 cy/digwyddiadau/welsh-language-act-1993	7159	39	0	0	2	355	13	1	41	44
 cy/digwyddiadau/welsh-made-official	8275	33	0	0	2	492	14	1	58	58
-cy/digwyddiadau/welsh-slate-at-its-peak	4711	27	0	0	3	260	14	1	25	34
+cy/digwyddiadau/welsh-slate-at-its-peak	8185	31	0	0	3	505	15	1	65	56
 cy/digwyddiadau/william-at-st-davids	7814	34	0	0	3	412	13	1	61	42
 cy/digwyddiadau/y-beibl-bach	6668	25	0	0	2	342	12	1	46	39
 cy/digwyddiadau/y-gododdin	8043	36	1	0	4	342	12	1	41	41
@@ -1385,7 +1385,7 @@ cy/lleoedd/banc-y-betws	4937	23	0	0	10	286	10	1	38	32
 cy/lleoedd/bangor	7491	41	0	0	7	378	10	1	49	46
 cy/lleoedd/bangor-normal-college	6519	29	1	0	6	333	8	1	42	42
 cy/lleoedd/bangor-university	6527	28	0	0	6	349	8	1	36	49
-cy/lleoedd/barclodiad	3449	34	0	0	6	165	14	1	16	24
+cy/lleoedd/barclodiad	7006	37	0	0	6	371	17	1	47	46
 cy/lleoedd/barland-motte	4452	22	0	0	10	260	10	1	35	30
 cy/lleoedd/barry-castle	4035	24	0	0	10	215	10	1	33	23
 cy/lleoedd/barry-training-college	5736	29	1	0	7	346	9	1	47	42
@@ -1398,7 +1398,7 @@ cy/lleoedd/beddau-folau-clyro-and-the-cists-of-rhayader	7439	32	0	0	6	401	11	1	4
 cy/lleoedd/beddgelert-priory	6786	34	0	0	10	386	9	1	60	40
 cy/lleoedd/benton-castle	3330	24	0	0	10	138	10	1	30	9
 cy/lleoedd/bersham-ironworks	5109	28	0	0	4	342	11	1	56	33
-cy/lleoedd/bethlehem	4943	26	0	0	7	280	10	1	43	29
+cy/lleoedd/bethlehem	5848	28	0	0	7	301	12	1	45	32
 cy/lleoedd/bigpit	3597	28	0	0	6	211	9	1	22	29
 cy/lleoedd/blaenavon	4896	36	0	0	6	260	22	1	24	36
 cy/lleoedd/blaenllyfni-castle	6272	26	0	0	10	264	10	1	37	29
@@ -2854,7 +2854,7 @@ cy/pobl/daniel-owen	5016	25	0	0	1	213	29	1	42	16
 cy/pobl/daniel-rowland	6931	27	0	0	4	345	26	1	54	33
 cy/pobl/dannie-abse	5300	23	0	0	1	332	18	1	55	34
 cy/pobl/david-brunt	7025	23	0	0	1	367	20	1	46	45
-cy/pobl/david-davies-llandinam	4118	31	0	0	3	136	25	1	17	16
+cy/pobl/david-davies-llandinam	6764	32	0	0	3	260	27	1	36	29
 cy/pobl/david-edward-hughes	5659	34	0	0	1	304	27	1	47	32
 cy/pobl/david-emanuel	6331	23	0	0	1	436	17	1	40	64
 cy/pobl/david-griffiths-missionary	5598	22	0	0	3	345	18	1	59	33
@@ -3230,7 +3230,7 @@ cy/pobl/lewis-valentine	3287	25	0	0	1	132	18	1	22	13
 cy/pobl/lewsyn-yr-heliwr	4018	28	0	0	3	182	20	1	18	26
 cy/pobl/lewys-glyn-cothi	5443	38	1	0	3	176	37	1	23	20
 cy/pobl/liam-williams	5251	22	2	0	1	317	16	1	57	28
-cy/pobl/lifris	4818	23	0	0	7	163	34	1	15	22
+cy/pobl/lifris	6834	29	0	0	7	258	36	1	33	30
 cy/pobl/liza-burgess	6079	31	4	0	5	423	18	1	44	61
 cy/pobl/llacheu	5067	29	0	0	13	121	85	1	14	15
 cy/pobl/llefelys	4436	31	0	0	5	91	70	1	17	7
@@ -3335,7 +3335,7 @@ cy/pobl/mike-peters	7258	22	0	0	1	512	16	1	58	69
 cy/pobl/mor	2967	17	0	0	1	96	5	1	17	8
 cy/pobl/mordaf-hael	8737	31	0	0	7	330	52	1	38	41
 cy/pobl/mordeyrn	3115	17	2	0	1	108	6	1	19	9
-cy/pobl/morfydd-owen	3789	23	0	0	1	196	17	1	22	26
+cy/pobl/morfydd-owen	6334	25	0	0	1	378	19	1	26	65
 cy/pobl/morgan-ab-owain	10307	26	0	0	8	505	19	1	55	67
 cy/pobl/morgan-ap-maredudd	6921	22	0	0	4	301	15	1	37	38
 cy/pobl/morgan-hen	7483	33	0	0	4	272	55	1	36	32
@@ -3404,7 +3404,7 @@ cy/pobl/philip-jones-griffiths	5250	30	2	0	1	234	16	1	52	13
 cy/pobl/pol	5782	35	1	0	4	195	26	1	33	18
 cy/pobl/pryce-pryce-jones	5648	24	0	0	1	294	19	1	38	36
 cy/pobl/pryderi	6427	38	0	0	5	199	81	1	30	22
-cy/pobl/prydydd-y-moch	3850	27	0	0	4	86	19	1	15	7
+cy/pobl/prydydd-y-moch	6421	31	0	0	4	237	22	1	23	35
 cy/pobl/pwyll	6404	42	0	0	5	219	78	1	34	21
 cy/pobl/r-j-derfel	3578	20	0	0	5	152	16	1	23	15
 cy/pobl/r-s-thomas	5484	38	0	0	1	209	28	1	25	25
@@ -3592,7 +3592,7 @@ cy/pobl/tyfodwg	4805	24	2	0	1	248	11	1	25	35
 cy/pobl/tyfrydog	3569	18	1	0	1	147	14	1	14	21
 cy/pobl/tyrnog	5679	26	0	0	1	166	9	1	31	13
 cy/pobl/tysilio	6457	43	0	0	3	192	29	1	33	16
-cy/pobl/tysul	3729	23	0	0	3	143	17	1	22	14
+cy/pobl/tysul	5686	25	0	0	3	223	19	1	35	21
 cy/pobl/ufelwy	5696	25	1	0	1	193	14	1	39	14
 cy/pobl/urien-rheged	7933	43	1	0	13	240	128	1	36	25
 cy/pobl/ursula	5486	26	1	0	1	194	11	1	38	14
@@ -4830,7 +4830,7 @@ en/events/barti-ddu	3250	28	0	0	3	150	11	1	29	12
 en/events/battle-of-bryn-glas	6745	43	0	0	3	272	12	1	39	30
 en/events/battle-of-chester	6736	29	0	0	4	339	12	1	38	45
 en/events/battle-of-mynydd-carn	8521	32	0	0	4	430	14	1	57	52
-en/events/battle-of-st-fagans	3146	27	0	0	3	131	13	1	21	11
+en/events/battle-of-st-fagans	7198	29	0	0	3	394	15	1	36	58
 en/events/beuno-at-clynnog-fawr	4007	29	0	0	5	180	11	1	24	21
 en/events/bleddyn-ap-cynfyn	5559	34	0	0	4	241	14	1	24	32
 en/events/bomb-at-the-temple-of-peace	7513	31	0	0	3	409	14	1	60	44
@@ -5079,7 +5079,7 @@ en/events/the-castles-become-world-heritage	7663	39	0	0	2	388	12	1	41	52
 en/events/the-church-in-wales	5949	27	0	0	4	286	11	1	47	26
 en/events/the-circulating-schools	6007	29	0	0	3	272	13	1	43	27
 en/events/the-clearing-of-epynt	6097	41	0	0	3	313	15	1	48	31
-en/events/the-coal-exchange-opens	3392	29	0	0	4	212	12	1	31	23
+en/events/the-coal-exchange-opens	6548	30	0	0	4	328	13	1	47	35
 en/events/the-corwen-eisteddfod	3452	28	0	0	3	124	13	1	23	10
 en/events/the-council-at-aberdyfi	10277	37	0	0	3	578	10	1	62	76
 en/events/the-council-at-ludlow-falls-silent	3571	23	0	0	3	119	12	1	20	10
@@ -5270,7 +5270,7 @@ en/events/welsh-in-the-courts	4697	29	0	0	4	182	14	1	24	20
 en/events/welsh-language-act	8594	30	0	0	4	510	15	1	61	64
 en/events/welsh-language-act-1993	7301	39	0	0	2	355	13	1	41	44
 en/events/welsh-made-official	8491	33	0	0	2	492	14	1	58	58
-en/events/welsh-slate-at-its-peak	4840	27	0	0	3	260	14	1	25	34
+en/events/welsh-slate-at-its-peak	8496	31	0	0	3	505	15	1	65	56
 en/events/william-at-st-davids	8449	34	0	0	3	412	13	1	61	42
 en/events/y-beibl-bach	7202	25	0	0	2	342	12	1	46	39
 en/events/y-gododdin	8451	36	1	0	4	342	12	1	41	41
@@ -6556,7 +6556,7 @@ en/people/daniel-owen	5329	25	0	0	1	213	29	1	42	16
 en/people/daniel-rowland	7338	27	0	0	4	345	26	1	54	33
 en/people/dannie-abse	5361	23	0	0	1	332	18	1	55	34
 en/people/david-brunt	7663	23	0	0	1	367	20	1	46	45
-en/people/david-davies-llandinam	4296	31	0	0	3	136	25	1	17	16
+en/people/david-davies-llandinam	7131	32	0	0	3	260	27	1	36	29
 en/people/david-edward-hughes	5936	34	0	0	1	304	27	1	47	32
 en/people/david-emanuel	6559	23	0	0	1	436	17	1	40	64
 en/people/david-griffiths-missionary	6701	22	0	0	3	345	18	1	59	33
@@ -6932,7 +6932,7 @@ en/people/lewis-valentine	3486	25	0	0	1	132	18	1	22	13
 en/people/lewsyn-yr-heliwr	4200	28	0	0	3	182	20	1	18	26
 en/people/lewys-glyn-cothi	5998	38	1	0	3	176	37	1	23	20
 en/people/liam-williams	5344	22	2	0	1	317	16	1	57	28
-en/people/lifris	5092	23	0	0	7	163	34	1	15	22
+en/people/lifris	7258	29	0	0	7	258	36	1	33	30
 en/people/liza-burgess	6186	31	4	0	5	423	18	1	44	61
 en/people/llacheu	5442	29	0	0	13	121	85	1	14	15
 en/people/llefelys	4791	31	0	0	5	91	70	1	17	7
@@ -7037,7 +7037,7 @@ en/people/mike-peters	7524	22	0	0	1	512	16	1	58	69
 en/people/mor	3157	17	0	0	1	96	5	1	17	8
 en/people/mordaf-hael	9672	31	0	0	7	330	52	1	38	41
 en/people/mordeyrn	3279	17	2	0	1	108	6	1	19	9
-en/people/morfydd-owen	3894	23	0	0	1	196	17	1	22	26
+en/people/morfydd-owen	6454	25	0	0	1	378	19	1	26	65
 en/people/morgan-ab-owain	10944	26	0	0	8	505	19	1	55	67
 en/people/morgan-ap-maredudd	7481	22	0	0	4	301	15	1	37	38
 en/people/morgan-hen	7973	33	0	0	4	272	55	1	36	32
@@ -7106,7 +7106,7 @@ en/people/philip-jones-griffiths	5539	30	2	0	1	234	16	1	52	13
 en/people/pol	6137	35	1	0	4	195	26	1	33	18
 en/people/pryce-pryce-jones	5913	24	0	0	1	294	19	1	38	36
 en/people/pryderi	6932	38	0	0	5	199	81	1	30	22
-en/people/prydydd-y-moch	4239	27	0	0	4	86	19	1	15	7
+en/people/prydydd-y-moch	6957	31	0	0	4	237	22	1	23	35
 en/people/pwyll	6991	42	0	0	5	219	78	1	34	21
 en/people/r-j-derfel	3842	20	0	0	5	152	16	1	23	15
 en/people/r-s-thomas	5758	38	0	0	1	209	28	1	25	25
@@ -7294,7 +7294,7 @@ en/people/tyfodwg	5152	24	2	0	1	248	11	1	25	35
 en/people/tyfrydog	3831	18	1	0	1	147	14	1	14	21
 en/people/tyrnog	6117	26	0	0	1	166	9	1	31	13
 en/people/tysilio	6972	43	0	0	3	192	29	1	33	16
-en/people/tysul	3896	23	0	0	3	143	17	1	22	14
+en/people/tysul	6031	25	0	0	3	223	19	1	35	21
 en/people/ufelwy	6175	25	1	0	1	193	14	1	39	14
 en/people/urien-rheged	8867	43	1	0	13	240	128	1	36	25
 en/people/ursula	5767	26	1	0	1	194	11	1	38	14
@@ -7360,7 +7360,7 @@ en/places/banc-y-betws	5143	23	0	0	10	286	10	1	38	32
 en/places/bangor	7888	41	0	0	7	378	10	1	49	46
 en/places/bangor-normal-college	6895	29	1	0	6	333	8	1	42	42
 en/places/bangor-university	6785	28	0	0	6	349	8	1	36	49
-en/places/barclodiad	3614	34	0	0	6	165	14	1	16	24
+en/places/barclodiad	7331	37	0	0	6	371	17	1	47	46
 en/places/barland-motte	4822	22	0	0	10	260	10	1	35	30
 en/places/barry-castle	4331	24	0	0	10	215	10	1	33	23
 en/places/barry-training-college	6082	29	1	0	7	346	9	1	47	42
@@ -7373,7 +7373,7 @@ en/places/beddau-folau-clyro-and-the-cists-of-rhayader	7680	32	0	0	6	401	11	1	43
 en/places/beddgelert-priory	7107	34	0	0	10	386	9	1	60	40
 en/places/benton-castle	3536	24	0	0	10	138	10	1	30	9
 en/places/bersham-ironworks	5244	28	0	0	4	342	11	1	56	33
-en/places/bethlehem	5010	26	0	0	7	280	10	1	43	29
+en/places/bethlehem	5965	28	0	0	7	301	12	1	45	32
 en/places/bigpit	3616	28	0	0	6	211	9	1	22	29
 en/places/blaenavon	5128	36	0	0	6	260	22	1	24	36
 en/places/blaenllyfni-castle	6679	26	0	0	10	264	10	1	37	29
