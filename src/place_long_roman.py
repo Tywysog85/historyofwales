@@ -124,7 +124,7 @@ LONG["caerwent"] = dict(
         "|| Muriau | Codwyd yn hwyr yn oes Rhufain, hyd at 5 metr o uchder[[cite:g43-lloyd-caerwent,pl-cadw-caerwent]]",
         "|| Yng ngofal | Cadw, am ddim[[cite:pl-cadw-caerwent]]",
         "## Tref i’r Silwriaid",
-        "Gosodwyd y dref tua 75 OC i 80 ar grid taclus o strydoedd, ddeng milltir o’r gaer yng Nghaerllion. Tref i’r Silwriaid eu hunain ydoedd, prifddinas y Civitas Silurum a sedd eu cyngor eu hunain. Mae carreg yn eglwys y plwyf, a gerfiwyd drwy orchymyn y cyngor hwnnw â’r geiriau respublica civitatis Silurum, gwladwriaeth cymuned y Silwriaid, yn dyst i hynny o hyd.[[cite:pl-cadw-caerwent,g43-guest-caerwent,g43-lloyd-caerwent,ro-rib311]]",
+        "Gosodwyd y dref tua 75–80 OC ar grid taclus o strydoedd, ddeng milltir o’r gaer yng Nghaerllion. Tref i’r Silwriaid eu hunain ydoedd, prifddinas y Civitas Silurum a sedd eu cyngor eu hunain. Mae carreg yn eglwys y plwyf, a gerfiwyd drwy orchymyn y cyngor hwnnw â’r geiriau respublica civitatis Silurum, gwladwriaeth cymuned y Silwriaid, yn dyst i hynny o hyd.[[cite:pl-cadw-caerwent,g43-guest-caerwent,g43-lloyd-caerwent,ro-rib311]]",
         "## Fforwm, baddonau a siopau",
         "Yn ei chanol roedd y fforwm a’r basilica, lle cafwyd siambr gyngor y Silwriaid, a gloddiwyd gan Amgueddfa Genedlaethol Cymru rhwng 1987 a 1995. O’u cwmpas roedd y farchnad, y baddonau cyhoeddus a thai tref farchnad brysur. Roedd gan un tŷ lawr brithwaith o’r Pedwar Tymor, a dynnwyd yn ei le tua 1901 ar gyfer Cronfa Archwilio Caer-went, y cedwir ei harchif gan Amgueddfa Casnewydd.[[cite:g43-guest-caerwent,g09-cadw-caerwent,g09-pcw-fourseasons]]",
         "## Teml ac eglwys",

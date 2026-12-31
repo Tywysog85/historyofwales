@@ -753,7 +753,7 @@ cy/digwyddiadau/the-school-of-illtud	3815	27	1	0	5	194	10	1	19	26
 cy/digwyddiadau/the-senedd-building-opens	6446	41	0	0	2	267	14	1	37	27
 cy/digwyddiadau/the-siege-of-caerphilly	7776	40	0	0	5	359	11	1	68	30
 cy/digwyddiadau/the-siege-of-chepstow	7177	38	0	0	4	350	10	1	52	37
-cy/digwyddiadau/the-siege-of-harlech	6081	33	0	0	4	327	12	1	55	30
+cy/digwyddiadau/the-siege-of-harlech	6232	33	0	0	4	332	12	1	55	31
 cy/digwyddiadau/the-silures-defeat-a-legion	6298	37	1	0	3	242	15	1	38	23
 cy/digwyddiadau/the-slate-landscape-world-heritage	4550	29	0	0	2	262	13	1	31	29
 cy/digwyddiadau/the-slate-museum-opens-at-llanberis	3632	30	0	0	2	178	12	1	23	20
@@ -4308,7 +4308,7 @@ cy/trefi/maesteg	5980	27	0	0	4	318	14	1	51	31
 cy/trefi/manorbier	5880	28	0	0	4	309	14	1	35	41
 cy/trefi/map-enwau-lleoedd	11456	276	0	0	6	278	9	1	41	26
 cy/trefi/margam	6222	27	0	0	4	334	18	1	36	46
-cy/trefi/meifod	6882	29	0	0	4	310	16	1	49	29
+cy/trefi/meifod	6866	29	0	0	4	318	16	1	50	30
 cy/trefi/menai-bridge	6566	30	0	0	4	372	19	1	40	50
 cy/trefi/merthyr-tydfil	8161	51	0	0	4	321	31	1	38	37
 cy/trefi/milford-haven	6795	41	0	0	4	323	17	1	44	33
@@ -5185,7 +5185,7 @@ en/events/the-school-of-illtud	4051	27	1	0	5	194	10	1	19	26
 en/events/the-senedd-building-opens	6541	41	0	0	2	267	14	1	37	27
 en/events/the-siege-of-caerphilly	8090	40	0	0	5	359	11	1	68	30
 en/events/the-siege-of-chepstow	7680	38	0	0	4	350	10	1	52	37
-en/events/the-siege-of-harlech	6646	33	0	0	4	327	12	1	55	30
+en/events/the-siege-of-harlech	6800	33	0	0	4	332	12	1	55	31
 en/events/the-silures-defeat-a-legion	6641	37	1	0	3	242	15	1	38	23
 en/events/the-slate-landscape-world-heritage	4654	29	0	0	2	262	13	1	31	29
 en/events/the-slate-museum-opens-at-llanberis	3905	30	0	0	2	183	12	1	23	21
