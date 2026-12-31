@@ -478,7 +478,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Llyn Dwr Standing Stone (Abbey Cwmhir; Standing Stone; SAM RD160; 52.31626,-3.39846) [A?]
 - [x] Lower Neuadd Standing Stone (Llanfrynach; Standing Stone; SAM BR239; 51.85108,-3.40780) [A?]
 - [x] Maen Beuno (Berriew; Standing Stone; SAM MG042; 52.60358,-3.17848) [A?]
-- [ ] Maen Llwyd standing stone (The Vale of Grwyney; Standing Stone; SAM BR312; 51.94179,-3.12735) [A?]
+- [x] Maen Llwyd standing stone (The Vale of Grwyney; Standing Stone; SAM BR312; 51.94179,-3.12735) [A?]
 - [x] Maen Richard Prehistoric Standing Stone (Trallong; Standing Stone; SAM BR270; 52.00090,-3.50548) [A?]
 - [x] Maen Serth, Esgair Dderw (Rhayader; Standing Stone; SAM RD043; 52.31687,-3.55199) [A?]
 - [x] Maes-Mochnant Standing Stone (Llanrhaeadr-ym-Mochnant; Standing Stone; SAM DE089; 52.81398,-3.28195) [A?]
@@ -545,7 +545,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 
 ### Carmarthenshire
 - [x] Cross-Incised Stone in Churchyard (Llanpumsaint; Cross-marked stone; SAM CM165; 51.93743,-4.30181) [B]
-- [ ] Cross-Marked Stone at Cilymaenllwyd House (Llanelli Rural; Cross-marked stone; SAM CM217; 51.69137,-4.20663) [B]
+- [x] Cross-Marked Stone at Cilymaenllwyd House (Llanelli Rural; Cross-marked stone; SAM CM217; 51.69137,-4.20663) [B]
 - [x] Inscribed Stone & Early Gravestones in St Michael's Church (Llanfihangel-ar-Arth; Inscribed Stone; SAM CM071; 52.03613,-4.25217) [B]
 - [x] Inscribed Stone N of Parciau Farmhouse (Henllanfallteg; Inscribed Stone; SAM CM069; 51.84754,-4.64705) [B]
 - [x] Inscribed Stone in St Llawddog's Churchyard, Cenarth (Cenarth; Inscribed Stone; SAM CM072; 52.04475,-4.52374) [B]
@@ -678,7 +678,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 ### Powys
 - [x] Churchyard Cross, St Issau's Church (The Vale of Grwyney; Cross; SAM BR172; 51.89571,-3.04929) [B]
 - [x] Cross Slab in Llowes Church (Glasbury; Cross-marked stone; SAM RD100; 52.06795,-3.17953) [B]
-- [ ] Cross-Incised Stone in the church of St John the Baptist, Carno (Carno; Inscribed Stone; SAM MG146; 52.55617,-3.53079) [B]
+- [x] Cross-Incised Stone in the church of St John the Baptist, Carno (Carno; Inscribed Stone; SAM MG146; 52.55617,-3.53079) [B]
 - [x] Cross-Slab in Church (Honddu Isaf; Cross-marked stone; SAM BR120; 51.98153,-3.40791) [B]
 - [x] Cross-Slab in Church (Llanfrynach; Cross; SAM BR122; 51.92897,-3.32569) [B]
 - [x] Cross-Slab in Churchyard (Glyn Tarell; Cross-marked stone; SAM BR121; 51.94333,-3.43893) [B]

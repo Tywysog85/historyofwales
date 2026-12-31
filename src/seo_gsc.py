@@ -6577,3 +6577,15 @@ DCKJGP = {"person-ken-jones-rugby.html": "Asgellwr Blaenafon a enillodd 44 cap, 
 assert all(len(v) <= 65 for v in list(TKJGP.values()) + list(TCKJGP.values()))
 assert all(len(v) <= 160 for v in list(DKJGP.values()) + list(DCKJGP.values()))
 T.update(TKJGP); TC.update(TCKJGP); D.update(DKJGP); DC.update(DCKJGP)
+# Clive Rowlands and David Watkins, new sport pages (31 December 2026)
+TCRDW = {"person-clive-rowlands.html": "Clive Rowlands: Wales Captain, Grand Slam Coach and Lions Manager",
+         "person-david-watkins-rugby.html": "David Watkins of Blaina: Lions Captain and Salford Record-Breaker"}
+TCCRDW = {"person-clive-rowlands.html": "Clive Rowlands: Capten Cymru, Hyfforddwr y Gamp Lawn a’r Llewod",
+          "person-david-watkins-rugby.html": "David Watkins o Flaenau: capten y Llewod a recordiau Salford"}
+DCRDW = {"person-clive-rowlands.html": "Clive Rowlands of Upper Cwmtwrch captained Wales in all 14 Tests, won the 111 line-out match, coached the 1971 Grand Slam and managed the 1987 and 1989 teams.",
+         "person-david-watkins-rugby.html": "The Blaina outside-half who won 21 Wales caps, captained the 1966 Lions against New Zealand and kicked a world record 221 goals for Salford."}
+DCCRDW = {"person-clive-rowlands.html": "Bu Clive Rowlands o Gwmtwrch Uchaf yn gapten ym mhob un o’i 14 gêm brawf, hyfforddodd Gamp Lawn 1971 a rheoli Cymru yn 1987 a’r Llewod yn 1989.",
+          "person-david-watkins-rugby.html": "Maswr Blaenau a enillodd 21 cap, a fu’n gapten y Llewod yn erbyn Seland Newydd yn 1966 ac a giciodd record byd o 221 gôl i Salford."}
+assert all(len(v) <= 65 for v in list(TCRDW.values()) + list(TCCRDW.values()))
+assert all(len(v) <= 160 for v in list(DCRDW.values()) + list(DCCRDW.values()))
+T.update(TCRDW); TC.update(TCCRDW); D.update(DCRDW); DC.update(DCCRDW)

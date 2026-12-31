@@ -303,3 +303,24 @@ en/people/llywelyn-goch-ap-meurig-hen | picture Eglwys%20Pennal%20-%20Pennal%20C
 cy/pobl/llywelyn-goch-ap-meurig-hen | picture Eglwys%20Pennal%20-%20Pennal%20Church%20-%20geograph.org.uk%20-%204056566.jpg | 2026-12-30 | same Commons picture, now the PC's local copy (photos job day 17); new page
 en/people/gruffudd-llwyd-poet | picture The%20motte%20and%20bailey%20of%20Sycharth%20-%20geograph.org.uk%20-%201635616.jpg | 2026-12-30 | same Commons picture, now the PC's local copy (photos job day 17); new page
 cy/pobl/gruffudd-llwyd-poet | picture The%20motte%20and%20bailey%20of%20Sycharth%20-%20geograph.org.uk%20-%201635616.jpg | 2026-12-30 | same Commons picture, now the PC's local copy (photos job day 17); new page
+# 31 Dec 2026: thin sections joined under fewer headings (src/joined.py); no source, picture or link taken out
+en/people/r-w-morgan | headings 40->35 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/pobl/r-w-morgan | headings 40->35 | 2026-12-31 | thin sections joined (src/joined.py)
+en/people/ray-milland | headings 36->26 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/pobl/ray-milland | headings 36->26 | 2026-12-31 | thin sections joined (src/joined.py)
+en/places/castellhenllys | headings 47->41 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/lleoedd/castellhenllys | headings 47->41 | 2026-12-31 | thin sections joined (src/joined.py)
+en/places/strataflorida | headings 57->50 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/lleoedd/strataflorida | headings 57->50 | 2026-12-31 | thin sections joined (src/joined.py)
+en/events/the-methodist-revival | headings 46->34 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/digwyddiadau/the-methodist-revival | headings 46->34 | 2026-12-31 | thin sections joined (src/joined.py)
+en/places/celyn | headings 50->44 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/lleoedd/celyn | headings 50->44 | 2026-12-31 | thin sections joined (src/joined.py)
+en/places/pentreifan | headings 48->41 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/lleoedd/pentreifan | headings 48->41 | 2026-12-31 | thin sections joined (src/joined.py)
+en/people/elen-luyddog | headings 49->45 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/pobl/elen-luyddog | headings 49->45 | 2026-12-31 | thin sections joined (src/joined.py)
+en/people/isaac-carter | headings 34->27 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/pobl/isaac-carter | headings 34->27 | 2026-12-31 | thin sections joined (src/joined.py)
+en/events/tinopolis | headings 41->30 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/digwyddiadau/tinopolis | headings 41->30 | 2026-12-31 | thin sections joined (src/joined.py)

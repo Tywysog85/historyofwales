@@ -106,6 +106,9 @@ for _k, _a in _five.adds("event").items():
 _five.weave(LONG, "event", "src/event_long*.py")  # pages rewoven into one story (src/woven_*.py)
 import woven_v31b as _wv31b  # noqa: E402  McKinley tariff pictures in the text (night run v31; five.weave carries no figs)
 LONG["The McKinley tariff"]["figs"] = dict(LONG["The McKinley tariff"].get("figs") or {}, **_wv31b.FIGS)
+import woven_v32b as _wv32b  # noqa: E402  Cadwaladr, Annals, Red Book, Alleluia pictures in the text (night run v32)
+for _t, _ids in _wv32b.FIGS_BY_PAGE.items():
+    LONG[_t]["figs"] = dict(LONG[_t].get("figs") or {}, **{k: _wv32b.FIGS[k] for k in _ids})
 
 
 def check(events):
