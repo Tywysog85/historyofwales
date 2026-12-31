@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-31", "Mark Williams, Three Times Champion of the World", "Mark Williams, Pencampwr y Byd Deirgwaith",
+     "Mark Williams’s page has grown: the boy from Cwm told once from start to finish, with quick facts, all 27 ranking titles year by year, his three 147s, his record win at fifty in Xi’an in 2025, and his 2026 English Open final at fifty-one.",
+     "Mae tudalen Mark Williams wedi tyfu: y bachgen o Gwm o’r dechrau i’r diwedd, gyda ffeithiau cryno, pob un o’i 27 teitl rancio fesul blwyddyn, ei dri 147, ei fuddugoliaeth hanesyddol yn hanner cant yn Xi’an yn 2025, a ffeinal Agored Lloegr 2026 yn hanner cant ac un.",
+     "person-mark-williams-snooker.html"),
     ("2026-12-30", 'Four Poets After the Princes, and Dyffryn and Chirk Aqueduct', 'Pedwar Bardd wedi’r Tywysogion, a Dyffryn a Thraphont Ddŵr y Waun',
      'Four poets of the age after the princes: Dafydd Ddu Athro o Hiraddug of the bardic grammar, Gruffudd Gryg of Anglesey, Dafydd ap Gwilym’s rival, Llywelyn Goch ap Meurig Hen of the elegy for Lleucu Llwyd, and Gruffudd Llwyd, poet of Owain Glyndŵr’s day; and two new places: Dyffryn House and Gardens in the Vale of Glamorgan, the grandest Edwardian gardens in Wales, and Chirk Aqueduct, Thomas Telford’s ten stone arches over the Ceiriog, with the Horseshoe Falls that feed the Llangollen Canal.',
      'Pedwar bardd o’r oes wedi’r tywysogion: Dafydd Ddu Athro o Hiraddug a’r gramadeg barddol, Gruffudd Gryg o Fôn, gwrthwynebydd Dafydd ap Gwilym, Llywelyn Goch ap Meurig Hen a marwnad Lleucu Llwyd, a Gruffudd Llwyd, bardd oes Owain Glyndŵr; a dau le newydd: Tŷ a Gerddi Dyffryn ym Mro Morgannwg, y gerddi Edwardaidd mwyaf mawreddog yng Nghymru, a Thraphont Ddŵr y Waun, deg bwa carreg Thomas Telford dros Geiriog, gyda Rhaeadr y Bedol sy’n bwydo Camlas Llangollen.', 'person-gruffudd-gryg.html'),

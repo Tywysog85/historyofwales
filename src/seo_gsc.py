@@ -6493,6 +6493,13 @@ D29B = {'person-t-e-lawrence.html': 'Lawrence of Arabia was born at Tremadog in 
 DC29B = {'person-t-e-lawrence.html': 'Ganed Lawrence o Arabia yn Nhremadog yn 1888. Aeth ei eni yng Nghymru ag ef i Goleg Iesu, Rhydychen, ac ymlaen i Garchemish, Aqaba a Damascus.'}
 assert all(len(v) <= 65 for v in list(T29B.values()) + list(TC29B.values()))
 T.update(T29B); TC.update(TC29B); D.update(D29B); DC.update(DC29B)
+# Ifan 31 Dec 2026: Mark Williams shown 450 times on Bing, no clicks: one title change, then leave it to measure
+T29M = {'person-mark-williams-snooker.html': 'Mark Williams, Snooker Player: His Titles, Records and Story'}
+TC29M = {'person-mark-williams-snooker.html': 'Mark Williams, chwaraewr snwcer: ei deitlau a’i recordiau'}
+D29M = {'person-mark-williams-snooker.html': 'Mark Williams of Cwm, Ebbw Vale: world snooker champion in 2000, 2003 and 2018, 27 ranking titles, three 147s, and the oldest ranking-event winner, at 50.'}
+DC29M = {'person-mark-williams-snooker.html': 'Mark Williams o Gwm, Glynebwy: pencampwr snwcer y byd yn 2000, 2003 a 2018, 27 teitl rancio, tri 147, a’r enillydd rancio hynaf erioed, yn hanner cant.'}
+assert all(len(v) <= 65 for v in list(T29M.values()) + list(TC29M.values()))
+T.update(T29M); TC.update(TC29M); D.update(D29M); DC.update(DC29M)
 
 # Mared ferch Gruffudd, sister of Llywelyn ap Gruffudd (new page, 28 December 2026; src/people2md.py)
 TMD = {"person-mared-ferch-gruffudd.html": "Mared, Sister of Llywelyn the Last and Lady of Bromfield"}
