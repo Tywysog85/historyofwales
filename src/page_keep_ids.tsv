@@ -1153,6 +1153,7 @@ cy/erthyglau/merthyr-a-dowlais-yn-1849	p102545a2 p9287e372 s091ad195 s323c4fa4 s
 cy/erthyglau/merthyr-rising	p45873bb5 p5190e4c6 p5d482368 p6b366228 p87fc8292 p8f886e4d p99373ddb pf486af7a s04cb5bb8 s04dde6b5 s09eecaf3 s1439f925 s1a918253 s1e445b0d s20558577 s23fcd604 s301e75e9 s39819159 s49c3441d s4a3699b9 s4ead07cb s5738c285 s5e983d02 s5ecdbfab s6ce20f54 s7222bd93 s72d4e843 s83e85973 s87b52d4d s9472fec2 sa1cc7ba5 sa559906a sa674fdf0 sadc1aa08 sb710746a sc153a8df sc249867c sce6acb76 scffd52c2 sd7925dbc sd8ac73bd sdd474116 se54225f7 sf68de55c sf7d31941 sf9e1a517
 cy/erthyglau/miles-o-gaerloyw	p04a4eea7 p1403dd1c pf2e0ed07 s0478ce25 s11f26f5e s1b33e792 s1e8eee92 s233ad086 s32fc7f98 s4fbb1274 sa1f1a091 sca9b104a sec3df8aa sf08fac78 sf8cfd2dc
 cy/erthyglau/moel-famau-twr-y-jiwbili	s142482e9 s341ee357 s47c76bd6 s4895290b s4b030126 s6026bd85 s6a8ea633 s9196afb9 s95eefe07 sbfbc2779 scbb36e74 scedced08 sd972463c se2e2cdb0 sf14e52f8
+cy/erthyglau/morris-kyffin	s23919105 s4958f96d s5f053e36 s61ab65ed s6dff6a09 s7bd2bdeb s8fdf9823 s9b210d91 sabd0f2fb sb39e72ec sc378ca6f sf17dc356 sf7e36975
 cy/erthyglau/mwynglawdd	s1eac8efc s23c5fe70 s3b4cecd0 s3c246601 s40292f6f s4b109a7f s502ab963 s58de357d s5ffbf7b0 s601cf557 s648e3cea s75a5b59a s7ba41c6f s85fdab9d s8a16d0f8 s973e9707 s99c6b87e sb42b3df7 sb791fdd8 sca301e1e se2847477 se6470de5 se8c8950d sece73919 sf8c172a1
 cy/erthyglau/mynwent-llancatal	p0ad082b8 p18a13a43 p372c20d0 p8add9c80 s4cd4c892 s83c24317 s95ca161b sa9b56ec9
 cy/erthyglau/mynydd-berwyn-1974	pa1775c08 pb92be9eb pea315840 s011b4977 s1fc3f39a s23689c93 s3bded863 s4ca4f09a s53f5f188 s6dca819a sa491b6a1 sc9149946 sccc14040 sdfa93e3e sf7b09378
@@ -2944,7 +2945,7 @@ cy/pobl/robert-vaughan-hengwrt	p8086dca2 s07da2ef7 s0a3c64b8 s24af4b5c s26b7c7de
 cy/pobl/roger-williams	p078e3c89 s0e4ac2cf s74b92727 s7db90c37 s87781007 sb2858705
 cy/pobl/ron-davies	p0f7468ce pc88c6226 s001a52d9 s067f9e81 s4113d36e s52389286 s585948a7 s6352c5cb s7b5f3bcc s8d4da201 sa6989b6c saa7aa577 sb50b58f9 sb8ed6ef3 sdd54c3c9 se37e2ac0 se8696f86 seb514f84 sefa8e99f
 cy/pobl/ross-lovegrove	p8e19e622 s101111e8 s1a95d9fb s233f65b8 s26c97e94 s2ead9cd0 s35047b03 s3881ab01 s3a5d02b5 s5e227681 s6c04c92b s6dad9bac s74fe5fc6 s8de4e719 s8e4dea30 s9a2b8486 sa3191815 sc4a61324 scde6154a seaae7540
-cy/pobl/rowan-williams	p65add169 s09bfd716 s14aab12d s2438f0ae s3adbb5de s4c51a98a s4c838b28 s4c954be0 s5a3a9e68 s6c4265f9 s6effa484 s927be778 s9d8e34fd sa64dab16 sbdafa598 sc33f8502 sc4b5a0c0 scee72ed4 sfe74c551
+cy/pobl/rowan-williams	p65add169 s07e324f6 s09bfd716 s14aab12d s1c5c25cf s2438f0ae s29d2efed s3adbb5de s4c51a98a s4c838b28 s4c954be0 s4d7be020 s5a3a9e68 s6c4265f9 s6effa484 s8621282a s91205498 s91775319 s927be778 s9adbf9fa s9d8e34fd sa64dab16 sbaf1b267 sbdafa598 sbf6286e2 sc33f8502 sc4b5a0c0 sc51e683a scee72ed4 sd723346c sf2b552c2 sf4a20427 sfe74c551
 cy/pobl/rowland-jones	p545bb39c p7b8b88ae pb87829e8 pb94f212f pcb7de7cb s0f18cc8c s236faccc s37f6fcd2 s50897963 s676a6016 s69a4fba9 s730c3505 s99521913 s9d802d60 sa753951d saa909057 sbf94c9ff sdafce572 sf1ca8558 sf6abd968 sf9f05bd5 sfb09a37a sfd10d8e2
 cy/pobl/rowland-laugharne	pb0134669 pb035bd61 pbf729bff s0dfaaf63 s6dc34ba7 s70bb6512 s7197bf58 s876b3bf7 s9ce1a6e9 saf2c4d8d sb4783d83 sbe1aacc5 sebdda15d
 cy/pobl/roy-jenkins	p4ba1aadf s506dad10 s8fb9a4e5 sb537ec44 sd7b95bc0
@@ -5065,6 +5066,7 @@ en/long-reads/monkton-priory-pembroke	p3b251bfc p717917f4 pc1034e0d pf004aaa1 s0
 en/long-reads/morfa-colliery-explosion-1870	p4e02bd83 pb8b39b4a pdf7ce128 s08d18aa0 s218bc521 s4f042fb4 s555c4beb s7a9452bd s7f53ed32 s9e3515fb sa7364072 sbb45567a sdde7dee7 se0aa7a81 se0b0bf42
 en/long-reads/morgan-norman-era	p30c3aebb p3a48de9c p7b6a7729 p7be9bce5 p886dc333 p8c8b1e7c pbf729bff pd991de15 s035c17d9 s0d4ce57e s1c55b933 s29e2194b s559ad996 s630cbcf9 s74ae5255 s89418fbc sbc94bea1 sfc3f1859
 en/long-reads/morgan-saxon-wars	p1b89e570 p1b902c9d p1ee61c3c p2259c93b p478ddf37 s0d7058af s306348a5 s3e3313d9 s6aeb0da2 sa4d8803c sd30da3e1 secf92f22 sf7b816d3 sfc13a2af sfd076f6e
+en/long-reads/morris-kyffin	s23919105 s4958f96d s5f053e36 s61ab65ed s6dff6a09 s7bd2bdeb s8fdf9823 s9b210d91 sabd0f2fb sb39e72ec sc378ca6f sf17dc356 sf7e36975
 en/long-reads/nansi-richards	p9abbb4b4 pc072d10e pf1ff12b8 s05345aa4 s0e1506df s59114a06 s6f33979d s8ac59073 s949aafad sa708363b sa855e7dd sb783c61b sf3ad5a0b sf7ac693d sf8bfaeda
 en/long-reads/nant-gwrtheyrn-village	s047e2692 s33733571 s379a279b s6155175c s6f18b66c s74616e78 s92f1d424 s9a6bc54c s9ab1f043 sa07fd011 sb50849c7 sc44ef4a3 scd501fc4 scf323179 sd94b85ae se5ae6062 se69dab45 sec85defc seed37bca sf98a275e sfbe259bf
 en/long-reads/nantlais	pca9a102e s0b850537 s2769c64b s30eeed02 s438c1166 s662a3386 s6e222dbb s79b66b05 s9044c004 sa1382d5d scba9171c se868849c
@@ -6122,7 +6124,7 @@ en/people/robert-vaughan-hengwrt	p8086dca2 s07da2ef7 s0a3c64b8 s24af4b5c s26b7c7
 en/people/roger-williams	p078e3c89 s0e4ac2cf s74b92727 s7db90c37 s87781007 sb2858705
 en/people/ron-davies	p0f7468ce pc88c6226 s001a52d9 s067f9e81 s4113d36e s52389286 s585948a7 s6352c5cb s7b5f3bcc s8d4da201 sa6989b6c saa7aa577 sb50b58f9 sb8ed6ef3 sdd54c3c9 se37e2ac0 se8696f86 seb514f84 sefa8e99f
 en/people/ross-lovegrove	p8e19e622 s101111e8 s1a95d9fb s233f65b8 s26c97e94 s2ead9cd0 s35047b03 s3881ab01 s3a5d02b5 s5e227681 s6c04c92b s6dad9bac s74fe5fc6 s8de4e719 s8e4dea30 s9a2b8486 sa3191815 sc4a61324 scde6154a seaae7540
-en/people/rowan-williams	p65add169 s09bfd716 s14aab12d s2438f0ae s3adbb5de s4c51a98a s4c838b28 s4c954be0 s5a3a9e68 s6c4265f9 s6effa484 s927be778 s9d8e34fd sa64dab16 sbdafa598 sc33f8502 sc4b5a0c0 scee72ed4 sfe74c551
+en/people/rowan-williams	p65add169 s07e324f6 s09bfd716 s14aab12d s1c5c25cf s2438f0ae s29d2efed s3adbb5de s4c51a98a s4c838b28 s4c954be0 s4d7be020 s5a3a9e68 s6c4265f9 s6effa484 s8621282a s91205498 s91775319 s927be778 s9adbf9fa s9d8e34fd sa64dab16 sbaf1b267 sbdafa598 sbf6286e2 sc33f8502 sc4b5a0c0 sc51e683a scee72ed4 sd723346c sf2b552c2 sf4a20427 sfe74c551
 en/people/rowland-jones	p545bb39c p7b8b88ae pb87829e8 pb94f212f pcb7de7cb s0f18cc8c s236faccc s37f6fcd2 s50897963 s676a6016 s69a4fba9 s730c3505 s99521913 s9d802d60 sa753951d saa909057 sbf94c9ff sdafce572 sf1ca8558 sf6abd968 sf9f05bd5 sfb09a37a sfd10d8e2
 en/people/rowland-laugharne	pb0134669 pb035bd61 pbf729bff s0dfaaf63 s6dc34ba7 s70bb6512 s7197bf58 s876b3bf7 s9ce1a6e9 saf2c4d8d sb4783d83 sbe1aacc5 sebdda15d
 en/people/roy-jenkins	p4ba1aadf s506dad10 s8fb9a4e5 sb537ec44 sd7b95bc0

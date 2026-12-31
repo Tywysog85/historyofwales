@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-31", "Morris Kyffin: The Soldier Who Stood Up for Cymraeg", "Morris Kyffin: Y Milwr a Safodd dros y Gymraeg",
+     "A new long read: the poet and muster officer from near Oswestry, pupil of Wiliam Llŷn and John Dee, whose Deffynniad Ffydd Eglwys Loegr of 1595 is a classic of Welsh prose. Its preface praised William Morgan’s Bible, answered a churchman who wanted no Welsh books printed and called for Psalms the whole church could sing. He died in Ireland on 2 January 1598.",
+     "Erthygl newydd: y bardd a’r swyddog myster o gyffiniau Croesoswallt, disgybl i Wiliam Llŷn a John Dee, y mae ei Deffynniad Ffydd Eglwys Loegr (1595) yn un o glasuron rhyddiaith Gymraeg. Canmolodd ei ragymadrodd Feibl William Morgan, atebodd ŵr eglwysig na fynnai argraffu llyfrau Cymraeg a galwodd am Salmau y gallai’r holl eglwys eu canu. Bu farw yn Iwerddon ar 2 Ionawr 1598.",
+     "story-morris-kyffin.html"),
+    ("2026-12-31", 'Rowan Williams: the Page Has Grown', 'Rowan Williams: y Dudalen wedi Tyfu',
+     'The Swansea Valley roots of Rowan Williams told in full: his family’s roots at Ystradgynlais, Dynevor School, the poets of Wales and his translations of Waldo Williams, the Gorsedd in 2002, the Welsh hymns and harp at his enthronement in Canterbury, and his last day as archbishop on 31 December 2012.',
+     'Gwreiddiau Rowan Williams yng Nghwm Tawe yn llawn: gwreiddiau’r teulu yn Ystradgynlais, Ysgol Dinefwr, beirdd Cymru a’i gyfieithiadau o Waldo Williams, yr Orsedd yn 2002, yr emynau Cymraeg a’r delyn yn ei orseddu yng Nghaergaint, a’i ddiwrnod olaf yn archesgob ar 31 Rhagfyr 2012.',
+     'person-rowan-williams.html'),
     ("2026-12-31", "The Carno Cross, Maen Llwyd and the Cilymaenllwyd Stone", "Croes Carno, y Maen Llwyd a Charreg Cilymaenllwyd",
      "More Monuments of Wales: the wheel-cross stone in St John the Baptist’s Church at Carno, in the parish the Knights of St John held beside the Roman fort; Maen Llwyd, the Bronze Age grey stone high on Gadair Fawr in the Black Mountains, between the valleys of the Grwyne; and the cross-marked stone at the door of Cilymaenllwyd, the old house of the Rees family at Pwll by Llanelli.",
      "Rhagor o Henebion Cymru: carreg y groes olwyn yn Eglwys Sant Ioan Fedyddiwr yng Ngharno, yn y plwyf a ddaliai Marchogion Sant Ioan wrth y gaer Rufeinig; y Maen Llwyd, maen o’r Oes Efydd yn uchel ar Gadair Fawr yn y Mynydd Du, rhwng cymoedd y Grwyne; a’r garreg â chroes wrth ddrws Cilymaenllwyd, hen dŷ teulu Rees yn y Pwll ger Llanelli.",

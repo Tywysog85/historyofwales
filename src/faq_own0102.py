@@ -1,0 +1,25 @@
+"""FAQ for the 2 January own page (src/lr_morris_kyffin.py)."""
+FAQ = {
+    "story-morris-kyffin.html": [
+        ("Who was Morris Kyffin?",
+         "Morris Kyffin (about 1555–1598) was a Welsh poet, soldier and translator from a gentry family near Oswestry. He learned poetry from Wiliam Llŷn, studied with John Dee in London, wrote English verse for Queen Elizabeth and served the queen’s armies as a muster officer in the Netherlands and Ireland and as deputy-treasurer in Normandy. He is best remembered for Deffynniad Ffydd Eglwys Loegr, one of the classics of Welsh prose.",
+         "Pwy oedd Morris Kyffin?",
+         "Bardd, milwr a chyfieithydd o Gymro o deulu o uchelwyr o gyffiniau Croesoswallt oedd Morris Kyffin (tua 1555–1598). Dysgodd farddoniaeth gan Wiliam Llŷn, astudiodd gyda John Dee yn Llundain, ysgrifennodd gerddi Saesneg i’r Frenhines Elisabeth a gwasanaethodd fyddinoedd y frenhines yn swyddog myster yn yr Iseldiroedd ac Iwerddon ac yn is-drysorydd yn Normandi. Fe’i cofir yn bennaf am Deffynniad Ffydd Eglwys Loegr, un o glasuron rhyddiaith Gymraeg."),
+        ("When and where did he die?",
+         "He died on 2 January 1598 in Ireland, where he had been comptroller of the musters to the army since 1596, and he was buried in Christ Church, Dublin. The Dictionary of Welsh Biography says he was honest and conscientious in that post, and that this earned him the hatred of less upright men.",
+         "Pryd a ble y bu farw?",
+         "Bu farw ar 2 Ionawr 1598 yn Iwerddon, lle bu’n rheolwr y myster ym myddin y goron er 1596, ac fe’i claddwyd yn Eglwys Crist, Dulyn. Dywed y Bywgraffiadur Cymreig iddo fod yn onest a chydwybodol yn y swydd honno, ac i hynny ennyn llid dynion llai dilwgr nag ef."),
+        ("What is Deffynniad Ffydd Eglwys Loegr?",
+         "It is Kyffin’s Welsh translation of the Apologia of John Jewel, bishop of Salisbury, a Latin defence of the Church of England first published in 1562. Kyffin dated his preface in London in October 1594, and Richard Field printed the book in 1595. It was printed again at Oxford in 1671, at Bala in 1808 and in London in 1849.",
+         "Beth yw Deffynniad Ffydd Eglwys Loegr?",
+         "Cyfieithiad Cymraeg Kyffin o Apologia John Jewel, esgob Salisbury, amddiffyniad Lladin o Eglwys Loegr a gyhoeddwyd gyntaf yn 1562. Dyddiodd Kyffin ei ragymadrodd yn Llundain ym mis Hydref 1594, ac argraffodd Richard Field y llyfr yn 1595. Fe’i hargraffwyd eto yn Rhydychen yn 1671, yn y Bala yn 1808 ac yn Llundain yn 1849."),
+        ("What did he say about the Welsh language?",
+         "In his preface he wrote that it would have been easier and more famous for his name to write in another language, but that he cared for no language more than Cymraeg. He praised William Morgan’s Bible, Bishop Richard Davies’s letter and Gruffydd Robert’s grammar, and he answered a churchman who wanted the Welsh to learn English and lose their Welsh by saying that no one could now darken the light of the Cymry.",
+         "Beth a ddywedodd am yr iaith Gymraeg?",
+         "Yn ei ragymadrodd ysgrifennodd y buasai’n haws iddo, ac yn hynotach i’w enw, ysgrifennu mewn iaith arall, ond na fu ei ofal ar ddim un iaith yn fwy nag ar y Gymraeg. Canmolodd Feibl William Morgan, llythyr yr Esgob Richard Davies a gramadeg Gruffydd Robert, ac atebodd ŵr eglwysig a fynnai i’r Cymry ddysgu Saesneg a cholli eu Cymraeg drwy ddweud na allai neb bellach dywyllu goleuni’r Cymry."),
+        ("How was his book remembered?",
+         "William Owen Pughe called him ‘Y Cyfieithwr hoew-wych’, and at the Carmarthen Eisteddfod in 1819 Iolo Morganwg named his translation of Jewel the standard of the Welsh language. His call for Psalms that the whole church could sing was taken up by his brother Edward in 1603 and fulfilled by Edmwnd Prys’s Salmau Cân in 1621.",
+         "Sut y cofiwyd ei lyfr?",
+         "Galwodd William Owen Pughe ef yn ‘Y Cyfieithwr hoew-wych’, ac yn Eisteddfod Caerfyrddin yn 1819 enwodd Iolo Morganwg ei gyfieithiad o Jewel yn safon yr iaith Gymraeg. Ymgymerodd ei frawd Edward â’i alwad am Salmau y gallai’r holl eglwys eu canu yn 1603, a chyflawnwyd hi gan Salmau Cân Edmwnd Prys yn 1621."),
+    ],
+}
