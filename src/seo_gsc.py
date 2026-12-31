@@ -6533,6 +6533,15 @@ DCMHAN = {"person-margaret-hanmer.html": "Marged Hanmer, merch y barnwr a briodo
 assert all(len(v) <= 65 for v in list(TMHAN.values()) + list(TCMHAN.values()))
 assert all(len(v) <= 160 for v in list(DMHAN.values()) + list(DCMHAN.values()))
 T.update(TMHAN); TC.update(TCMHAN); D.update(DMHAN); DC.update(DCMHAN)
+
+# Dafydd ap Siencyn, outlaw and poet of Nant Conwy (31 December 2026)
+TDSI = {"person-dafydd-ap-siencyn.html": "Dafydd ap Siencyn, the Welsh Robin Hood of Llanrwst"}
+TCDSI = {"person-dafydd-ap-siencyn.html": "Dafydd ap Siencyn, Robin Hood Cymru"}
+DDSI = {"person-dafydd-ap-siencyn.html": "Dafydd ap Siencyn, poet and outlaw of Carreg y Gwalch near Llanrwst: his cave, the men in green, the burning of Denbigh and the ruined feast of 1468."}
+DCDSI = {"person-dafydd-ap-siencyn.html": "Dafydd ap Siencyn, bardd a herwr Carreg y Gwalch ger Llanrwst: ei ogof, y gwŷr mewn gwyrdd, llosgi Dinbych a’r wledd a ddifethwyd yn 1468."}
+assert all(len(v) <= 65 for v in list(TDSI.values()) + list(TCDSI.values()))
+assert all(len(v) <= 160 for v in list(DDSI.values()) + list(DCDSI.values()))
+T.update(TDSI); TC.update(TCDSI); D.update(DDSI); DC.update(DCDSI)
 # Glynneath and Pencoed, new town pages (every-town phase 2, batch t1229b, 29 December 2026; src/town_glynneath.py, src/town_pencoed.py)
 TT1229B = {"town-glynneath.html": "Glynneath (Glyn-nedd): History and Name, Aberpergwm and the Canal",
            "town-pencoed.html": "Pencoed (Pen-coed): History and Name, Salem and Tregroes"}

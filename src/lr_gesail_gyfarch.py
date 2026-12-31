@@ -53,7 +53,7 @@ FIGS = {
 STORY = dict(id="gesail-gyfarch-stone", era="saints", art="book", mins=11, figs=FIGS,
   people=["john-rhys", "john-wynn-gwydir", "owain-glyndwr", "cynog"],
   places=[],
-  links=[("story-stones.html", "The Carved Stones of Wales", "Meini Cerfiedig Cymru"),
+  links=[("person-dafydd-ap-siencyn.html", "Dafydd ap Siencyn, the outlaw of Carreg y Gwalch", "Dafydd ap Siencyn, herwr Carreg y Gwalch"), ("story-stones.html", "The Carved Stones of Wales", "Meini Cerfiedig Cymru"),
          ("story-inscribed.html", "The Inscribed Stones of Wales", "Meini Arysgrifedig Cymru"),
          ("story-llywel-stone.html", "The Llywel Stone", "Carreg Llywel"),
          ("person-john-rhys.html", "John Rhŷs", "John Rhŷs"),
