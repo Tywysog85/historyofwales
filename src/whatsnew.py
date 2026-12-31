@@ -11,6 +11,8 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-31", "New Page: Clive Rowlands", "Tudalen Newydd: Clive Rowlands", "Clive Rowlands of Upper Cwmtwrch, who captained Wales in all 14 of his Tests, coached the 1971 Grand Slam team and managed Wales at the 1987 World Cup and the Lions in 1989.", "Clive Rowlands o Gwmtwrch Uchaf, a fu’n gapten Cymru ym mhob un o’i 14 gêm brawf, a hyfforddodd dîm Camp Lawn 1971 ac a reolodd Gymru yng Nghwpan y Byd 1987 a’r Llewod yn 1989.", "person-clive-rowlands.html"),
+    ("2026-12-31", "New Page: David Watkins", "Tudalen Newydd: David Watkins", "The Blaina outside-half who helped Newport beat New Zealand in 1963, captained Wales and the 1966 Lions, then kicked a world record 221 goals for Salford and captained Wales in rugby league.", "Y maswr o Flaenau a helpodd Gasnewydd i guro Seland Newydd yn 1963, a fu’n gapten Cymru a Llewod 1966, ac a giciodd record byd o 221 o goliau i Salford a bod yn gapten Cymru yn rygbi’r gynghrair.", "person-david-watkins-rugby.html"),
     ("2026-12-31", 'Parys Mountain, 1768: the Page Has Grown', 'Mynydd Parys, 1768: y Dudalen wedi Tyfu',
      'The great copper lode of Parys Mountain told in full: Roman copper cakes from Anglesey, the strike of March 1768, Thomas Williams the copper king, copper for the navy, the copper ladies of the open cast and the making of Amlwch port.',
      'Gwythïen fawr gopr Mynydd Parys yn llawn: teisennau copr Rhufeinig o Fôn, darganfyddiad Mawrth 1768, Thomas Williams brenin y copr, copr i’r llynges, merched copr y gloddfa agored a chreu porthladd Amlwch.',
