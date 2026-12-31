@@ -75,6 +75,8 @@ LONG["painscastle"]["figs"] = dict(LONG["painscastle"].get("figs") or {}, **{k: 
 import woven_v31b as _wv31b  # noqa: E402  Minden and Waterloo pictures in the text (night run v31)
 for _k in ("minden1759", "waterloo1815"):
     LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_wv31b.FIGS)
+import woven_v32a as _wv32a  # noqa: E402  Owain Lawgoch on Guernsey pictures in the text (night run v32)
+LONG["guernsey"]["figs"] = dict(LONG["guernsey"].get("figs") or {}, **_wv32a.FIGS)
 
 
 def check(by_id):
