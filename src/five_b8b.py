@@ -169,7 +169,7 @@ ADD["book:llyfr-ancr"] = dict(
         "Ysgrifennodd John Rhŷs, a welodd y gwaith drwy’r wasg gydag ef, yn ei ragair mai gwaith Morris-Jones oedd y cyfan a’r clod i gyd yn eiddo iddo, a chyflwynodd Morris-Jones ei ran i Brifathro a Chymrodyr Coleg Iesu. Wrth ochr y Gymraeg argraffodd y gyfrol y Lladin y tu ôl iddi: yr Elucidarium, hanes Mair yn mynd i’r nefoedd, Gweledigaeth Paul, a Llythyr Preutur Siôn, o argraffiad a wnaed yn Deventer yn 1499.[[cite:f8b-ancr-intro]]",
         "## Ffydd Cymru’r bedwaredd ganrif ar ddeg",
         "Gwelai Rhŷs ddau fath o werth yn y llyfr. Mae ei destunau’n helpu i bennu union ystyr geiriau Cymraeg y mae eu synnwyr yn aml yn ansicr ym marddoniaeth yr Oesoedd Canol. Ac maent yn dangos i’r hanesydd beth a ddysgai’r Eglwys yng Nghymru i’w phobl: dyma, meddai, samplau teg o’r ddysgeidiaeth grefyddol a gâi Cymry’r bedwaredd ganrif ar ddeg.[[cite:f8b-ancr-intro]]",
-        "Un cwestiwn na allai ei ateb. Ni chafwyd hyd erioed i’r llyfr Lladin y lluniodd Cymro Hystoria Lucidar ohono, a thybiai Rhŷs tybed ai yn Ffrangeg yr oedd y copi hwnnw hyd yn oed. Felly mae gwaith ancr Brefi yn cadw ychydig o’i gyfrinach ei hun o hyd, fel y cadwodd ei le yn hanes rhyddiaith Gymraeg, yn ymyl yr eglwys lle pregethodd Dewi.[[cite:f8b-ancr-intro]]",
+        "Un cwestiwn na allai ei ateb. Ni chafwyd hyd erioed i’r llyfr Lladin y lluniodd Cymro Hystoria Lucidar ohono, a holai Rhŷs tybed ai yn Ffrangeg yr oedd y copi hwnnw hyd yn oed. Felly mae gwaith ancr Brefi yn cadw ychydig o’i gyfrinach ei hun o hyd, fel y cadwodd ei le yn hanes rhyddiaith Gymraeg, yn ymyl yr eglwys lle pregethodd Dewi.[[cite:f8b-ancr-intro]]",
     ],
 )
 
