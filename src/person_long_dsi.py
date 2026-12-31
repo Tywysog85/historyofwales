@@ -5,7 +5,7 @@ Settled points: the men in green whom people took for fairies were the followers
 pp. 74–75), not Dafydd's; Wynn puts the raid on Denbigh in 6 Edward IV (1466–67) and Evans puts Jasper's burning of it in 1468;
 Powys Fadog IV p. 274 dates his outlawry 'early in the fifteenth century', which cannot be right, so it is not used.
 """
-from person_long_common import src, fig, SA3, SA4
+from person_long_common import src, fig, SA2, SA4
 
 CITES = {}
 LONG = {}
@@ -152,7 +152,7 @@ _c("dsi-pcw", ("People’s Collection Wales", "Casgliad y Werin Cymru"), "Dafydd
 LONG["dafydd-ap-siencyn"] = dict(
     refs=[],
     figs={
-        "dsi-dolwyddelan": fig("Dolwyddelan Castle Path.jpg", "Nicolas Raymond", SA4,
+        "dsi-dolwyddelan": fig("Dolwyddelan_Castle,_Conwy,_Wales.jpg", "Jeff Buck", SA2,
                          "Dolwyddelan Castle, where Dafydd’s rival Hywel ap Ieuan lived",
                          "Castell Dolwyddelan, lle trigai Hywel ap Ieuan, gwrthwynebydd Dafydd", 1280, 853),
         "dsi-denbigh": fig("Castell Dinbych, Dinbych, Sir Ddinbych (Denbigh Castle, Wales) - Grade 1 listed 15.jpg", "Llywelyn2000", SA4,
