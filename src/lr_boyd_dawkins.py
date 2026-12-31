@@ -207,7 +207,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="boyd-dawkins-cave-hunter", era="modern", art="book", mins=12, figs=FIGS, people=[], places=[],
-  links=[("battle-buttington.html", "Buttington, 893", "Tal-y-bont, 893"),
+  links=[("story-gop-cairn-trelawnyd.html", "The Gop, the greatest cairn in Wales", "Y Gop, carnedd fwyaf Cymru"),
+         ("battle-buttington.html", "Buttington, 893", "Tal-y-bont, 893"),
          ("place-pontnewydd.html", "Pontnewydd Cave", "Ogof Bontnewydd"),
          ("town-welshpool.html", "Welshpool", "Y Trallwng")],
   en=TITLE, cy=TITLE_CY,

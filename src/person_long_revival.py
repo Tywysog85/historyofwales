@@ -269,6 +269,7 @@ LONG["parri-ddall"] = dict(
         "Among the old airs of Wales is the New Year tune Nos Galan, a dance tune from the sixteenth century, linked with Nantgarw and with the north, and believed to have been played while merrymakers danced around a harpist. The world knows it today as the tune of Deck the Halls.[[cite:fin1-dp-nosgalan]]",
         "## His legacy",
         "Parri Ddall died in 1782, in October according to Bardd y Brenin, and he is believed to lie in Ruabon churchyard. His son William Parry, a pupil of Joshua Reynolds, became a gifted painter, and his portrait of his father, the blind harper at his harp, is in the National Museum of Wales.[[cite:pv-parry-dwb,g61-nmw-parry]]",
+    "-> story-deck-the-halls-nos-galan.html | Deck the Halls and the tune Nos Galan",
     ],
     cy=[
         "Roedd John Parry, Parri Ddall, telynor dall Rhiwabon, yn un o delynorion gorau ei oes, a chofir ef fel tad telynorion modern. Yn ddall o’i enedigaeth, cododd o Lŷn i fod yn delynor i Syr Watkin Williams Wynn ac i’r Brenin Siôr III, ysbrydolodd gerdd Thomas Gray The Bard, ac argraffodd dri chasgliad mawr o hen alawon Cymru.[[cite:pv-parry-dwb,g61-nmw-parry]]",
@@ -292,6 +293,7 @@ LONG["parri-ddall"] = dict(
         "Ymhlith hen alawon Cymru mae alaw’r Calan, Nos Galan, alaw ddawns o’r unfed ganrif ar bymtheg, a gysylltir â Nantgarw ac â’r gogledd, ac y credir y’i chenid tra dawnsiai criwiau llawen o amgylch telynor. Mae’r byd yn ei hadnabod heddiw fel alaw Deck the Halls.[[cite:fin1-dp-nosgalan]]",
         "## Ei gymynrodd",
         "Bu farw Parri Ddall yn 1782, ym mis Hydref yn ôl Bardd y Brenin, a chredir ei fod yn gorwedd ym mynwent Rhiwabon. Daeth ei fab William Parry, disgybl i Joshua Reynolds, yn arlunydd dawnus, ac mae ei bortread o’i dad, y telynor dall wrth ei delyn, yn Amgueddfa Cymru.[[cite:pv-parry-dwb,g61-nmw-parry]]",
+    "-> story-deck-the-halls-nos-galan.html | Deck the Halls a’r alaw Nos Galan",
     ],
     refs=[ENCYC, JOHN_DAVIES],
 )

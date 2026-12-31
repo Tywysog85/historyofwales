@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Questions and answers for Nantyglo and Blaina, in English and Cymraeg (batch t1231b, 31 Dec 2026)."""
+
+FAQ = {
+    "town-nantyglo.html": [
+        ("What does the name Nantyglo mean?",
+         "Nantyglo is Nant-y-glo in Cymraeg, made of nant, ‘brook’, y, ‘the’, and glo, ‘coal’: the brook of the coal. T. Morgan explained it this way in 1887 and recorded the tradition that coal was first used here to make iron; he gave its English form as Coalbrook.",
+         "Beth yw ystyr yr enw Nant-y-glo?",
+         "Gwneir Nant-y-glo o nant, y a glo: nant y glo. Esboniodd T. Morgan yr enw fel hyn yn 1887 a chofnodi’r traddodiad mai yma y defnyddiwyd glo gyntaf i wneud haearn; rhoddodd Coalbrook yn ffurf Saesneg arno."),
+        ("Who built the Nantyglo ironworks?",
+         "Thomas Hill of Blaenavon built the first works in 1792–94 with the Bristol merchants Harford, Partridge and Company. From 1811 Joseph Bailey and Matthew Wayne held it, and from 1820 Joseph and his brother Crawshay Bailey made it one of the great works of Wales, with 3,900 people working for it by 1842.",
+         "Pwy a gododd waith haearn Nant-y-glo?",
+         "Cododd Thomas Hill o Flaenafon y gwaith cyntaf yn 1792–94 gyda masnachwyr Bryste, Harford, Partridge and Company. O 1811 daliai Joseph Bailey a Matthew Wayne ef, ac o 1820 gwnaeth Joseph a’i frawd Crawshay Bailey ef yn un o weithfeydd mawr Cymru, a 3,900 o bobl yn gweithio iddo erbyn 1842."),
+        ("What part did Nantyglo play in the Chartist rising of 1839?",
+         "On the night of 3 November 1839 Zephaniah Williams led the Chartist column that gathered near Nant-y-glo on its march to Newport. Isaac Thomas, a miner of Nantyglo, was among those killed at the Westgate Hotel, and Zephaniah Williams was transported for life to Tasmania.",
+         "Pa ran a gafodd Nant-y-glo yng ngwrthryfel y Siartwyr yn 1839?",
+         "Ar noson 3 Tachwedd 1839 arweiniodd Zephaniah Williams fintai’r Siartwyr a ymgasglodd ger Nant-y-glo ar ei thaith i Gasnewydd. Roedd Isaac Thomas, glöwr o Nant-y-glo, ymhlith y rhai a laddwyd yng Ngwesty’r Westgate, ac alltudiwyd Zephaniah Williams am oes i Tasmania."),
+        ("Who was Beriah Gwynfe Evans?",
+         "Beriah Gwynfe Evans (1848–1927), son of Evan Evans of Nant-y-glo, was a journalist and dramatist. His play ‘Owain Glyndŵr’ won at the Llanberis eisteddfod of 1879, his Caradog was the first play staged as part of a national eisteddfod, in 1906, and he was secretary of Cymru Fydd from 1895.",
+         "Pwy oedd Beriah Gwynfe Evans?",
+         "Newyddiadurwr a dramodydd oedd Beriah Gwynfe Evans (1848–1927), mab Evan Evans o Nant-y-glo. Enillodd ei ddrama ‘Owain Glyndŵr’ yn eisteddfod Llanberis 1879, ei Caradog oedd y ddrama gyntaf i’w llwyfannu’n rhan o eisteddfod genedlaethol, yn 1906, a bu’n ysgrifennydd Cymru Fydd o 1895."),
+    ],
+    "town-blaina.html": [
+        ("What does the name Blaina mean?",
+         "Blaina is the English spelling of Blaenau, the plural of blaen, ‘head’ or ‘source’: the uplands where streams begin. T. Morgan wrote in 1887 that it names a place where several streams start their journey to the sea, and the old parish of Aberystruth was itself sometimes called Blaenau.",
+         "Beth yw ystyr yr enw Blaenau?",
+         "Lluosog blaen yw Blaenau: yr ucheldir lle mae nentydd yn dechrau. Ysgrifennodd T. Morgan yn 1887 ei fod yn enwi lle y mae sawl ffrwd yn dechrau ar eu taith i’r môr, ac fe elwid hen blwyf Aberystruth ei hun weithiau’n Flaenau."),
+        ("When were the Blaina ironworks built?",
+         "George Jones leased the land in 1823 and the Blaina works put two furnaces into blast in 1824. The Cwm Celyn works opened nearby in 1839 and joined it as the Cwm Celyn and Blaina Iron Company. Blaina was still working in 1874, and the company’s assets were sold in 1878.",
+         "Pryd y codwyd gweithfeydd haearn Blaenau?",
+         "Cymerodd George Jones brydles ar y tir yn 1823 a rhoddodd gwaith Blaenau ddwy ffwrnais ar waith yn 1824. Agorodd gwaith Cwm Celyn gerllaw yn 1839 ac uno ag ef yn Gwmni Haearn Cwm Celyn a Blaenau. Roedd Blaenau’n dal i weithio yn 1874, a gwerthwyd asedau’r cwmni yn 1878."),
+        ("Who was Nefydd of Blaina?",
+         "William Roberts, Nefydd (1813–1872), was minister of Salem Baptist chapel, Blaina, from 1845. His Abergavenny prize essay on the Mari Lwyd was printed in Crefydd yr Oesoedd Tywyll in 1852, he set up a printing press at Blaenau in 1864, and from 1853 he was the British and Foreign School Society’s agent in south Wales.",
+         "Pwy oedd Nefydd o Flaenau?",
+         "William Roberts, Nefydd (1813–1872), oedd gweinidog capel y Bedyddwyr Salem, Blaenau, o 1845. Argraffwyd ei draethawd buddugol yn y Fenni ar y Fari Lwyd yn Crefydd yr Oesoedd Tywyll yn 1852, sefydlodd wasg argraffu yn y Blaenau yn 1864, ac o 1853 bu’n asiant y British and Foreign School Society yn ne Cymru."),
+        ("Which famous people were born in Blaina?",
+         "Blaina was the birthplace of Florence Booth (1861–1957) of the Salvation Army, the tenor Parry Jones (1891–1963), the baritone Mostyn Thomas, who sang the first Welsh song on the radio in 1923, the musician James Conway Brown (1838–1908) and Clifford Williams, MP for Abertillery from 1965 to 1970.",
+         "Pa bobl enwog a aned ym Mlaenau?",
+         "Ym Mlaenau y ganed Florence Booth (1861–1957) o Fyddin yr Iachawdwriaeth, y tenor Parry Jones (1891–1963), y bariton Mostyn Thomas, a ganodd y gân Gymraeg gyntaf ar y radio yn 1923, y cerddor James Conway Brown (1838–1908) a Clifford Williams, AS Abertyleri o 1965 hyd 1970."),
+    ],
+}

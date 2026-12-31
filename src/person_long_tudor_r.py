@@ -377,6 +377,7 @@ LONG["john-thomas-pencerdd-gwalia"] = dict(
         "John Thomas, Pencerdd Gwalia, died on 19 March 1913 and was buried in the West Hampstead cemetery in London.[[cite:d7b-jt-dwb]]",
         "The National Library of Wales keeps a large collection of his papers.[[cite:d7b-jt-dwb]] His story was told in the books on the musicians of Wales that followed, among them M. O. Jones’s Bywgraffiaeth Cerddorion Cymreig (1890) and F. Griffith’s Notable Welsh Musicians (1896), and in Y Cerddor, the musicians’ magazine of Wales, in the year he died.[[cite:d7b-jt-dwb]]",
         "He is remembered as the harpist who took the music of Wales to the courts of Europe and to the Queen herself, and who made sure that the old airs, once played on triple harps at country eisteddfodau, would be printed, taught and heard for generations to come.[[cite:d7b-jt-dwb,lr-harp-roy]]",
+    "-> story-deck-the-halls-nos-galan.html | Deck the Halls and the tune Nos Galan",
     ],
     cy=[
         "Telynor o Ben-y-bont ar Ogwr oedd John Thomas a ganodd gerbron llysoedd brenhinol Ewrop ac a ddaeth yn delynor i’r Frenhines Victoria. Yn eisteddfod Aberdâr yn 1861 rhoddodd Cymru iddo’r teitl y cofir ef wrtho hyd heddiw, Pencerdd Gwalia, a threuliodd ei oes hir yn cario hen gerddoriaeth Cymru i neuaddau cyngerdd Llundain a llawer pellach.[[cite:d7b-jt-dwb,d7b-jt-cy]]",
@@ -433,6 +434,7 @@ LONG["john-thomas-pencerdd-gwalia"] = dict(
         "Bu farw John Thomas, Pencerdd Gwalia, ar 19 Mawrth 1913 a’i gladdu ym mynwent West Hampstead yn Llundain.[[cite:d7b-jt-dwb]]",
         "Mae Llyfrgell Genedlaethol Cymru yn cadw casgliad mawr o’i bapurau.[[cite:d7b-jt-dwb]] Adroddwyd ei hanes yn y llyfrau ar gerddorion Cymru a ddilynodd, yn eu plith Bywgraffiaeth Cerddorion Cymreig M. O. Jones (1890) a Notable Welsh Musicians F. Griffith (1896), ac yn Y Cerddor, cylchgrawn cerddorion Cymru, yn y flwyddyn y bu farw.[[cite:d7b-jt-dwb]]",
         "Cofir ef fel y telynor a aeth â cherddoriaeth Cymru i lysoedd Ewrop ac at y Frenhines ei hun, ac a sicrhaodd y byddai’r hen alawon, a genid unwaith ar delynau teires mewn eisteddfodau gwledig, yn cael eu hargraffu, eu dysgu a’u clywed am genedlaethau i ddod.[[cite:d7b-jt-dwb,lr-harp-roy]]",
+    "-> story-deck-the-halls-nos-galan.html | Deck the Halls a’r alaw Nos Galan",
     ],
 )
 
