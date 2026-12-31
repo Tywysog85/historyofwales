@@ -13,7 +13,7 @@ import daily
 NEWS = [
     ("2026-12-31", "Dafydd ap Siencyn, the Welsh Robin Hood", "Dafydd ap Siencyn, Robin Hood Cymru",
      "A new page on the poet and outlaw who held Carreg y Gwalch, above Llanrwst, against the armies of Edward IV: Tudur Penllyn’s praise, the hot wort at Cesail Gyfarch, the fire at Denbigh and the feast spoiled by arrows.",
-     "Tudalen newydd am y bardd a’r herwr a ddaliodd Garreg y Gwalch, uwchben Llanrwst, yn erbyn byddinoedd Edward IV: mawl Tudur Penllyn, y brag berwedig yng Nghesail Gyfarch, y tân yn Ninbych a’r wledd a ddifethwyd gan saethau.",
+     "Tudalen newydd am y bardd a’r herwr a ddaliodd Garreg y Gwalch, uwchben Llanrwst, yn erbyn byddinoedd Edward IV: mawl Tudur Penllyn, y breci berwedig yng Nghesail Gyfarch, y tân yn Ninbych a’r wledd a ddifethwyd gan saethau.",
      "person-dafydd-ap-siencyn.html"),
     ("2026-12-31", 'The Brinore Tramroad', 'Tramffordd Brinore',
      'The Brinore Tramroad: the horse railway that George Overton laid in 1814–15 for Benjamin Hall of Rhymney, from Trefil down Dyffryn Crawnon to the great limekilns of Overton’s Wharf at Talybont-on-Usk, whose stone sleepers still lie across the hills of Bannau Brycheiniog.',
