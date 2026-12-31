@@ -1282,6 +1282,7 @@ cy/erthyglau/teyrnas-y-mor-ladron-carawn	5367	26	0	0	0	175	7	1	32	15
 cy/erthyglau/thirteen-treasures	8107	34	0	0	0	347	19	1	43	38
 cy/erthyglau/tlotai-cymru	6797	25	0	0	0	208	8	1	32	22
 cy/erthyglau/tolkien-a-r-gymraeg	5540	24	0	0	0	249	8	1	32	26
+cy/erthyglau/tramffordd-brinore	8217	24	0	0	0	483	5	1	63	57
 cy/erthyglau/tramffordd-dyffryn-glyn	6613	28	0	0	0	433	6	1	72	43
 cy/erthyglau/tramffordd-fforest-fawr	6835	27	0	0	0	446	6	1	77	42
 cy/erthyglau/tredegar-a-chwm-ebwy-yn-1850	6664	29	0	0	0	186	8	1	35	16
@@ -1978,7 +1979,7 @@ cy/lleoedd/taf-fechan	5422	34	0	0	7	345	9	1	55	35
 cy/lleoedd/talacharn	7529	32	0	0	7	424	14	1	46	57
 cy/lleoedd/talgarth	6587	33	0	0	7	369	9	1	62	35
 cy/lleoedd/talley	7574	40	0	0	10	576	9	1	55	87
-cy/lleoedd/talybont-reservoir	4919	32	0	0	7	280	8	1	53	22
+cy/lleoedd/talybont-reservoir	5023	34	0	0	7	280	9	1	53	22
 cy/lleoedd/tenby-castle	8643	33	0	0	10	450	10	1	68	44
 cy/lleoedd/tenby-museum	6202	33	0	0	6	427	8	1	68	45
 cy/lleoedd/tinboeth-castle	4962	20	0	0	10	301	10	1	47	30
@@ -2683,7 +2684,7 @@ cy/pobl/barti-ddu	5365	27	0	0	4	178	26	1	33	15
 cy/pobl/baruc	5606	29	2	0	1	220	15	1	26	28
 cy/pobl/bedwyr	8146	50	1	0	5	202	149	1	23	25
 cy/pobl/beli-mawr	6982	46	0	0	6	197	75	1	31	19
-cy/pobl/benjamin-hall	7482	26	0	0	3	370	16	1	66	32
+cy/pobl/benjamin-hall	7599	27	0	0	3	370	17	1	66	32
 cy/pobl/bertrand-russell	5416	23	1	0	1	328	16	1	49	36
 cy/pobl/betsi-cadwaladr	6461	26	0	0	3	252	26	1	42	24
 cy/pobl/betty-campbell	6309	24	1	0	1	371	25	1	46	47
@@ -3435,7 +3436,7 @@ cy/pobl/rhys-prichard	3415	26	1	0	3	134	21	1	17	16
 cy/pobl/richard-amerike	3814	25	0	0	4	160	27	1	18	21
 cy/pobl/richard-burton	3211	23	0	0	1	91	28	1	18	7
 cy/pobl/richard-clough	5645	20	0	0	4	280	16	1	44	28
-cy/pobl/richard-crawshay	6365	29	0	0	6	374	22	1	58	38
+cy/pobl/richard-crawshay	6486	30	0	0	6	374	23	1	58	38
 cy/pobl/richard-davies	3352	30	0	0	4	110	27	1	15	13
 cy/pobl/richard-gwyn	4164	22	1	0	4	197	16	1	22	27
 cy/pobl/richard-morris	5577	24	0	0	3	213	18	1	43	16
@@ -5835,6 +5836,7 @@ en/long-reads/brecon-priory-monasteries	7414	25	0	0	0	265	8	1	34	28
 en/long-reads/brecon-priory-woollen-mill	6944	25	0	0	0	180	7	1	50	5
 en/long-reads/breconshire-commons-enclosure	5223	23	0	0	0	131	7	1	26	9
 en/long-reads/breconshire-home-front	7681	27	0	0	0	202	8	1	32	19
+en/long-reads/brinore-tramroad	8403	24	0	0	0	483	5	1	63	57
 en/long-reads/british-church-said-no	5993	24	0	0	0	203	8	1	40	15
 en/long-reads/brittany	7041	31	5	0	0	80	16	1	8	10
 en/long-reads/brut-chronicles-of-england	5795	24	0	0	0	135	8	1	29	8
@@ -6376,7 +6378,7 @@ en/people/barti-ddu	5465	27	0	0	4	178	26	1	33	15
 en/people/baruc	5995	29	2	0	1	220	15	1	26	28
 en/people/bedwyr	8883	50	1	0	5	202	149	1	23	25
 en/people/beli-mawr	7791	46	0	0	6	197	75	1	31	19
-en/people/benjamin-hall	8118	26	0	0	3	370	16	1	66	32
+en/people/benjamin-hall	8241	27	0	0	3	370	17	1	66	32
 en/people/bertrand-russell	5795	23	1	0	1	328	16	1	49	36
 en/people/betsi-cadwaladr	6804	26	0	0	3	252	26	1	42	24
 en/people/betty-campbell	6523	24	1	0	1	371	25	1	46	47
@@ -7128,7 +7130,7 @@ en/people/rhys-prichard	3693	26	1	0	3	134	21	1	17	16
 en/people/richard-amerike	3908	25	0	0	4	160	27	1	18	21
 en/people/richard-burton	3310	23	0	0	1	91	28	1	18	7
 en/people/richard-clough	6114	20	0	0	4	280	16	1	44	28
-en/people/richard-crawshay	6918	29	0	0	6	374	22	1	58	38
+en/people/richard-crawshay	7023	30	0	0	6	374	23	1	58	38
 en/people/richard-davies	3649	30	0	0	4	110	27	1	15	13
 en/people/richard-gwyn	4365	22	1	0	4	197	16	1	22	27
 en/people/richard-morris	6115	24	0	0	3	213	18	1	43	16
@@ -7937,7 +7939,7 @@ en/places/taf-fechan	5545	34	0	0	7	345	9	1	55	35
 en/places/talacharn	7729	32	0	0	7	424	14	1	46	57
 en/places/talgarth	7072	33	0	0	7	369	9	1	62	35
 en/places/talley	7922	40	0	0	10	576	9	1	55	87
-en/places/talybont-reservoir	5083	32	0	0	7	280	8	1	53	22
+en/places/talybont-reservoir	5178	34	0	0	7	280	9	1	53	22
 en/places/tenby-castle	9108	33	0	0	10	450	10	1	68	44
 en/places/tenby-museum	6373	33	0	0	6	427	8	1	68	45
 en/places/tinboeth-castle	5424	20	0	0	10	301	10	1	47	30
