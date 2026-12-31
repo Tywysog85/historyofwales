@@ -735,3 +735,8 @@ Line numbers are fixed: the archive does not change except for entries added at 
 
 - Two people with one name, Hanmer and Sycharth sources, joining thin sections (joined.py), shared names, woven pictures on event pages, correcting a shared wrong fact, pounds rule and docstrings, new long reads and flow.py, castle pages and unique cite keys, editing notes, namesakes, Commons titles= call: lines 4061–4072
 - SKILLS.md short forms of 28–29 Dec: lines 4076–4080
+
+**New skills as of 31 December 2026, evening (word for word)**
+
+- Nant Conwy and the Wars of the Roses sources, woven factplaces, monuments hub groups, event pictures by page, searched-not-clicked pages: lines 4084–4088
+- SKILLS.md short forms of 30 Dec: lines 4092–4095
