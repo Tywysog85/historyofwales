@@ -11,6 +11,22 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-31", "Newbridge, the Town of the New Bridge and the Holly", "Trecelyn, Tref y Bont Newydd a’r Celyn",
+     "A new ten-minute page on Newbridge in the Ebbw valley: the name Trecelyn, the farmhouse of Cwmdows, Beulah and the chapels of the Cymry, Hall’s tramroad of 1814, the Chartists of 1839, the Celynen collieries, the Institute and the Memo, and the champions of the town.",
+     "Tudalen deg munud newydd am Drecelyn yng nghwm Ebwy: yr enw, ffermdy Cwmdows, Beulah a chapeli’r Cymry, tramffordd Hall o 1814, Siartwyr 1839, glofeydd Celynen, y Sefydliad a’r Memo, a phencampwyr y dref.",
+     "town-newbridge.html"),
+    ("2026-12-31", "Abersychan, Where the Sychan Meets the Afon Lwyd", "Abersychan, lle mae’r Sychan yn Cwrdd ag Afon Lwyd",
+     "A new ten-minute page on Abersychan: the dry stream that named it, Forge Row, the British Ironworks of 1827 and Decimus Burton’s buildings, the Chartists of 1839, St Thomas’s at Talywain, Noddfa and its worship in Cymraeg, the railways, the Llanerch explosion of 1890 and Roy Jenkins.",
+     "Tudalen deg munud newydd am Abersychan: y nant sych a roddodd ei henw iddi, Forge Row, Gwaith Haearn y British o 1827 ac adeiladau Decimus Burton, Siartwyr 1839, Sant Tomos yn Nhal-y-waun, Noddfa a’i haddoliad yn Gymraeg, y rheilffyrdd, ffrwydrad Llanerch yn 1890 a Roy Jenkins.",
+     "town-abersychan.html"),
+    ("2026-12-31", "Nantyglo, the Iron Village of the Coal Brook", "Nant-y-glo, Pentref Haearn Nant y Glo",
+     "A new ten-minute page on Nantyglo: the coal brook that named it, the ironworks of 1792 and the Bailey brothers, the Round Towers, Hermon and Salem chapels, Zephaniah Williams and the Chartist march of 1839, Coalbrook Vale, and Beriah Gwynfe Evans and Thomas Witton Davies, two sons of the village.",
+     "Tudalen deg munud newydd am Nant-y-glo: y nant a roddodd ei henw iddi, gwaith haearn 1792 a’r brodyr Bailey, y Tyrau Crwn, capeli Hermon a Salem, Zephaniah Williams a gorymdaith y Siartwyr yn 1839, Coalbrookvale, a Beriah Gwynfe Evans a Thomas Witton Davies, dau o feibion y pentref.",
+     "town-nantyglo.html"),
+    ("2026-12-31", "Blaina, the Town of the Uplands", "Blaenau, Tref yr Ucheldir",
+     "A new ten-minute page on Blaina: the old house of Ty Gronw, St Peter’s, the Blaina and Cwm Celyn ironworks, Salem chapel and its minister Nefydd, Berea and the baritone Mostyn Thomas, the Griffin pits, Florence Booth of the Salvation Army and the tenor Parry Jones.",
+     "Tudalen deg munud newydd am Flaenau: hen dŷ Tŷ Gronw, Sant Pedr, gweithfeydd haearn Blaenau a Chwm Celyn, capel Salem a’i weinidog Nefydd, Berea a’r bariton Mostyn Thomas, pyllau Griffin, Florence Booth o Fyddin yr Iachawdwriaeth a’r tenor Parry Jones.",
+     "town-blaina.html"),
     ("2026-12-31", "The Carno Cross, Maen Llwyd and the Cilymaenllwyd Stone", "Croes Carno, y Maen Llwyd a Charreg Cilymaenllwyd",
      "More Monuments of Wales: the wheel-cross stone in St John the Baptist’s Church at Carno, in the parish the Knights of St John held beside the Roman fort; Maen Llwyd, the Bronze Age grey stone high on Gadair Fawr in the Black Mountains, between the valleys of the Grwyne; and the cross-marked stone at the door of Cilymaenllwyd, the old house of the Rees family at Pwll by Llanelli.",
      "Rhagor o Henebion Cymru: carreg y groes olwyn yn Eglwys Sant Ioan Fedyddiwr yng Ngharno, yn y plwyf a ddaliai Marchogion Sant Ioan wrth y gaer Rufeinig; y Maen Llwyd, maen o’r Oes Efydd yn uchel ar Gadair Fawr yn y Mynydd Du, rhwng cymoedd y Grwyne; a’r garreg â chroes wrth ddrws Cilymaenllwyd, hen dŷ teulu Rees yn y Pwll ger Llanelli.",

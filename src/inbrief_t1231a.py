@@ -1,0 +1,15 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for Newbridge and Abersychan (new ten-minute town pages, every-town phase 2, batch t1231a, 31 Dec 2026)."""
+
+BRIEF = {
+    "town-newbridge.html": dict(
+        en="Newbridge, Trecelyn in Cymraeg, is a town of the Ebbw valley between Crumlin and Abercarn, in the old parish of Mynyddislwyn. Its English name is a translation of Pontnewydd, the new bridge, and Trecelyn, from tref and celyn, holly, grew up with the Celynen pits, named after the Nant Celyn stream. Beulah, the Welsh Baptist chapel, was built about 1809 and Hall’s tramroad in 1814; John Frost’s Chartists gathered men here in 1839. The first coal came up at Celynen on 16 August 1876, and the miners built their Institute in 1907 and their Memorial Hall, the Memo, opened on 14 March 1925.",
+        cy="Tref yng nghwm Ebwy rhwng Crymlyn ac Abercarn yw Trecelyn, yn hen blwyf Mynyddislwyn. Cyfieithiad o Pontnewydd yw’r enw Saesneg Newbridge, a thyfodd Trecelyn, o tref a celyn, gyda phyllau Celynen, a enwyd ar ôl nant Celyn. Codwyd Beulah, capel y Bedyddwyr Cymraeg, tua 1809 a thramffordd Hall yn 1814; casglodd Siartwyr John Frost ddynion yma yn 1839. Daeth y glo cyntaf i fyny yng Nghelynen ar 16 Awst 1876, a chododd y glowyr eu Sefydliad yn 1907 a’u Neuadd Goffa, y Memo, a agorwyd ar 14 Mawrth 1925.",
+        about=dict(jobTitle=None, events=[("Hall’s tramroad built", "1814", "Newbridge"), ("First coal raised at Celynen", "1876-08-16", "Newbridge"), ("Celynen Collieries Workmen’s Memorial Hall opened", "1925-03-14", "Newbridge")],
+                   alternateName=["Trecelyn", "Pontnewydd"], homeLocation=None)),
+    "town-abersychan.html": dict(
+        en="Abersychan is a town of the Eastern Valley of Gwent, on the Afon Lwyd above Pontypool, in the old parish of Trevethin. Its name means the mouth of the Sychan, a stream named from sych, dry. The British Iron Company made its first iron here in 1827, in buildings designed by Decimus Burton; the Ebbw Vale Company bought the works in 1852 and its last iron was made in 1881. St Thomas’s, Talywain, was consecrated in 1832 and Noddfa, the Welsh Baptist chapel, built in 1846. The Llanerch explosion of 6 February 1890 killed 176, and Roy Jenkins was born here in 1920.",
+        cy="Tref yng Nghwm Dwyreiniol Gwent yw Abersychan, ar Afon Lwyd uwchlaw Pont-y-pŵl, yn hen blwyf Trefddyn. Ystyr ei henw yw aber y Sychan, nant a enwyd o’r gair sych. Gwnaeth y British Iron Company ei haearn cyntaf yma yn 1827, mewn adeiladau a gynlluniwyd gan Decimus Burton; prynodd Cwmni Glynebwy y gwaith yn 1852 a gwnaed ei haearn olaf yn 1881. Cysegrwyd Sant Tomos, Tal-y-waun, yn 1832 a chodwyd Noddfa, capel y Bedyddwyr Cymraeg, yn 1846. Lladdodd ffrwydrad Llanerch ar 6 Chwefror 1890 176, a ganed Roy Jenkins yma yn 1920.",
+        about=dict(jobTitle=None, events=[("First iron made at the British Ironworks", "1827", "Abersychan"), ("St Thomas’s Church, Talywain, consecrated", "1832-11-10", "Abersychan"), ("Llanerch Colliery explosion", "1890-02-06", "Abersychan")],
+                   alternateName=["Aber-sychan"], homeLocation=None)),
+}

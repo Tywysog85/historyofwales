@@ -407,7 +407,7 @@ cy/digwyddiadau/camlann	4531	28	2	0	5	191	12	1	23	22
 cy/digwyddiadau/canwyll-y-cymry	6600	30	0	0	4	416	14	1	63	44
 cy/digwyddiadau/caradog-fights-the-invasion	3543	22	0	0	3	138	12	1	17	16
 cy/digwyddiadau/caratacus-speaks-in-rome	7258	31	1	0	3	296	14	1	39	32
-cy/digwyddiadau/caratacuss-last-stand	3889	28	1	0	3	125	13	1	17	13
+cy/digwyddiadau/caratacuss-last-stand	3896	29	1	0	3	125	13	1	17	13
 cy/digwyddiadau/cardiff-becomes-a-city	5304	28	0	0	4	269	12	1	42	25
 cy/digwyddiadau/cardiff-city-win-the-cup	6069	37	0	0	3	332	12	1	48	37
 cy/digwyddiadau/cardiff-named-capital	6003	34	0	0	4	334	11	1	45	37
@@ -4179,6 +4179,7 @@ cy/trefi/aberffraw	6252	32	0	0	4	319	23	1	45	34
 cy/trefi/abergavenny	5923	26	0	0	4	249	17	1	41	22
 cy/trefi/abergele	6063	37	0	0	4	220	17	1	42	16
 cy/trefi/abermule	7265	41	0	0	4	332	16	1	45	35
+cy/trefi/abersychan	8571	32	0	0	4	382	20	1	29	60
 cy/trefi/abertillery	6598	28	0	0	4	327	17	1	37	43
 cy/trefi/aberystwyth	7570	42	0	0	4	337	32	1	36	42
 cy/trefi/amlwch	6112	28	0	0	4	280	19	1	35	34
@@ -4195,6 +4196,7 @@ cy/trefi/betws-y-coed	6400	27	0	0	4	331	18	1	47	36
 cy/trefi/blackwood	6081	30	0	0	4	250	18	1	38	24
 cy/trefi/blaenau-ffestiniog	7493	28	0	0	4	412	18	1	55	44
 cy/trefi/blaenavon	6546	28	0	0	4	375	17	1	49	43
+cy/trefi/blaina	8112	31	0	0	4	355	20	1	34	50
 cy/trefi/bodelwyddan	5434	26	0	0	4	269	18	1	44	26
 cy/trefi/borth	5641	25	1	0	4	241	13	1	39	23
 cy/trefi/brecon	5475	46	0	0	4	185	25	1	32	16
@@ -4313,7 +4315,7 @@ cy/trefi/loughor	6826	27	0	0	4	343	18	1	53	33
 cy/trefi/machynlleth	5901	31	0	0	4	272	18	1	40	27
 cy/trefi/maesteg	5980	27	0	0	4	318	14	1	51	31
 cy/trefi/manorbier	5880	28	0	0	4	309	14	1	35	41
-cy/trefi/map-enwau-lleoedd	11456	276	0	0	6	278	9	1	41	26
+cy/trefi/map-enwau-lleoedd	11568	280	0	0	6	278	9	1	41	26
 cy/trefi/margam	6222	27	0	0	4	334	18	1	36	46
 cy/trefi/meifod	6866	29	0	0	4	318	16	1	50	30
 cy/trefi/menai-bridge	6566	30	0	0	4	372	19	1	40	50
@@ -4328,6 +4330,7 @@ cy/trefi/mountain-ash	8012	30	0	0	4	380	16	1	47	44
 cy/trefi/mumbles	6677	28	0	0	4	479	18	1	51	64
 cy/trefi/myddfai	5037	29	0	0	4	168	19	1	34	11
 cy/trefi/mynachlog-ddu	6821	30	0	0	4	347	20	1	43	42
+cy/trefi/nantyglo	7088	30	0	0	4	333	18	1	32	48
 cy/trefi/narberth	6653	42	0	0	4	290	16	1	52	25
 cy/trefi/neath	8183	36	0	0	4	374	25	1	47	43
 cy/trefi/nefyn	7945	27	0	0	4	400	16	1	55	43
@@ -4335,6 +4338,7 @@ cy/trefi/nelson	6032	32	0	0	4	290	19	1	50	25
 cy/trefi/nevern	6102	37	0	0	4	272	16	1	36	31
 cy/trefi/new-quay	5561	26	0	0	4	312	16	1	44	34
 cy/trefi/newborough	7546	28	0	0	4	428	14	1	53	51
+cy/trefi/newbridge	8564	35	0	0	4	375	22	1	34	54
 cy/trefi/newcastle-emlyn	6289	31	0	0	4	312	20	1	43	32
 cy/trefi/newport	6445	40	0	0	4	299	28	1	44	31
 cy/trefi/newport-pembrokeshire	6965	40	0	0	4	319	19	1	47	33
@@ -4848,7 +4852,7 @@ en/events/camlann	4985	28	2	0	5	191	12	1	23	22
 en/events/canwyll-y-cymry	7126	30	0	0	4	416	14	1	63	44
 en/events/caradog-fights-the-invasion	3683	22	0	0	3	138	12	1	17	16
 en/events/caratacus-speaks-in-rome	7735	31	1	0	3	296	14	1	39	32
-en/events/caratacuss-last-stand	4037	28	1	0	3	125	13	1	17	13
+en/events/caratacuss-last-stand	4043	29	1	0	3	125	13	1	17	13
 en/events/cardiff-becomes-a-city	5568	28	0	0	4	269	12	1	42	25
 en/events/cardiff-city-win-the-cup	5987	37	0	0	3	332	12	1	48	37
 en/events/cardiff-named-capital	6213	34	0	0	4	334	11	1	45	37
@@ -8596,6 +8600,7 @@ en/towns/aberffraw	6913	32	0	0	4	319	23	1	45	34
 en/towns/abergavenny	6514	26	0	0	4	249	17	1	41	22
 en/towns/abergele	6393	37	0	0	4	220	17	1	42	16
 en/towns/abermule	7840	41	0	0	4	332	16	1	45	35
+en/towns/abersychan	8800	32	0	0	4	382	20	1	29	60
 en/towns/abertillery	6921	28	0	0	4	327	17	1	37	43
 en/towns/aberystwyth	7957	42	0	0	4	337	32	1	36	42
 en/towns/amlwch	6770	28	0	0	4	280	19	1	35	34
@@ -8612,6 +8617,7 @@ en/towns/betws-y-coed	6863	27	0	0	4	331	18	1	47	36
 en/towns/blackwood	6354	30	0	0	4	250	18	1	38	24
 en/towns/blaenau-ffestiniog	7638	28	0	0	4	412	18	1	55	44
 en/towns/blaenavon	7095	28	0	0	4	375	17	1	49	43
+en/towns/blaina	8534	31	0	0	4	355	20	1	34	50
 en/towns/bodelwyddan	6181	26	0	0	4	269	18	1	44	26
 en/towns/borth	5916	25	1	0	4	241	13	1	39	23
 en/towns/brecon	5900	46	0	0	4	185	25	1	32	16
@@ -8744,6 +8750,7 @@ en/towns/mountain-ash	8491	30	0	0	4	380	16	1	47	44
 en/towns/mumbles	6899	28	0	0	4	479	18	1	51	64
 en/towns/myddfai	5526	29	0	0	4	168	19	1	34	11
 en/towns/mynachlog-ddu	7199	30	0	0	4	351	20	1	43	43
+en/towns/nantyglo	7456	30	0	0	4	333	18	1	32	48
 en/towns/narberth	7140	42	0	0	4	290	16	1	52	25
 en/towns/neath	8676	36	0	0	4	374	25	1	47	43
 en/towns/nefyn	8277	27	0	0	4	400	16	1	55	43
@@ -8751,6 +8758,7 @@ en/towns/nelson	6639	32	0	0	4	290	19	1	50	25
 en/towns/nevern	6387	37	0	0	4	272	16	1	36	31
 en/towns/new-quay	5901	26	0	0	4	312	16	1	44	34
 en/towns/newborough	8050	28	0	0	4	428	14	1	53	51
+en/towns/newbridge	8969	35	0	0	4	375	22	1	34	54
 en/towns/newcastle-emlyn	7062	31	0	0	4	312	20	1	43	32
 en/towns/newport	6967	40	0	0	4	299	28	1	44	31
 en/towns/newport-pembrokeshire	7155	40	0	0	4	319	19	1	47	33
@@ -8770,7 +8778,7 @@ en/towns/penmynydd	7223	33	0	0	4	362	21	1	39	48
 en/towns/pennal	6825	28	0	0	4	295	17	1	39	34
 en/towns/penrhyndeudraeth	6853	30	0	0	4	315	20	1	47	31
 en/towns/penygroes	6642	27	0	0	4	306	19	1	37	36
-en/towns/place-name-map	13000	276	0	0	6	278	9	1	41	26
+en/towns/place-name-map	13145	280	0	0	6	278	9	1	41	26
 en/towns/pontardawe	7185	28	0	0	4	379	19	1	47	46
 en/towns/pontarddulais	5605	28	0	0	4	232	18	1	33	25
 en/towns/pontrhydfendigaid	6757	32	0	0	4	338	22	1	43	41
