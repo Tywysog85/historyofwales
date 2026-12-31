@@ -11,6 +11,8 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-31", "New Page: Clive Rowlands", "Tudalen Newydd: Clive Rowlands", "Clive Rowlands of Upper Cwmtwrch, who captained Wales in all 14 of his Tests, coached the 1971 Grand Slam team and managed Wales at the 1987 World Cup and the Lions in 1989.", "Clive Rowlands o Gwmtwrch Uchaf, a fu’n gapten Cymru ym mhob un o’i 14 gêm brawf, a hyfforddodd dîm Camp Lawn 1971 ac a reolodd Gymru yng Nghwpan y Byd 1987 a’r Llewod yn 1989.", "person-clive-rowlands.html"),
+    ("2026-12-31", "New Page: David Watkins", "Tudalen Newydd: David Watkins", "The Blaina outside-half who helped Newport beat New Zealand in 1963, captained Wales and the 1966 Lions, then kicked a world record 221 goals for Salford and captained Wales in rugby league.", "Y maswr o Flaenau a helpodd Gasnewydd i guro Seland Newydd yn 1963, a fu’n gapten Cymru a Llewod 1966, ac a giciodd record byd o 221 o goliau i Salford a bod yn gapten Cymru yn rygbi’r gynghrair.", "person-david-watkins-rugby.html"),
     ("2026-12-31", "Mark Williams, Three Times Champion of the World", "Mark Williams, Pencampwr y Byd Deirgwaith",
      "Mark Williams’s page has grown: the boy from Cwm told once from start to finish, with quick facts, all 27 ranking titles year by year, his three 147s, his record win at fifty in Xi’an in 2025, and his 2026 English Open final at fifty-one.",
      "Mae tudalen Mark Williams wedi tyfu: y bachgen o Gwm o’r dechrau i’r diwedd, gyda ffeithiau cryno, pob un o’i 27 teitl rancio fesul blwyddyn, ei dri 147, ei fuddugoliaeth hanesyddol yn hanner cant yn Xi’an yn 2025, a ffeinal Agored Lloegr 2026 yn hanner cant ac un.",
