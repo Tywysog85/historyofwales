@@ -367,21 +367,17 @@ TRIAD_GROUPS = [
 ]
 
 TRIADS_MORE_EN = [
- "## The triads of the law",
+ "## Triads of the Law, the Horses and Iolo Morganwg",
  "The law books of Hywel Dda hold collections of legal triads, which set out the law in threes so that a judge could carry it in his head: rules of proof and of witnesses, of land and of family, of the worth of things and of the duties of the king’s court. Short, clear and easy to remember, they were how the law was learned and taught.",
- "## The triads of the horses",
- "One whole set, Trioedd y Meirch, names the horses of the heroes: the swift, the strong and the faithful steeds on which the warriors of the Island rode to battle. A poet needed to know them, for a fine horse given by a patron was praised as warmly as the patron himself. Their oldest copy is in the Black Book of Carmarthen, written about 1250.",
- "## Iolo Morganwg’s triads",
+ "Among the poets’ own triads one whole set, Trioedd y Meirch, names the horses of the heroes: the swift, the strong and the faithful steeds on which the warriors of the Island rode to battle. A poet needed to know them, for a fine horse given by a patron was praised as warmly as the patron himself. Their oldest copy is in the Black Book of Carmarthen, written about 1250.",
  "The Myvyrian Archaiology printed a great new series of triads, from the manuscripts of Glamorgan in Iolo Morganwg’s own account. They tell of Hu Gadarn, who led the Cymry to the Island of Britain from the Summer Country, of the three pillars of the nation, and of the wisdom of the bards. Read and loved across Wales all through the nineteenth century, they gave the Gorsedd much of its language, and its motto, Y Gwir yn erbyn y Byd, the Truth against the World.",
  "## Make your own triad",
  "Try it: choose a title and three things that belong under it. Three best things about my town. Three people I would invite to a feast. Three places in Wales I want to see. It is how the bards trained their memories, and how they taught the young poets who came after them.",
 ]
 TRIADS_MORE_CY = [
- "## Trioedd y gyfraith",
+ "## Trioedd y gyfraith, y meirch ac Iolo Morganwg",
  "Mae llyfrau cyfraith Hywel Dda yn cadw casgliadau o drioedd cyfreithiol, sy’n gosod y gyfraith fesul tri er mwyn i ynad ei chario yn ei ben: rheolau prawf a thystion, tir a theulu, gwerth pethau a dyletswyddau llys y brenin. Yn fyr, yn glir ac yn hawdd eu cofio, dyma sut y dysgid y gyfraith.",
- "## Trioedd y Meirch",
- "Mae un set gyfan, Trioedd y Meirch, yn enwi meirch yr arwyr: y meirch chwim, cryf a ffyddlon y marchogai rhyfelwyr yr Ynys arnynt i’r frwydr. Roedd yn rhaid i fardd eu hadnabod, oherwydd câi march gwych a roddwyd gan noddwr ei foli mor gynnes â’r noddwr ei hun. Mae eu copi hynaf yn Llyfr Du Caerfyrddin, a ysgrifennwyd tua 1250.",
- "## Trioedd Iolo Morganwg",
+ "Ymhlith trioedd y beirdd eu hunain mae un set gyfan, Trioedd y Meirch, yn enwi meirch yr arwyr: y meirch chwim, cryf a ffyddlon y marchogai rhyfelwyr yr Ynys arnynt i’r frwydr. Roedd yn rhaid i fardd eu hadnabod, oherwydd câi march gwych a roddwyd gan noddwr ei foli mor gynnes â’r noddwr ei hun. Mae eu copi hynaf yn Llyfr Du Caerfyrddin, a ysgrifennwyd tua 1250.",
  "Argraffodd y Myvyrian Archaiology gyfres fawr newydd o drioedd, o lawysgrifau Morgannwg yn ôl tystiolaeth Iolo Morganwg ei hun. Maent yn sôn am Hu Gadarn, a arweiniodd y Cymry i Ynys Prydain o Wlad yr Haf, am dair colofn y genedl, ac am ddoethineb y beirdd. Fe’u darllenwyd a’u caru ledled Cymru drwy’r bedwaredd ganrif ar bymtheg, a rhoesant i’r Orsedd lawer o’i hiaith, a’i harwyddair, Y Gwir yn erbyn y Byd.",
  "## Gwnewch eich triawd eich hun",
  "Rhowch gynnig arni: dewiswch deitl a thri pheth sy’n perthyn iddo. Tri pheth gorau am fy nhref. Tri pherson y byddwn yn eu gwahodd i wledd. Tri lle yng Nghymru yr hoffwn eu gweld. Dyna sut yr hyfforddai’r beirdd eu cof, a sut y dysgent y beirdd ifanc a ddaeth ar eu hôl.",

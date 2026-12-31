@@ -6,9 +6,13 @@ heading starts the next). plan = [(head, [sections]), ...] in reading order: hea
 (usually one of the group), None for the opening. Every section must be used once. The same plan serves English and Cymraeg.
 A top-up added later (sections after n) stays at the end under its own heading.
 FIX["<kind>:<key>"] = [(old, new), ...]: a few words mended where a sentence has a new neighbour, in either language.
+Later plans stand in batch files, src/joined_b*.py (same three tables).
 See the sections of a page, numbered:  python3 src/joined.py event "The Penrhyn lockout"
 Called at the end of five.weave() (person, event, town, battle) and by place_long.py and welshtexts.py.
 """
+# QUOTE["<kind>:<key>"] = [(start of a "> " quote, English lead-in, Cymraeg lead-in), ...]: the set-apart quote goes inside the
+# paragraph before it, in quotation marks after its lead-in, with its source mark (three at most stay set apart on a page).
+QUOTE = {}
 JOIN = {
     # 30 Dec 2026
     "person:morgan-hen": (15, [(None, [0, 1]), (2, [2, 6, 7]), (8, [3, 8]), (9, [9]), (10, [10]), (11, [11]), (12, [12]),
@@ -247,6 +251,27 @@ FIX = {
     ],
 }
 
+def _batches():
+    """More plans, a file for each group of pages: src/joined_b*.py, each with its own JOIN, MOVE and FIX."""
+    import glob
+    import importlib
+    import os
+    if os.environ.get("JOINED_BASE"):   # to see the pages of the batch files as they were before joining
+        return
+    here = os.path.dirname(os.path.abspath(__file__))
+    for f in sorted(glob.glob(os.path.join(here, "joined_b*.py"))):
+        m = importlib.import_module(os.path.basename(f)[:-3])
+        for mine, theirs in ((JOIN, m.JOIN), (MOVE, m.MOVE), (FIX, m.FIX)):
+            twice = set(mine) & set(theirs)
+            if twice:
+                raise SystemExit(f"{f}: these pages already have a plan: {sorted(twice)}")
+            mine.update(theirs)
+        QUOTE.update(getattr(m, "QUOTE", {}))
+
+
+_batches()
+
+
 def sections(lines):
     out = [[]]
     for a in lines:
@@ -305,6 +330,28 @@ def apply(longs, kind, en="en", cy="cy"):
             raise SystemExit(f"src/joined.py: words to mend on '{k}' not there exactly once:\n  " + "\n  ".join(bad))
         x = {l: [a for a in x[l] if a] for l in x}   # a paragraph mended to "" is gone (its words and source stand in its neighbour)
         long[key] = dict(long[key], **x)
+    for k, qs in QUOTE.items():
+        if k.startswith(kind + ":"):
+            key = k[len(kind) + 1:]
+            long = next(d for d in (longs if isinstance(longs, list) else [longs]) if key in d)
+            long[key] = dict(long[key], **{l: _inline(k, long[key][l], [(q, lead[n]) for q, *lead in qs]) for n, l in enumerate((en, cy))})
+
+
+def _inline(k, lines, qs):
+    out = list(lines)
+    for q, lead in qs:
+        at = [i for i, a in enumerate(out) if a.startswith("> " + q)]
+        to = at[0] - 1 if at else 0
+        while out[to].startswith("> "):   # past a quote that stays set apart
+            to -= 1
+        if len(at) != 1 or out[to][:2] in ("##", "!!", "||", "->"):
+            raise SystemExit(f"src/joined.py: quote on '{k}' not there once after a paragraph: {q}")
+        a = out.pop(at[0])
+        text, tail = a[2:].split(" | ", 1)
+        text = text.strip()
+        cite = tail[tail.index("[["):] if "[[" in tail else ""
+        out[to] += f" {lead + ' ' if lead else ''}“{text}”{cite}"
+    return out
 
 
 if __name__ == "__main__":

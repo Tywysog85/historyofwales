@@ -798,3 +798,4 @@ import five as _five  # noqa: E402
 _five.merge(RICH, "legend", en="hEn", cy="hCy")
 for _k, _v in _five.woven("legend").items():  # woven (7 Dec 2026): the sourced history part rewritten as one story
     RICH[_k] = dict(RICH.get(_k, {}), hEn=list(_v["en"]), hCy=list(_v["cy"]))
+import joined as _joined; _joined.apply(RICH, "legend", "hEn", "hCy")  # noqa: E402  thin sections joined (src/joined.py)

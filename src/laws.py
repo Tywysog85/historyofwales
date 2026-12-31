@@ -163,20 +163,14 @@ CHAPTERS = [
  dict(id="inside", en="Inside a lawbook", cy="Y tu mewn i lyfr cyfraith", figs=[],
   pEn=[
    "A Welsh lawbook has two great parts. The first is the Laws of the Court: the king, the queen and the heir, the twenty-four officers of the royal household, their duties, their rights and their gifts. The second is the Laws of the Country: everything else, from killing and theft to marriage, land, contracts, ploughing together, and the worth of animals and trees.",
-   "## The Three Columns of Law",
    "The northern books add a third part, the Judges’ Test Book, Llyfr Prawf Ynad, which a man had to know before he could sit as a judge. At its heart are the Three Columns of Law: the nine accessories of killing, the nine accessories of fire and the nine accessories of theft. An accessory was anyone who helped a wrong along without doing it himself: the one who pointed out the victim, the one who held the horse, the one who stood by and did nothing. The law of Wales held each of them to account, and set a price for each.",
-   "## Law that could be remembered",
    "Welsh lawyers liked to put the law in threes, the same way the poets kept the history of the Britons in the triads. The books are full of them: three things that cannot be sold, three kinds of witnesses, three ways to prove a claim. A lawyer could carry the law in his memory as well as in his book.",
-   "## The judges",
    "In Gwynedd the judge, the ynad, was a trained lawyer. According to Llyfr Iorwerth he had to be at least twenty-five years old and be examined by the court judge before he could judge, and he paid twenty-four pence for the privilege. In parts of the south the free landowners of the district sat together to judge, with the professional judges beside them. A judge whose judgement was proved false had to pay the worth of his tongue, as the law called it.",
   ],
   pCy=[
    "Mae dwy ran fawr i lyfr cyfraith Cymraeg. Y gyntaf yw Cyfraith y Llys: y brenin, y frenhines a’r edling, pedwar swyddog ar hugain y llys brenhinol, eu dyletswyddau, eu hawliau a’u rhoddion. Yr ail yw Cyfraith y Wlad: popeth arall, o ladd a lladrata i briodas, tir, cytundebau, cyd-aredig, a gwerth anifeiliaid a choed.",
-   "## Tair Colofn Cyfraith",
    "Mae llyfrau’r gogledd yn ychwanegu trydedd ran, Llyfr Prawf Ynad, y bu’n rhaid i ŵr ei wybod cyn y gallai eistedd yn ynad. Wrth ei galon y mae Tair Colofn Cyfraith: naw affaith galanas, naw affaith tân a naw affaith lladrad. Affaith oedd unrhyw un a helpai gam ymlaen heb ei wneud ei hun: yr un a ddangosai’r ffordd at y dioddefwr, yr un a ddaliai’r march, yr un a safai heb wneud dim. Daliai cyfraith Cymru bob un ohonynt yn gyfrifol, a gosod pris ar bob un.",
-   "## Cyfraith y gellid ei chofio",
    "Hoffai cyfreithwyr Cymru osod y gyfraith yn drioedd, yn yr un modd ag y cadwai’r beirdd hanes y Brythoniaid yn y trioedd. Mae’r llyfrau’n llawn ohonynt: tri pheth na ellir eu gwerthu, tri math o dystion, tair ffordd o brofi hawl. Gallai cyfreithiwr gario’r gyfraith yn ei gof yn ogystal ag yn ei lyfr.",
-   "## Yr ynadon",
    "Yng Ngwynedd roedd yr ynad yn gyfreithiwr wedi’i hyfforddi. Yn ôl Llyfr Iorwerth rhaid oedd iddo fod yn bump ar hugain oed o leiaf a chael ei holi gan ynad y llys cyn y câi farnu, a thalai bedair ceiniog ar hugain am y fraint. Mewn rhannau o’r de eisteddai tirfeddianwyr rhydd y fro gyda’i gilydd i farnu, a’r ynadon proffesiynol wrth eu hochr. Rhaid oedd i ynad y profwyd ei farn yn gam dalu gwerth ei dafod, fel y dywedai’r gyfraith.",
   ]),
 
@@ -214,7 +208,6 @@ CHAPTERS = [
   pEn=[
    "Sarhaed means both an insult and the payment owed for it. In the law of Wales a blow, a wound, a shove, a pulled beard or a word of shame were all wrongs against a person’s honour, and every one of them had to be paid for, according to the standing of the one who was wronged.",
    "The king’s sarhaed was the greatest of all: a hundred cows for every cantref he ruled, a rod of silver reaching from the ground to the top of his head as he sat in his chair, and a cup of gold holding a full draught for the king. Another book says a plate of gold as broad as the king’s face. The queen’s sarhaed was a third of the king’s, without the gold and silver.",
-   "## Every wound had its price",
    "The books set out the worth of the body part by part, so that an injury could be paid for without a quarrel:",
    "|| A hand, a foot, an eye, a lip, a nose, or an ear that has lost its hearing | 6 cows and 120 pence each",
    "|| A finger | a cow and 20 pence",
@@ -226,7 +219,6 @@ CHAPTERS = [
   pCy=[
    "Ystyr sarhaed yw sarhad a’r tâl sy’n ddyledus amdano. Yng nghyfraith Cymru roedd ergyd, clwyf, gwthiad, tynnu barf neu air o gywilydd i gyd yn gamau yn erbyn anrhydedd person, a rhaid oedd talu am bob un ohonynt, yn ôl statws y sawl a gafodd gam.",
    "Sarhaed y brenin oedd y fwyaf oll: can buwch am bob cantref a reolai, gwialen arian yn cyrraedd o’r llawr i gorun ei ben wrth iddo eistedd yn ei gadair, a ffiol aur yn dal llond llwnc i’r brenin. Dywed llyfr arall glawr aur cyn lleted ag wyneb y brenin. Traean sarhaed y brenin oedd sarhaed y frenhines, heb yr aur a’r arian.",
-   "## Roedd pris ar bob clwyf",
    "Gosodai’r llyfrau werth y corff fesul rhan, fel y gellid talu am anaf heb ffraeo:",
    "|| Llaw, troed, llygad, gwefus, trwyn, neu glust a gollodd ei chlyw | 6 buwch a 120 ceiniog yr un",
    "|| Bys | buwch ac 20 ceiniog",
@@ -267,24 +259,18 @@ CHAPTERS = [
  dict(id="women", en="Women and marriage", cy="Menywod a phriodas", figs=["couple"], split=True,
   pEn=[
    "The law of Hywel gave women rights that women in much of Europe would wait centuries for. A married woman of free birth could give away her own shirt, her mantle, her headcloth, her shoes and her flour and food without asking her husband. And the law said plainly that every woman was to go her own way freely.",
-   "## Three gifts",
    "A bride brought three kinds of property into a marriage. Her gwaddol was her portion from her own family. The cowyll was her husband’s gift to her on the morning after the wedding, and it was hers alone. Her agweddi was the sum that was hers by right if the marriage ended in its first seven years, set according to her family’s rank.",
-   "## Seven years",
+   "## Equal Partners, and Free to Leave",
    "After seven years a marriage became a partnership of equals. If the couple then parted, everything they owned was divided into two halves. The wife made the division and the husband chose, so the wife had every reason to divide fairly, and the husband could not complain. Then the law went through the household, item by item:",
-   "## A wronged wife",
    "If a husband was unfaithful, the law paid his wife for the shame: six score pence the first time, a pound the second time, and the third time she could leave him and take all that was hers. She could even strike the other woman without paying for it. The payment the husband made her was called her wynebwerth, her face-worth, the price of the shame to her honour.[[cite:law-wade-women]]",
-   "## Free to Leave",
    "A wife could also leave her husband for three causes without losing a penny of her agweddi: if he was a leper, if his breath was foul, or if he could not lie with her as a husband. And three things could never be taken from a woman, even if she was put away for her own fault: her cowyll, the morning gift; her argyfrau, the goods she had brought with her; and the wynebwerth paid to her when her husband lay with another woman.[[cite:law-wade-women]] At a time when most women in Europe were their husbands’ property in law, the women of Wales held property of their own.",
   ],
   pCy=[
    "Rhoddai cyfraith Hywel hawliau i fenywod y byddai menywod mewn llawer o Ewrop yn aros canrifoedd amdanynt. Gallai gwraig briod o waed rhydd roi ei chrys, ei mantell, ei phenlliain, ei hesgidiau a’i blawd a’i bwyd ei hun heb ofyn i’w gŵr. A dywedai’r gyfraith yn blaen fod pob gwraig i fynd ei ffordd ei hun yn rhydd.",
-   "## Tair rhodd",
    "Dôi priodferch â thri math o eiddo i briodas. Ei gwaddol oedd ei chyfran gan ei theulu ei hun. Y cowyll oedd rhodd ei gŵr iddi ar y bore wedi’r briodas, a’i heiddo hi yn unig ydoedd. Ei hagweddi oedd y swm a oedd yn eiddo iddi o hawl pe deuai’r briodas i ben yn ei saith mlynedd cyntaf, wedi’i osod yn ôl tras ei theulu.",
-   "## Saith mlynedd",
+   "## Partneriaid cyfartal, a rhydd i adael",
    "Wedi saith mlynedd daeth priodas yn bartneriaeth gyfartal. Pe gwahanai’r pâr wedyn, rhennid popeth a feddent yn ddau hanner. Y wraig a rannai a’r gŵr a ddewisai, felly roedd gan y wraig bob rheswm i rannu’n deg, ac ni allai’r gŵr gwyno. Yna âi’r gyfraith drwy’r aelwyd, fesul eitem:",
-   "## Gwraig a gafodd gam",
    "Pe bai gŵr yn anffyddlon, talai’r gyfraith i’w wraig am y cywilydd: chweugain y tro cyntaf, punt yr ail dro, a’r trydydd tro gallai ei adael a chymryd y cyfan a oedd yn eiddo iddi. Gallai hyd yn oed daro’r wraig arall heb dalu amdano. Ei hwynebwerth oedd enw’r tâl a roddai’r gŵr iddi, pris y cywilydd i’w hanrhydedd.[[cite:law-wade-women]]",
-   "## Yn Rhydd i Adael",
    "Gallai gwraig hefyd adael ei gŵr am dri achos heb golli ceiniog o’i hagweddi: pe bai’n wahanglwyfus, pe bai ei anadl yn drewi, neu pe na allai gydorwedd â hi fel gŵr. A thri pheth na ellid byth eu dwyn oddi ar wraig, hyd yn oed pe gyrrid hi ymaith am ei bai ei hun: ei chowyll, rhodd y bore; ei hargyfrau, y da a ddaeth gyda hi; a’r wynebwerth a delid iddi pan gydorweddai ei gŵr â gwraig arall.[[cite:law-wade-women]] Mewn oes pan oedd y rhan fwyaf o fenywod Ewrop yn eiddo i’w gwŷr yn y gyfraith, daliai menywod Cymru eiddo eu hunain.",
   ]),
 
