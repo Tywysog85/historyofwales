@@ -251,6 +251,8 @@ LONG["carreg-lwyd-and-the-stone-rows-of-carno"] = _page([
      "-> town-newtown.html | Y Drenewydd"),
     ("-> story-stones.html | The Standing Stones of Wales",
      "-> story-stones.html | Meini Hirion Cymru"),
+    ("-> place-carno-cross-and-the-church-of-st-john.html | The Wheel-Cross Stone and St John’s Church, Carno",
+     "-> place-carno-cross-and-the-church-of-st-john.html | Carreg y Groes Olwyn ac Eglwys Sant Ioan, Carno"),
 ])
 
 PLACES = [

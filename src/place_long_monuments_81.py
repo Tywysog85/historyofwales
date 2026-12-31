@@ -322,6 +322,8 @@ LONG["standing-stones-of-llannon-llanedi-and-swansea"] = _page([
      "-> place-carn-llechart-and-pen-yr-alltwen.html | Carn Llechart a Phen-yr-Alltwen: Beddrodau uwchben Tawe"),
     ("-> story-stones.html | The Standing Stones of Wales",
      "-> story-stones.html | Meini Hirion Cymru"),
+    ("-> place-cilymaenllwyd-cross-pwll.html | The Cross-Marked Stone at Cilymaenllwyd, Pwll",
+     "-> place-cilymaenllwyd-cross-pwll.html | Y Garreg â Chroes yng Nghilymaenllwyd, y Pwll"),
 ])
 
 
