@@ -344,6 +344,8 @@ LONG["fish-stone-and-the-standing-stones-of-crickhowell"] = _page([
      "-> town-brecon.html | Aberhonddu"),
     ("-> story-stones.html | The Standing Stones of Wales",
      "-> story-stones.html | Meini Hirion Cymru"),
+    ("-> place-maen-llwyd-standing-stone-gadair-fawr.html | Maen Llwyd Standing Stone, Gadair Fawr",
+     "-> place-maen-llwyd-standing-stone-gadair-fawr.html | Maen Llwyd, Gadair Fawr"),
 ])
 
 PLACES = [

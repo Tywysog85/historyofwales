@@ -1510,6 +1510,7 @@ cy/lleoedd/carn-menyn-bluestones	7154	30	0	0	6	368	13	1	55	38
 cy/lleoedd/carn-wnda-llanwnda	6543	35	0	0	6	362	10	1	62	34
 cy/lleoedd/carndochan-castle	5500	32	0	0	10	275	10	1	60	17
 cy/lleoedd/carneddau-hengwm-and-the-circles-of-ardudwy	9054	36	0	0	6	418	11	1	47	54
+cy/lleoedd/carno-cross-and-the-church-of-st-john	9606	32	0	0	10	330	12	1	25	56
 cy/lleoedd/carreg-bica-and-the-standing-stones-of-neath-and-margam	8267	35	0	0	7	529	11	1	46	77
 cy/lleoedd/carreg-coetan-arthur-chambered-tomb	8824	31	0	0	6	382	12	1	51	42
 cy/lleoedd/carreg-lwyd-and-the-stone-rows-of-carno	9911	30	0	0	7	561	11	1	36	96
@@ -1562,6 +1563,7 @@ cy/lleoedd/churchyard-crosses-of-magor-undy-portskewett-and-penterry	11741	35	0	
 cy/lleoedd/cilgerran-castle	9856	33	0	0	10	558	9	1	69	65
 cy/lleoedd/cilmeri	7761	48	1	0	10	383	14	1	46	47
 cy/lleoedd/cilwhybert-motte	3915	22	0	0	10	252	10	1	45	22
+cy/lleoedd/cilymaenllwyd-cross-pwll	7949	32	1	0	10	239	12	1	22	35
 cy/lleoedd/claerwen	5606	26	0	0	7	373	10	1	47	47
 cy/lleoedd/clynnog	9318	34	0	0	7	477	15	1	39	74
 cy/lleoedd/clywedog	5739	32	0	0	7	312	13	1	54	28
@@ -1785,6 +1787,7 @@ cy/lleoedd/maen-beuno-and-the-standing-stones-of-mochnant	9323	32	0	0	7	409	11	1
 cy/lleoedd/maen-cattwg-and-the-cup-marked-stones-of-glamorgan	8088	31	0	0	6	455	10	1	42	68
 cy/lleoedd/maen-chwyf-and-the-stones-of-rhosybol	8014	36	0	0	6	515	10	1	54	71
 cy/lleoedd/maen-llia-standing-stone	6624	34	0	0	7	410	10	1	66	39
+cy/lleoedd/maen-llwyd-standing-stone-gadair-fawr	8681	31	0	0	7	311	12	1	25	50
 cy/lleoedd/maen-madoc-and-the-early-stones-of-defynnog-and-llanfrynach	11006	30	0	0	7	580	11	1	65	75
 cy/lleoedd/maen-serth-and-the-stone-rows-of-rhayader	9295	33	0	0	7	523	11	1	46	73
 cy/lleoedd/maen-y-bardd-and-the-stones-of-tal-y-fan	6962	34	0	0	6	358	11	1	49	41
@@ -2619,11 +2622,11 @@ cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8800	42	0	0	6	284	98	1	28	36
-cy/oesoedd/britons	7212	66	0	0	7	19	167	1	1	3
+cy/oesoedd/britons	7220	66	0	0	7	19	168	1	1	3
 cy/oesoedd/glyndwr	17407	112	0	0	9	565	121	1	46	79
 cy/oesoedd/industrial	14977	220	0	0	6	132	265	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
-cy/oesoedd/medieval	10746	118	0	0	10	9	314	1	1	1
+cy/oesoedd/medieval	10792	118	0	0	10	9	316	1	1	1
 cy/oesoedd/modern	14978	258	0	0	7	9	295	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
@@ -4441,11 +4444,11 @@ en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8981	42	0	0	6	292	98	1	29	37
-en/ages/britons	7681	66	0	0	7	19	167	1	1	3
+en/ages/britons	7695	66	0	0	7	19	168	1	1	3
 en/ages/glyndwr	18695	112	0	0	9	574	121	1	47	80
 en/ages/industrial	15210	220	0	0	6	132	265	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
-en/ages/medieval	11279	118	0	0	10	9	314	1	1	1
+en/ages/medieval	11324	118	0	0	10	9	316	1	1	1
 en/ages/modern	14893	258	0	0	7	9	295	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
@@ -7469,6 +7472,7 @@ en/places/carn-menyn-bluestones	7324	30	0	0	6	368	13	1	55	38
 en/places/carn-wnda-llanwnda	6603	35	0	0	6	362	10	1	62	34
 en/places/carndochan-castle	5681	32	0	0	10	275	10	1	60	17
 en/places/carneddau-hengwm-and-the-circles-of-ardudwy	9110	36	0	0	6	421	11	1	48	54
+en/places/carno-cross-and-the-church-of-st-john	10324	32	0	0	10	330	12	1	25	56
 en/places/carreg-bica-and-the-standing-stones-of-neath-and-margam	8523	35	0	0	7	529	11	1	46	77
 en/places/carreg-coetan-arthur-chambered-tomb	9085	31	0	0	6	382	12	1	51	42
 en/places/carreg-lwyd-and-the-stone-rows-of-carno	10202	30	0	0	7	561	11	1	36	96
@@ -7521,6 +7525,7 @@ en/places/churchyard-crosses-of-magor-undy-portskewett-and-penterry	11913	35	0	0
 en/places/cilgerran-castle	10644	33	0	0	10	558	9	1	69	65
 en/places/cilmeri	8480	48	1	0	10	383	14	1	46	47
 en/places/cilwhybert-motte	4080	22	0	0	10	252	10	1	45	22
+en/places/cilymaenllwyd-cross-pwll	8332	32	1	0	10	239	12	1	22	35
 en/places/claerwen	5734	26	0	0	7	373	10	1	47	47
 en/places/clynnog	9685	34	0	0	7	477	15	1	39	74
 en/places/clywedog	5876	32	0	0	7	312	13	1	54	28
@@ -7744,6 +7749,7 @@ en/places/maen-beuno-and-the-standing-stones-of-mochnant	10125	32	0	0	7	409	11	1
 en/places/maen-cattwg-and-the-cup-marked-stones-of-glamorgan	8029	31	0	0	6	455	10	1	42	68
 en/places/maen-chwyf-and-the-stones-of-rhosybol	8046	36	0	0	6	515	10	1	54	71
 en/places/maen-llia-standing-stone	6866	34	0	0	7	410	10	1	66	39
+en/places/maen-llwyd-standing-stone-gadair-fawr	8787	31	0	0	7	311	12	1	25	50
 en/places/maen-madoc-and-the-early-stones-of-defynnog-and-llanfrynach	11472	30	0	0	7	580	11	1	65	75
 en/places/maen-serth-and-the-stone-rows-of-rhayader	9719	33	0	0	7	523	11	1	46	73
 en/places/maen-y-bardd-and-the-stones-of-tal-y-fan	6997	34	0	0	6	358	11	1	49	41

@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-31", "The Carno Cross, Maen Llwyd and the Cilymaenllwyd Stone", "Croes Carno, y Maen Llwyd a Charreg Cilymaenllwyd",
+     "More Monuments of Wales: the wheel-cross stone in St John the Baptist’s Church at Carno, in the parish the Knights of St John held beside the Roman fort; Maen Llwyd, the Bronze Age grey stone high on Gadair Fawr in the Black Mountains, between the valleys of the Grwyne; and the cross-marked stone at the door of Cilymaenllwyd, the old house of the Rees family at Pwll by Llanelli.",
+     "Rhagor o Henebion Cymru: carreg y groes olwyn yn Eglwys Sant Ioan Fedyddiwr yng Ngharno, yn y plwyf a ddaliai Marchogion Sant Ioan wrth y gaer Rufeinig; y Maen Llwyd, maen o’r Oes Efydd yn uchel ar Gadair Fawr yn y Mynydd Du, rhwng cymoedd y Grwyne; a’r garreg â chroes wrth ddrws Cilymaenllwyd, hen dŷ teulu Rees yn y Pwll ger Llanelli.",
+     "place-maen-llwyd-standing-stone-gadair-fawr.html"),
     ("2026-12-31", "Mark Williams, Three Times Champion of the World", "Mark Williams, Pencampwr y Byd Deirgwaith",
      "Mark Williams’s page has grown: the boy from Cwm told once from start to finish, with quick facts, all 27 ranking titles year by year, his three 147s, his record win at fifty in Xi’an in 2025, and his 2026 English Open final at fifty-one.",
      "Mae tudalen Mark Williams wedi tyfu: y bachgen o Gwm o’r dechrau i’r diwedd, gyda ffeithiau cryno, pob un o’i 27 teitl rancio fesul blwyddyn, ei dri 147, ei fuddugoliaeth hanesyddol yn hanner cant yn Xi’an yn 2025, a ffeinal Agored Lloegr 2026 yn hanner cant ac un.",
