@@ -1,0 +1,25 @@
+"""FAQ for the first Welsh Mormons to sail for America (26 February): src/lr_welsh_mormons_1849.py."""
+FAQ = {
+    "story-welsh-mormons-1849.html": [
+        ("When did the first Welsh Mormons leave for America?",
+         "On Monday 26 February 1849, when 249 of them sailed from the Waterloo Dock at Liverpool on the Buena Vista. The people from the south had left Swansea on 14 February on the steamer Troubadour. Seventy-seven more followed in March on the Hartley.",
+         "Pryd yr aeth y Mormoniaid cyntaf o Gymru i America?",
+         "Ddydd Llun, 26 Chwefror 1849, pan hwyliodd 249 ohonynt o Ddoc Waterloo yn Lerpwl ar y Buena Vista. Roedd pobl y de wedi gadael Abertawe ar 14 Chwefror ar y llong ager Troubadour. Dilynodd saith deg a saith arall ym mis Mawrth ar yr Hartley."),
+        ("Who was Captain Dan Jones?",
+         "A miner’s son from Halkyn in Flintshire, born in 1810, who became a steamboat captain on the Mississippi. He joined the Mormons in 1843, led their mission in Wales from Merthyr Tydfil, and took the first Welsh company to Utah, where he died in 1862.",
+         "Pwy oedd Capten Dan Jones?",
+         "Mab i fwynwr o Helygain, Sir y Fflint, a aned yn 1810 ac a ddaeth yn gapten llong ager ar y Mississippi. Ymunodd â’r Mormoniaid yn 1843, arweiniodd eu cenhadaeth yng Nghymru o Ferthyr Tudful, ac aeth â’r cwmni cyntaf o Gymry i Utah, lle bu farw yn 1862."),
+        ("How many of the Welsh Mormons died on the journey in 1849?",
+         "Cholera killed forty-four of the 249 who sailed on the Buena Vista. With those from the Hartley, at least sixty-seven of the Welsh died between New Orleans and Council Bluffs.",
+         "Faint o Formoniaid Cymru a fu farw ar y daith yn 1849?",
+         "Lladdodd y colera bedwar a deugain o’r 249 a hwyliodd ar y Buena Vista. Gyda’r rhai o’r Hartley, bu farw o leiaf chwe deg a saith o’r Cymry rhwng New Orleans a Council Bluffs."),
+        ("Did the Welsh start the Mormon Tabernacle Choir?",
+         "Yes, they were the heart of it. John Parry, a stonemason from Trelawnyd in Flintshire, crossed the plains with the Welsh singers in 1849. Brigham Young asked him to form a choir with them, and he led it until 1854. Evan Stephens of Pencader conducted it from 1890.",
+         "Ai’r Cymry a gychwynnodd Gôr Tabernacl y Mormoniaid?",
+         "Ie, hwy oedd ei galon. Croesodd John Parry, saer maen o Drelawnyd yn Sir y Fflint, y gwastadeddau gyda’r cantorion o Gymru yn 1849. Gofynnodd Brigham Young iddo ffurfio côr â hwy, ac arweiniodd ef hyd 1854. Evan Stephens o Bencader a’i harweiniai o 1890."),
+        ("What was Prophwyd y Jubili?",
+         "The monthly paper of the Welsh Mormons, first printed in July 1846 at Rhydybont, near Llanybydder, on the press of Dan Jones’s brother John. It was the first periodical that their church had in any language but English. In 1849 its name became Udgorn Seion.",
+         "Beth oedd Prophwyd y Jubili?",
+         "Papur misol Mormoniaid Cymru, a argraffwyd gyntaf yng Ngorffennaf 1846 yn Rhydybont, ger Llanybydder, ar wasg John, brawd Dan Jones. Hwn oedd cyfnodolyn cyntaf eu heglwys mewn unrhyw iaith heblaw’r Saesneg. Yn 1849 daeth yn Udgorn Seion."),
+    ],
+}

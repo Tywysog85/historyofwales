@@ -468,6 +468,7 @@ LONG["bardd-y-brenin"] = dict(
         "The penillion, he wrote, had come down by oral tradition from time immemorial, and were still the poetry of the hearth among the people of Wales. Young men and women would meet and sit around the harp, singing stanzas in turn, old and new, often making verses on the spot, like the improvisers of Italy, each singer answering the last. They might dance, sing and make merry, he said, not by the hour but by the day and the week. He printed the stanzas in Welsh with English versions beside them, among them the song in praise of the maidens of Meirionnydd, his own county, with the English of William Vaughan of Corsygedol.[[cite:pv-bardd-relicks]]",
         "## His legacy",
         "Bardd y Brenin died on 18 April 1824 and was buried in St Marylebone cemetery. Thanks to him, over two hundred Welsh airs that might have been lost were saved in print, and the old penillion were gathered into a book for the first time.[[cite:pv-bardd-dwb]]",
+    "-> story-deck-the-halls-nos-galan.html | Deck the Halls and the tune Nos Galan",
     ],
     cy=[
         "Telynor o Landderfel oedd Edward Jones, Bardd y Brenin, a ddaeth yn delynor i Dywysog Cymru ac yn gasglwr mawr cerddoriaeth ei genedl. Achubodd ei dair cyfrol o’r Musical and Poetical Relicks of the Welsh Bards dros ddau gant o hen alawon Cymreig i’r byd, ac ef oedd y cyntaf i argraffu’r hen benillion.[[cite:pv-bardd-dwb,g61-ycba-relicks]]",
@@ -503,6 +504,7 @@ LONG["bardd-y-brenin"] = dict(
         "Daeth y penillion, meddai, i lawr drwy draddodiad llafar er cyn cof, ac roeddent o hyd yn farddoniaeth yr aelwyd ymhlith pobl Cymru. Deuai bechgyn a merched ynghyd ac eistedd o gylch y delyn, gan ganu penillion bob yn ail, hen a newydd, gan lunio penillion yn y fan a’r lle yn aml, fel byrfyfyrwyr yr Eidal, a phob canwr yn ateb yr olaf. Gallent ddawnsio, canu a llawenhau, meddai, nid fesul awr ond fesul diwrnod ac wythnos. Argraffodd y penillion yn Gymraeg gyda fersiynau Saesneg wrth eu hochr, yn eu plith y gân i ganmol morwynion Meirionnydd, ei sir ei hun, gyda Saesneg William Vaughan o Gorsygedol.[[cite:pv-bardd-relicks]]",
         "## Ei gymynrodd",
         "Bu farw Bardd y Brenin ar 18 Ebrill 1824 a’i gladdu ym mynwent St Marylebone. Diolch iddo ef, achubwyd mewn print dros ddau gant o alawon Cymreig a allasai fod wedi eu colli, a chasglwyd yr hen benillion i lyfr am y tro cyntaf.[[cite:pv-bardd-dwb]]",
+    "-> story-deck-the-halls-nos-galan.html | Deck the Halls a’r alaw Nos Galan",
     ],
     figs={"bard": ("The Bard MET DP860141.jpg", "Samuel Middiman and John Hall after Philip James de Loutherbourg", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
                    "The Bard, the frontispiece de Loutherbourg designed for the Relicks of 1784 (Metropolitan Museum of Art)",

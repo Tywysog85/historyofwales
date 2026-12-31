@@ -40,7 +40,7 @@ _MU = "https://curation.cs.manchester.ac.uk/digital60/www.digital60.org/birth/ho
 FIGS = {
     "jcs-window": fig("Window - Lancaster Dropping Window.jpg", "Royal Air Force official photographer", PD,
         "A Lancaster dropping ‘Window’ in March 1945. The strips of foil make the pale cloud on the left",
-        "Lancaster yn gollwng ‘Window’ ym mis Mawrth 1945. Y stribedi ffoil yw’r cwmwl golau ar y chwith", 500, 281),
+        "Lancaster yn gollwng ‘Window’ ym mis Mawrth 1945. Y stribedi ffoil yw’r cwmwl golau ar y chwith", 960, 539),
     "jcs-newnham": fig("Newnham College - geograph.org.uk - 4055311.jpg", "N Chadwick", SA2,
         "The Principal’s Lodge at Newnham College, Cambridge, photographed in 2014. Joan Strothers came to the college from Swansea in 1934",
         "Llety’r Brifathrawes yng Ngholeg Newnham, Caergrawnt, tynnwyd yn 2014. Daeth Joan Strothers i’r coleg o Abertawe yn 1934", 500, 336),

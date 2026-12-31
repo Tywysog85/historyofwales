@@ -1402,6 +1402,7 @@ LONG["town-aberdare"] = dict(rich=True, en=[
     "-> story-cardiff-last-trolleybus-1970.html | Cardiff’s last trolleybus, 1970",
     "-> story-maria-leijerstam-south-pole.html | Maria Leijerstam, first to cycle to the South Pole",
     "-> story-leslie-hardman-belsen.html | Leslie Hardman of Glynneath, the first Jewish chaplain at Belsen",
+    "-> story-lower-duffryn-colliery-explosion-1858.html | The Lower Duffryn Colliery explosion, 1858",
 ], cy=[
     "Tyfodd Aberdâr, lle mae’r Dâr yn cwrdd â’r Cynon, ar haearn a glo yn dref o gorau, capeli a phapurau newydd Cymraeg. Cyfarfu’r Eisteddfod Genedlaethol gyntaf yn y gyfres fodern yma yn 1861.[[cite:g08-cvhs-chron,in-1819-museum]]",
     "|| Enw wedi’i gofnodi | Aberdar 1203, Aberdaar 1349, Aberdayer 1536–39, Aberdare 1578[[cite:pn-morgan-aberdar]]",
@@ -1455,6 +1456,7 @@ LONG["town-aberdare"] = dict(rich=True, en=[
     "-> story-cardiff-last-trolleybus-1970.html | Bws troli olaf Caerdydd, 1970",
     "-> story-maria-leijerstam-south-pole.html | Maria Leijerstam, y gyntaf i seiclo i Begwn y De",
     "-> story-leslie-hardman-belsen.html | Leslie Hardman o Lyn-nedd, y caplan Iddewig cyntaf yn Belsen",
+    "-> story-lower-duffryn-colliery-explosion-1858.html | Tanchwa Glofa Lower Duffryn, 1858",
 ])
 
 LONG["town-tonypandy"] = dict(rich=True, en=[
@@ -1640,6 +1642,7 @@ LONG["town-mountain-ash"] = dict(rich=True, en=[
     "## Elaine Morgan",
     "The writer and evolutionary theorist Elaine Morgan made her home in Mountain Ash, and in March 2022 a statue of her was unveiled in the town, the second raised by Monumental Welsh Women.[[cite:g08-bbc-elainemorgan,g08-guardian-mww,pm-emor-dwb]]",
     "-> story-leighton-rees-darts-champion.html | Leighton Rees, the first darts champion of the world",
+    "-> story-lower-duffryn-colliery-explosion-1858.html | The Lower Duffryn Colliery explosion, 1858",
 ], cy=[
     "Tyfodd Aberpennar, wrth aber y Pennar yng nghwm Cynon, yn hen blwyf Llanwynno, plwyf Guto Nyth Brân, rhedwr mawr Cymru’r ddeunawfed ganrif. Bob Nos Galan mae ras ffordd Nos Galan yn dal i dynnu tyrfaoedd mawr.[[cite:g08-cvhs-ma,g09-dwb-guto]]",
     "|| Bwrdd Iechyd Lleol | 1867[[cite:g08-cvhs-ma]]",
@@ -1657,6 +1660,7 @@ LONG["town-mountain-ash"] = dict(rich=True, en=[
     "## Elaine Morgan",
     "Gwnaeth yr awdur a’r ddamcaniaethwraig esblygiad Elaine Morgan ei chartref yn Aberpennar, ac ym mis Mawrth 2022 dadorchuddiwyd cerflun ohoni yn y dref, yr ail a godwyd gan Monumental Welsh Women.[[cite:g08-bbc-elainemorgan,g08-guardian-mww,pm-emor-dwb]]",
     "-> story-leighton-rees-darts-champion.html | Leighton Rees, pencampwr dartiau cyntaf y byd",
+    "-> story-lower-duffryn-colliery-explosion-1858.html | Tanchwa Glofa Lower Duffryn, 1858",
 ])
 
 LONG["town-ferndale"] = dict(rich=True, en=[
@@ -1837,6 +1841,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "-> story-david-jason-welsh-mother.html | David Jason’s mother from Merthyr",
     "-> story-mary-quant-welsh-parents.html | Mary Quant, daughter of Kidwelly and Merthyr",
     "-> story-megan-watts-hughes.html | Megan Watts Hughes, who drew with her voice",
+    "-> story-welsh-mormons-1849.html | The Welsh Mormons who sailed for America in 1849",
 ], cy=[
     "Mae Merthyr Tudful yn cymryd ei henw oddi wrth Tudful, merch y Brenin Brychan. Gwnaeth ei phedwar gwaith haearn mawr hi’n dref fwyaf Cymru rhwng 1800 a 1860, a daeth Dowlais yn waith haearn mwyaf y byd.[[cite:g09-morgan-placenames,g09-mw-rhydycar,cadw-dowlais]]",
     "|| Gwaith Haearn Dowlais | 1759[[cite:mr-ggat]]",
@@ -1859,6 +1864,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "-> story-david-jason-welsh-mother.html | Mam David Jason o Ferthyr",
     "-> story-mary-quant-welsh-parents.html | Mary Quant, merch Cydweli a Merthyr",
     "-> story-megan-watts-hughes.html | Megan Watts Hughes, a dynnai luniau â’i llais",
+    "-> story-welsh-mormons-1849.html | Mormoniaid Cymru a hwyliodd i America yn 1849",
 ])
 
 LONG["town-aberfan"] = dict(rich=True, en=[
@@ -2827,6 +2833,7 @@ LONG["town-newport"] = dict(rich=True, en=[
     "The Alexandra Dock opened on 13 April 1875 before 40,000 people; Newport then ranked fourth in the kingdom for coastal coal exports, and by the time the South Dock was completed in December 1892 it had risen to third. The Transporter Bridge, the finest and largest of its kind in Great Britain, opened on 12 September 1906.[[cite:g09-newportpast-docks,g09-cadw-transporter]]",
     "## People of Newport",
     "John Frost, leader of the Chartists of Gwent, was born in Newport, where his father kept the Royal Oak Inn. The poet W. H. Davies was born at Pillgwenlly in 1871 and wrote The Autobiography of a Super-Tramp.[[cite:pi-frost-dwb,pm-whd-dwb]]",
+    "-> story-horace-lyne-newport.html | Horace Lyne of Newport, President for 41 years",
 ], cy=[
     "Mae Casnewydd, y castell newydd ar Wysg, yn ymddangos fel Novo Burgo, y fwrdeistref newydd, mewn siarter o 1132, a daeth ei chastell yn ganolfan i’r arglwyddiaeth a grëwyd o gantref Gwynllŵg. Rhoddodd Hugh, Iarll Stafford, ei siarter gyntaf i’r dref yn 1385, ac yn 2002 fe’i gwnaed yn ddinas.[[cite:g09-trett-newport,g09-bbc-stasaph]]",
     "|| Siarter gyntaf | 1385[[cite:g09-trett-newport]]",
@@ -2840,6 +2847,7 @@ LONG["town-newport"] = dict(rich=True, en=[
     "Agorodd Doc Alexandra ar 13 Ebrill 1875 o flaen 40,000 o bobl; Casnewydd wedyn oedd y pedwerydd porthladd yn y deyrnas am allforio glo ar hyd yr arfordir, ac erbyn cwblhau’r Doc De ym mis Rhagfyr 1892 roedd wedi codi i’r trydydd. Agorodd y Bont Gludo, yr orau a’r fwyaf o’i bath ym Mhrydain Fawr, ar 12 Medi 1906.[[cite:g09-newportpast-docks,g09-cadw-transporter]]",
     "## Pobl Casnewydd",
     "Ganed John Frost, arweinydd Siartwyr Gwent, yng Nghasnewydd, lle cadwai ei dad dafarn y Royal Oak. Ganed y bardd W. H. Davies ym Mhillgwenlli yn 1871 ac ysgrifennodd The Autobiography of a Super-Tramp.[[cite:pi-frost-dwb,pm-whd-dwb]]",
+    "-> story-horace-lyne-newport.html | Horace Lyne o Gasnewydd, Llywydd am 41 mlynedd",
 ])
 
 LONG["town-llanfaches"] = dict(rich=True, en=[

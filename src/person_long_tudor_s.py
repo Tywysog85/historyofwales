@@ -482,6 +482,7 @@ LONG["talhaiarn"] = dict(
         "## How He Is Remembered",
         "Talhaiarn is remembered as the poet of the Harp, who carried the name of one of the first poets of Britain into the age of iron and glass. He built for Paxton and the Rothschilds, and he wrote for the harpists and pianists who were giving Wales its songs.[[cite:d8a-th-dwb,g84-dwb-talhaiarn]]",
         "His songs lived on in the three volumes of his Gwaith, in the albums of Welsh melodies, and on the ballad sheets, where ‘Molawd Cymru’ went out to the tune of the Men of Harlech.[[cite:d8a-th-dwb,ha-talhaiarn]] Wherever Wales was praised as the land of song, Talhaiarn’s words were part of the praise.",
+    "-> story-deck-the-halls-nos-galan.html | Deck the Halls and the tune Nos Galan",
     ],
     cy=[
         "Adeiladwr a bardd oedd John Jones, a gymerodd yr enw barddol Talhaiarn. Fel pensaer helpodd i godi’r Plas Grisial yn Llundain a phlasau mawr yn Lloegr ac yn Ffrainc. Fel bardd ysgrifennodd y geiriau Cymraeg i lawer o’r alawon mwyaf annwyl yng Nghymru, caneuon a argraffwyd yn albymau mawr yr alawon Cymreig ac ar daflenni baledi, ac ar y caneuon hynny ac ar ei ganu ysgafn, ffraeth y gorffwys ei enwogrwydd yn bennaf.[[cite:d8a-th-dwb,ha-talhaiarn]]",
@@ -542,6 +543,7 @@ LONG["talhaiarn"] = dict(
         "## Sut y Cofir Ef",
         "Cofir Talhaiarn fel bardd yr Harp, a gariodd enw un o feirdd cyntaf Prydain i oes yr haearn a’r gwydr. Adeiladodd i Paxton a’r Rothschildiaid, ac ysgrifennodd i’r telynorion a’r pianyddion a oedd yn rhoi i Gymru ei chaneuon.[[cite:d8a-th-dwb,g84-dwb-talhaiarn]]",
         "Bu fyw ei ganeuon yn nhair cyfrol ei Waith, yn albymau’r alawon Cymreig, ac ar y taflenni baledi, lle’r âi ‘Molawd Cymru’ allan ar alaw Gwŷr Harlech.[[cite:d8a-th-dwb,ha-talhaiarn]] Lle bynnag y molid Cymru fel gwlad y gân, roedd geiriau Talhaiarn yn rhan o’r mawl.",
+    "-> story-deck-the-halls-nos-galan.html | Deck the Halls a’r alaw Nos Galan",
     ],
 )
 
