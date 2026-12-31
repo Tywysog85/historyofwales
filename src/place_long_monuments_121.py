@@ -321,6 +321,8 @@ LONG["st-meiligs-cross-and-the-crosses-of-llowes-cwmdu-and-partrishow"] = _page(
      "-> story-inscribed.html | Meini Arysgrifedig Cynnar Cymru"),
     ("-> place-maen-madoc-and-the-early-stones-of-defynnog-and-llanfrynach.html | Maen Madoc and the Early Stones of Defynnog and Llanfrynach",
      "-> place-maen-madoc-and-the-early-stones-of-defynnog-and-llanfrynach.html | Maen Madog a Cherrig Cynnar Defynnog a Llanfrynach"),
+    ("-> place-maen-llwyd-standing-stone-gadair-fawr.html | Maen Llwyd Standing Stone, Gadair Fawr",
+     "-> place-maen-llwyd-standing-stone-gadair-fawr.html | Maen Llwyd, Gadair Fawr"),
 ])
 
 PLACES = [

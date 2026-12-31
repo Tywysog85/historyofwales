@@ -440,6 +440,8 @@ LONG["stones-of-mynydd-llangyndeyrn"] = _page([
      "-> town-carmarthen.html | Caerfyrddin"),
     ("-> story-great-stone-tombs-of-wales.html | The Great Stone Tombs of Wales",
      "-> story-great-stone-tombs-of-wales.html | Beddau Mawr Carreg Cymru"),
+    ("-> place-cilymaenllwyd-cross-pwll.html | The Cross-Marked Stone at Cilymaenllwyd, Pwll",
+     "-> place-cilymaenllwyd-cross-pwll.html | Y Garreg â Chroes yng Nghilymaenllwyd, y Pwll"),
 ])
 
 
