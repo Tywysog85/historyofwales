@@ -1473,10 +1473,18 @@ T34 = {"place-harlech.html": "Harlech Castle History: Owain Glyndŵr’s Court a
        "town-brymbo.html": "Brymbo: History and Name of the Iron and Steel Village",
        "town-cwmgwili.html": "Cwmgwili: History and Name of the Colliers’ Village",
        "town-risca.html": "Risca (Rhisga): History and Name of the Town Below Twmbarlwm",
-       "town-abertillery.html": "Abertillery (Abertyleri): History and Name of the Ebbw Fach Town"}
+       "town-abertillery.html": "Abertillery (Abertyleri): History and Name of the Ebbw Fach Town",
+       "town-newbridge.html": "Newbridge (Trecelyn): History and Name of the Celynen Town",
+       "town-abersychan.html": "Abersychan: History and Name of the British Ironworks Town",
+       "town-nantyglo.html": "Nantyglo (Nant-y-glo): History and Name of the Iron Village",
+       "town-blaina.html": "Blaina (Blaenau): History and Name of the Upper Ebbw Fach Town"}
 T.update(T34)
 D.update({"town-risca.html": "Risca in the Ebbw valley: Twmbarlwm, the church on a Roman site, the canal of 1797, the Chartists of 1839, the Black Vein explosion of 1860 and Welsh chapels.",
-          "town-abertillery.html": "Abertillery, where the Tyleri meets the Ebbw Fach: the name, Edmund Jones and Blaenau Gwent chapel, tinplate in 1846, Cwmtillery coal and the war memorial."})
+          "town-abertillery.html": "Abertillery, where the Tyleri meets the Ebbw Fach: the name, Edmund Jones and Blaenau Gwent chapel, tinplate in 1846, Cwmtillery coal and the war memorial.",
+          "town-newbridge.html": "Newbridge (Trecelyn) in the Ebbw valley: the new bridge and the holly, Beulah chapel, Hall’s tramroad, the Chartists of 1839, the Celynen pits and the Memo.",
+          "town-abersychan.html": "Abersychan on the Afon Lwyd: the dry stream that named it, Forge Row, the British Ironworks of 1827, Noddfa chapel, Llanerch 1890 and Roy Jenkins.",
+          "town-nantyglo.html": "Nantyglo, the coal brook: the Bailey ironworks, the Round Towers, Hermon and Salem chapels, Zephaniah Williams and the Chartists of 1839, and Coalbrook Vale.",
+          "town-blaina.html": "Blaina, the uplands: Ty Gronw, St Peter’s, the Blaina and Cwm Celyn ironworks, Salem and Nefydd, Berea and Mostyn Thomas, and the Griffin pits."})
 
 # 14 Dec (Ifan 12 Dec: "all the searched pages get good titles"): visited/searched pages 9–12 Dec with plain titles
 T35 = {"event-aberfans-money-returned.html": "Aberfan’s Money Returned, 1997: The £150,000 Paid Back",
@@ -6142,6 +6150,10 @@ TCSWR = {"battle-aber-tywi.html": "Aber Tywi, 1044: Gruffudd ap Llywelyn yn enni
         "town-aberaeron.html": "Hanes Aberaeron: tref gynlluniedig a’i harbwr Sioraidd",
         "town-abercarn.html": "Hanes Abercarn: haearn, glo a’r Eglwys Gymraeg",
         "town-abertillery.html": "Hanes Abertyleri: aber y Tyleri, glo Cwmtyleri a Blaenau Gwent",
+        "town-newbridge.html": "Hanes Trecelyn: y bont newydd, capel Beulah a glofeydd Celynen",
+        "town-abersychan.html": "Hanes Abersychan: Gwaith Haearn y British, Noddfa a Llanerch",
+        "town-nantyglo.html": "Hanes Nant-y-glo: haearn y Baileys, y Tyrau Crwn a’r Siartwyr",
+        "town-blaina.html": "Hanes Blaenau: Tŷ Gronw, gwaith haearn Cwm Celyn, Salem a Nefydd",
         "town-abercynon.html": "Hanes Abercynon: taith reilffordd ager gyntaf y byd",
         "town-aberdulais.html": "Hanes Aberdulais: y rhaeadr a yrrodd waith copr a thunplat",
         "town-aberdyfi.html": "Hanes Aberdyfi: senedd Llywelyn Fawr yn 1216",
@@ -6570,3 +6582,15 @@ DCKJGP = {"person-ken-jones-rugby.html": "Asgellwr Blaenafon a enillodd 44 cap, 
 assert all(len(v) <= 65 for v in list(TKJGP.values()) + list(TCKJGP.values()))
 assert all(len(v) <= 160 for v in list(DKJGP.values()) + list(DCKJGP.values()))
 T.update(TKJGP); TC.update(TCKJGP); D.update(DKJGP); DC.update(DCKJGP)
+# Clive Rowlands and David Watkins, new sport pages (31 December 2026)
+TCRDW = {"person-clive-rowlands.html": "Clive Rowlands: Wales Captain, Grand Slam Coach and Lions Manager",
+         "person-david-watkins-rugby.html": "David Watkins of Blaina: Lions Captain and Salford Record-Breaker"}
+TCCRDW = {"person-clive-rowlands.html": "Clive Rowlands: Capten Cymru, Hyfforddwr y Gamp Lawn a’r Llewod",
+          "person-david-watkins-rugby.html": "David Watkins o Flaenau: capten y Llewod a recordiau Salford"}
+DCRDW = {"person-clive-rowlands.html": "Clive Rowlands of Upper Cwmtwrch captained Wales in all 14 Tests, won the 111 line-out match, coached the 1971 Grand Slam and managed the 1987 and 1989 teams.",
+         "person-david-watkins-rugby.html": "The Blaina outside-half who won 21 Wales caps, captained the 1966 Lions against New Zealand and kicked a world record 221 goals for Salford."}
+DCCRDW = {"person-clive-rowlands.html": "Bu Clive Rowlands o Gwmtwrch Uchaf yn gapten ym mhob un o’i 14 gêm brawf, hyfforddodd Gamp Lawn 1971 a rheoli Cymru yn 1987 a’r Llewod yn 1989.",
+          "person-david-watkins-rugby.html": "Maswr Blaenau a enillodd 21 cap, a fu’n gapten y Llewod yn erbyn Seland Newydd yn 1966 ac a giciodd record byd o 221 gôl i Salford."}
+assert all(len(v) <= 65 for v in list(TCRDW.values()) + list(TCCRDW.values()))
+assert all(len(v) <= 160 for v in list(DCRDW.values()) + list(DCCRDW.values()))
+T.update(TCRDW); TC.update(TCCRDW); D.update(DCRDW); DC.update(DCCRDW)
