@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Questions and answers for Newbridge and Abersychan, in English and Cymraeg (batch t1231a, 31 Dec 2026)."""
+
+FAQ = {
+    "town-newbridge.html": [
+        ("What does the name Newbridge mean, and why is it Trecelyn in Cymraeg?",
+         "Newbridge is the new bridge over the Ebbw; T. Morgan wrote in 1887 that it was a translation of the Welsh name Pontnewydd. The Cymraeg name Trecelyn is tref and celyn, holly; Caerphilly County Borough Council explains that it grew up with the houses for the workers of the two Celynen pits, named after the Nant Celyn stream. An older Welsh form, ‘y Bontnewydd’, is found in 1839.",
+         "Beth yw ystyr yr enw Newbridge, a pham mai Trecelyn yw’r enw Cymraeg?",
+         "Newbridge yw’r bont newydd dros Ebwy; ysgrifennodd T. Morgan yn 1887 mai cyfieithiad o’r enw Cymraeg Pontnewydd ydoedd. Trecelyn yw tref a celyn; mae Cyngor Bwrdeistref Sirol Caerffili yn esbonio iddo dyfu gyda’r tai i weithwyr dau bwll Celynen, a enwyd ar ôl nant Celyn. Ceir ffurf Gymraeg hŷn, ‘y Bontnewydd’, yn 1839."),
+        ("When were the Celynen collieries sunk and when did they close?",
+         "The first pit at Celynen was begun in the 1870s by the Newport Abercarn Black Vein Steam Coal Company, and its first coal was raised on 16 August 1876. Celynen North was sunk from 1913 and first produced coal in 1916. Celynen South closed in November 1985, and Celynen North’s coal went underground to Oakdale, which closed in 1989.",
+         "Pryd y suddwyd glofeydd Celynen a phryd y caewyd hwy?",
+         "Dechreuwyd y pwll cyntaf yng Nghelynen yn yr 1870au gan y Newport Abercarn Black Vein Steam Coal Company, a chodwyd ei glo cyntaf ar 16 Awst 1876. Suddwyd Celynen North o 1913 a chynhyrchodd ei glo cyntaf yn 1916. Caeodd Celynen South ym mis Tachwedd 1985, ac âi glo Celynen North dan ddaear i Oakdale, a gaeodd yn 1989."),
+        ("What is the Memo in Newbridge?",
+         "The Memo is the Celynen Collieries Workmen’s Memorial Hall, dated 1924 and opened on 14 March 1925, beside the Workmen’s Institute of 1907. It has a dance hall below and a cinema and theatre above, and Cadw lists it at grade II* for an auditorium among the best of any workmen’s hall in Wales.",
+         "Beth yw’r Memo yn Nhrecelyn?",
+         "Y Memo yw Neuadd Goffa Gweithwyr Glofeydd Celynen, â’r dyddiad 1924 arni, a agorwyd ar 14 Mawrth 1925, wrth ymyl Sefydliad y Gweithwyr o 1907. Mae neuadd ddawns oddi tani a sinema a theatr uwch ei phen, ac mae Cadw’n ei rhestru ar radd II* am awditoriwm ymhlith y gorau o unrhyw neuadd gweithwyr yng Nghymru."),
+        ("Which famous people come from Newbridge?",
+         "Joe Calzaghe, unbeaten in 46 professional fights, learnt to box in Newbridge from his father Enzo, who also trained Gavin Rees of Newbridge to a world title in 2007. John Dawes, captain of the 1971 Lions, began his rugby with Newbridge, and Sir Terry Matthews went to school in the town.",
+         "Pa bobl enwog sy’n dod o Drecelyn?",
+         "Dysgodd Joe Calzaghe, diguro mewn 46 gornest broffesiynol, focsio yn Nhrecelyn gan ei dad Enzo, a hyfforddodd hefyd Gavin Rees o Drecelyn i deitl byd yn 2007. Dechreuodd John Dawes, capten Llewod 1971, ei rygbi gyda Threcelyn, ac aeth Syr Terry Matthews i’r ysgol yn y dref."),
+    ],
+    "town-abersychan.html": [
+        ("What does the name Abersychan mean?",
+         "Abersychan means the mouth of the Sychan, the little stream that joins the Afon Lwyd at the town. T. Morgan explained in 1887 that Sychan is made of sych, ‘dry’, and an, ‘a brook’: a stream whose bed dries in summer.",
+         "Beth yw ystyr yr enw Abersychan?",
+         "Ystyr Abersychan yw aber y Sychan, y nant fach sy’n ymuno ag Afon Lwyd yn y dref. Esboniodd T. Morgan yn 1887 mai sych ac an, ‘nant’, yw Sychan: ffrwd y mae ei gwely’n sychu yn yr haf."),
+        ("What was the British Ironworks at Abersychan?",
+         "The ironworks of the British Iron Company, formed in 1824. Building began in 1826 and the first iron was made in 1827 in six blast furnaces, with buildings designed by Decimus Burton. The Ebbw Vale Company bought it in 1852, it made its last iron in 1881 and closed by 1883. Its office and foundry quadrangle is listed at grade II*.",
+         "Beth oedd Gwaith Haearn y British yn Abersychan?",
+         "Gwaith haearn y British Iron Company, a ffurfiwyd yn 1824. Dechreuwyd codi yn 1826 a gwnaed yr haearn cyntaf yn 1827 mewn chwe ffwrnais chwyth, ac adeiladau gan Decimus Burton. Prynodd Cwmni Glynebwy ef yn 1852, gwnaeth ei haearn olaf yn 1881 ac roedd wedi cau erbyn 1883. Mae cwadrangl ei swyddfa a’i ffowndri wedi’i restru ar radd II*."),
+        ("Did the people of Abersychan speak Cymraeg?",
+         "Many did. In 1840 G. S. Kenrick counted 8,821 Cymry in the parish of Trevethin, 51 per cent of its people. Noddfa, the Welsh Baptist chapel on Church Road, was built in 1846, and Cymraeg was still spoken in the district until the First World War.",
+         "Oedd pobl Abersychan yn siarad Cymraeg?",
+         "Oedd, llawer ohonynt. Yn 1840 cyfrifodd G. S. Kenrick 8,821 o Gymry ym mhlwyf Trefddyn, 51 y cant o’i bobl. Codwyd Noddfa, capel y Bedyddwyr Cymraeg ar Church Road, yn 1846, a siaredid Cymraeg yn yr ardal hyd y Rhyfel Byd Cyntaf."),
+        ("What happened at Llanerch Colliery in 1890?",
+         "On 6 February 1890 an explosion at the Llanerch Colliery, Abersychan, killed 176 men and boys. In July 1890 the Home Secretary refused requests in the House of Commons to publish the inquest notes, to prosecute the manager and firemen, or to hold a special inquiry.",
+         "Beth ddigwyddodd yng Nglofa Llanerch yn 1890?",
+         "Ar 6 Chwefror 1890 lladdodd ffrwydrad yng Nglofa Llanerch, Abersychan, 176 o ddynion a bechgyn. Ym mis Gorffennaf 1890 gwrthododd yr Ysgrifennydd Cartref geisiadau yn Nhŷ’r Cyffredin i gyhoeddi nodiadau’r cwest, i erlyn y rheolwr a’r taniwyr, neu i gynnal ymchwiliad arbennig."),
+    ],
+}
