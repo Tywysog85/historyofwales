@@ -170,7 +170,7 @@ ADD = {
  "Caerphilly": [
   T("Rhymney", "Rhymni", "named after the river Rhymni", "ar ôl afon Rhymni",
     "A town of iron and coal at the head of its valley. The poet Idris Davies was born here in 1905, and his lines became the song The Bells of Rhymney.",
-    "Tref haearn a glo ar ben ei chwm. Ganwyd y bardd Idris Davies yma yn 1905, a daeth ei linellau’n gân The Bells of Rhymney.", ["person-idris-davies.html"], (51.7590, -3.2860)),
+    "Tref haearn a glo ar ben ei chwm. Ganwyd y bardd Idris Davies yma yn 1905, a daeth ei linellau’n gân The Bells of Rhymney.", ["person-idris-davies.html", "story-brinore-tramroad.html"], (51.7590, -3.2860)),
   T("Nelson", "Nelson", "named after the Nelson inn", "ar ôl tafarn y Nelson",
     "Llancaiach Fawr, the Tudor manor house where King Charles I came in 1645, stands by the village.",
     "Saif Llancaiach Fawr, y plasty Tuduraidd lle daeth y Brenin Siarl I yn 1645, ger y pentref.", [], (51.6530, -3.2860)),

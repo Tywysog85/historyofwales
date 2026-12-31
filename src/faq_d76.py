@@ -214,7 +214,7 @@ FAQ = {
          "Pam mae’r gerdd yn galw Llywelyn yn ŵyr i Fadog?",
          "Mab Iorwerth Drwyndwn, mab Owain Gwynedd, oedd Llywelyn, a Marged, merch Madog ap Maredudd, brenin olaf Powys gyfan. Felly mae’r bardd yn ei alw’n ‘wyr ywein’ ac yn ‘wyr madawc’: o ran gwaed perthynai i Wynedd ac i Bowys yr un pryd."),
         ("What was the poet’s belief about Aberffraw?",
-         "Long before he sang to Llywelyn, Prydydd y Moch held that Wales needed one strong lord and that the seat of that lord was Aberffraw, with a right over Wales from Anglesey to Monmouth. After 1230 Llywelyn took the style Prince of Aberffraw and Lord of Yr Wyddfa, and the poet’s claim was written into his title.",
+         "Long before he sang to Llywelyn, Prydydd y Moch held that Wales needed one strong lord and that the seat of that lord was Aberffraw, with a right over Wales from Anglesey to Monmouth. After 1230 Llywelyn took the style Prince of Aberffraw and Lord of Snowdon, and the poet’s claim was written into his title.",
          "Beth oedd cred y bardd am Aberffraw?",
          "Ymhell cyn canu i Lywelyn, credai Prydydd y Moch fod angen un arglwydd cryf ar Gymru ac mai Aberffraw oedd sedd yr arglwydd hwnnw, gyda hawl dros Gymru o Fôn i Fynwy. Wedi 1230 cymerodd Llywelyn y teitl Tywysog Aberffraw ac Arglwydd Eryri, ac ysgrifennwyd honiad y bardd yn ei deitl."),
         ("What were Llywelyn’s great victories?",

@@ -233,7 +233,7 @@ cy/brwydrau/nevern-castle-taken	4187	23	1	0	3	220	9	1	27	25
 cy/brwydrau/newport-castle-broken	4728	35	2	0	3	186	8	1	41	11
 cy/brwydrau/offas-raids	4161	19	1	0	3	179	6	1	25	18
 cy/brwydrau/owain-in-gorwennydd	4153	22	1	0	3	156	8	1	18	19
-cy/brwydrau/owain-lawgoch-on-guernsey	3113	21	1	0	3	123	8	1	22	11
+cy/brwydrau/owain-lawgoch-on-guernsey	4831	26	1	0	3	190	8	1	38	15
 cy/brwydrau/owain-takes-carmarthen	6001	33	0	0	3	275	8	1	46	25
 cy/brwydrau/owain-takes-harlech-and-aberystwyth	8582	33	1	0	3	517	10	1	70	58
 cy/brwydrau/owains-banner-at-caernarfon	8170	30	1	0	4	439	7	1	55	53
@@ -398,7 +398,7 @@ cy/digwyddiadau/bryn-celli-ddu	5493	38	0	0	5	212	15	1	40	17
 cy/digwyddiadau/bryn-terfel-in-cardiff	3298	24	0	0	2	187	12	1	26	20
 cy/digwyddiadau/builders-of-the-dolmens	6068	30	0	0	5	326	11	1	44	36
 cy/digwyddiadau/cadog-at-llancarfan	4112	27	0	0	4	210	10	1	25	26
-cy/digwyddiadau/cadwaladr	4436	23	0	0	4	213	11	1	21	29
+cy/digwyddiadau/cadwaladr	7309	25	0	0	4	340	13	1	37	44
 cy/digwyddiadau/cadwallon-defeats-northumbria	7878	32	0	0	5	539	13	1	62	71
 cy/digwyddiadau/caer-gybi	3821	24	0	0	3	177	11	1	16	26
 cy/digwyddiadau/caerwent-town-of-the-silures	3848	26	1	0	3	192	12	1	22	23
@@ -412,7 +412,7 @@ cy/digwyddiadau/cardiff-becomes-a-city	5304	28	0	0	4	269	12	1	42	25
 cy/digwyddiadau/cardiff-city-win-the-cup	6069	37	0	0	3	332	12	1	48	37
 cy/digwyddiadau/cardiff-named-capital	6003	34	0	0	4	334	11	1	45	37
 cy/digwyddiadau/cardiffs-first-dock	6463	30	0	0	4	372	14	1	55	40
-cy/digwyddiadau/castell-henllys	3785	32	0	0	4	148	13	1	22	15
+cy/digwyddiadau/castell-henllys	5087	31	0	0	4	240	13	1	40	23
 cy/digwyddiadau/caswallon-against-caesar	6123	31	0	0	6	244	11	1	32	27
 cy/digwyddiadau/charts-of-the-welsh-coast	5070	28	0	0	4	182	12	1	29	16
 cy/digwyddiadau/cofiwch-dryweryn-across-wales	3656	24	0	0	2	234	13	1	27	28
@@ -420,7 +420,7 @@ cy/digwyddiadau/colleges-at-cardiff-and-bangor	9044	42	0	0	3	486	13	1	62	56
 cy/digwyddiadau/conwy-taken-on-good-friday	8771	40	0	0	10	443	14	1	37	68
 cy/digwyddiadau/copper-at-aberdulais	6360	27	0	0	3	430	12	1	57	50
 cy/digwyddiadau/copper-at-parys-mountain	3164	26	0	0	2	155	12	1	18	19
-cy/digwyddiadau/copper-at-parys-mountain-1768	4475	29	0	0	4	220	13	1	28	25
+cy/digwyddiadau/copper-at-parys-mountain-1768	6590	29	0	0	4	329	13	1	49	33
 cy/digwyddiadau/copper-bolts-for-the-navy	3820	29	0	0	3	222	14	1	30	25
 cy/digwyddiadau/copper-from-the-great-orme	5595	35	0	0	2	231	13	1	35	24
 cy/digwyddiadau/copperopolis	3673	27	0	0	4	209	14	1	26	23
@@ -604,12 +604,12 @@ cy/digwyddiadau/the-abbey-works	6428	28	0	0	2	386	11	1	52	45
 cy/digwyddiadau/the-aberfan-tribunal-reports	5901	43	0	0	3	248	14	1	39	24
 cy/digwyddiadau/the-abergele-martyrs	5789	39	0	0	4	290	13	1	50	26
 cy/digwyddiadau/the-act-of-uniformity	5135	39	0	0	3	214	13	1	40	17
-cy/digwyddiadau/the-alleluia-victory	4628	24	1	0	3	171	9	1	25	17
+cy/digwyddiadau/the-alleluia-victory	7241	28	1	0	3	342	10	1	41	42
 cy/digwyddiadau/the-ambush-at-coed-eulo	5731	40	0	0	4	265	12	1	37	28
 cy/digwyddiadau/the-amphitheatre-at-caerleon	3248	30	0	0	3	151	12	1	21	16
-cy/digwyddiadau/the-annals-of-wales	5856	33	0	0	3	166	13	1	21	18
+cy/digwyddiadau/the-annals-of-wales	7910	33	0	0	3	285	14	1	37	33
 cy/digwyddiadau/the-axe-factory-at-graig-lwyd	5705	28	0	0	4	296	11	1	50	28
-cy/digwyddiadau/the-banc-tynddol-sun-disc	3209	23	0	0	4	156	11	1	18	19
+cy/digwyddiadau/the-banc-tynddol-sun-disc	5170	26	0	0	4	289	13	1	37	35
 cy/digwyddiadau/the-battle-of-arfderydd	5197	26	0	0	3	235	13	1	25	30
 cy/digwyddiadau/the-beadmakers-of-nab-head	3150	23	0	0	4	149	10	1	24	14
 cy/digwyddiadau/the-bible-revised	6436	28	0	0	3	372	14	1	51	42
@@ -741,7 +741,7 @@ cy/digwyddiadau/the-pillar-of-eliseg	4105	31	1	0	4	195	14	1	23	24
 cy/digwyddiadau/the-propagation-act	4454	30	0	0	4	183	15	1	23	20
 cy/digwyddiadau/the-psalms-in-song	3350	28	0	0	3	173	12	1	24	19
 cy/digwyddiadau/the-quarrymens-union-is-founded	3554	30	0	0	4	184	12	1	21	23
-cy/digwyddiadau/the-red-book-of-hergest	5190	31	0	0	4	232	11	1	22	32
+cy/digwyddiadau/the-red-book-of-hergest	7939	25	0	0	4	401	13	1	41	56
 cy/digwyddiadau/the-red-dragon-made-official	5676	26	0	0	2	256	11	1	35	28
 cy/digwyddiadau/the-red-lady-is-found	3260	28	0	0	3	182	13	1	24	21
 cy/digwyddiadau/the-red-lady-of-paviland	5904	30	0	0	5	334	14	1	48	38
@@ -753,7 +753,7 @@ cy/digwyddiadau/the-school-of-illtud	3815	27	1	0	5	194	10	1	19	26
 cy/digwyddiadau/the-senedd-building-opens	6446	41	0	0	2	267	14	1	37	27
 cy/digwyddiadau/the-siege-of-caerphilly	7776	40	0	0	5	359	11	1	68	30
 cy/digwyddiadau/the-siege-of-chepstow	7177	38	0	0	4	350	10	1	52	37
-cy/digwyddiadau/the-siege-of-harlech	6081	33	0	0	4	327	12	1	55	30
+cy/digwyddiadau/the-siege-of-harlech	6232	33	0	0	4	332	12	1	55	31
 cy/digwyddiadau/the-silures-defeat-a-legion	6298	37	1	0	3	242	15	1	38	23
 cy/digwyddiadau/the-slate-landscape-world-heritage	4550	29	0	0	2	262	13	1	31	29
 cy/digwyddiadau/the-slate-museum-opens-at-llanberis	3632	30	0	0	2	178	12	1	23	20
@@ -1282,6 +1282,7 @@ cy/erthyglau/teyrnas-y-mor-ladron-carawn	5367	26	0	0	0	175	7	1	32	15
 cy/erthyglau/thirteen-treasures	8107	34	0	0	0	347	19	1	43	38
 cy/erthyglau/tlotai-cymru	6797	25	0	0	0	208	8	1	32	22
 cy/erthyglau/tolkien-a-r-gymraeg	5540	24	0	0	0	249	8	1	32	26
+cy/erthyglau/tramffordd-brinore	8217	24	0	0	0	483	5	1	63	57
 cy/erthyglau/tramffordd-dyffryn-glyn	6613	28	0	0	0	433	6	1	72	43
 cy/erthyglau/tramffordd-fforest-fawr	6835	27	0	0	0	446	6	1	77	42
 cy/erthyglau/tredegar-a-chwm-ebwy-yn-1850	6664	29	0	0	0	186	8	1	35	16
@@ -1978,7 +1979,7 @@ cy/lleoedd/taf-fechan	5422	34	0	0	7	345	9	1	55	35
 cy/lleoedd/talacharn	7529	32	0	0	7	424	14	1	46	57
 cy/lleoedd/talgarth	6587	33	0	0	7	369	9	1	62	35
 cy/lleoedd/talley	7574	40	0	0	10	576	9	1	55	87
-cy/lleoedd/talybont-reservoir	4919	32	0	0	7	280	8	1	53	22
+cy/lleoedd/talybont-reservoir	5023	34	0	0	7	280	9	1	53	22
 cy/lleoedd/tenby-castle	8643	33	0	0	10	450	10	1	68	44
 cy/lleoedd/tenby-museum	6202	33	0	0	6	427	8	1	68	45
 cy/lleoedd/tinboeth-castle	4962	20	0	0	10	301	10	1	47	30
@@ -2683,7 +2684,7 @@ cy/pobl/barti-ddu	5365	27	0	0	4	178	26	1	33	15
 cy/pobl/baruc	5606	29	2	0	1	220	15	1	26	28
 cy/pobl/bedwyr	8146	50	1	0	5	202	149	1	23	25
 cy/pobl/beli-mawr	6982	46	0	0	6	197	75	1	31	19
-cy/pobl/benjamin-hall	7482	26	0	0	3	370	16	1	66	32
+cy/pobl/benjamin-hall	7599	27	0	0	3	370	17	1	66	32
 cy/pobl/bertrand-russell	5416	23	1	0	1	328	16	1	49	36
 cy/pobl/betsi-cadwaladr	6461	26	0	0	3	252	26	1	42	24
 cy/pobl/betty-campbell	6309	24	1	0	1	371	25	1	46	47
@@ -3437,7 +3438,7 @@ cy/pobl/rhys-prichard	3415	26	1	0	3	134	21	1	17	16
 cy/pobl/richard-amerike	3814	25	0	0	4	160	27	1	18	21
 cy/pobl/richard-burton	3211	23	0	0	1	91	28	1	18	7
 cy/pobl/richard-clough	5645	20	0	0	4	280	16	1	44	28
-cy/pobl/richard-crawshay	6365	29	0	0	6	374	22	1	58	38
+cy/pobl/richard-crawshay	6486	30	0	0	6	374	23	1	58	38
 cy/pobl/richard-davies	3352	30	0	0	4	110	27	1	15	13
 cy/pobl/richard-gwyn	4164	22	1	0	4	197	16	1	22	27
 cy/pobl/richard-morris	5577	24	0	0	3	213	18	1	43	16
@@ -4309,7 +4310,7 @@ cy/trefi/maesteg	5980	27	0	0	4	318	14	1	51	31
 cy/trefi/manorbier	5880	28	0	0	4	309	14	1	35	41
 cy/trefi/map-enwau-lleoedd	11456	276	0	0	6	278	9	1	41	26
 cy/trefi/margam	6222	27	0	0	4	334	18	1	36	46
-cy/trefi/meifod	6882	29	0	0	4	310	16	1	49	29
+cy/trefi/meifod	6866	29	0	0	4	318	16	1	50	30
 cy/trefi/menai-bridge	6566	30	0	0	4	372	19	1	40	50
 cy/trefi/merthyr-tydfil	8161	51	0	0	4	321	31	1	38	37
 cy/trefi/milford-haven	6795	41	0	0	4	323	17	1	44	33
@@ -4644,7 +4645,7 @@ en/battles/nevern-castle-taken	4477	23	1	0	3	220	9	1	27	25
 en/battles/newport-castle-broken	5214	35	2	0	3	186	8	1	41	11
 en/battles/offas-raids	4518	19	1	0	3	179	6	1	25	18
 en/battles/owain-in-gorwennydd	4446	22	1	0	3	156	8	1	18	19
-en/battles/owain-lawgoch-on-guernsey	3291	21	1	0	3	123	8	1	22	11
+en/battles/owain-lawgoch-on-guernsey	5129	26	1	0	3	190	8	1	38	15
 en/battles/owain-takes-carmarthen	6314	33	0	0	3	275	8	1	46	25
 en/battles/owain-takes-harlech-and-aberystwyth	8807	33	1	0	3	517	10	1	70	58
 en/battles/owains-banner-at-caernarfon	8611	30	1	0	4	439	7	1	55	53
@@ -4831,7 +4832,7 @@ en/events/bryn-celli-ddu	5552	38	0	0	5	212	15	1	40	17
 en/events/bryn-terfel-in-cardiff	3429	24	0	0	2	187	12	1	26	20
 en/events/builders-of-the-dolmens	6050	30	0	0	5	326	11	1	44	36
 en/events/cadog-at-llancarfan	4394	27	0	0	4	210	10	1	25	26
-en/events/cadwaladr	4869	23	0	0	4	213	11	1	21	29
+en/events/cadwaladr	7944	25	0	0	4	340	13	1	37	44
 en/events/cadwallon-defeats-northumbria	8609	32	0	0	5	539	13	1	62	71
 en/events/caer-gybi	4026	24	0	0	3	177	11	1	16	26
 en/events/caerwent-town-of-the-silures	3986	26	1	0	3	192	12	1	22	23
@@ -4845,7 +4846,7 @@ en/events/cardiff-becomes-a-city	5568	28	0	0	4	269	12	1	42	25
 en/events/cardiff-city-win-the-cup	5987	37	0	0	3	332	12	1	48	37
 en/events/cardiff-named-capital	6213	34	0	0	4	334	11	1	45	37
 en/events/cardiffs-first-dock	6752	30	0	0	4	372	14	1	55	40
-en/events/castell-henllys	3867	32	0	0	4	148	13	1	22	15
+en/events/castell-henllys	5191	31	0	0	4	240	13	1	40	23
 en/events/caswallon-against-caesar	6437	31	0	0	6	244	11	1	32	27
 en/events/charts-of-the-welsh-coast	5462	28	0	0	4	182	12	1	29	16
 en/events/cofiwch-dryweryn-across-wales	3710	24	0	0	2	234	13	1	27	28
@@ -4853,7 +4854,7 @@ en/events/colleges-at-cardiff-and-bangor	9672	42	0	0	3	486	13	1	62	56
 en/events/conwy-taken-on-good-friday	9054	40	0	0	10	443	14	1	37	68
 en/events/copper-at-aberdulais	6450	27	0	0	3	430	12	1	57	50
 en/events/copper-at-parys-mountain	3239	26	0	0	2	155	12	1	18	19
-en/events/copper-at-parys-mountain-1768	4604	29	0	0	4	220	13	1	28	25
+en/events/copper-at-parys-mountain-1768	6841	29	0	0	4	329	13	1	49	33
 en/events/copper-bolts-for-the-navy	3990	29	0	0	3	222	14	1	30	25
 en/events/copper-from-the-great-orme	5677	35	0	0	2	231	13	1	35	24
 en/events/copperopolis	3732	27	0	0	4	209	14	1	26	23
@@ -5037,12 +5038,12 @@ en/events/the-abbey-works	6611	28	0	0	2	386	11	1	52	45
 en/events/the-aberfan-tribunal-reports	6173	43	0	0	3	248	14	1	39	24
 en/events/the-abergele-martyrs	5957	39	0	0	4	290	13	1	50	26
 en/events/the-act-of-uniformity	5561	39	0	0	3	214	13	1	40	17
-en/events/the-alleluia-victory	4964	24	1	0	3	171	9	1	25	17
+en/events/the-alleluia-victory	7755	28	1	0	3	342	10	1	41	42
 en/events/the-ambush-at-coed-eulo	6070	40	0	0	4	265	12	1	37	28
 en/events/the-amphitheatre-at-caerleon	3398	30	0	0	3	151	12	1	21	16
-en/events/the-annals-of-wales	6400	33	0	0	3	166	13	1	21	18
+en/events/the-annals-of-wales	8607	33	0	0	3	285	14	1	37	33
 en/events/the-axe-factory-at-graig-lwyd	5916	28	0	0	4	296	11	1	50	28
-en/events/the-banc-tynddol-sun-disc	3322	23	0	0	4	156	11	1	18	19
+en/events/the-banc-tynddol-sun-disc	5373	26	0	0	4	289	13	1	37	35
 en/events/the-battle-of-arfderydd	5601	26	0	0	3	235	13	1	25	30
 en/events/the-beadmakers-of-nab-head	3161	23	0	0	4	149	10	1	24	14
 en/events/the-bible-revised	6844	28	0	0	3	372	14	1	51	42
@@ -5174,7 +5175,7 @@ en/events/the-pillar-of-eliseg	4389	31	1	0	4	195	14	1	23	24
 en/events/the-propagation-act	4764	30	0	0	4	183	15	1	23	20
 en/events/the-psalms-in-song	3616	28	0	0	3	173	12	1	24	19
 en/events/the-quarrymens-union-is-founded	3765	30	0	0	4	184	12	1	21	23
-en/events/the-red-book-of-hergest	5514	31	0	0	4	232	11	1	22	32
+en/events/the-red-book-of-hergest	8500	25	0	0	4	401	13	1	41	56
 en/events/the-red-dragon-made-official	6130	26	0	0	2	256	11	1	35	28
 en/events/the-red-lady-is-found	3357	28	0	0	3	182	13	1	24	21
 en/events/the-red-lady-of-paviland	6113	30	0	0	5	334	14	1	48	38
@@ -5186,7 +5187,7 @@ en/events/the-school-of-illtud	4051	27	1	0	5	194	10	1	19	26
 en/events/the-senedd-building-opens	6541	41	0	0	2	267	14	1	37	27
 en/events/the-siege-of-caerphilly	8090	40	0	0	5	359	11	1	68	30
 en/events/the-siege-of-chepstow	7680	38	0	0	4	350	10	1	52	37
-en/events/the-siege-of-harlech	6646	33	0	0	4	327	12	1	55	30
+en/events/the-siege-of-harlech	6800	33	0	0	4	332	12	1	55	31
 en/events/the-silures-defeat-a-legion	6641	37	1	0	3	242	15	1	38	23
 en/events/the-slate-landscape-world-heritage	4654	29	0	0	2	262	13	1	31	29
 en/events/the-slate-museum-opens-at-llanberis	3905	30	0	0	2	183	12	1	23	21
@@ -5837,6 +5838,7 @@ en/long-reads/brecon-priory-monasteries	7414	25	0	0	0	265	8	1	34	28
 en/long-reads/brecon-priory-woollen-mill	6944	25	0	0	0	180	7	1	50	5
 en/long-reads/breconshire-commons-enclosure	5223	23	0	0	0	131	7	1	26	9
 en/long-reads/breconshire-home-front	7681	27	0	0	0	202	8	1	32	19
+en/long-reads/brinore-tramroad	8403	24	0	0	0	483	5	1	63	57
 en/long-reads/british-church-said-no	5993	24	0	0	0	203	8	1	40	15
 en/long-reads/brittany	7041	31	5	0	0	80	16	1	8	10
 en/long-reads/brut-chronicles-of-england	5795	24	0	0	0	135	8	1	29	8
@@ -6378,7 +6380,7 @@ en/people/barti-ddu	5465	27	0	0	4	178	26	1	33	15
 en/people/baruc	5995	29	2	0	1	220	15	1	26	28
 en/people/bedwyr	8883	50	1	0	5	202	149	1	23	25
 en/people/beli-mawr	7791	46	0	0	6	197	75	1	31	19
-en/people/benjamin-hall	8118	26	0	0	3	370	16	1	66	32
+en/people/benjamin-hall	8241	27	0	0	3	370	17	1	66	32
 en/people/bertrand-russell	5795	23	1	0	1	328	16	1	49	36
 en/people/betsi-cadwaladr	6804	26	0	0	3	252	26	1	42	24
 en/people/betty-campbell	6523	24	1	0	1	371	25	1	46	47
@@ -7132,7 +7134,7 @@ en/people/rhys-prichard	3693	26	1	0	3	134	21	1	17	16
 en/people/richard-amerike	3908	25	0	0	4	160	27	1	18	21
 en/people/richard-burton	3310	23	0	0	1	91	28	1	18	7
 en/people/richard-clough	6114	20	0	0	4	280	16	1	44	28
-en/people/richard-crawshay	6918	29	0	0	6	374	22	1	58	38
+en/people/richard-crawshay	7023	30	0	0	6	374	23	1	58	38
 en/people/richard-davies	3649	30	0	0	4	110	27	1	15	13
 en/people/richard-gwyn	4365	22	1	0	4	197	16	1	22	27
 en/people/richard-morris	6115	24	0	0	3	213	18	1	43	16
@@ -7941,7 +7943,7 @@ en/places/taf-fechan	5545	34	0	0	7	345	9	1	55	35
 en/places/talacharn	7729	32	0	0	7	424	14	1	46	57
 en/places/talgarth	7072	33	0	0	7	369	9	1	62	35
 en/places/talley	7922	40	0	0	10	576	9	1	55	87
-en/places/talybont-reservoir	5083	32	0	0	7	280	8	1	53	22
+en/places/talybont-reservoir	5178	34	0	0	7	280	9	1	53	22
 en/places/tenby-castle	9108	33	0	0	10	450	10	1	68	44
 en/places/tenby-museum	6373	33	0	0	6	427	8	1	68	45
 en/places/tinboeth-castle	5424	20	0	0	10	301	10	1	47	30
