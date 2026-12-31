@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 54, part 134 (31 Dec 2026): Maen Llwyd Standing Stone,
+Gadair Fawr, from the page's own text (place_long_monuments_134.py)."""
+
+FAQ = {
+    "place-maen-llwyd-standing-stone-gadair-fawr.html": [
+        ("Where is Maen Llwyd?",
+         "Maen Llwyd stands on open moorland on the upper slopes of a south-facing ridge of Gadair Fawr, in the Black Mountains, in Cadw’s community of Talgarth. It is 1.9 miles south of the dam of the Grwyne Fawr Reservoir, 5.7 miles north of Crickhowell, 5.8 miles south-east of Talgarth and 4.6 miles north-west of Partrishow church. Gadair Fawr stands between the valleys of the Grwyne Fawr and the Grwyne Fechan.",
+         "Ble mae’r Maen Llwyd?",
+         "Saif y Maen Llwyd ar rostir agored ar lethrau uchaf cefnen sy’n wynebu’r de ar Gadair Fawr, yn y Mynyddoedd Duon, yng nghymuned Talgarth yn ôl Cadw. Mae 1.9 milltir i’r de o argae Cronfa Grwyne Fawr, 5.7 milltir i’r gogledd o Grucywel, 5.8 milltir i’r de-ddwyrain o Dalgarth a 4.6 milltir i’r gogledd-orllewin o eglwys Patrisio. Saif Gadair Fawr rhwng cymoedd y Grwyne Fawr a’r Grwyne Fechan."),
+        ("How big is Maen Llwyd?",
+         "Cadw measures the stone at 2.15 metres high, 0.95 metres thick from east-north-east to west-south-west and 0.35 metres wide. Several packing stones, set to hold it upright, are visible around its base.",
+         "Pa mor fawr yw’r Maen Llwyd?",
+         "Mae Cadw yn mesur y maen yn 2.15 metr o uchder, 0.95 metr o drwch o’r dwyrain-gogledd-ddwyrain i’r gorllewin-de-orllewin a 0.35 metr o led. Mae sawl carreg bacio, a osodwyd i’w ddal yn unionsyth, i’w gweld o gwmpas ei fôn."),
+        ("How old is Maen Llwyd?",
+         "Cadw dates the stone probably to the Bronze Age, about 2300–800 BC, and has scheduled it as a monument of national importance, an important relic of a prehistoric funerary and ritual landscape.",
+         "Pa mor hen yw’r Maen Llwyd?",
+         "Mae Cadw yn dyddio’r maen i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC, ac wedi’i gofrestru’n heneb o bwysigrwydd cenedlaethol, crair pwysig o dirwedd angladdol a defodol gynhanesyddol."),
+        ("What does the name Maen Llwyd mean?",
+         "Maen Llwyd is Cymraeg (Welsh) for the Grey Stone. Ellis Davies wrote in 1929 that stones called Maen Llwyd and Carreg Lwyd ‘are common all over Wales’, and that the adjective ‘simply describes their colour’.",
+         "Beth yw ystyr yr enw Maen Llwyd?",
+         "Ysgrifennodd Ellis Davies yn 1929 fod meini a elwir yn Maen Llwyd a Charreg Lwyd yn gyffredin drwy Gymru, a bod yr ansoddair yn disgrifio eu lliw yn unig."),
+        ("What parish was Maen Llwyd in?",
+         "Cadw places the stone in the community of Talgarth. In 1834 Samuel Lewis found that the old parish of Talgarth took in part of the Black Mountains and two hamlets in the hills, Grwyne Vawr and Grwyne Vechan, named after the two rivers on either side of Gadair Fawr.",
+         "Ym mha blwyf roedd y Maen Llwyd?",
+         "Mae Cadw yn gosod y maen yng nghymuned Talgarth. Yn 1834 cafodd Samuel Lewis fod hen blwyf Talgarth yn cynnwys rhan o’r Mynyddoedd Duon a dwy dreflan yn y bryniau, Grwyne Fawr a Grwyne Fechan, a enwyd ar ôl y ddwy afon o boptu Gadair Fawr."),
+        ("What other ancient monuments are near Maen Llwyd?",
+         "The early Neolithic long barrows of Ty-Isaf and Cwm Fforest lie 2.9 miles to the west-north-west, and the Fish Stone at Penmyarth, a Bronze Age standing stone 4.5 metres high, stands 5.5 miles to the south-south-west by the Usk. Four axes were found in 1860 near the Grwyney River Upper Paper Mills, and in 1909 E. Anwyl listed them among the Bronze Age implements of Monmouthshire and its neighbourhood.",
+         "Pa henebion hynafol eraill sydd ger y Maen Llwyd?",
+         "Mae hirgrugiau Neolithig cynnar Tŷ Isaf a Chwm Fforest 2.9 milltir i’r gorllewin-gogledd-orllewin, a saif y Fish Stone ym Mhenmyarth, maen hir o’r Oes Efydd 4.5 metr o uchder, 5.5 milltir i’r de-de-orllewin wrth Wysg. Cafwyd pedair bwyell yn 1860 ger Melinau Papur Uchaf afon Grwyne, ac yn 1909 rhestrodd E. Anwyl hwy ymhlith offer yr Oes Efydd yn Sir Fynwy a’i chyffiniau."),
+    ],
+}
