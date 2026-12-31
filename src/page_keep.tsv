@@ -2624,7 +2624,7 @@ cy/oesoedd/glyndwr	17407	112	0	0	9	565	121	1	46	79
 cy/oesoedd/industrial	14977	220	0	0	6	132	265	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
 cy/oesoedd/medieval	10746	118	0	0	10	9	314	1	1	1
-cy/oesoedd/modern	14978	258	0	0	7	9	295	1	1	1
+cy/oesoedd/modern	15278	260	0	0	7	9	297	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	27429	392	0	0	7	0	429	1	0	0
@@ -2702,7 +2702,7 @@ cy/pobl/boda-and-bodfan	3414	16	1	0	1	165	12	1	25	18
 cy/pobl/bonnie-tyler	6875	24	0	0	1	497	26	1	53	70
 cy/pobl/bran-fendigaid	6021	45	0	0	6	137	83	1	23	12
 cy/pobl/branwen	6395	39	1	0	5	163	74	1	23	18
-cy/pobl/brian-josephson	5571	26	0	0	1	330	26	1	47	35
+cy/pobl/brian-josephson	5625	26	0	0	1	330	27	1	47	35
 cy/pobl/bridget-bevan	6166	23	0	0	3	292	17	1	57	22
 cy/pobl/brinley-richards	7473	23	0	0	3	379	16	1	77	25
 cy/pobl/briog	5632	25	0	0	5	211	16	1	23	27
@@ -2772,6 +2772,7 @@ cy/pobl/cledwyn-hughes	6067	34	0	0	4	312	16	1	78	14
 cy/pobl/clement-davies	7455	36	0	0	4	429	19	1	82	32
 cy/pobl/cliff-morgan	3564	20	1	0	1	139	16	1	20	16
 cy/pobl/clive-granger	5648	23	0	0	1	294	27	1	38	37
+cy/pobl/clive-rowlands	9166	28	1	0	7	505	16	1	30	92
 cy/pobl/clive-sullivan	6043	33	0	0	1	325	17	1	61	27
 cy/pobl/clough-williams-ellis	7453	38	0	0	1	446	19	1	45	63
 cy/pobl/clydno-eidyn	7663	34	0	0	4	286	49	1	33	37
@@ -2857,6 +2858,7 @@ cy/pobl/david-jones-madagascar	6326	23	0	0	3	341	18	1	69	25
 cy/pobl/david-powel	7631	30	0	0	8	342	21	1	47	38
 cy/pobl/david-roberts-swimmer	6674	22	0	0	1	425	17	1	51	54
 cy/pobl/david-thomas-iron	6547	25	0	0	3	282	18	1	46	28
+cy/pobl/david-watkins-rugby	9140	28	1	0	7	591	19	1	29	113
 cy/pobl/deifer	6119	29	2	0	1	212	11	1	40	16
 cy/pobl/deiniol	8334	40	0	0	6	336	68	1	46	39
 cy/pobl/deiniol-the-younger	8775	22	1	0	1	431	11	1	55	49
@@ -3162,7 +3164,7 @@ cy/pobl/john-cale	6498	22	0	0	1	426	16	1	58	50
 cy/pobl/john-charles	6870	36	0	0	1	315	23	1	41	38
 cy/pobl/john-collis	4843	25	0	0	2	219	20	1	33	22
 cy/pobl/john-davies-mallwyd	4319	34	0	0	4	158	28	1	23	16
-cy/pobl/john-dawes	7742	32	7	0	7	801	15	1	116	96
+cy/pobl/john-dawes	7797	32	7	0	7	801	16	1	116	96
 cy/pobl/john-dee	5896	44	0	0	4	187	33	1	30	19
 cy/pobl/john-dillwyn-llewelyn	5643	26	0	0	3	329	15	1	53	32
 cy/pobl/john-elias	7499	27	0	0	4	323	20	1	64	22
@@ -3417,7 +3419,7 @@ cy/pobl/rhiannon	4237	37	0	0	5	84	73	1	13	8
 cy/pobl/rhirid-flaidd	6861	25	1	0	7	315	19	1	41	36
 cy/pobl/rhodri-ab-owain-gwynedd	9593	24	0	0	8	531	16	1	65	66
 cy/pobl/rhodri-mawr	7994	56	1	0	7	173	87	1	24	18
-cy/pobl/rhodri-morgan	3558	24	1	0	1	155	17	1	19	19
+cy/pobl/rhodri-morgan	3583	24	1	0	1	155	18	1	19	19
 cy/pobl/rhonabwy	4606	34	0	0	4	119	78	1	17	13
 cy/pobl/rhun-ab-urien	8440	31	0	0	7	317	47	1	40	37
 cy/pobl/rhun-ap-maelgwn	4039	26	0	0	6	138	30	1	14	19
@@ -3561,7 +3563,7 @@ cy/pobl/thomas-stephens	5992	34	0	0	3	287	15	1	56	20
 cy/pobl/thomas-williams-llanidan	8562	45	0	0	3	461	24	1	50	62
 cy/pobl/timothy-richard	4437	21	0	0	3	221	16	1	45	15
 cy/pobl/tom-ellis	6746	39	0	0	1	302	20	1	38	35
-cy/pobl/tom-jones	8239	32	0	0	1	540	27	1	57	73
+cy/pobl/tom-jones	8247	32	0	0	1	540	28	1	57	73
 cy/pobl/tom-parry-jones	6200	32	0	0	1	289	27	1	50	26
 cy/pobl/tommy-cooper	3745	19	0	0	1	249	16	1	27	34
 cy/pobl/tommy-farr	5867	29	2	0	3	523	17	1	72	64
@@ -4446,7 +4448,7 @@ en/ages/glyndwr	18695	112	0	0	9	574	121	1	47	80
 en/ages/industrial	15210	220	0	0	6	132	265	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
 en/ages/medieval	11279	118	0	0	10	9	314	1	1	1
-en/ages/modern	14893	258	0	0	7	9	295	1	1	1
+en/ages/modern	15183	260	0	0	7	9	297	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29654	392	0	0	7	0	429	1	0	0
@@ -6395,7 +6397,7 @@ en/people/boda-and-bodfan	3591	16	1	0	1	165	12	1	25	18
 en/people/bonnie-tyler	6887	24	0	0	1	497	26	1	53	70
 en/people/bran-fendigaid	6755	45	0	0	6	137	83	1	23	12
 en/people/branwen	7038	39	1	0	5	163	74	1	23	18
-en/people/brian-josephson	5961	26	0	0	1	330	26	1	47	35
+en/people/brian-josephson	6015	26	0	0	1	330	27	1	47	35
 en/people/bridget-bevan	6587	23	0	0	3	292	17	1	57	22
 en/people/brinley-richards	8518	23	0	0	3	379	16	1	77	25
 en/people/briog	6375	25	0	0	5	211	16	1	23	27
@@ -6465,6 +6467,7 @@ en/people/cledwyn-hughes	6667	34	0	0	4	312	16	1	78	14
 en/people/clement-davies	7894	36	0	0	4	429	19	1	82	32
 en/people/cliff-morgan	3662	20	1	0	1	139	16	1	20	16
 en/people/clive-granger	6030	23	0	0	1	294	27	1	38	37
+en/people/clive-rowlands	9755	28	1	0	7	505	16	1	30	92
 en/people/clive-sullivan	6132	33	0	0	1	325	17	1	61	27
 en/people/clough-williams-ellis	7686	38	0	0	1	446	19	1	45	63
 en/people/clydno-eidyn	8499	34	0	0	4	286	49	1	33	37
@@ -6550,6 +6553,7 @@ en/people/david-jones-madagascar	6774	23	0	0	3	341	18	1	69	25
 en/people/david-powel	8544	30	0	0	8	342	21	1	47	38
 en/people/david-roberts-swimmer	6425	22	0	0	1	425	17	1	51	54
 en/people/david-thomas-iron	7045	25	0	0	3	282	18	1	46	28
+en/people/david-watkins-rugby	9030	28	1	0	7	591	19	1	29	113
 en/people/deifer	6616	29	2	0	1	212	11	1	40	16
 en/people/deiniol	8865	40	0	0	6	336	68	1	46	39
 en/people/deiniol-the-younger	9506	22	1	0	1	431	11	1	55	49
@@ -6855,7 +6859,7 @@ en/people/john-cale	6663	22	0	0	1	426	16	1	58	50
 en/people/john-charles	6875	36	0	0	1	315	23	1	41	38
 en/people/john-collis	5011	25	0	0	2	219	20	1	33	22
 en/people/john-davies-mallwyd	4553	34	0	0	4	158	28	1	23	16
-en/people/john-dawes	8365	32	7	0	7	801	15	1	116	96
+en/people/john-dawes	8395	32	7	0	7	801	16	1	116	96
 en/people/john-dee	6360	44	0	0	4	187	33	1	30	19
 en/people/john-dillwyn-llewelyn	6012	26	0	0	3	329	15	1	53	32
 en/people/john-elias	8155	27	0	0	4	323	20	1	64	22
@@ -7110,7 +7114,7 @@ en/people/rhiannon	4566	37	0	0	5	84	73	1	13	8
 en/people/rhirid-flaidd	7419	25	1	0	7	315	19	1	41	36
 en/people/rhodri-ab-owain-gwynedd	10632	24	0	0	8	531	16	1	65	66
 en/people/rhodri-mawr	8526	56	1	0	7	173	87	1	24	18
-en/people/rhodri-morgan	3673	24	1	0	1	155	17	1	19	19
+en/people/rhodri-morgan	3686	24	1	0	1	155	18	1	19	19
 en/people/rhonabwy	5001	34	0	0	4	119	78	1	17	13
 en/people/rhun-ab-urien	9094	31	0	0	7	317	47	1	40	37
 en/people/rhun-ap-maelgwn	4396	26	0	0	6	138	30	1	14	19
@@ -7254,7 +7258,7 @@ en/people/thomas-stephens	7273	34	0	0	3	287	15	1	56	20
 en/people/thomas-williams-llanidan	8889	45	0	0	3	461	24	1	50	62
 en/people/timothy-richard	4690	21	0	0	3	221	16	1	45	15
 en/people/tom-ellis	7275	39	0	0	1	302	20	1	38	35
-en/people/tom-jones	8249	32	0	0	1	540	27	1	57	73
+en/people/tom-jones	8254	32	0	0	1	540	28	1	57	73
 en/people/tom-parry-jones	6514	32	0	0	1	289	27	1	50	26
 en/people/tommy-cooper	3740	19	0	0	1	249	16	1	27	34
 en/people/tommy-farr	5859	29	2	0	3	523	17	1	72	64
