@@ -1599,6 +1599,7 @@ LONG["town-prestatyn"] = dict(rich=True, en=[
     "## Visiting",
     "The Chester and Holyhead railway brought a station here in 1848, and the town has a fine sandy beach. Since 1971 walkers have started or finished the Offa’s Dyke Path here.[[cite:g24-lewis-prestatyn,g11-nt-offa]]",
     "-> story-barry-flanagan-hare-sculptor.html | Barry Flanagan, the sculptor of hares",
+    "-> story-gop-cairn-trelawnyd.html | The Gop, the greatest cairn in Wales",
 ], cy=[
     "Gorwedd Prestatyn ar lan Môr Iwerddon, ym mhen gogleddol Llwybr Clawdd Offa. Bu unwaith yn arglwyddiaeth â chastell, a thaflodd Owain Gwynedd y castell hwnnw i lawr yn 1167.[[cite:g24-lewis-prestatyn,g11-nt-offa]]",
     "|| Cwmwd | Rhoddodd ei enw i gwmwd Prestatyn[[cite:g24-lewis-prestatyn]]",
@@ -1614,6 +1615,7 @@ LONG["town-prestatyn"] = dict(rich=True, en=[
     "## Ymweld",
     "Daeth rheilffordd Caer a Chaergybi â gorsaf yma yn 1848, ac mae gan y dref draeth tywodlyd braf. Er 1971 mae cerddwyr wedi dechrau neu orffen Llwybr Clawdd Offa yma.[[cite:g24-lewis-prestatyn,g11-nt-offa]]",
     "-> story-barry-flanagan-hare-sculptor.html | Barry Flanagan, cerflunydd yr ysgyfarnogod",
+    "-> story-gop-cairn-trelawnyd.html | Y Gop, carnedd fwyaf Cymru",
 ])
 
 LONG["town-corwen"] = dict(rich=True, en=[

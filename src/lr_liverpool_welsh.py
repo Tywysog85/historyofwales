@@ -228,7 +228,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="the-welsh-in-liverpool", era="industrial", art="book", mins=15, figs=FIGS, people=["gwilym-hiraethog"], places=[],
-  links=[("person-gwilym-hiraethog.html", "Gwilym Hiraethog", "Gwilym Hiraethog"),
+  links=[("story-welsh-mormons-1849.html", "The Welsh Mormons who sailed for America in 1849", "Mormoniaid Cymru a hwyliodd i America yn 1849"),
+         ("person-gwilym-hiraethog.html", "Gwilym Hiraethog", "Gwilym Hiraethog"),
          ("story-tryweryn.html", "Tryweryn", "Tryweryn"),
          ("person-hedd-wyn.html", "Hedd Wyn", "Hedd Wyn"),
          ("event-y-wladfa.html", "Y Wladfa", "Y Wladfa"),

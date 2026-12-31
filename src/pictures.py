@@ -611,6 +611,14 @@ EXTRA = {
            "The old hall in the middle of Denbigh, now the library", "Yr hen neuadd yng nghanol Dinbych, y llyfrgell erbyn hyn"),
     "Window - Lancaster Dropping Window.jpg": ("Royal Air Force official photographer", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "A Lancaster dropping ‘Window’ in March 1945. The strips of foil make the pale cloud on the left", "Lancaster yn gollwng ‘Window’ ym mis Mawrth 1945. Y stribedi ffoil yw’r cwmwl golau ar y chwith"),
+    "John_Parry,_harpist.jpeg": ("William Parry", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "John Parry, Parri Ddall, the blind harper, painted by his son William Parry", "John Parry, Parri Ddall, y telynor dall, gan ei fab William Parry"),
+    "Y Gop (Bryn y Saethau), Trelawnyd, Bryniau Clwyd, Sir y Fflint - Gop Hill, Trelawnyd, Flintshire, Moelydd Clwyd (Clwydian Hills), Wales 21.png": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "The Gop above Trelawnyd from the air, July 2023, with the cave mouth in the white rock below the cairn", "Y Gop uwchben Trelawnyd o’r awyr, Gorffennaf 2023, a cheg yr ogof yn y graig wen islaw’r garnedd"),
+    "BALLINGER(1896) p049 CARDIFF DOCKS, 1894.jpg": ("From John Ballinger, Cardiff, 1896", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "The Cardiff docks in 1894", "Dociau Caerdydd yn 1894"),
+    "George Childs Dowlais Ironworks 1840.jpg": ("George Childs", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "The Dowlais ironworks, above Merthyr Tydfil, painted by George Childs in 1840", "Gwaith haearn Dowlais, uwchlaw Merthyr Tudful, gan George Childs yn 1840"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -2004,7 +2012,7 @@ EXTRA["A4240 Alexandra Road, Gorseinon - geograph.org.uk - 1480632.jpg"] = ("Rut
     "Alexandra Road, Gorseinon, the town where Lewis Jones was born and where he signed for Leeds in 1952", "Heol Alexandra, Gorseinon, y dref lle ganed Lewis Jones ac lle arwyddodd i Leeds yn 1952")
 PAGE["person-lewis-jones-rugby.html"] = "c:A4240 Alexandra Road, Gorseinon - geograph.org.uk - 1480632.jpg@50% 50%"
 EXTRA["Rodney Parade Newport 2020.jpg"] = ("COYB01", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
-    "Rodney Parade, Newport, where Jamie Roberts watched rugby from the terraces as a boy and where he played for the Dragons from 2020", "Rodney Parade, Casnewydd, lle gwyliodd Jamie Roberts rygbi o’r terasau’n fachgen a lle chwaraeodd i’r Dreigiau o 2020")
+    "Rodney Parade, Newport, in 2020", "Rodney Parade, Casnewydd, yn 2020")
 PAGE["person-jamie-roberts.html"] = "c:Rodney Parade Newport 2020.jpg@50% 50%"
 EXTRA["Wales v France rugby at the Principality Stadium - geograph.org.uk - 7726760.jpg"] = ("Peter Evans", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
     "Wales at home in the national stadium in Cardiff, where Gethin Jenkins scored a try in the win over Ireland that sealed the 2005 Grand Slam and captained Wales to a 30–3 win over England in 2013", "Cymru gartref yn y stadiwm cenedlaethol yng Nghaerdydd, lle sgoriodd Gethin Jenkins gais yn y fuddugoliaeth dros Iwerddon a seliodd Gamp Lawn 2005 ac y bu’n gapten ar Gymru yn y fuddugoliaeth o 30–3 dros Loegr yn 2013")
