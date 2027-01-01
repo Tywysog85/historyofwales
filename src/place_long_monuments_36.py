@@ -376,6 +376,8 @@ LONG["standing-stones-of-mynachlog-ddu"] = _page([
      "-> town-crymych.html | Crymych"),
     ("-> place-stones-and-crosses-of-crymych-and-boncath.html | Stones and Crosses of Crymych, Glandwr and Boncath",
      "-> place-stones-and-crosses-of-crymych-and-boncath.html | Meini a Chroesau Crymych, Glandŵr a Boncath"),
+    ("-> place-stones-of-carn-ingli-and-the-preseli-foothills.html | Standing Stones of Carn Ingli and the Preseli Foothills",
+     "-> place-stones-of-carn-ingli-and-the-preseli-foothills.html | Meini Hirion Carn Ingli a Godre’r Preseli"),
 ])
 
 
