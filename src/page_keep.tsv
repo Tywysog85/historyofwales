@@ -1992,6 +1992,7 @@ cy/lleoedd/standing-stones-of-mynachlog-ddu	8822	34	0	0	7	539	9	1	52	76
 cy/lleoedd/standing-stones-of-st-clears-laugharne-and-llangynog	8492	35	0	0	7	579	10	1	44	92
 cy/lleoedd/standing-stones-of-st-harmon-abbey-cwmhir-and-llanwrtyd	8171	30	0	0	7	469	10	1	39	70
 cy/lleoedd/standing-stones-of-the-alaw	6901	35	0	0	7	371	11	1	56	38
+cy/lleoedd/standing-stones-of-the-ponterwyd-uplands	8518	32	0	0	7	559	13	1	33	90
 cy/lleoedd/standing-stones-of-tregaron-and-the-ceredigion-uplands	8916	34	0	0	7	576	10	1	54	81
 cy/lleoedd/stdavids	10279	66	0	0	7	492	41	1	56	63
 cy/lleoedd/stfagans	7239	57	0	0	4	277	34	1	25	40
@@ -2011,7 +2012,9 @@ cy/lleoedd/stones-of-carn-ingli-and-the-preseli-foothills	8955	29	0	0	7	534	12	1
 cy/lleoedd/stones-of-cynwyl-elfed-and-llangeler	8028	33	0	0	6	416	10	1	45	57
 cy/lleoedd/stones-of-efailwen-and-the-taf	8292	35	0	0	6	451	10	1	50	61
 cy/lleoedd/stones-of-llansteffan-and-llangain	9921	38	0	0	6	597	12	1	68	72
+cy/lleoedd/stones-of-llygad-y-cleddau-summerton-and-tre-seisyllt	8065	29	0	0	7	423	13	1	24	75
 cy/lleoedd/stones-of-mynydd-llangyndeyrn	7099	29	0	0	6	378	10	1	50	42
+cy/lleoedd/stones-of-ramsey-skomer-pen-cnwc-and-rosepool	8066	29	0	0	7	429	13	1	24	76
 cy/lleoedd/strata-marcella	8542	39	0	0	10	463	11	1	60	56
 cy/lleoedd/strataflorida	8104	50	0	0	10	323	34	1	29	48
 cy/lleoedd/sudbrook	5984	33	0	0	7	309	9	1	58	26
@@ -2677,7 +2680,7 @@ cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8800	42	0	0	6	284	98	1	28	36
-cy/oesoedd/britons	7266	66	0	0	7	19	170	1	1	3
+cy/oesoedd/britons	7334	66	0	0	7	19	173	1	1	3
 cy/oesoedd/glyndwr	17527	113	0	0	9	565	122	1	46	79
 cy/oesoedd/industrial	14977	220	0	0	6	132	265	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -4508,7 +4511,7 @@ en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8981	42	0	0	6	292	98	1	29	37
-en/ages/britons	7743	66	0	0	7	19	170	1	1	3
+en/ages/britons	7820	66	0	0	7	19	173	1	1	3
 en/ages/glyndwr	18822	113	0	0	9	574	122	1	47	80
 en/ages/industrial	15210	220	0	0	6	132	265	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -8023,6 +8026,7 @@ en/places/standing-stones-of-mynachlog-ddu	8921	34	0	0	7	539	9	1	52	76
 en/places/standing-stones-of-st-clears-laugharne-and-llangynog	8623	35	0	0	7	579	10	1	44	92
 en/places/standing-stones-of-st-harmon-abbey-cwmhir-and-llanwrtyd	8655	30	0	0	7	469	10	1	39	70
 en/places/standing-stones-of-the-alaw	7037	35	0	0	7	371	11	1	56	38
+en/places/standing-stones-of-the-ponterwyd-uplands	9159	32	0	0	7	559	13	1	33	90
 en/places/standing-stones-of-tregaron-and-the-ceredigion-uplands	9156	34	0	0	7	576	10	1	54	81
 en/places/stdavids	10841	66	0	0	7	492	41	1	56	63
 en/places/stfagans	7538	57	0	0	4	277	34	1	25	40
@@ -8042,7 +8046,9 @@ en/places/stones-of-carn-ingli-and-the-preseli-foothills	9597	29	0	0	7	534	12	1	
 en/places/stones-of-cynwyl-elfed-and-llangeler	8091	33	0	0	6	416	10	1	45	57
 en/places/stones-of-efailwen-and-the-taf	8338	35	0	0	6	451	10	1	50	61
 en/places/stones-of-llansteffan-and-llangain	9780	38	0	0	6	597	12	1	68	72
+en/places/stones-of-llygad-y-cleddau-summerton-and-tre-seisyllt	8689	29	0	0	7	423	13	1	24	75
 en/places/stones-of-mynydd-llangyndeyrn	7162	29	0	0	6	378	10	1	50	42
+en/places/stones-of-ramsey-skomer-pen-cnwc-and-rosepool	8721	29	0	0	7	429	13	1	24	76
 en/places/strata-marcella	9098	39	0	0	10	463	11	1	60	56
 en/places/strataflorida	8861	50	0	0	10	323	34	1	29	48
 en/places/sudbrook	6121	33	0	0	7	309	9	1	58	26

@@ -1078,7 +1078,16 @@
   "trea-red-book": "2026-11-11T21:26:19Z",
   "trea-seal-glyndwr": "2026-11-11T21:26:19Z",
   "trea-st-chad": "2026-11-11T21:26:19Z",
-  "trea-welsh-harp": "2026-11-11T21:26:19Z"
+  "trea-welsh-harp": "2026-11-11T21:26:19Z",
+  "mon-b4313-mount-pleasant": "2027-01-01T15:24:48Z",
+  "mon-banc-llety-ifan-hen": "2027-01-01T15:24:48Z",
+  "mon-blaen-llywernog": "2027-01-01T15:24:48Z",
+  "mon-carn-rhosson-pen-cnwc": "2027-01-01T15:24:48Z",
+  "mon-llyn-syfydrin-moor": "2027-01-01T15:24:48Z",
+  "mon-rosepool-wall": "2027-01-01T15:24:48Z",
+  "mon-the-wick-skomer": "2027-01-01T15:24:48Z",
+  "mon-treseisyllt-hill": "2027-01-01T15:24:48Z",
+  "mon-view-towards-summerton": "2027-01-01T15:24:48Z"
  },
  "game": {
   "court-aber.html": "2026-11-14T14:28:27Z",
@@ -2840,7 +2849,10 @@
   "ystrad-meurig": "2026-12-07T10:49:34Z",
   "ystrad-meurig-castle": "2026-12-28T01:50:01Z",
   "ystradfellte-reservoir": "2026-12-28T01:57:55Z",
-  "ystumgwern": "2026-12-07T01:57:06Z"
+  "ystumgwern": "2026-12-07T01:57:06Z",
+  "standing-stones-of-the-ponterwyd-uplands": "2027-01-01T15:24:48Z",
+  "stones-of-llygad-y-cleddau-summerton-and-tre-seisyllt": "2027-01-01T15:24:48Z",
+  "stones-of-ramsey-skomer-pen-cnwc-and-rosepool": "2027-01-01T15:24:48Z"
  },
  "set": {
   "arthur-court": "2026-11-12T22:03:50Z",

@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", "Stones of Ramsey and Skomer, the Cleddau’s Source and the Ponterwyd Hills", "Meini Ynys Dewi ac Ynys Sgomer, Llygad y Cleddau a Bryniau Ponterwyd",
+     "More Monuments of Wales from Coflein’s list: the standing stones of Parc y Capel on Ramsey Island, Pen Cnwc by St Davids, The Wick on Skomer and Rosepool; the maenhir at Llygad-y-Cleddau, where the Western Cleddau rises, with the stones of Mount Pleasant, Summerton and Tre-Seisyllt Hill; and seven stones in the hills of north Ceredigion between Ponterwyd, Llywernog and Pumlumon, among them a white quartz stone at the head of a short stone row on Disgwylfa Fach.",
+     "Rhagor o Henebion Cymru o restr Coflein: meini hirion Parc y Capel ar Ynys Dewi, Pen Cnwc ger Tyddewi, The Wick ar Ynys Sgomer a Rosepool; y maen hir yn Llygad-y-Cleddau, lle mae Cleddau Wen yn tarddu, gyda meini Mount Pleasant, Summerton a Rhiw Tre-Seisyllt; a saith maen ym mryniau gogledd Ceredigion rhwng Ponterwyd, Llywernog a Phumlumon, yn eu plith maen cwarts gwyn ar ben rhes fer o feini ar Ddisgwylfa Fach.",
+     "place-standing-stones-of-the-ponterwyd-uplands.html"),
     ("2027-01-01", "Allan Bateman of Maesteg", "Allan Bateman o Faesteg",
      "A new long read: they called him the Clamp. The centre from the top of the Llynfi valley won cups in both codes of rugby, and played for Wales, Great Britain and the Lions.",
      "Erthygl hir newydd: ‘The Clamp’ oedd yr enw arno. Enillodd y canolwr o ben uchaf Cwm Llynfi gwpanau yn nwy gamp y bêl hirgron, a chwaraeodd i Gymru, i Brydain Fawr ac i’r Llewod.",
