@@ -6386,6 +6386,10 @@ T01D = {'person-gwytherin.html': 'Saint Gwytherin of Llanvetherine and the Book 
 TC01D = {'person-gwytherin.html': 'Sant Gwytherin, Llanfetherin a Llyfr Llandaf', 'person-gwyddalus.html': 'Sant Gwyddalus, Dihewyd: Ffynnon Dalis a Ffair Dalis', 'person-cynfyw.html': 'Sant Cynfyw o Lancarfan a Llangyfiw, Mab Gwynllyw', 'person-ceidio.html': 'Ceidio Sant: Mab Madrun a’r Eglwys dan Garn Fadryn', 'event-the-free-wales-army-at-llyn-celyn.html': 'Byddin Rhyddid Cymru yn Llyn Celyn, 1965: torri’r agoriad', 'person-cadfarch.html': 'Sant Cadfarch: mab Caradog Freichfras, sant Penegoes', 'person-alleccus.html': 'Sant Gallgo o Lanallgo: mab Caw, brawd Gildas', 'event-the-first-king-of-all-wales-falls.html': 'Cwymp Gruffudd ap Llywelyn, 1063: brenin cyntaf Cymru gyfan'}
 assert all(len(v) <= 65 for v in list(T01D.values()) + list(TC01D.values()))
 T.update(T01D); TC.update(TC01D)
+T01E = {'battle-the-siege-of-carmarthen-and-the-bridge-on-the-tywi.html': 'Siege of Carmarthen, 1233: Rhys Gryg and the Bridge on the Tywi'}
+TC01E = {'battle-the-siege-of-carmarthen-and-the-bridge-on-the-tywi.html': 'Gwarchae Caerfyrddin, 1233: Rhys Gryg a’r bont ar Dywi'}
+assert all(len(v) <= 65 for v in list(T01E.values()) + list(TC01E.values()))
+T.update(T01E); TC.update(TC01E)
 
 # Night run v27 (26 Dec 2026): the Plague at Haverfordwest (coordinator, titles thread closed) and two grown pages
 T26A = {'story-plague-at-haverfordwest.html': 'The Plague at Haverfordwest, 1651–52: A County Saves Its Town',
