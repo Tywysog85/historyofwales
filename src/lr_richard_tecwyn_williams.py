@@ -208,7 +208,7 @@ STORY = dict(id="richard-tecwyn-williams", era="modern", art="book", mins=12, fi
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {"richard-tecwyn-williams": dict(cy_slug="richard-tecwyn-williams", picture="c:Grays Colliery, Abertillery (4641438).jpg",
-    related=[], subjects=["modern"], dwb=[],
+    related=["sir-william-james-thomas"], subjects=["modern"], dwb=[],
     refs=[
       (_O, "John Caldwell", "Drug metabolism and pharmacogenetics: the British contribution to fields of international significance", "British Journal of Pharmacology, 2006",
        "The best free account of his work.", "Yr hanes rhydd gorau o’i waith.", _CL),
