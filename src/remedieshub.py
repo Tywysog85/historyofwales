@@ -13,6 +13,15 @@ def setup(build_globals):
 
 # (link, label EN, label CY, title EN, title CY, line EN, line CY), newest first
 CURES = [
+    ("story-remedies-welsh-medical-manuscripts.html", "Long read", "Erthygl", "Welsh Medical Manuscripts", "Llawysgrifau Meddygol Cymraeg",
+     "The medical manuscripts of about 1400, the hands that copied the cures of Myddfai, and the print of 1861.",
+     "Llawysgrifau meddygol tua 1400, y dwylo a gopïodd feddyginiaethau Myddfai, ac argraffiad 1861."),
+    ("story-remedies-court-physician-laws-of-hywel.html", "Long read", "Erthygl", "The Court Physician in the Laws of Hywel", "Meddyg y Llys yng Nghyfraith Hywel",
+     "The meddyg llys: his land, his horse, his chair in the hall, and his fees for the three dangerous wounds.",
+     "Meddyg y llys: ei dir, ei farch, ei gadair yn y neuadd, a’i dâl am y tair gweli angheuol."),
+    ("story-remedies-health-through-the-year.html", "Long read", "Erthygl", "Health Through the Year", "Iechyd Drwy’r Flwyddyn",
+     "A rule of health for every month, the days for letting blood, and the sayings of the Physicians.",
+     "Rheol iechyd i bob mis, y dyddiau i ollwng gwaed, a dywediadau’r Meddygon."),
     ("story-remedies-herbs-of-the-physicians.html", "Long read", "Erthygl", "Herbs of the Physicians", "Llysiau Meddygon Myddfai",
      "The herbs every physician ought to know, the garden facing the sun, and plantain, sage, betony, rue and fennel.",
      "Y llysiau y dylai pob meddyg eu gwybod, yr ardd a’i hwyneb at yr haul, a llydan y ffordd, y geidwad, cribau Sant Ffraid, y rhuw a’r ffunel."),
