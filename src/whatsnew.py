@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", "New Long Read: Crickhowell in the Census, 1851–1901", "Erthygl Newydd: Crucywel yn y Cyfrifiad, 1851–1901",
+     "Fifty years of a Breconshire market town through its census returns, with companion pages on Crickhowell Cricket Club’s first hundred years and the people of the Brecknock Union Workhouse.",
+     "Hanner canrif o dref farchnad ym Mrycheiniog trwy ei chyfrifiadau, gydag erthyglau cydymaith am ganrif gyntaf Clwb Criced Crucywel a phobl Tloty Undeb Brycheiniog.",
+     "story-crickhowell-census-1851-1901.html"),
+    ("2027-01-01", "New Long Read: The Talgarth British School", "Erthygl Newydd: Ysgol Frytanaidd Talgarth",
+     "A town and its school from the 1860s, with a companion page on the farms and homes of the Black Mountains from 1840 to 1983.",
+     "Tref a’i hysgol o’r 1860au, gydag erthygl gydymaith am ffermydd a chartrefi’r Mynyddoedd Duon o 1840 hyd 1983.",
+     "story-talgarth-british-school.html"),
     ("2026-12-31", "Morris Kyffin: The Soldier Who Stood Up for Cymraeg", "Morris Kyffin: Y Milwr a Safodd dros y Gymraeg",
      "A new long read: the poet and muster officer from near Oswestry, pupil of Wiliam Llŷn and John Dee, whose Deffynniad Ffydd Eglwys Loegr of 1595 is a classic of Welsh prose. Its preface praised William Morgan’s Bible, answered a churchman who wanted no Welsh books printed and called for Psalms the whole church could sing. He died in Ireland on 2 January 1598.",
      "Erthygl newydd: y bardd a’r swyddog myster o gyffiniau Croesoswallt, disgybl i Wiliam Llŷn a John Dee, y mae ei Deffynniad Ffydd Eglwys Loegr (1595) yn un o glasuron rhyddiaith Gymraeg. Canmolodd ei ragymadrodd Feibl William Morgan, atebodd ŵr eglwysig na fynnai argraffu llyfrau Cymraeg a galwodd am Salmau y gallai’r holl eglwys eu canu. Bu farw yn Iwerddon ar 2 Ionawr 1598.",
@@ -6542,6 +6550,8 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-crickhowell-census-1851-1901.html": ['long-reads/crickhowell-census-1851-1901', 'long-reads/crickhowell-cricket-club', 'long-reads/brecknock-union-workhouse'],
+    "story-talgarth-british-school.html": ['long-reads/talgarth-british-school', 'long-reads/black-mountains-homes-1840-1983'],
     '2026-12-30|person-gruffudd-gryg.html': ['people/dafydd-ddu-hiraddug', 'people/gruffudd-gryg', 'people/llywelyn-goch-ap-meurig-hen', 'people/gruffudd-llwyd-poet', 'places/dyffryn-gardens', 'places/chirk-aqueduct'],
     "2026-12-30|place-llanishen-lisvane.html": ['places/llanishen-lisvane', 'places/eglwys-nunydd'],
     "story-buffalo-bill-builth-wells.html": ['long-reads/buffalo-bill-builth-wells', 'long-reads/rowland-gwynne-first-whig', 'long-reads/brynmawr-rubber-factory'],
