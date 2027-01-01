@@ -55,7 +55,7 @@ for _c in CASTLES:
         if _err.name != "person_long_castle_" + _c:
             raise
 FILES.append(importlib.import_module("person_long_fishlock"))  # Jess Fishlock, full ten-minute page (14 Dec 2026)
-for _sp in ("gerald_davies", "liza_burgess", "billy_boston", "ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton", "mervyn_davies", "jonathan_davies", "gareth_thomas_rugby", "ieuan_evans", "neil_jenkins", "arthur_gould", "leigh_halfpenny", "phil_woosnam", "jim_sullivan", "scott_gibbs", "george_north", "jasmine_joyce", "carwyn_james", "bleddyn_williams", "jj_williams", "gus_risman", "dan_biggar", "colin_charvis", "jonathan_thomas_rugby", "rob_howley", "adam_jones_rugby", "lewis_jones_rugby", "jamie_roberts", "gethin_jenkins", "haydn_tanner", "non_evans", "john_dawes", "dominic_dale", "graham_price", "ken_jones_rugby", "clive_rowlands", "david_watkins"):  # top Welsh sportspeople, night 1 (15 Dec 2026; /mnt/project-files/sports/list.md)
+for _sp in ("gerald_davies", "liza_burgess", "billy_boston", "ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton", "mervyn_davies", "jonathan_davies", "gareth_thomas_rugby", "ieuan_evans", "neil_jenkins", "arthur_gould", "leigh_halfpenny", "phil_woosnam", "jim_sullivan", "scott_gibbs", "george_north", "jasmine_joyce", "carwyn_james", "bleddyn_williams", "jj_williams", "gus_risman", "dan_biggar", "colin_charvis", "jonathan_thomas_rugby", "rob_howley", "adam_jones_rugby", "lewis_jones_rugby", "jamie_roberts", "gethin_jenkins", "haydn_tanner", "non_evans", "john_dawes", "dominic_dale", "graham_price", "ken_jones_rugby", "clive_rowlands", "david_watkins", "sioned_harries", "martyn_williams"):  # top Welsh sportspeople, night 1 (15 Dec 2026; /mnt/project-files/sports/list.md)
     FILES.append(importlib.import_module("person_long_sport_" + _sp))
 FILES.append(importlib.import_module("person_long_fychan"))  # Llywelyn ap Gruffudd Fychan as one story (Ifan, 4 Dec 2026)
 FILES.append(importlib.import_module("person_long_rf"))  # Rhirid Flaidd, lord in Penllyn, patron of Cynddelw (23 Dec 2026; entry src/people2rf.py)
@@ -218,6 +218,7 @@ def grow(short):
     import person_pics_n03 as _pp3; _pp3.place(LONG)  # pictures in the text, night 3 (21 Dec 2026): 15 more people
     import person_pics_n04 as _pp4; _pp4.place(LONG)  # pictures in the text, night 5 (28 Dec 2026): 14 more people
     import person_pics_n05 as _pp5; _pp5.place(LONG)  # pictures in the text, night 6 (30 Dec 2026): 15 more people
+    import person_pics_n06 as _pp6; _pp6.place(LONG)  # pictures in the text, night 7 (1 Jan 2027): 25 more people
     import person_pics_fb22 as _ppf22; _ppf22.place(LONG)  # pictures in the text, Richey Edwards (22 Dec 2026)
     for _u in _pps.UNTIED:  # a picture whose caption ties to nothing in the story: give it an AT phrase (Ifan, 15 Dec 2026)
         print(f"WARNING {_u[0]}: '{_u[1]}' picture not tied to the text, add an AT phrase: {_u[2][:80]}")

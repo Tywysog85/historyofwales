@@ -501,6 +501,7 @@ LONG["r-s-thomas"] = dict(
         "-> place-plas-yn-rhiw.html | Plas yn Rhiw, the manor house of Rhiw",
         "## Remembered",
         "R. S. Thomas died at Pentrefelin, near Criccieth, on 25 September 2000, aged eighty-seven, survived by his second wife, Elisabeth Vernon. Gillian Clarke and Seamus Heaney were among the readers at his memorial in Westminster Abbey, and his ashes lie by the door of St John’s Church, Porthmadog. The R. S. Thomas Study Centre at Bangor, which he opened himself in April 2000, carries on the study of his work.[[cite:pm-rst-dwb,g55-bangor-rst]]",
+    "-> story-saint-maelrhys-llanfaelrhys.html | Saint Maelrhys of Llanfaelrhys",
     ],
     cy=[
         "Roedd R. S. Thomas, offeiriad yn yr Eglwys yng Nghymru, yn un o feirdd Saesneg mawr yr ugeinfed ganrif. Daeth yn rhugl yn y Gymraeg yn offeiriad ifanc ym Manafon, a daeth i’w galw’n wir iaith iddo, canodd am ffermwyr bryniau Cymru ac am Dduw sydd yn agos ac yn guddiedig, siaradodd dros dir ac iaith Cymru, ac yn 1996 enwebwyd ef am Wobr Nobel Llenyddiaeth.[[cite:pm-rst-dwb,g55-ind-rst-nobel]]",
@@ -532,6 +533,7 @@ LONG["r-s-thomas"] = dict(
         "-> place-plas-yn-rhiw.html | Plas yn Rhiw, maenordy’r Rhiw",
         "## Ei gofio",
         "Bu farw R. S. Thomas ym Mhentrefelin, ger Cricieth, ar 25 Medi 2000, yn wyth deg saith oed, a’i ail wraig, Elisabeth Vernon, yn ei oroesi. Roedd Gillian Clarke a Seamus Heaney ymhlith y darllenwyr yn ei gofeb yn Abaty Westminster, ac mae ei lwch ger drws Eglwys Sant Ioan, Porthmadog. Mae Canolfan Astudio R. S. Thomas ym Mangor, a agorodd ef ei hun ym mis Ebrill 2000, yn parhau’r astudiaeth o’i waith.[[cite:pm-rst-dwb,g55-bangor-rst]]",
+    "-> story-saint-maelrhys-llanfaelrhys.html | Sant Maelrhys o Lanfaelrhys",
     ],
     refs=[ENCYC],
 )

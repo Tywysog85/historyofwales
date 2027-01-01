@@ -620,6 +620,24 @@ EXTRA = {
            "The Cardiff docks in 1894", "Dociau Caerdydd yn 1894"),
     "George Childs Dowlais Ironworks 1840.jpg": ("George Childs", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "The Dowlais ironworks, above Merthyr Tydfil, painted by George Childs in 1840", "Gwaith haearn Dowlais, uwchlaw Merthyr Tudful, gan George Childs yn 1840"),
+    "Fred Keenor statue.jpg": ("Jon Candy", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The statue of Fred Keenor with the FA Cup, outside the Cardiff City Stadium", "Cerflun Fred Keenor â Chwpan yr FA, y tu allan i Stadiwm Dinas Caerdydd"),
+    "Suspension bridge over the Menai at Bangor Ferry.jpeg": ("Smith and Greaves", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "The suspension bridge over the Menai at Bangor Ferry, in a print of about 1830", "Y bont grog dros y Fenai ger Bangor, mewn print o tua 1830"),
+    "Clyro Court (1293400).jpg": ("Percy Benzie Abery", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+           "Clyro Court in an old photograph by Percy Benzie Abery", "Clyro Court mewn hen ffotograff gan Percy Benzie Abery"),
+    "St. Maelrhys, Llanfaelrhys (20267288491).jpg": ("grassrootsgroundswell", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/",
+           "The church of Saint Maelrhys at Llanfaelrhys, with its bell", "Eglwys Sant Maelrhys yn Llanfaelrhys, a’i chloch"),
+    "Steps to the Beach at Towyn - geograph.org.uk - 4000806.jpg": ("Jeff Buck", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Steps to the beach at Towyn, through the bank of rock that guards the shore", "Grisiau i’r traeth yn Nhywyn, drwy’r clawdd o greigiau sy’n gwarchod y lan"),
+    "Maldon Main Street 001.JPG": ("Mattinbgn", "CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/",
+           "The main street of Maldon, Victoria, the town where Joseph Jenkins worked for nearly ten years", "Prif stryd Maldon, Victoria, y dref lle bu Joseph Jenkins yn gweithio am bron i ddeng mlynedd"),
+    "Rampart remains of iron age fort, St Davids Head - geograph.org.uk - 1529729.jpg": ("Andy F", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The rocks of St Davids Head, with the stones of the old rampart", "Creigiau Penmaen Dewi, a cherrig yr hen ragfur"),
+    "Flag of Saint David.svg": ("Stemonitis", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "The flag of St David, a gold cross on black", "Baner Dewi Sant, croes aur ar ddu"),
+    "(John Godfrey) Parry Thomas (sur Thomas spéciale, Babs) (CNews) - btv1b531555176.jpg": ("Agence Rol, Bibliothèque nationale de France", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "Parry Thomas at the wheel of Babs", "Parry Thomas wrth lyw Babs"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -2037,6 +2055,10 @@ EXTRA["Upper Cwmtwrch - geograph.org.uk - 3205400.jpg"] = ("David Lewis", "CC BY
 PAGE["person-clive-rowlands.html"] = "c:Upper Cwmtwrch - geograph.org.uk - 3205400.jpg@50% 50%"
 EXTRA["Blaina Rugby Club - geograph.org.uk - 497761.jpg"] = ("Andy Dolman", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The rugby field at Blaina, where David Watkins, born in the town on 5 March 1942, played for Blaina before Newport, Wales, the Lions and Salford", "Maes rygbi Blaenau (Blaina), lle chwaraeodd David Watkins, a aned yn y dref ar 5 Mawrth 1942, i Flaenau cyn Casnewydd, Cymru, y Llewod a Salford")
 PAGE["person-david-watkins-rugby.html"] = "c:Blaina Rugby Club - geograph.org.uk - 497761.jpg@50% 50%"
+EXTRA["Aberaeron Harbour - geograph.org.uk - 4575238.jpg"] = ("Stephen McKay", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The harbour at Aberaeron in Ceredigion, where Sioned Harries, from nearby Pennant, went to school and began the rugby that took her to 78 caps and four World Cups for Wales", "Yr harbwr yn Aberaeron, Ceredigion, lle’r aeth Sioned Harries, o Bennant gerllaw, i’r ysgol a dechrau’r rygbi a’i harweiniodd at 78 o gapiau a phedwar Cwpan y Byd i Gymru")
+PAGE["person-sioned-harries.html"] = "c:Aberaeron Harbour - geograph.org.uk - 4575238.jpg@50% 50%"
+EXTRA["The Old Bridge, Pontypridd.jpg"] = ("Varitek", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/", "The Old Bridge at Pontypridd, the town where Martyn Williams was born in 1975 and learned the rugby at Sardis Road that took him to 100 caps for Wales and three Lions tours", "Yr Hen Bont ym Mhontypridd, y dref lle ganed Martyn Williams yn 1975 ac y dysgodd y rygbi ar Heol Sardis a’i harweiniodd at 100 o gapiau i Gymru a thair taith gyda’r Llewod")
+PAGE["person-martyn-williams-rugby.html"] = "c:The Old Bridge, Pontypridd.jpg@50% 50%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

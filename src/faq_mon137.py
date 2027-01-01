@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 55, part 137 (1 Jan 2027): the Amroth Longstone, Parc-y-Garreg,
+Parc Beacon and the Love Stone, from the page's own text (place_long_monuments_137.py)."""
+
+FAQ = {
+    "place-amroth-longstone-parc-y-garreg-and-the-love-stone.html": [
+        ("Where is the Longstone at Amroth?",
+         "It stands in a field on the farm of King’s Park House, a field that took its name from the stone, 2.0 miles north-west of Amroth Castle, 5.6 miles north of Tenby and 3.9 miles south-east of Narberth, in Pembrokeshire.",
+         "Ble mae’r Longstone yn Amroth?",
+         "Mae’n sefyll mewn cae ar fferm King’s Park House, cae a enwyd ar ôl y maen, 2.0 filltir i’r gogledd-orllewin o Gastell Amroth, 5.6 milltir i’r gogledd o Ddinbych-y-pysgod a 3.9 milltir i’r de-ddwyrain o Arberth, yn Sir Benfro."),
+        ("How big is the Longstone?",
+         "Coflein gives it as 1.4 metres high, 1.2 metres wide and 0.4 metres thick, ‘said to show no signs of weathering’. The Royal Commission’s Inventory, from a visit on 25 April 1915, gave a height of 6 feet from the ground, a breadth of 3·5 feet at the base, narrowing to about half at the top, and a depth of 13 inches.",
+         "Pa mor fawr yw’r Longstone?",
+         "Mae Coflein yn ei roi’n 1.4 metr o uchder, 1.2 metr o led a 0.4 metr o drwch, y dywedir nad oes dim ôl hindreulio arno. Rhoddodd Rhestr y Comisiwn Brenhinol, o ymweliad ar 25 Ebrill 1915, uchder o 6 troedfedd o’r ddaear, lled o 3.5 troedfedd wrth y bôn, yn culhau i tua’r hanner ar y brig, a dyfnder o 13 modfedd."),
+        ("What does Parc-y-Garreg mean?",
+         "It is Cymraeg (Welsh): parc is a field and y garreg the stone, so the name means the field of the stone. Coflein records a weathered monolith there, 1.4 metres high, 1.4 metres wide and 0.4 metres thick, on the ridge above Ludchurch.",
+         "Beth yw ystyr Parc-y-Garreg?",
+         "Enw Cymraeg yw, cae’r maen. Mae Coflein yn cofnodi monolith hindreuliedig yno, 1.4 metr o uchder, 1.4 metr o led a 0.4 metr o drwch, ar y grib uwchben Eglwys Lwyd."),
+        ("What did the Royal Commission write about Castell Meherin?",
+         "It described the earthwork on the summit of a long narrow ridge 673 feet above sea level, 0.4 mile west-north-west of Parc-y-Garreg, and wrote that south of a line about four miles either side of it ‘the place-names of the district are almost exclusively English. North of the line they are as distinctively Welsh.’",
+         "Beth ysgrifennodd y Comisiwn Brenhinol am Gastell Meherin?",
+         "Disgrifiodd y gwrthglawdd ar gopa crib hir gul 673 troedfedd uwchben y môr, 0.4 milltir i’r gorllewin-gogledd-orllewin o Barc-y-Garreg, ac ysgrifennodd fod enwau lleoedd yr ardal i’r de o linell tua phedair milltir bob ochr iddo bron i gyd yn Saesneg, ac i’r gogledd ohoni yr un mor amlwg Gymraeg."),
+        ("Where is the Parc Beacon standing stone?",
+         "Coflein records it in the parish of Llanddewi Velfrey at grid reference SN1460016400, 2.5 miles east-north-east of Narberth and 0.2 mile north of the promontory fort of Y Gaer. Its record has no description.",
+         "Ble mae maen hir Parc Beacon?",
+         "Mae Coflein yn ei gofnodi ym mhlwyf Llanddewi Felffre yng nghyfeirnod grid SN1460016400, 2.5 milltir i’r dwyrain-gogledd-ddwyrain o Arberth a 0.2 milltir i’r gogledd o gaer bentir Y Gaer. Nid oes disgrifiad yn ei gofnod."),
+        ("What is the Love Stone at Loveston?",
+         "Coflein records a prehistoric stone, now a ‘recumbent stone resting on the ground in an active farmyard’ at Loveston in the parish of St Twynnells, 3.6 miles south-south-west of Pembroke Castle; it was descheduled on 27 February 2007. The Ministry of Works list of monuments protected on 31 December 1960 names it ‘St. Twynnells, the Love Stone, Loveston’. This Loveston is not the parish of Loveston near Narberth.",
+         "Beth yw’r Love Stone yn Loveston?",
+         "Mae Coflein yn cofnodi maen cynhanesyddol sydd bellach yn gorwedd ar y ddaear mewn buarth fferm sy’n gweithio yn Loveston ym mhlwyf Sain Twynnell, 3.6 milltir i’r de-dde-orllewin o Gastell Penfro; fe’i tynnwyd oddi ar yr atodlen ar 27 Chwefror 2007. Mae rhestr y Weinyddiaeth Gwaith o’r henebion a oedd dan warchodaeth ar 31 Rhagfyr 1960 yn ei enwi’n ‘St. Twynnells, the Love Stone, Loveston’. Nid plwyf Loveston ger Arberth yw’r Loveston hwn."),
+    ],
+}

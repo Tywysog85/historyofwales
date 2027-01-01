@@ -497,6 +497,7 @@ LONG["billy-meredith"] = dict(
         "## Playing at fifty",
         "In August 1921, at forty-seven, he went back to Manchester City and played on for three more years; at forty-nine he played in an FA Cup semi-final, the oldest man ever to play at that stage. Between 1894 and 1925 he played 1,568 games and scored 470 goals. In 1931 he came back to Manchester United as a trainer.[[cite:pi-bmer-dwb,g49-bbc-meredith]]",
         "Billy Meredith died at Withington in Manchester on 19 April 1958.[[cite:pi-bmer-dwb]]",
+    "-> story-george-latham-newtown.html | George Latham of Newtown, the trainer who played at forty-one",
     ],
     cy=[
         "Roedd Billy Meredith o’r Waun yn un o sêr mawr cyntaf pêl-droed. Yn löwr yn ddeuddeg oed, daeth yn chwaraewr mwyaf poblogaidd y gêm, bu’n gapten ar Manchester City wrth ennill Cwpan FA, enillodd y gynghrair ddwywaith gyda Manchester United, a chwaraeodd dros Gymru am bum mlynedd ar hugain, gan ennill 48 cap. Ef oedd yn y gadair pan sefydlwyd undeb y chwaraewyr yn 1907, a chwaraeodd ei gêm olaf dros Gymru yn bump a deugain oed.[[cite:pi-bmer-dwb,g49-bbc-meredith,g49-ind-union]]",
@@ -523,6 +524,7 @@ LONG["billy-meredith"] = dict(
         "## Chwarae yn hanner cant",
         "Yn Awst 1921, yn saith a deugain oed, aeth yn ôl i Manchester City a dal ati i chwarae am dair blynedd arall; yn naw a deugain oed chwaraeodd mewn gêm gynderfynol yng Nghwpan FA, y dyn hynaf erioed i chwarae ar y cam hwnnw. Rhwng 1894 a 1925 chwaraeodd 1,568 o gemau a sgorio 470 o goliau. Yn 1931 daeth yn ôl i Manchester United yn hyfforddwr.[[cite:pi-bmer-dwb,g49-bbc-meredith]]",
         "Bu farw Billy Meredith yn Withington, Manceinion, ar 19 Ebrill 1958.[[cite:pi-bmer-dwb]]",
+    "-> story-george-latham-newtown.html | George Latham o’r Drenewydd, yr hyfforddwr a chwaraeodd yn 41",
     ],
     refs=[ENCYC],
 )

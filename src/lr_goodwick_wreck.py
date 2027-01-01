@@ -176,7 +176,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="goodwick-wreck", era="tudor", art="ship", mins=13, figs=FIGS, people=["george-owen-henllys"], places=[],
-  links=[("town-fishguard.html", "Fishguard", "Abergwaun"),
+  links=[("story-nimrod-wreck-st-davids-head-1860.html", "The wreck of the Nimrod, 1860", "Llongddrylliad y Nimrod, 1860"),
+         ("town-fishguard.html", "Fishguard", "Abergwaun"),
          ("story-shipwrecks-wreckers-smugglers.html", "The shipwrecks of Wales", "Llongddrylliadau Cymru"),
          ("story-newport-ship.html", "The Newport Ship", "Llong Casnewydd"),
          ("story-ann-francis.html", "The Ann Francis", "Yr Ann Francis")],
