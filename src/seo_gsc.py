@@ -6606,3 +6606,15 @@ DCCRDW = {"person-clive-rowlands.html": "Bu Clive Rowlands o Gwmtwrch Uchaf yn g
 assert all(len(v) <= 65 for v in list(TCRDW.values()) + list(TCCRDW.values()))
 assert all(len(v) <= 160 for v in list(DCRDW.values()) + list(DCCRDW.values()))
 T.update(TCRDW); TC.update(TCCRDW); D.update(DCRDW); DC.update(DCCRDW)
+# Sioned Harries and Martyn Williams, new sport pages (1 January 2027)
+TSHMW = {"person-sioned-harries.html": "Sioned Harries of Aberaeron: Four World Cups for Wales",
+         "person-martyn-williams-rugby.html": "Martyn Williams of Pontypridd: 100 Caps, Two Grand Slams, Lion"}
+TCSHMW = {"person-sioned-harries.html": "Sioned Harries o Aberaeron: Pedwar Cwpan y Byd i Gymru",
+          "person-martyn-williams-rugby.html": "Martyn Williams o Bontypridd: 100 Cap, Dwy Gamp Lawn, Llew"}
+DSHMW = {"person-sioned-harries.html": "Sioned Harries of Pennant, near Aberaeron: 78 caps and 28 tries for Wales, four World Cups, a 2014 hat-trick and Wales captain.",
+         "person-martyn-williams-rugby.html": "Martyn Williams, the Pontypridd openside: 100 Wales caps, tries in Paris in 2005, Player of the Championship, the 2008 Grand Slam try, three Lions tours."}
+DCSHMW = {"person-sioned-harries.html": "Sioned Harries o Bennant, ger Aberaeron: 78 o gapiau a 28 o geisiau i Gymru, pedwar Cwpan y Byd, hatric yn 2014 a chapten Cymru.",
+          "person-martyn-williams-rugby.html": "Martyn Williams, blaenasgellwr Pontypridd: 100 cap i Gymru, dau gais ym Mharis 2005, Chwaraewr y Bencampwriaeth, cais Camp Lawn 2008, tair taith i’r Llewod."}
+assert all(len(v) <= 65 for v in list(TSHMW.values()) + list(TCSHMW.values()))
+assert all(len(v) <= 160 for v in list(DSHMW.values()) + list(DCSHMW.values()))
+T.update(TSHMW); TC.update(TCSHMW); D.update(DSHMW); DC.update(DCSHMW)
