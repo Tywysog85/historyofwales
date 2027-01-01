@@ -6,7 +6,7 @@ def _p(id, en, cy, era, lat, lon, year, ill, src, dEn, dCy):
 
 
 MORE_PLACES = [
- _p("trerceiri", "Tre’r Ceiri", "Tre’r Ceiri", "ancient", 52.974, -4.424, "c. 200 BC", "mtn", "Tre%27r_Ceiri",
+ _p("trerceiri", "Tre’r Ceiri", "Tre’r Ceiri", "ancient", 52.974, -4.424, "Later Iron Age", "mtn", "Tre%27r_Ceiri",
     "One of the best-preserved Iron Age hillforts in Europe, high on Yr Eifl in Llŷn. The stone walls still stand up to four metres tall around some 150 round houses.",
     "Un o’r bryngaerau Oes Haearn sydd wedi goroesi orau yn Ewrop, yn uchel ar yr Eifl yn Llŷn. Mae’r muriau cerrig yn dal i sefyll hyd at bedwar metr o uchder o gwmpas tua 150 o dai crwn."),
  _p("castellhenllys", "Castell Henllys", "Castell Henllys", "ancient", 52.018, -4.745, "c. 500 BC", "dolmen", "Castell_Henllys",
