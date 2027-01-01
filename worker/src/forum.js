@@ -6,6 +6,8 @@
    GET  /forum/list?cat=…             the topics on the forum (newest activity first), with how many replies each has
    GET  /forum/topic?id=…             one topic and its replies
    POST /forum/post {cat, title, name, body, topic, lang, hp}   a new topic (no topic) or a reply (topic = its id); it waits
+   GET  /forum/count                  how many messages wait, are on the forum and were taken off, and when the newest came;
+                                      numbers only, never a name or a word, so the daily check needs no key
    GET  /forum/admin?key=…            the moderation page (Ifan's private address; the key is the FORUM_KEY secret)
    POST /forum/admin {key, id, act}   act "ok" puts a message on the forum, "gone" takes it off (or turns it down)
 
@@ -46,6 +48,12 @@ export class Forum extends DurableObject {
     if (!t) return null;
     t.replies = this.sql.exec("SELECT id, name, body, at, lang FROM p WHERE topic = ? AND status = 'ok' ORDER BY at", id).toArray();
     return t;
+  }
+
+  count() {
+    const n = { wait: 0, ok: 0, gone: 0 };
+    for (const r of this.sql.exec("SELECT status, COUNT(*) AS n FROM p GROUP BY status").toArray()) n[r.status] = r.n;
+    return { ...n, newest: this.sql.exec("SELECT MAX(at) AS at FROM p").one().at || null };
   }
 
   add(m, conn) {
@@ -107,6 +115,7 @@ export async function forum(req, env, url, h) {
     if (cat && !CATS[cat]) return json(req, { error: "bad" }, 400);
     return json(req, { topics: await stub.list(cat) }, 200, { "Cache-Control": "public, max-age=30" });
   }
+  if (p === "/forum/count" && req.method === "GET") return json(req, await stub.count(), 200, { "Cache-Control": "no-store" });
   if (p === "/forum/topic" && req.method === "GET") {
     const id = parseInt(url.searchParams.get("id"), 10);
     const t = id > 0 ? await stub.topic(id) : null;

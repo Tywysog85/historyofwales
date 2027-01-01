@@ -3,7 +3,7 @@
 # asked for on 17 November 2026.
 P = [
  "Most people in old Wales did not live in farmhouses or halls. They lived in cottages: the homes of the farm labourers, the craftsmen and the quarrymen, who had little or no land of their own.[[cite:co-llain-museum]] Their houses were small, with one room and a half-loft, and they built them from whatever the land around them gave: mountain boulders in Snowdonia, clay and straw in Carmarthenshire, heather and gorse under the thatch. Some families built their homes on the open common in a single night, and claimed them by the smoke from the chimney at dawn.[[cite:co-nant-museum,co-unnos-bangor]]",
- "These were the homes of the people who cut the slate, worked the land and kept the Welsh language alive by their firesides. Here are four of them that still stand, and how to see them.",
+ "These were the homes of the people who cut the slate, worked the land and kept the Welsh language alive by their firesides. Here are some of them that still stand, and how to see them.",
  "|| Welsh words | bwthyn, a cottage; croglofft, a half-loft; clom, a wall of clay and straw; tŷ unnos, a house built in one night",
  "|| Who lived in them | farm labourers, craftsmen and quarrymen, and their large families",
  "|| When | the cottages that survive were built mostly in the 1700s and 1800s",

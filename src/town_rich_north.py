@@ -329,6 +329,7 @@ LONG["town-bangor"] = dict(rich=True, en=[
     "The Normal College opened in Bangor in 1862 and the University College in 1884, and the city became the centre of higher learning for north Wales. Garth Pier opened in 1896.[[cite:g23-coflein-bangor]] At 1,550 feet, it is the second-longest pier in Wales after Llandudno Pier.[[cite:g23-coflein-bangor,rv7-visitwales-llandudno]]",
     "## Visiting",
     "The cathedral of St Deiniol, a Grade I building whose present church goes back to the 1100s, stands at the heart of the city, with Bishop Skevington’s west tower of 1532. The pier still runs out towards Môn.[[cite:g23-cadw-bangorcath,g23-coflein-bangor]]",
+    "-> story-charlotte-mason-bangor.html | Charlotte Mason, the teacher born at Garth, Bangor",
 ], cy=[
     "Tyfodd Bangor o amgylch clas Sant Deiniol, a sefydlwyd tua 525, sefydliad eglwys gadeiriol hynaf Prydain. Bu’n ddinas eglwys gadeiriol ers y ddeuddegfed ganrif.[[cite:g23-coflein-bangor,g23-cadw-bangorcath]]",
     "|| Enw | Bangor, ffens o wiail plethedig[[cite:g23-coflein-bangor]]",
@@ -342,6 +343,7 @@ LONG["town-bangor"] = dict(rich=True, en=[
     "Agorodd y Coleg Normal ym Mangor yn 1862 a Choleg y Brifysgol yn 1884, a daeth y ddinas yn ganolfan dysg uwch y gogledd. Agorwyd Pier y Garth yn 1896.[[cite:g23-coflein-bangor]] Ar 1,550 troedfedd, dyma’r ail bier hiraf yng Nghymru ar ôl pier Llandudno.[[cite:g23-coflein-bangor,rv7-visitwales-llandudno]]",
     "## Ymweld",
     "Saif eglwys gadeiriol Sant Deiniol, adeilad Gradd I y mae’r eglwys bresennol yn mynd yn ôl i’r 1100au, yng nghanol y ddinas, gyda thŵr gorllewinol yr Esgob Skevington o 1532. Mae’r pier yn dal i ymestyn tua Môn.[[cite:g23-cadw-bangorcath,g23-coflein-bangor]]",
+    "-> story-charlotte-mason-bangor.html | Charlotte Mason, yr athrawes a aned yn y Garth, Bangor",
 ])
 
 LONG["town-harlech"] = dict(rich=True, en=[
@@ -801,6 +803,7 @@ LONG["town-aberdaron"] = dict(rich=True, en=[
     "-> place-plas-yn-rhiw.html | Plas yn Rhiw, up the coast at Rhiw",
     "## Visiting",
     "Aberdaron was long a village of fishermen, who in 1849 sailed every week to Liverpool with pigs, poultry and eggs and came home with coal.[[cite:g23-lewis-aberdaron]] Enlli is the first place in Europe to be named an International Dark Sky Sanctuary.[[cite:g23-golwg-enlli]]",
+    "-> story-saint-maelrhys-llanfaelrhys.html | Saint Maelrhys of Llanfaelrhys",
 ], cy=[
     "Gorwedd Aberdaron ar benrhyn eithaf Llŷn, lle mae afon fach Daron yn llifo i’r môr ger Swnt Enlli. Am ganrifoedd ymgasglai pererinion yma i hwylio am Ynys Enlli a’i mynachlog enwog.[[cite:g23-lewis-aberdaron]]",
     "|| Enw | ‘Aber afon Daron’[[cite:g23-lewis-aberdaron,g23-morgan-placenames]]",
@@ -815,6 +818,7 @@ LONG["town-aberdaron"] = dict(rich=True, en=[
     "-> place-plas-yn-rhiw.html | Plas yn Rhiw, i fyny’r arfordir yn y Rhiw",
     "## Ymweld",
     "Bu Aberdaron yn bentref pysgotwyr ers tro, ac yn 1849 hwylient bob wythnos i Lerpwl gyda moch, dofednod ac wyau a dod adref â glo.[[cite:g23-lewis-aberdaron]] Enlli yw’r lle cyntaf yn Ewrop i’w henwi’n Noddfa Awyr Dywyll Ryngwladol.[[cite:g23-golwg-enlli]]",
+    "-> story-saint-maelrhys-llanfaelrhys.html | Sant Maelrhys o Lanfaelrhys",
 ])
 
 LONG["town-barmouth"] = dict(rich=True, en=[
@@ -1070,6 +1074,7 @@ LONG["town-abergele"] = dict(rich=True, en=[
     "St Michael’s Church is long and low, with a lofty square tower at its west end. A stone tablet in the north wall of the churchyard remembers, in Welsh, a man who lived three miles to the north, where the land once reached before the sea took it.[[cite:g23-lewis-abergele]] Abergele was a clas church in the early Middle Ages, and the earliest record ties it to Elfod, later archbishop of north Wales, as its founder; St Michael’s has twin naves, keeps its medieval roofs, and in 1254 was recorded with its two chapels at Betws and Llangystennin.[[cite:g23-cpat-abergele]]",
     "## Visiting",
     "Gwrych Castle, built by Lloyd Hesketh Bamford-Hesketh on a rocky height between the town and Cefn Ogo, has a front of more than 480 yards and eighteen embattled towers. The poet Felicia Hemans lived for a time as a child at the older house of Gwrych.[[cite:g23-lewis-abergele]] The foundation stone of Gwrych was laid in 1819, to designs by Hesketh himself and Thomas Rickman; Cadw lists it at Grade I as a magnificent romantic castellated mansion, one of the finest Picturesque compositions of its date in Britain.[[cite:g23-cadw-gwrych]] The town council gives Abergele a population of 10,577 at the 2011 census, and in Pentre Mawr Park a Gorsedd circle marks the proclamation of 1994 for the National Eisteddfod of 1995.[[cite:g23-abergele-council]]",
+    "-> story-towyn-floods-1990.html | The Towyn floods of 1990",
 ], cy=[
     "Saif Abergele yn nyffryn Gele, hanner milltir o’r môr ar y ffordd fawr o Gaer i Gaergybi, islaw bryniau calchfaen a chaerau’r Brythoniaid ar eu copaon. Ym mwlch Cefn Ogo gerllaw gyrrodd Gruffudd ap Llywelyn Harold yn ôl i Ruddlan, a thaflodd Owain Gwynedd fyddin Harri II yn ôl.[[cite:g23-lewis-abergele]]",
     "|| Enw | Aber a Gele, aber afon Gele[[cite:g23-lewis-abergele,g23-morgan-placenames]]",
@@ -1081,6 +1086,7 @@ LONG["town-abergele"] = dict(rich=True, en=[
     "Mae Eglwys Sant Mihangel yn hir ac isel, gyda thŵr sgwâr uchel yn ei phen gorllewinol. Mae llechen garreg ym mur gogleddol y fynwent yn cofio, yn Gymraeg, ddyn a fu’n byw dair milltir i’r gogledd, lle cyrhaeddai’r tir gynt cyn i’r môr ei gymryd.[[cite:g23-lewis-abergele]] Eglwys clas oedd Abergele yn yr Oesoedd Canol cynnar, ac mae’r cofnod cynharaf yn ei chysylltu ag Elfod, archesgob gogledd Cymru wedi hynny, fel ei sylfaenydd; mae gan Sant Mihangel ddau gorff, mae’n cadw ei thoeau canoloesol, ac yn 1254 fe’i cofnodwyd gyda’i dau gapel ym Metws a Llangystennin.[[cite:g23-cpat-abergele]]",
     "## Ymweld",
     "Mae gan Gastell Gwrych, a godwyd gan Lloyd Hesketh Bamford-Hesketh ar godiad creigiog rhwng y dref a Chefn Ogo, ffrynt o fwy na 480 llath a deunaw tŵr bylchog. Bu’r bardd Felicia Hemans yn byw am gyfnod yn blentyn yn yr hen dŷ yng Ngwrych.[[cite:g23-lewis-abergele]] Gosodwyd carreg sylfaen Gwrych yn 1819, a’r cynlluniau gan Hesketh ei hun a Thomas Rickman; mae Cadw yn ei restru’n Radd I fel plasty castellog rhamantaidd gwych, un o gyfansoddiadau Darluniadwy gorau ei gyfnod ym Mhrydain.[[cite:g23-cadw-gwrych]] Yn ôl cyngor y dref roedd gan Abergele boblogaeth o 10,577 yng nghyfrifiad 2011, ac ym Mharc Pentre Mawr mae cylch yr Orsedd yn nodi cyhoeddi 1994 ar gyfer Eisteddfod Genedlaethol 1995.[[cite:g23-abergele-council]]",
+    "-> story-towyn-floods-1990.html | Llifogydd Tywyn, 1990",
 ])
 
 LONG["town-colwyn-bay"] = dict(rich=True, en=[
@@ -1525,6 +1531,7 @@ LONG["town-wrexham"] = dict(rich=True, en=[
     "## Visiting",
     "Among the older buildings are the timber-framed houses of Church Street, dated 1681, two houses of the 1500s on Town Hill, and the Wynnstay Arms in Yorke Street, of the mid-1700s. The National Eisteddfod came to Wrexham in 1888, 1912, 1933, 1977, 2011 and 2025.[[cite:g24-cpat-wrexham,g24-eisteddfod-places]]",
     "-> story-ken-rees-great-escape.html | Ken Rees and the Great Escape",
+    "-> story-parry-thomas-babs-pendine.html | Parry Thomas and Babs at Pendine",
 ], cy=[
     "Tyfodd Wrecsam yn dref farchnad yng nghanol arglwyddiaeth Brwmffild ac Iâl. Galwodd yr hanesydd Derrick Pratt hi’n ‘aderyn prin’, tref Gymreig a dyfodd ohoni ei hun, ac mae eglwys ogoneddus San Silyn yn dal i godi uwch ei phen.[[cite:g24-cpat-wrexham]]",
     "|| Enw | ‘Dôl afon Wryhtel’ yn ôl pob tebyg[[cite:g24-cpat-wrexham]]",
@@ -1546,6 +1553,7 @@ LONG["town-wrexham"] = dict(rich=True, en=[
     "## Ymweld",
     "Ymhlith yr adeiladau hŷn mae tai ffrâm bren Stryt yr Eglwys, a ddyddiwyd 1681, dau dŷ o’r 1500au ar Town Hill, a’r Wynnstay Arms yn Stryt Yorke, o ganol y 1700au. Daeth yr Eisteddfod Genedlaethol i Wrecsam yn 1888, 1912, 1933, 1977, 2011 a 2025.[[cite:g24-cpat-wrexham,g24-eisteddfod-places]]",
     "-> story-ken-rees-great-escape.html | Ken Rees a’r Dihangiad Mawr",
+    "-> story-parry-thomas-babs-pendine.html | Parry Thomas a Babs ym Mhentywyn",
 ])
 
 LONG["town-rhyl"] = dict(rich=True, en=[
@@ -1565,6 +1573,7 @@ LONG["town-rhyl"] = dict(rich=True, en=[
     "-> story-rhyl-lifeboat-disaster-1853.html | The Rhyl lifeboat disaster, 1853",
     "-> story-john-houghton-dyserth.html | John Houghton of Dyserth, who led the world’s first climate reports",
     "-> story-resurgam-submarine-rhyl.html | The submarine Resurgam, lost off Rhyl in 1880",
+    "-> story-towyn-floods-1990.html | The Towyn floods of 1990",
 ], cy=[
     "Tyfodd y Rhyl ar yr arfordir ym mhen isaf Dyffryn Clwyd, a daeth yn un o fannau ymdrochi mawr y gogledd. Yma, yn 1956, yr agorodd yr ysgol uwchradd Gymraeg gyntaf yng Nghymru ei drysau.[[cite:g24-lewis-rhyl,g16-bbccy-glanclwyd50]]",
     "|| Cyrchfan glan môr | Tyfodd ar ôl 1826[[cite:g24-lewis-rhyl]]",
@@ -1582,6 +1591,7 @@ LONG["town-rhyl"] = dict(rich=True, en=[
     "-> story-rhyl-lifeboat-disaster-1853.html | Trychineb bad achub y Rhyl, 1853",
     "-> story-john-houghton-dyserth.html | John Houghton o Ddiserth, a arweiniodd adroddiadau hinsawdd cyntaf y byd",
     "-> story-resurgam-submarine-rhyl.html | Llong danfor y Resurgam, a gollwyd ger y Rhyl yn 1880",
+    "-> story-towyn-floods-1990.html | Llifogydd Tywyn, 1990",
 ])
 
 LONG["town-prestatyn"] = dict(rich=True, en=[

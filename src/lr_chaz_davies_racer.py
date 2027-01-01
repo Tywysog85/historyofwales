@@ -211,7 +211,8 @@ P_EN = _own([a for a, _ in _BOTH])
 P_CY = _own([b for _, b in _BOTH])
 
 STORY = dict(id="chaz-davies-racer", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("town-knighton.html", "Knighton", "Tref-y-Clawdd"), ("town-presteigne.html", "Presteigne", "Llanandras")],
+  links=[("story-parry-thomas-babs-pendine.html", "Parry Thomas and Babs at Pendine", "Parry Thomas a Babs ym Mhentywyn"),
+         ("town-knighton.html", "Knighton", "Tref-y-Clawdd"), ("town-presteigne.html", "Presteigne", "Llanandras")],
   en=TITLE, cy=TITLE_CY,
   sumEn="Chaz Davies was born in Knighton, on Offa’s Dyke, and was racing with special leave at twelve. At nineteen he thought that his career was over. At twenty-four he was champion of the world, and he went on to win 32 World Superbike races.",
   sumCy="Yn Nhref-y-Clawdd, ar Glawdd Offa, y ganed Chaz Davies, ac roedd yn rasio drwy ganiatâd arbennig yn ddeuddeg oed. Yn bedair ar bymtheg credai fod ei yrfa ar ben. Yn bedair ar hugain roedd yn bencampwr y byd, ac aeth ymlaen i ennill 32 o rasys Superbike y Byd.",

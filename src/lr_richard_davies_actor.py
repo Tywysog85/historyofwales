@@ -243,7 +243,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="richard-davies-actor-dowlais", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("town-dowlais.html", "Dowlais", "Dowlais"), ("event-under-milk-wood.html", "Under Milk Wood", "Under Milk Wood")],
+  links=[("story-doris-hare-bargoed.html", "Doris Hare of Bargoed", "Doris Hare o Fargod"),
+         ("town-dowlais.html", "Dowlais", "Dowlais"), ("event-under-milk-wood.html", "Under Milk Wood", "Under Milk Wood")],
   en=TITLE, cy=TITLE_CY,
   sumEn="Richard Davies went down the pit at fourteen and came up to be an actor. The railway guard’s son from Dowlais was Mr Price in Please Sir!, Private 593 Jones in Zulu and a guest at Fawlty Towers, and he took his own accent to all of them.",
   sumCy="Aeth Richard Davies i lawr y pwll yn bedair ar ddeg a dod i fyny i fod yn actor. Mab i gard ar y rheilffordd o Ddowlais oedd Mr Price yn Please Sir!, Preifat 593 Jones yn Zulu a gwestai yn Fawlty Towers, ac aeth â’i acen ei hun i bob un.",

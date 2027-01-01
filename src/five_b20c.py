@@ -809,11 +809,11 @@ _c("f20c-dwb-gomer", ("DWB", "Y Bywgraffiadur"),
    "https://biography.wales/article/s-HARR-JOS-1773")
 _c("f20c-gower-seren", ("Gower Hidden History", "Gower Hidden History"),
    "Religious revival helped inspire first Welsh language newspaper", ("Gower Hidden History, October 2016", "Gower Hidden History, Hydref 2016"),
-   ("After Joseph Harris died in 1825 the paper was sold to the Carmarthen publisher David Evans and became a quarterly "
+   ("Before Joseph Harris died in 1825 the paper passed to David Evans of Carmarthen, and it became a quarterly "
     "Baptist magazine, which continued until 1983; Lewis Valentine, its editor from 1951 to 1975, was a founder of Plaid "
     "Cymru; Harris’s congregation later divided into Mount Pleasant (1827) and Bethesda (1831); Capel Gomer, opened in 1891, "
     "was destroyed in February 1941, and its congregation later moved to Craddock Street.",
-    "Wedi marw Joseph Harris yn 1825 gwerthwyd y papur i’r cyhoeddwr David Evans o Gaerfyrddin a daeth yn gylchgrawn "
+    "Cyn marw Joseph Harris yn 1825 aeth y papur i David Evans o Gaerfyrddin, a daeth yn gylchgrawn "
     "chwarterol i’r Bedyddwyr, a barhaodd hyd 1983; yr oedd Lewis Valentine, ei olygydd o 1951 hyd 1975, yn un o sefydlwyr "
     "Plaid Cymru; rhannodd cynulleidfa Harris yn ddiweddarach yn Mount Pleasant (1827) a Bethesda (1831); dinistriwyd Capel "
     "Gomer, a agorwyd yn 1891, ym mis Chwefror 1941, a symudodd ei gynulleidfa wedyn i Craddock Street."),
@@ -847,8 +847,8 @@ ADD["event:Seren Gomer"] = dict(
         "1816 and 1817, left its mark on the thinking of many people, and won the approval of Trinitarians of almost every "
         "denomination. He also published Y Beibl Dwy-ieithawg, a Bible in two languages.[[cite:f20c-dwb-gomer]]",
         "## After Gomer",
-        "When Gomer died in 1825, his star did not go out with him. The paper was sold to David Evans, a publisher of Carmarthen, "
-        "and it became a quarterly magazine of the Baptists, which went on until 1983.[[cite:f20c-gower-seren]]",
+        "When Gomer died in 1825, his star did not go out with him. He had already handed the paper to a Baptist minister of Carmarthen, "
+        "and in time it became a quarterly magazine of the Baptists, which went on until 1983.[[cite:fb0101a-dwb-ddevans,f20c-gower-seren]]",
         "So it was carried on by the chapels for more than a century and a half, and in the twentieth century it was in the "
         "hands of men who had given their lives to Wales. Lewis Valentine, its editor from 1951 to 1975, was one of the founders "
         "of Plaid Cymru.[[cite:f20c-gower-seren]]",
@@ -881,8 +881,8 @@ ADD["event:Seren Gomer"] = dict(
         "o bobl, ac enillodd gymeradwyaeth Trindodwyr o bron bob enwad. Cyhoeddodd hefyd Y Beibl Dwy-ieithawg, Beibl mewn dwy "
         "iaith.[[cite:f20c-dwb-gomer]]",
         "## Wedi Gomer",
-        "Pan fu farw Gomer yn 1825, ni ddiffoddodd ei seren gydag ef. Gwerthwyd y papur i David Evans, cyhoeddwr o Gaerfyrddin, "
-        "a daeth yn gylchgrawn chwarterol i’r Bedyddwyr, a barhaodd hyd 1983.[[cite:f20c-gower-seren]]",
+        "Pan fu farw Gomer yn 1825, ni ddiffoddodd ei seren gydag ef. Roedd eisoes wedi trosglwyddo’r papur i weinidog gyda’r Bedyddwyr yng Nghaerfyrddin, "
+        "ac ymhen amser daeth yn gylchgrawn chwarterol i’r Bedyddwyr, a barhaodd hyd 1983.[[cite:fb0101a-dwb-ddevans,f20c-gower-seren]]",
         "Felly fe’i cynhaliwyd gan y capeli am fwy na chanrif a hanner, ac yn yr ugeinfed ganrif yr oedd yng ngofal gwŷr a roddodd "
         "eu bywydau i Gymru. Yr oedd Lewis Valentine, ei olygydd o 1951 hyd 1975, yn un o sefydlwyr Plaid Cymru.[[cite:f20c-gower-seren]]",
         "## Dyddiadur milwr",

@@ -79,6 +79,15 @@ for _k in ("minden1759", "waterloo1815"):
     LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_wv31b.FIGS)
 import woven_v32a as _wv32a  # noqa: E402  Owain Lawgoch on Guernsey pictures in the text (night run v32)
 LONG["guernsey"]["figs"] = dict(LONG["guernsey"].get("figs") or {}, **_wv32a.FIGS)
+import woven_v33b as _wv33b  # noqa: E402  Gheluvelt pictures in the text (night run v33)
+LONG["gheluvelt1914"]["figs"] = dict(LONG["gheluvelt1914"].get("figs") or {}, **_wv33b.FIGS)
+# The page-top picture: the first fig would otherwise be Conwy (a text picture), so name Gheluvelt's own (1 Jan 2027)
+LONG["gheluvelt1914"]["figs"]["gheluvelt-top"] = ("German Machine guns and minenwerfers captured at Gheluvelt in front of a German , Bestanddeelnr 158-1090.jpg",
+    "Nationaal Archief", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+    "Gheluvelt on the Menin Road, where the 1st South Wales Borderers held the château grounds in 1914: German machine guns and trench mortars captured there later in the war",
+    "Gheluvelt ar ffordd Menin, lle daliodd y 1af Cyffinwyr De Cymru dir y château yn 1914: gynnau peiriant a morterau Almaenig a gipiwyd yno yn nes ymlaen yn y rhyfel",
+    1280, 977)
+LONG["gheluvelt1914"]["top"] = "gheluvelt-top"
 
 
 def check(by_id):
