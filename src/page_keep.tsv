@@ -946,6 +946,7 @@ cy/erthyglau/claddedigaeth-cerbyd	7784	24	0	0	0	575	11	1	93	59
 cy/erthyglau/clawdd-llywarch-hen	5229	24	2	0	0	213	12	1	48	12
 cy/erthyglau/clegyr-boia	5433	25	0	0	0	198	9	1	54	6
 cy/erthyglau/cloddiau-bryn-ceri	8138	23	0	0	0	273	10	1	44	26
+cy/erthyglau/clwb-criced-crucywel	7924	29	0	0	0	200	6	1	30	20
 cy/erthyglau/clychau-r-saint	6093	25	0	0	0	351	10	1	67	25
 cy/erthyglau/coal	8086	20	0	0	0	376	5	1	44	42
 cy/erthyglau/coelbren	5056	25	3	0	0	182	9	1	20	22
@@ -960,6 +961,7 @@ cy/erthyglau/corris-ac-aberllefenni	6257	22	0	0	0	292	8	1	24	43
 cy/erthyglau/creiriau-beirdd-cymru	5393	24	0	0	0	211	10	1	36	20
 cy/erthyglau/croes-naid	5135	26	0	0	0	238	5	1	37	24
 cy/erthyglau/croniclydd-cwm-hir	5773	24	0	0	0	135	8	1	21	12
+cy/erthyglau/crucywel-yn-y-cyfrifiad-1851-1901	6586	25	0	0	0	159	7	1	22	17
 cy/erthyglau/crug-merddyn-gwyn	6147	28	0	0	0	282	8	1	64	15
 cy/erthyglau/curo-ffiniau-tretwr-a-chrucywel	6286	24	0	0	0	185	6	1	35	15
 cy/erthyglau/cwmorthin-pentref-coll-y-chwarel	7990	27	0	0	0	518	6	1	81	53
@@ -1025,6 +1027,7 @@ cy/erthyglau/ffatri-rwber-bryn-mawr	6013	25	0	0	0	282	5	1	26	42
 cy/erthyglau/ffeiriau-cyflogi	5555	22	0	0	0	174	9	1	34	13
 cy/erthyglau/fferm-rufeinig-cwmbrwyn	6302	26	0	0	0	225	9	1	55	10
 cy/erthyglau/ffermwyr-afon-taf	4930	25	1	0	0	225	11	1	50	13
+cy/erthyglau/ffermydd-a-chartrefi-r-mynyddoedd-duon-1840-1983	6481	23	0	0	0	182	9	1	20	23
 cy/erthyglau/ffermydd-bannau-brycheiniog	6285	26	0	0	0	153	7	1	29	11
 cy/erthyglau/fferreg	5674	25	0	0	0	220	7	1	40	17
 cy/erthyglau/ffoli-pont-y-pwl	6102	24	0	0	0	412	6	1	71	39
@@ -1290,6 +1293,7 @@ cy/erthyglau/teyrnas-y-copr	7777	24	0	0	0	450	12	1	40	65
 cy/erthyglau/teyrnas-y-mor-ladron-carawn	5367	26	0	0	0	175	7	1	32	15
 cy/erthyglau/thirteen-treasures	8107	34	0	0	0	347	19	1	43	38
 cy/erthyglau/tlotai-cymru	6797	25	0	0	0	208	8	1	32	22
+cy/erthyglau/tloty-undeb-brycheiniog	6485	26	0	0	0	174	6	1	21	21
 cy/erthyglau/tolkien-a-r-gymraeg	5540	24	0	0	0	249	8	1	32	26
 cy/erthyglau/tramffordd-brinore	8217	24	0	0	0	483	5	1	63	57
 cy/erthyglau/tramffordd-dyffryn-glyn	6613	28	0	0	0	433	6	1	72	43
@@ -1369,6 +1373,7 @@ cy/erthyglau/yr-enwau-cymraeg-adref	4584	25	3	0	0	200	10	1	30	19
 cy/erthyglau/yr-odyseia-yn-yr-iwerydd	6107	21	0	0	0	187	9	1	33	15
 cy/erthyglau/yr-oes-aur	10938	28	2	0	0	433	12	1	40	55
 cy/erthyglau/yr-ymryson-am-yr-orsedd-wedi-arthur	6618	26	0	0	0	240	10	1	27	32
+cy/erthyglau/ysgol-frytanaidd-talgarth	7418	28	0	0	0	168	7	1	26	16
 cy/lleoedd/aber-castle-mound	4689	24	0	0	10	343	10	1	44	41
 cy/lleoedd/aberconwy-abbey	8897	39	0	0	10	543	9	1	65	69
 cy/lleoedd/aberconwy-house	9129	36	0	0	9	488	10	1	72	50
@@ -5848,6 +5853,7 @@ en/long-reads/benbow-phillips-brazil	5606	22	0	0	0	538	7	1	67	62
 en/long-reads/berwyn-mountain-1974	4362	20	0	0	0	247	6	1	51	17
 en/long-reads/bill-cooper-after-the-flood	4593	25	0	0	0	171	6	1	38	10
 en/long-reads/black-friars-of-cardiff	7403	24	0	0	0	312	8	1	59	24
+en/long-reads/black-mountains-homes-1840-1983	6562	23	0	0	0	182	9	1	20	23
 en/long-reads/black-ox-bank	7972	28	0	0	0	484	11	1	62	54
 en/long-reads/bladud	5244	23	0	0	0	178	8	1	33	15
 en/long-reads/bleddyn-ap-maenarch	4165	22	0	0	0	102	9	1	26	4
@@ -5858,6 +5864,7 @@ en/long-reads/boyd-dawkins-cave-hunter	5006	23	0	0	0	301	7	1	48	29
 en/long-reads/bran	3891	26	2	0	0	39	5	1	7	3
 en/long-reads/brecknock-abergavenny-canal	6483	24	0	0	0	205	7	1	34	19
 en/long-reads/brecknock-agricultural-society	4890	22	0	0	0	170	10	1	43	7
+en/long-reads/brecknock-union-workhouse	6500	26	0	0	0	174	6	1	21	21
 en/long-reads/brecon-forest-tramroad	6993	27	0	0	0	446	6	1	77	42
 en/long-reads/brecon-priory-monasteries	7414	25	0	0	0	265	8	1	34	28
 en/long-reads/brecon-priory-woollen-mill	6944	25	0	0	0	180	7	1	50	5
@@ -5916,6 +5923,8 @@ en/long-reads/corris-aberllefenni	6454	22	0	0	0	292	8	1	24	43
 en/long-reads/corris-railway	6123	22	0	0	0	138	8	1	25	12
 en/long-reads/cosmeston-lost-village	7520	26	0	0	0	440	6	1	68	46
 en/long-reads/cottages	5523	24	0	0	0	268	10	1	42	26
+en/long-reads/crickhowell-census-1851-1901	6530	25	0	0	0	159	7	1	22	17
+en/long-reads/crickhowell-cricket-club	7997	29	0	0	0	200	6	1	30	20
 en/long-reads/croes-naid	5615	26	0	0	0	238	5	1	37	24
 en/long-reads/cromwell-welsh-roots	6178	26	0	0	0	203	12	1	37	17
 en/long-reads/crwth-and-pibgorn	7275	25	0	0	0	269	11	1	47	25
@@ -6255,6 +6264,7 @@ en/long-reads/struggle-for-the-throne-after-arthur	6878	26	0	0	0	240	10	1	27	32
 en/long-reads/sun-stones	7626	27	0	0	0	380	17	1	43	46
 en/long-reads/sutton-hoo-british-king	7717	27	0	0	0	269	5	1	33	31
 en/long-reads/swansea-copper-1850	7856	29	0	0	0	205	7	1	33	21
+en/long-reads/talgarth-british-school	7538	28	0	0	0	168	7	1	26	16
 en/long-reads/ted-lewis-machynlleth-baseball	4684	24	0	0	0	296	5	1	62	20
 en/long-reads/temples-laid-out-by-the-stars	6787	23	0	0	0	189	8	1	24	23
 en/long-reads/terraces	5165	22	1	0	0	214	10	1	37	20
