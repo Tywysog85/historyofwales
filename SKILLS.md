@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **1 Jan, castles b39:** Cadw's scheduled list names some mounds with other spellings (Twyn Tudor, Twyn y Cregen): search tools/data/sites_cadw.json loosely before saying a site is unscheduled. Arch. Camb. after about 1920 is not readable from the cloud (journals.library.wales has a Cloudflare challenge); a page that rests on one such report waits for the PC.
 
 ### Checking the forum for new posts (1 Jan 2027)
 `curl -s https://historyofwales-quiz.historyofwales.workers.dev/forum/count` gives how many messages wait, are on the forum and were taken off, and when the newest came; no key needed. Words are read only on Ifan's checking page. After a `worker/` change, run the Action "Build and deploy to Cloudflare Pages" on `main` with worker_only ticked.
