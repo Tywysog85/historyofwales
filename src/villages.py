@@ -131,7 +131,7 @@ ADD = {
   T("Borth", "Y Borth", "the harbour or landing place (porth)", "yr harbwr neu’r lanfa (porth)",
     "At low tide the stumps of a drowned forest, thousands of years old, show on the beach. Welsh tradition holds that this was Cantre’r Gwaelod, the lowland hundred of Gwyddno Garanhir, lost under the sea.",
     "Ar drai, mae bonion coed a foddwyd gan y môr filoedd o flynyddoedd yn ôl i’w gweld ar y traeth. Yn ôl traddodiad Cymreig dyma Gantre’r Gwaelod, cantref isel Gwyddno Garanhir, a gollwyd o dan y môr.",
-    [], (52.4889, -4.0504)),
+    ["story-ynyslas-borth-sunken-forest.html"], (52.4889, -4.0504)),
   T("Llanddewi Brefi", "Llanddewi Brefi", "the church of Dewi on the river Brefi", "eglwys Dewi ar afon Brefi",
     "Dewi preached at the Synod of Brefi in the 500s, and the Life of Saint David tells how the ground rose under him so that all could hear. The church stands on that mound.",
     "Pregethodd Dewi yn Synod Brefi yn y 500au, ac mae Buchedd Dewi’n adrodd sut y cododd y tir dano fel y gallai pawb ei glywed. Saif yr eglwys ar y twmpath hwnnw.",
