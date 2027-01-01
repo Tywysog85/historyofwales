@@ -92,6 +92,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 The full wording of everything below: archive from line 3938 to its end ("New skills section as of 26 December 2026"), and older sections through `notes/skills-index.md`.
 
 
+- **1 Jan, pictures in the text:** "File.jpg" can be a photo of an information board: open every picture on a contact sheet before use (the Dolforwyn "22.jpg" was one). When Commons search is "too busy", WebFetch the `Category:` page for file names, then one `titles=` call for the details.
 - **30 Dec, pictures in the text:** one Commons API call with `titles=File:A|File:B…` (up to 50) gives size, maker and licence when searches answer 429 (archive lines 4061–4072).
 - **Fetch pictures before the build** (26 Dec 2026): list Commons file names one a line in `tools/photos_wanted.txt` (not in git) and run `python3 tools/fetch_photos.py` against the last `_site`, so the first build passes; on a 429 wait 2 minutes and retry one file. If a build stops only at the last step (shared names), check with `cd src && python3 -c "import shared_names as S; S.check('../_site')"`, but rebuild before merging: `keep_save()` runs after it.
 
