@@ -11,6 +11,22 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", 'The Sunken Forest of Borth', 'Coedwig Foddedig y Borth',
+     'The Sunken Forest of Borth: the 5,500-year-old stumps of oak, pine, birch, willow and hazel on the shore between Borth and Ynyslas, the footprints and woven walkway that the storms of 2012 and 2014 laid bare, Cors Fochno behind, and the land of Gwyddno Garanhir that Welsh tradition places beneath Cardigan Bay.',
+     'Coedwig Foddedig y Borth: bonion derw, pinwydd, bedw, helyg a chyll 5,500 oed ar y traeth rhwng y Borth ac Ynys-las, yr olion traed a’r llwybr plethedig a ddinoethodd stormydd 2012 a 2014, Cors Fochno y tu ôl, a thir Gwyddno Garanhir y mae traddodiad Cymru’n ei osod dan Fae Ceredigion.',
+     "story-ynyslas-borth-sunken-forest.html"),
+    ("2027-01-01", "Welsh Medical Manuscripts: Before and After Myddfai", "Llawysgrifau Meddygol Cymraeg: Cyn Myddfai ac Wedyn",
+     "A new long read in the Welsh Remedies section: the four medical manuscripts of about 1400, from the Red Book of Hergest to Hafod 16, the hands that copied the cures of Myddfai for four hundred years, the print of 1861, and where the books are kept.",
+     "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: y pedair llawysgrif feddygol o tua 1400, o Lyfr Coch Hergest i Hafod 16, y dwylo a gopïodd feddyginiaethau Myddfai am bedwar can mlynedd, argraffiad 1861, a ble y cedwir y llyfrau.",
+     "story-remedies-welsh-medical-manuscripts.html"),
+    ("2027-01-01", "The Court Physician in the Laws of Hywel Dda", "Meddyg y Llys yng Nghyfraith Hywel Dda",
+     "A new long read in the Welsh Remedies section: the meddyg llys in the Laws of Hywel Dda, the twelfth officer in the Venedotian Code, with land, a horse and a chair in the hall, free healing for the household, a pound for each of the three dangerous wounds, and the brass basin that tested a broken skull.",
+     "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: meddyg y llys yng Nghyfraith Hywel Dda, y deuddegfed swyddog yn Null Gwynedd, gyda thir, march a chadair yn y neuadd, iacháu’r llys yn rhad, punt am bob un o’r tair gweli angheuol, a’r cawg pres a brofai benglog toredig.",
+     "story-remedies-court-physician-laws-of-hywel.html"),
+    ("2027-01-01", "Health Through the Year: Diet, Bloodletting and Myddfai Sayings", "Iechyd Drwy’r Flwyddyn: Bwyd, Gollwng Gwaed a Dywediadau Myddfai",
+     "A new long read in the Welsh Remedies section: the Physicians of Myddfai’s rule of health for every month, their good and dangerous days for letting blood, their teaching on moderation and food, the medical sayings printed in 1861, and the Essentials of a Physician.",
+     "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: rheol iechyd Meddygon Myddfai i bob mis, eu dyddiau da a pheryglus i ollwng gwaed, eu dysgeidiaeth am gymedroldeb a bwyd, y diarhebion meddygol a argraffwyd yn 1861, ac Anhepgorion Meddyg.",
+     "story-remedies-health-through-the-year.html"),
     ("2026-12-31", "Morris Kyffin: The Soldier Who Stood Up for Cymraeg", "Morris Kyffin: Y Milwr a Safodd dros y Gymraeg",
      "A new long read: the poet and muster officer from near Oswestry, pupil of Wiliam Llŷn and John Dee, whose Deffynniad Ffydd Eglwys Loegr of 1595 is a classic of Welsh prose. Its preface praised William Morgan’s Bible, answered a churchman who wanted no Welsh books printed and called for Psalms the whole church could sing. He died in Ireland on 2 January 1598.",
      "Erthygl newydd: y bardd a’r swyddog myster o gyffiniau Croesoswallt, disgybl i Wiliam Llŷn a John Dee, y mae ei Deffynniad Ffydd Eglwys Loegr (1595) yn un o glasuron rhyddiaith Gymraeg. Canmolodd ei ragymadrodd Feibl William Morgan, atebodd ŵr eglwysig na fynnai argraffu llyfrau Cymraeg a galwodd am Salmau y gallai’r holl eglwys eu canu. Bu farw yn Iwerddon ar 2 Ionawr 1598.",
