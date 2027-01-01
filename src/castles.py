@@ -187,7 +187,7 @@ add("Q13126890", "welsh", "Madog ap Maredudd, king of Powys", "Madog ap Maredudd
 add("Q20600781", "welsh", "Owain Gwynedd", "Owain Gwynedd", "1149",
     "Owain Gwynedd raised this motte after he won Iâl from Powys, at the head of the pass between the Clwyd and the Dee.",
     "Cododd Owain Gwynedd y mwnt hwn wedi iddo ennill Iâl oddi ar Bowys, ar ben y bwlch rhwng Clwyd a Dyfrdwy.",
-    ["person-owain-gwynedd.html"])
+    ["place-tomen-y-rhodwydd.html", "person-owain-gwynedd.html"])
 add("Q13126920", "welsh", "Yr Arglwydd Rhys (the Lord Rhys)", "Yr Arglwydd Rhys", "1177",
     "Brut y Tywysogion records the Lord Rhys building the castle of Rhaeadr Gwy in 1177, on a rock above the Wye.",
     "Mae Brut y Tywysogion yn cofnodi’r Arglwydd Rhys yn codi castell Rhaeadr Gwy yn 1177, ar graig uwchben afon Gwy.",
@@ -246,6 +246,21 @@ add("Q2630723", "welsh", "Sir William ap Thomas and his son William Herbert, Ear
 add("Q24660542", "welsh", "The lords of Afan", "Arglwyddi Afan", "12th–13th century",
     "The stone court of the heirs of Iestyn ap Gwrgant above Cwm Baglan.", "Llys carreg etifeddion Iestyn ap Gwrgant uwchben Cwm Baglan.",
     ["place-plas-baglan.html", "story-lords-of-afan.html"])
+add("Q20601865", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A castle mound on Moel Frochas above Llanfyllin, in the commote of Mochnant, land of the house of Gwenwynwyn.", "Tomen castell ar Foel Frochas uwchlaw Llanfyllin, yng nghwmwd Mochnant, tir tylwyth Gwenwynwyn.",
+    ["place-tomen-y-cefnlloer.html", "town-llanfyllin.html"])
+add("Q20601883", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A motte where two streams meet at Llantwit Fardre, in Meisgyn, the upland lordship held by the heirs of Iestyn ap Gwrgant.", "Mwnt lle mae dwy nant yn cwrdd yn Llanilltud Faerdref, ym Meisgyn, arglwyddiaeth yr ucheldir a ddaliai disgynyddion Iestyn ap Gwrgant.",
+    ["place-tomen-y-clawdd.html", "town-llantrisant.html"])
+add("Q13131954", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "12th century",
+    "The mound of the maerdref of Iâl by the Alun at Llanarmon-yn-Iâl, seat of the lords of the commote.", "Tomen maerdref Iâl ger afon Alun yn Llanarmon-yn-Iâl, canolfan arglwyddi’r cwmwd.",
+    ["place-tomen-y-faerdre.html", "place-cantref-powys-fadog.html"])
+add("Q19828409", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "taken 1257",
+    "The mound of Bodyddon near Llanfyllin, whose castle Llywelyn ap Gruffudd took in May 1257.", "Tomen Bodyddon ger Llanfyllin, y cymerodd Llywelyn ap Gruffudd ei chastell ym mis Mai 1257.",
+    ["place-tomen-yr-allt.html", "town-llanfyllin.html"])
+add("Q13126929", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "recorded 1231",
+    "The castle mound in the heart of Trellech, in the uplands of Gwent, on record in 1231.", "Tomen y castell yng nghanol Tryleg, yn ucheldir Gwent, ar gofnod yn 1231.",
+    ["place-tump-terret.html", "town-trellech.html"])
 add("Q20590470", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "12th–13th century",
     "A castle mound above the Iwrch in Mochnant Is Rhaeadr, the land of the princes of Powys.", "Tomen castell uwchben Iwrch ym Mochnant Is Rhaeadr, tir tywysogion Powys.",
     ["place-tomen-cefn-glaniwrch.html", "town-llanrhaeadr-ym-mochnant.html"])
