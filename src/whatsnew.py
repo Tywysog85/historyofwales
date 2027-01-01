@@ -15,6 +15,10 @@ NEWS = [
      "A new page on the Battle of Denbigh: on 11 November 1294 the Earl of Lincoln’s own Welsh tenants beat him in open battle near his half-built castle, with the widow Lleucu, the ale brewed in William Howel’s house and the people of the Vale of Clwyd from the court rolls.",
      "Tudalen newydd am Frwydr Dinbych: ar 11 Tachwedd 1294 trechodd tenantiaid Cymreig Iarll Lincoln eu harglwydd mewn brwydr agored ger ei gastell hanner-adeiledig, gyda Lleucu’r weddw, y cwrw a fragwyd yn nhŷ William Howel a phobl Dyffryn Clwyd o’r rholiau llys.",
      "battle-denbigh-1294.html"),
+    ("2027-01-01", "Three reservoirs: Llyn y Fan Fach, Alwen and Llyn Aled Isaf", "Tair cronfa: Llyn y Fan Fach, Alwen a Llyn Aled Isaf",
+     "Three new ten-minute pages in English and Cymraeg: Llyn y Fan Fach, the lake of the Lady and the Physicians of Myddfai, dammed for Llanelli from 1914 and built largely by conscientious objectors; the Alwen Reservoir on Mynydd Hiraethog, begun in 1911 for Birkenhead with twelve concrete arches; and Llyn Aled Isaf above Llansannan, the valley of Tudur Aled, dammed in 1938.",
+     "Tair tudalen deg munud newydd yn Saesneg a Chymraeg: Llyn y Fan Fach, llyn yr Arglwyddes a Meddygon Myddfai, a gronnwyd i Lanelli o 1914 ac a godwyd yn bennaf gan wrthwynebwyr cydwybodol; Cronfa Alwen ar Fynydd Hiraethog, a ddechreuwyd yn 1911 i Benbedw gyda deuddeg bwa concrit; a Llyn Aled Isaf uwchben Llansannan, dyffryn Tudur Aled, a gronnwyd yn 1938.",
+     "place-llyn-y-fan-fach-reservoir.html"),
     ("2027-01-01", "New Long Read: The Wales Act 2017", "Erthygl Newydd: Deddf Cymru 2017",
      "The Act that made the Assembly and the Welsh Government a permanent part of the UK’s constitution, wrote in the body of Welsh law and moved Wales to reserved powers from 1 April 2018.",
      "Y Ddeddf a wnaeth y Cynulliad a Llywodraeth Cymru’n rhan barhaol o gyfansoddiad y DU, a gydnabu gorff o gyfraith Gymreig ac a symudodd Gymru at fodel cadw pwerau o 1 Ebrill 2018.",
@@ -6606,6 +6610,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2027-01-01|place-llyn-y-fan-fach-reservoir.html": ['places/llyn-y-fan-fach-reservoir', 'places/alwen-reservoir', 'places/aled-isaf-reservoir'],
     "story-crickhowell-census-1851-1901.html": ['long-reads/crickhowell-census-1851-1901', 'long-reads/crickhowell-cricket-club', 'long-reads/brecknock-union-workhouse'],
     "story-talgarth-british-school.html": ['long-reads/talgarth-british-school', 'long-reads/black-mountains-homes-1840-1983'],
     '2026-12-30|person-gruffudd-gryg.html': ['people/dafydd-ddu-hiraddug', 'people/gruffudd-gryg', 'people/llywelyn-goch-ap-meurig-hen', 'people/gruffudd-llwyd-poet', 'places/dyffryn-gardens', 'places/chirk-aqueduct'],
