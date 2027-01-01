@@ -2,7 +2,7 @@
 # paragraff am baragraff â src/cottages_en.py.
 P = [
  "Nid mewn ffermdai na neuaddau y trigai’r rhan fwyaf o bobl yr hen Gymru. Mewn bythynnod y trigent: cartrefi’r gweision fferm, y crefftwyr a’r chwarelwyr, nad oedd ganddynt fawr ddim tir eu hunain, os dim.[[cite:co-llain-museum]] Roedd eu tai’n fach, ag un ystafell a hanner llofft, a chodwyd hwy o’r hyn a roddai’r tir o’u cwmpas: cerrig mawr y mynydd yn Eryri, clai a gwellt yn Sir Gaerfyrddin, grug ac eithin dan y to gwellt. Cododd rhai teuluoedd eu cartrefi ar y comin agored mewn un noson, a’u hawlio drwy’r mwg o’r simnai gyda’r wawr.[[cite:co-nant-museum,co-unnos-bangor]]",
- "Dyma gartrefi’r bobl a dorrai’r llechi, a weithiai’r tir ac a gadwodd y Gymraeg yn fyw wrth eu haelwydydd. Dyma bedwar ohonynt sy’n sefyll o hyd, a sut i’w gweld.",
+ "Dyma gartrefi’r bobl a dorrai’r llechi, a weithiai’r tir ac a gadwodd y Gymraeg yn fyw wrth eu haelwydydd. Dyma rai ohonynt sy’n sefyll o hyd, a sut i’w gweld.",
  "|| Geiriau | bwthyn; croglofft, hanner llofft; clom, wal o glai a gwellt; tŷ unnos, tŷ a godwyd mewn un noson",
  "|| Pwy oedd yn byw ynddynt | gweision fferm, crefftwyr a chwarelwyr, a’u teuluoedd mawr",
  "|| Pryd | codwyd y bythynnod sydd wedi goroesi yn bennaf yn y 1700au a’r 1800au",

@@ -35,7 +35,7 @@ P = [
     "Maelgwn Gwynedd oedd y blaenaf o frenhinoedd y Brythoniaid yn ei ddydd, gorwyr i Gunedda, arglwydd y rhan fwyaf o ogledd-orllewin Cymru a Môn, a alwyd hyd yn oed gan Gildas yn uwch na bron holl frenhinoedd Prydain. Maelgwn Hir, y Tal, oedd ei enw gan y beirdd, ac roedd ei lys yn llawn o’u caneuon.[[cite:ps-maelgwn,sa-gildas-kings]]",
     "Mae traddodiad Cymreig yn dal pan ddaeth y Fad Felen i Wynedd, i Faelgwn fynd i’r eglwys yn Rhos, ger ei gaer yn Negannwy, ac mai yno y daeth y pla o hyd iddo. Mae’r hen eiriau’n cadw ei goffa: Hir hun Faelgwn yn llys Rhos. Saif eglwys Sant Hilari yn Llan-rhos ger y fan heddiw.[[cite:ps-maelgwn,dv-gough]]",
     "!! llanrhos",
-    "Ni syrthiodd ei deyrnas gydag ef. Dilynodd ei fab Rhun ef yn frenin, ac mae traddodiad Cymreig yn adrodd i Rhun arwain gwŷr Gwynedd i’r gogledd cyn belled ag afon Forth. Arhosodd Gwynedd, teyrnas Cunedda a Maelgwn, yn un o deyrnasoedd mawr y Brythoniaid.[[cite:ps-rhun,ps-maelgwn]]",
+    "Ni syrthiodd ei deyrnas gydag ef. Dilynodd ei fab Rhun ef yn frenin, ac mae traddodiad Cymreig yn adrodd i Run arwain gwŷr Gwynedd i’r gogledd cyn belled ag afon Forth. Arhosodd Gwynedd, teyrnas Cunedda a Maelgwn, yn un o deyrnasoedd mawr y Brythoniaid.[[cite:ps-rhun,ps-maelgwn]]",
     "!! deganwy",
     "## Teilo a’r ffordd i Lydaw",
     "Mae Llyfr Llandaf yn adrodd, pan ddaeth y Fad Felen, i Deilo Sant, cyfaill Dewi, gasglu ei bobl a’u harwain ymaith dros y môr. Yng Nghernyw derbyniodd y Brenin Geraint hwy â phob anrhydedd, ac yn Dol yn Llydaw cafodd Teilo hyd i Samson, sant arall o Gymru. Yno plannasant berllan fawr, a elwir o hyd yn berllannau Teilo a Samson, ac arhosodd Teilo saith mlynedd a saith mis cyn dod adref i Landeilo.[[cite:g28-teilo-life,ps-teilo]]",
