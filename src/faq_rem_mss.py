@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Welsh Medical Manuscripts: Before and After Myddfai (1 January 2027), from the page's own text."""
+
+FAQ = {
+    "story-remedies-welsh-medical-manuscripts.html": [
+        ("Where is the medical text in the Red Book of Hergest?",
+         "The cures of the Physicians of Myddfai fill columns 928 to 959 of the Red Book, on folios 231r to 238v, between the story of Bevis of Hampton and a collection of proverbs. They are in the hand of the main scribe, Hywel Fychan of Builth, who wrote the book with two other scribes between 1382 and 1405 for Hopcyn ap Tomas of Ynysforgan near Swansea.",
+         "Ble mae’r testun meddygol yn Llyfr Coch Hergest?",
+         "Mae meddyginiaethau Meddygon Myddfai yn llenwi colofnau 928 hyd 959 y Llyfr Coch, ar ffolios 231r hyd 238v, rhwng hanes Bown o Hamtwn a chasgliad o ddiarhebion. Maent yn llaw’r prif gopïydd, Hywel Fychan o Lanfair-ym-Muallt, a ysgrifennodd y llyfr gyda dau gopïydd arall rhwng 1382 a 1405 i Hopcyn ap Tomas o Ynysforgan ger Abertawe."),
+        ("Where is the Red Book of Hergest kept today?",
+         "The Red Book is Jesus College, Oxford, MS 111. The Reverend Thomas Wilkins’s son gave it to the college in 1701, and since 1886 it has been on deposit in the Bodleian Library, where it is read in the Weston Library. Anyone can also see it online on Digital Bodleian.",
+         "Ble y cedwir Llyfr Coch Hergest heddiw?",
+         "Llawysgrif 111 Coleg Iesu, Rhydychen, yw’r Llyfr Coch. Rhoddodd mab y Parchedig Thomas Wilkins ef i’r coleg yn 1701, ac er 1886 mae ar adnau yn Llyfrgell Bodley, lle y’i darllenir yn Llyfrgell Weston. Gall unrhyw un ei weld ar-lein hefyd ar Digital Bodleian."),
+        ("How many medieval Welsh medical manuscripts are there?",
+         "Four medical manuscripts survive from the end of the 14th century or the start of the 15th: the Red Book of Hergest, British Library Additional MS 14912, Cardiff 3.242 (Hafod 16) and Bodleian Rawlinson B 467. None is a copy of another; each made its own collection from the same older sources, and their recipes fall into ten collections.",
+         "Faint o lawysgrifau meddygol Cymraeg canoloesol sydd?",
+         "Mae pedair llawysgrif feddygol wedi goroesi o ddiwedd y 14eg ganrif neu ddechrau’r 15fed: Llyfr Coch Hergest, Additional MS 14912 yn y Llyfrgell Brydeinig, Caerdydd 3.242 (Hafod 16) a Rawlinson B 467 yn Llyfrgell Bodley. Nid yw’r un yn gopi o un arall; gwnaeth pob un ei gasgliad ei hun o’r un ffynonellau hŷn, ac mae eu meddyginiaethau’n disgyn yn ddeg casgliad."),
+        ("Who was Hywel Feddyg?",
+         "The later book printed in 1861 ends with the words of ‘Howel the Physician, the son of Rhys, the son of Llywelyn, the son of Philip the Physician’, who says he descended from Einion son of Rhiwallon and lived ‘in Cilgwryd, in Gower’. William Bona copied the book in 1743, and Iolo Morganwg copied William Bona’s book in 1801; both are now at the National Library of Wales as NLW 13111.",
+         "Pwy oedd Hywel Feddyg?",
+         "Mae’r llyfr diweddarach a argraffwyd yn 1861 yn gorffen â geiriau ‘Hywel Feddyg ab Rhys ab Llewelyn ab Philip Feddyg’, sy’n dweud ei fod yn disgyn o Einion ap Rhiwallon ac yn byw ‘yng Nghil Gwryd yng Ngwyr’. Copïodd William Bona y llyfr yn 1743, a chopïodd Iolo Morganwg lyfr William Bona yn 1801; mae’r ddau heddiw yn Llyfrgell Genedlaethol Cymru fel LlGC 13111."),
+        ("Who printed the Physicians of Myddfai in 1861?",
+         "The Welsh MSS Society printed The Physicians of Myddvai at Llandovery in 1861. John Williams ab Ithel, rector of Llanymawddwy, edited it, and John Pughe of Aberdovey, a Fellow of the Royal College of Surgeons, translated it, finishing on 12 February 1861. The Red Book text was collated by Robert Owen of Jesus College against the Tonn copy.",
+         "Pwy a argraffodd Feddygon Myddfai yn 1861?",
+         "Argraffodd y Gymdeithas Llawysgrifau Cymreig The Physicians of Myddvai yn Llanymddyfri yn 1861. Golygwyd y gyfrol gan John Williams ab Ithel, rheithor Llanymawddwy, a’i chyfieithu gan John Pughe o Aberdyfi, Cymrawd o Goleg Brenhinol y Llawfeddygon, a orffennodd ar 12 Chwefror 1861. Cymharwyd testun y Llyfr Coch gan Robert Owen o Goleg Iesu â chopi’r Tonn."),
+        ("Is there a modern edition of the Welsh medical texts?",
+         "Yes. Pol Diverres edited the Red Book texts in Paris in 1913, Ida B. Jones edited Hafod 16, and Morfydd E. Owen wrote on the medical books from the 1970s. In 2020 Diana Luft published Medieval Welsh Medical Texts, the first critical edition and translation of the recipes from all four oldest manuscripts, free to read online from the University of Wales Press.",
+         "A oes argraffiad modern o’r testunau meddygol Cymraeg?",
+         "Oes. Golygodd Pol Diverres destunau’r Llyfr Coch ym Mharis yn 1913, golygodd Ida B. Jones Hafod 16, ac ysgrifennodd Morfydd E. Owen ar y llyfrau meddygol o’r 1970au ymlaen. Yn 2020 cyhoeddodd Diana Luft Medieval Welsh Medical Texts, yr argraffiad beirniadol a’r cyfieithiad cyntaf o feddyginiaethau’r pedair llawysgrif hynaf, yn rhydd i’w darllen ar-lein gan Wasg Prifysgol Cymru."),
+    ],
+}
