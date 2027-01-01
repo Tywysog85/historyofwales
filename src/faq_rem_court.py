@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read The Court Physician in the Laws of Hywel Dda (1 January 2027), from the page's own text."""
+
+FAQ = {
+    "story-remedies-court-physician-laws-of-hywel.html": [
+        ("Who was the court physician in the Laws of Hywel Dda?",
+         "The meddyg llys, called ‘the mediciner’ in the old translations, was one of the Twenty-four Officers of the king’s court. The Venedotian Code says ‘The twelfth is the mediciner of the household’. He held his land free, had a horse from the king, woollen clothing from the king and linen clothing from the queen, and lodged with the chief of the household and the bard of the household.",
+         "Pwy oedd meddyg y llys yng Nghyfraith Hywel Dda?",
+         "Roedd y meddyg llys, ‘the mediciner’ yr hen gyfieithiadau, yn un o bedwar swyddog ar hugain llys y brenin. Medd Dull Gwynedd: ‘Deudecuet eu emedyc teylw’, y deuddegfed yw meddyg y teulu. Roedd ei dir yn rhydd, câi farch gan y brenin, gwisg wlân gan y brenin a gwisg lian gan y frenhines, a lletyai gyda’r penteulu a’r bardd teulu."),
+        ("Where did the physician sit in the king’s hall?",
+         "In the Venedotian Code he was one of fourteen persons who sat on chairs in the palace, ‘at the base of the pillar to which the screen is attached, near which the king sits’. The Book of Cyfnerth seats him ‘second next to the chief of the household’, the Gwentian Code ‘next but one’, and the Dimetian Code ‘next to the chief of the household’.",
+         "Ble yr eisteddai’r meddyg yn neuadd y brenin?",
+         "Yn Null Gwynedd roedd yn un o bedwar ar ddeg a eisteddai mewn cadeiriau yn y llys, wrth fôn y post y mae’r sgrin ynghlwm wrtho, ger y brenin. Mae Llyfr Cyfnerth yn ei osod ‘yn eil nessaf yr penteulu’, Dull Gwent yn ail nesaf at y penteulu, a Dull Dyfed nesaf at y penteulu."),
+        ("What were the three dangerous wounds?",
+         "The law named three: a blow to the head so that the brain is seen, a stab in the body so that the bowels are seen, and a broken thigh or upper arm so that the marrow is seen. Each was worth three pounds to the wounded man, and for each the physician took a pound without his food, or nine score pence with it, paid by the one who struck the blow.",
+         "Beth oedd y tair gweli angheuol?",
+         "Enwai’r gyfraith dair: dyrnod yn y pen nes gweld yr ymennydd, gwaniad yn y corff nes gweld yr ymysgaroedd, a morddwyd neu fraich uchaf doredig nes gweld y mêr. Roedd pob un yn werth tair punt i’r clwyfedig, ac am bob un cymerai’r meddyg bunt heb ei fwyd, neu naw ugain ceiniog gydag ef, wedi’i thalu gan yr un a drawodd yr ergyd."),
+        ("Did the court physician charge the king’s household?",
+         "No. ‘Gratuitously does he prepare medicines for the household and for the men of the court’, says the Book of Cyfnerth: he took only the bloodstained clothes, unless it was one of the three mortal wounds. The Dimetian Code adds that he had the upper garment of the king on his first visit to a wounded man of the court.",
+         "A godai meddyg y llys dâl ar deulu’r brenin?",
+         "Na. ‘Yn rat y gwna ef medeginyaetheu wrth y teulu a gwyr y llys’, medd Llyfr Cyfnerth: cymerai’r dillad gwaedlyd yn unig, oni bai ei bod yn un o’r tair gweli angheuol. Ychwanega Dull Dyfed y câi wisg uchaf y brenin ar ei ymweliad cyntaf â gŵr o’r llys a archollwyd."),
+        ("What was the brass basin test in Welsh law?",
+         "If there was a dispute over a piece of broken skull, the Venedotian Code says ‘let the mediciner take a brass basin’, place his elbow on the ground and his hand over the basin: if its sound was heard, four legal pence were paid, and if not, nothing. The Dimetian Code gives four curt pennies for a bone from the upper skull that ‘shall sound on falling into a copper basin’.",
+         "Beth oedd prawf y cawg pres yng nghyfraith Cymru?",
+         "Os oedd dadl am ddarn o benglog toredig, medd Dull Gwynedd, ‘kemeret emedyc cauc euyd’, a gosod ei benelin ar y llawr a’i law uwch y cawg: os clywid ei sain, telid pedair ceiniog gyfreithiol, ac onis clywid, dim. Mae Dull Dyfed yn rhoi pedair ceiniog cwta am asgwrn o ran uchaf y benglog a seiniai wrth syrthio i gawg copr."),
+        ("How were the Physicians of Myddfai linked to the Laws of Hywel?",
+         "The Red Book of the Physicians of Myddfai gives the law’s own fee: ‘A pound is the physician’s fee for this treatment … or nine score (pence) with victuals’, and John Pughe noted in 1861 that ‘The same fee is ordered in the Venedotian Code of Hywel Dda’. His preface says that Rhiwallon, physician to Rhys Gryg, held rights and privileges ‘as enjoined by law’.",
+         "Sut roedd Meddygon Myddfai yn gysylltiedig â Chyfraith Hywel?",
+         "Mae Llyfr Coch Meddygon Myddfai yn rhoi ffi’r gyfraith ei hun: ‘Punt yw dylyet y medic or gweith hwnnw … neu naw ugeint ae ymborth’, a nododd John Pughe yn 1861 fod yr un ffi wedi’i gorchymyn yn Null Gwynedd o gyfraith Hywel Dda. Dywed ei ragair fod gan Riwallon, meddyg Rhys Gryg, hawliau a breintiau fel y gorchmynnai’r gyfraith."),
+    ],
+}
