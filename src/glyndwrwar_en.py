@@ -89,7 +89,7 @@ WAR = [
     "## Owain today",
     "Six hundred years later Wales has the things he asked for. The University of Wales received its charter in 1893, and the Church in Wales left the province of Canterbury on 31 March 1920 to become a province of its own, with its own archbishop.[[cite:g33-uw-history,g35-watkin-disestablishment]] A Welsh parliament sits again in Cardiff Bay. Every 16 September his flag flies across the land on Owain Glyndŵr Day.",
     "The English remembered him too. Nearly two centuries after his war, Shakespeare put him on the stage in the first part of Henry IV as a learned and proud Welsh prince, trained in the courts of England, who could say of himself that he was ‘not in the roll of common men’ and that three times he had sent Henry Bolingbroke ‘bootless home, and weather-beaten back’. Bradley, writing in 1901, found the boast true: three times the king’s great armies had come into Wales, and three times the mountains and the weather and Owain had sent them home.[[cite:gw-brad-1402storm]]",
-    "In popular memory he remains, in the words of the Dictionary of Welsh Biography, the outstanding figure of Welsh history before the Methodist Revival.[[cite:gl-owain-dwb]] I think of him as the prince who would not bow: the man who gave a conquered country back its voice, and who, as the poets said, has never died.",
+    "In popular memory he remains, in the words of the Dictionary of Welsh Biography, the outstanding figure of Welsh history before the Methodist Revival.[[cite:gl-owain-dwb]] He is remembered as the prince who would not bow: the man who gave a conquered country back its voice, and who, as the poets said, has never died.",
 ]
 
 PENNAL = [

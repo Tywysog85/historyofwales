@@ -228,8 +228,8 @@ STORY = dict(id="inscribed", era="saints", art="dolmen", mins=14,
          ("person-edward-lhuyd.html", "Edward Lhuyd, who copied the stones", "Edward Lhuyd, a gopïodd y cerrig")],
   en="The inscribed stones of Wales: every stone in Latin and ogham",
   cy="Cerrig arysgrifenedig Cymru: pob carreg mewn Lladin ac ogam",
-  sumEn=f"The oldest writing made in Wales: about two hundred stones of the age of the saints, carved in Latin, in ogham and at last in Welsh, for kings, priests, a doctor and a girl of thirteen. Their story, and a gallery of all {len(STONES)} stones, county by county, with what each one says and where it is today.",
-  sumCy=f"Yr ysgrifen hynaf a wnaed yng Nghymru: tua dau gant o gerrig oes y saint, wedi’u cerfio mewn Lladin, mewn ogam ac o’r diwedd yn Gymraeg, i frenhinoedd, offeiriaid, meddyg a merch dair ar ddeg oed. Eu hanes, ac oriel o bob un o’r {len(STONES)} carreg, sir wrth sir, gyda’r hyn a ddywed pob un a lle mae hi heddiw.",
+  sumEn=f"The oldest writing made in Wales after the Romans: about two hundred stones of the age of the saints, carved in Latin, in ogham and at last in Welsh, for kings, priests, a doctor and a girl of thirteen. Their story, and a gallery of all {len(STONES)} stones, county by county, with what each one says and where it is today.",
+  sumCy=f"Yr ysgrifen hynaf a wnaed yng Nghymru wedi’r Rhufeiniaid: tua dau gant o gerrig oes y saint, wedi’u cerfio mewn Lladin, mewn ogam ac o’r diwedd yn Gymraeg, i frenhinoedd, offeiriaid, meddyg a merch dair ar ddeg oed. Eu hanes, ac oriel o bob un o’r {len(STONES)} carreg, sir wrth sir, gyda’r hyn a ddywed pob un a lle mae hi heddiw.",
   figs=FIGS, pEn=_EN, pCy=_CY)
 
 _O, _B, _W = "p", "b", "w"
