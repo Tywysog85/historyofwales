@@ -21,7 +21,7 @@ FAQ = {
         ("Were the Myddfai sayings still known in later Wales?",
          "Yes. In 1909 Marie Trevelyan recorded that ‘the old people used to say that if you desired to die you should eat cabbages in August’, that a dry cough was the ‘trumpet of death’, and ‘A cold head and warm feet insure long life’, all close to the sayings printed in 1861.",
          "A oedd dywediadau Myddfai’n dal yn hysbys yng Nghymru’n ddiweddarach?",
-         "Oeddent. Yn 1909 cofnododd Marie Trevelyan fod yr hen bobl yn dweud mai bwyta bresych ym mis Awst oedd y ffordd i farw, mai ‘udgorn angau’ oedd peswch sych, a bod pen oer a thraed cynnes yn sicrhau hir oes, i gyd yn agos at y diarhebion a argraffwyd yn 1861."),
+         "Oeddent. Yn 1909 cofnododd Marie Trevelyan fod yr hen bobl yn arfer dweud mai bwyta bresych ym mis Awst oedd y ffordd i farw, mai ‘udgorn angau’ oedd peswch sych, a bod pen oer a thraed cynnes yn sicrhau hir oes, i gyd yn agos at y diarhebion a argraffwyd yn 1861."),
         ("What were the Essentials of a Physician?",
          "The later book lists what a physician should have and be, from ‘A lancet to bleed or open an abscess’ to a herb garden and honest weights. He was to be ‘a kind man, gentle, mild, meek, intelligent, wise, and gentlemanly’, to keep secrets, avoid intoxication and ‘keep about home as much as he can, so that he may be found when wanted’, for ‘the office of a Physician is not to slay, but to preserve from what would slay’.",
          "Beth oedd Anhepgorion Meddyg?",
