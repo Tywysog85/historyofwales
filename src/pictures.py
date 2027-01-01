@@ -644,7 +644,7 @@ EXTRA = {
            "The main street of Sigingstone, the village beside the field where the aeroplane came down", "Prif stryd Tresigin, y pentref wrth ymyl y cae lle daeth yr awyren i lawr"),
     "Simnel cake (13966418899).jpg": ("James Petts", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "A simnel cake of today, with its marzipan, the cake of Mothering Sunday", "Teisen simnel heddiw, a’i marsipán, teisen Sul y Mamau"),
-    "De Amerikaanse komiek Harold Lloyd (1893-1971) in een beroemde scène uit zijn film Safety Last, SFA002014420.jpg": ("Unknown photographer, Spaarnestad Photo", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+    "De Amerikaanse komiek Harold Lloyd (1893-1971) in een beroemde scène uit zijn film Safety Last, SFA002014420.jpg": ("Spaarnestad Photo", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "Harold Lloyd on the hands of the clock in Safety Last!, 1923", "Harold Lloyd ar fysedd y cloc yn Safety Last!, 1923"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
