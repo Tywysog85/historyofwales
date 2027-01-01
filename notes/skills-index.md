@@ -740,3 +740,8 @@ Line numbers are fixed: the archive does not change except for entries added at 
 
 - Nant Conwy and the Wars of the Roses sources, woven factplaces, monuments hub groups, event pictures by page, searched-not-clicked pages: lines 4084–4088
 - SKILLS.md short forms of 30 Dec: lines 4092–4095
+
+**New skills as of 1 January 2027, evening (word for word)**
+
+- Castles b37–b39, saint churches and windows from Cadw and the NLW, checking the forum, English lengths to feet, priority-first claims, person pictures by phrase and hook, Coflein lists, Vale of Clwyd people 1282–1334, pictures too small, Cadw ids via DataMapWales, two writers in one worktree, Laws of Hywel and medicine sources, flow, information-board pictures: lines 4099–4115
+- SKILLS.md short forms of 31 Dec and the 30 Dec pictures line: lines 4119–4122
