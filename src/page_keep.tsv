@@ -2060,13 +2060,17 @@ cy/lleoedd/tudor-merchants-house-tenby	6116	32	0	0	4	307	12	1	58	23
 cy/lleoedd/tump-terret	6512	22	0	0	10	325	10	1	30	47
 cy/lleoedd/twlc-y-filiast-llangynog	6565	27	0	0	6	345	10	1	52	35
 cy/lleoedd/twmbarlwm	5862	34	0	0	7	265	11	1	46	23
+cy/lleoedd/twmpath-motte	6682	22	1	0	10	238	9	1	22	34
 cy/lleoedd/twthill-castle	6487	35	0	0	10	342	9	1	55	34
+cy/lleoedd/twyn-castell	6040	22	0	0	10	306	10	1	34	40
+cy/lleoedd/twyn-tudur	6549	23	0	0	10	259	10	1	29	34
 cy/lleoedd/ty-illtyd-and-the-circles-of-brycheiniog	9100	31	0	0	6	485	11	1	40	75
 cy/lleoedd/ty-mawr-standing-stone	7791	31	0	0	7	444	13	1	66	47
 cy/lleoedd/ty-newydd-chambered-tomb	7934	29	0	0	6	404	12	1	56	44
 cy/lleoedd/tyddyn-bleiddyn-and-ffynnon-fair-cefn	6999	31	0	0	6	352	9	1	46	45
 cy/lleoedd/tymawr	5644	30	0	0	7	261	10	1	43	24
 cy/lleoedd/tymawrwybrnant	6894	44	0	0	4	383	11	1	41	51
+cy/lleoedd/tyn-y-celyn-castle-mound	7303	20	0	0	10	354	10	1	33	52
 cy/lleoedd/university-of-south-wales	6623	29	1	0	7	359	9	1	38	48
 cy/lleoedd/university-of-wales-trinity-saint-david	6873	28	0	0	7	436	9	1	49	57
 cy/lleoedd/upton-castle	5019	22	0	0	9	309	10	1	47	32
@@ -2671,7 +2675,7 @@ cy/oesoedd/britons	7266	66	0	0	7	19	170	1	1	3
 cy/oesoedd/glyndwr	17527	113	0	0	9	565	122	1	46	79
 cy/oesoedd/industrial	14977	220	0	0	6	132	265	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
-cy/oesoedd/medieval	10983	118	0	0	10	9	327	1	1	1
+cy/oesoedd/medieval	11048	118	0	0	10	9	331	1	1	1
 cy/oesoedd/modern	15341	260	0	0	7	9	300	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
@@ -4231,7 +4235,7 @@ cy/trefi/amlwch	6112	28	0	0	4	280	19	1	35	34
 cy/trefi/ammanford	5986	29	0	0	4	292	16	1	44	31
 cy/trefi/bala	6986	35	0	0	4	337	23	1	44	39
 cy/trefi/bangor	6332	39	0	0	4	225	27	1	36	22
-cy/trefi/bargoed	4976	28	0	0	4	184	18	1	36	13
+cy/trefi/bargoed	5014	27	0	0	4	184	18	1	36	13
 cy/trefi/barmouth	5838	26	0	0	4	239	16	1	40	21
 cy/trefi/barry	7828	42	0	0	4	382	22	1	49	42
 cy/trefi/beaumaris	8043	43	0	0	4	321	17	1	49	32
@@ -4432,7 +4436,7 @@ cy/trefi/ruthin	6198	28	0	0	4	299	18	1	46	30
 cy/trefi/saundersfoot	5651	27	0	0	4	267	14	1	48	22
 cy/trefi/senghenydd	7823	30	0	0	4	365	17	1	45	42
 cy/trefi/shotton	6012	26	0	0	4	314	17	1	49	29
-cy/trefi/six-bells	5708	25	1	0	4	251	17	1	37	26
+cy/trefi/six-bells	5806	24	1	0	4	251	17	1	37	26
 cy/trefi/st-asaph	7343	39	0	0	4	328	18	1	31	47
 cy/trefi/st-clears	5902	36	0	0	4	256	16	1	38	26
 cy/trefi/st-davids	7157	40	0	0	4	380	28	1	44	48
@@ -4453,7 +4457,7 @@ cy/trefi/trefriw	6128	26	0	0	4	295	18	1	39	33
 cy/trefi/tregaron	6476	32	0	0	4	301	21	1	40	33
 cy/trefi/tregynon	6760	29	0	0	4	339	18	1	45	39
 cy/trefi/trehafod	5996	26	0	0	4	297	17	1	43	29
-cy/trefi/treharris	5251	25	0	0	4	292	17	1	44	32
+cy/trefi/treharris	5289	24	0	0	4	292	17	1	44	32
 cy/trefi/treherbert	4914	27	0	0	4	215	18	1	40	18
 cy/trefi/trellech	6111	25	0	0	4	310	13	1	49	31
 cy/trefi/treorchy	5899	28	0	0	4	259	14	1	35	28
@@ -4502,7 +4506,7 @@ en/ages/britons	7743	66	0	0	7	19	170	1	1	3
 en/ages/glyndwr	18822	113	0	0	9	574	122	1	47	80
 en/ages/industrial	15210	220	0	0	6	132	265	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
-en/ages/medieval	11535	118	0	0	10	9	327	1	1	1
+en/ages/medieval	11603	118	0	0	10	9	331	1	1	1
 en/ages/modern	15249	260	0	0	7	9	300	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
@@ -8081,13 +8085,17 @@ en/places/tudor-merchants-house-tenby	6327	32	0	0	4	307	12	1	58	23
 en/places/tump-terret	7087	22	0	0	10	325	10	1	30	47
 en/places/twlc-y-filiast-llangynog	6879	27	0	0	6	345	10	1	52	35
 en/places/twmbarlwm	6242	34	0	0	7	265	11	1	46	23
+en/places/twmpath-motte	7109	22	1	0	10	238	9	1	22	34
 en/places/twthill-castle	6907	35	0	0	10	342	9	1	55	34
+en/places/twyn-castell	6444	22	0	0	10	306	10	1	34	40
+en/places/twyn-tudur	7036	23	0	0	10	259	10	1	29	34
 en/places/ty-illtyd-and-the-circles-of-brycheiniog	9399	31	0	0	6	485	11	1	40	75
 en/places/ty-mawr-standing-stone	8216	31	0	0	7	444	13	1	66	47
 en/places/ty-newydd-chambered-tomb	8581	29	0	0	6	404	12	1	56	44
 en/places/tyddyn-bleiddyn-and-ffynnon-fair-cefn	7247	31	0	0	6	352	9	1	46	45
 en/places/tymawr	5820	30	0	0	7	261	10	1	43	24
 en/places/tymawrwybrnant	7283	44	0	0	4	383	11	1	41	51
+en/places/tyn-y-celyn-castle-mound	7878	20	0	0	10	354	10	1	33	52
 en/places/university-of-south-wales	6910	29	1	0	7	359	9	1	38	48
 en/places/university-of-wales-trinity-saint-david	7052	28	0	0	7	436	9	1	49	57
 en/places/upton-castle	5742	22	0	0	9	309	10	1	47	32
@@ -8697,7 +8705,7 @@ en/towns/amlwch	6770	28	0	0	4	280	19	1	35	34
 en/towns/ammanford	6353	29	0	0	4	292	16	1	44	31
 en/towns/bala	7408	35	0	0	4	337	23	1	44	39
 en/towns/bangor	6707	39	0	0	4	225	27	1	36	22
-en/towns/bargoed	5393	28	0	0	4	184	18	1	36	13
+en/towns/bargoed	5442	27	0	0	4	184	18	1	36	13
 en/towns/barmouth	6391	26	0	0	4	239	16	1	40	21
 en/towns/barry	8009	42	0	0	4	382	22	1	49	42
 en/towns/beaumaris	8405	43	0	0	4	321	17	1	49	32
@@ -8898,7 +8906,7 @@ en/towns/ruthin	6428	28	0	0	4	299	18	1	46	30
 en/towns/saundersfoot	5972	27	0	0	4	267	14	1	48	22
 en/towns/senghenydd	8292	30	0	0	4	365	17	1	45	42
 en/towns/shotton	6396	26	0	0	4	314	17	1	49	29
-en/towns/six-bells	6317	25	1	0	4	251	17	1	37	26
+en/towns/six-bells	6394	24	1	0	4	251	17	1	37	26
 en/towns/st-asaph	7790	39	0	0	4	328	18	1	31	47
 en/towns/st-clears	6181	36	0	0	4	256	16	1	38	26
 en/towns/st-davids	7633	40	0	0	4	380	28	1	44	48
@@ -8919,7 +8927,7 @@ en/towns/trefriw	6632	26	0	0	4	295	18	1	39	33
 en/towns/tregaron	7124	32	0	0	4	301	21	1	40	33
 en/towns/tregynon	7140	29	0	0	4	339	18	1	45	39
 en/towns/trehafod	6414	26	0	0	4	297	17	1	43	29
-en/towns/treharris	5975	25	0	0	4	292	17	1	44	32
+en/towns/treharris	6018	24	0	0	4	292	17	1	44	32
 en/towns/treherbert	5117	27	0	0	4	215	18	1	40	18
 en/towns/trellech	6359	25	0	0	4	310	13	1	49	31
 en/towns/treorchy	6582	28	0	0	4	263	14	1	35	29
