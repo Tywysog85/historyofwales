@@ -79,6 +79,9 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+
+### Checking the forum for new posts (1 Jan 2027)
+`curl -s https://historyofwales-quiz.historyofwales.workers.dev/forum/count` gives how many messages wait, are on the forum and were taken off, and when the newest came; no key needed. Words are read only on Ifan's checking page. After a `worker/` change, run the Action "Build and deploy to Cloudflare Pages" on `main` with worker_only ticked.
 - 1 Jan 2027, English lengths: after the checks, `/mnt/project-files/ai-citing/daily-run/n26-partial/prompts-and-sources/feet-n01.py <files>` turns "N metres" (not heights) into feet on English text; never run it on athletics pages (jump and throw marks stay metric). The death-year audit stops on "Name (d. YYYY)" when a namesake has other dates: word it "Name, dated YYYY".
 - **1 Jan, person pictures by phrase and by hook:** a sport person's picture the matcher misses gets an `AT[(id, Commons file)] = 'phrase'` line in `src/person_pics_sport.py`; a woven person's own FIGS need a hook inside `grow()` in `src/person_long.py` (before `person_pics_sport`). If a new In Brief/FAQ key is already in an older file, delete it from the new one (older loads first and wins).
 - **1 Jan, Coflein lists:** Coflein opens only in the PC browser: search `/en/search?term=X&size=100&pg=N` (not `page`), rows from `a[href^="/en/sites/"] > div > div`; it answers 429 fast, so crawl about one page every 3 s with backoff. `/mnt/project-files/monuments/tools/coflein_list.py` turns rows into `coflein/candidates.tsv` (pins within 250 m dropped, doubtful ones flagged); also grep names, as district pages keep one pin. Check each grid reference against the parish named (the Love Stone is at St Twynnells, not by Amroth).
