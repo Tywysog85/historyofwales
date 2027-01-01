@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Health Through the Year: Diet, Bloodletting and Myddfai Sayings (1 January 2027), from the page's own text."""
+
+FAQ = {
+    "story-remedies-health-through-the-year.html": [
+        ("What is the calendar of health in the Physicians of Myddfai?",
+         "The Red Book of Hergest gives a rule for every month, headed ‘Hygeian of the Year’ in Pughe’s English of 1861 (§§ 75–86). January: ‘Do not bleed. Drink three cupfuls of wine, fasting.’ June: ‘Do not drink ale or mead. Drink milk warm, and eat lettuce.’ November forbids butter, ‘as at this time (of the year,) the blood of all men has a tendency to coagulation’, and December ends: ‘reduce your blood’.",
+         "Beth yw calendr iechyd Meddygon Myddfai?",
+         "Mae Llyfr Coch Hergest yn rhoi rheol i bob mis (§§ 75–86). Ionawr: ‘Mis Ionavr na lad waet, yf deir ffioleit o win ar dy gythlvng.’ Mehefin: ‘nac yf na chvrvf na med : yf laeth brvt. ys y gvylaeth.’ Mae Tachwedd yn gwahardd menyn, ‘kanys yma y byd gvaet pob dyn gvedy keulav yndav’, ac mae Rhagfyr yn gorffen: ‘lleihaa dy waet’."),
+        ("When did the Physicians of Myddfai let blood?",
+         "The Red Book let blood in February ‘from the thumb of the left hand’ and in April, but not in January or July (§§ 75–81). Good days were the 17th of March, the 3rd and 11th of April, the 4th and 5th of May and the 17th of September (§§ 87–90). On days such as the last day of April no blood was to be let, for ‘The veins will be full in those days’ (§§ 91–92).",
+         "Pryd y gollyngai Meddygon Myddfai waed?",
+         "Gollyngai’r Llyfr Coch waed ym mis Chwefror ‘ar uavt y llav asseu’ ac ym mis Ebrill, ond nid ym mis Ionawr na Gorffennaf (§§ 75–81). Dyddiau da oedd yr ail ar bymtheg o Fawrth, y trydydd a’r unfed ar ddeg o Ebrill, y pedwerydd a’r pumed o Fai a’r ail ar bymtheg o Fedi (§§ 87–90). Ar ddyddiau fel diwrnod olaf Ebrill ni ddylid gollwng gwaed, oherwydd ‘Y gythi a uyd llavn yn yr amseroed hynny’ (§§ 91–92)."),
+        ("What did the Physicians of Myddfai say about moderation?",
+         "‘There can be no effort without health; there can be no health without temperance in a man’s nature’ (Red Book § 171). The book tells how Hippocrates in old age said, ‘I eat a proper portion seeing I live’, and ‘I have seen many die from too much eating’ (§ 176), and that those who ‘refrain from gluttony, and eat slowly, these shall live long’ (§ 177).",
+         "Beth a ddywedai Meddygon Myddfai am gymedroldeb?",
+         "Heb iechyd nid oes ymdrech, a heb gymedroldeb yn anian dyn nid oes iechyd (y Llyfr Coch § 171). Mae’r llyfr yn adrodd fel y dywedodd Hippocrates yn ei henaint, ‘ydwyfi yn bvyta dogyn vrth vot yn vyv arnav’, a ‘llawer a weleis i yn meirv o vvyta y ry vynych’ (§ 176), ac mai’r rhai sy’n ‘Arbet yr ewyllys ar glythineb. a bvyta yn araf’ a fydd fyw’n hir (§ 177)."),
+        ("What are the sayings of the Physicians of Myddfai?",
+         "The 1861 preface prints ‘Medical Maxims’ from the Book of Iago ab Dewi, in Cymraeg and English. Among them: ‘He who goes to sleep supperless will have no need of Rhuvallon of Myddvai’; ‘The three medicines of the Physicians of Myddvai, water, honey, and labour’; ‘If thou desirest to die, eat cabbage in August’; and ‘Take not thy coat off before Ascension day’.",
+         "Beth yw dywediadau Meddygon Myddfai?",
+         "Mae rhagair 1861 yn argraffu ‘Diarhebion Meddygol’ o Lyfr Iaco ab Dewi, yn Gymraeg ac yn Saesneg. Yn eu plith: ‘A gysgo’n ddigwynos, nid rhaid iddo wrth Rhiwallon Myddfai’; ‘Tair meddyginiaeth Meddygon Myddfai, dwr, mel, a llafur’; ‘O mynni farw, bwytta ddeilcawl yn Awst’; a ‘Na ddiosg dy bais cyn y Derchafael’."),
+        ("Were the Myddfai sayings still known in later Wales?",
+         "Yes. In 1909 Marie Trevelyan recorded that ‘the old people used to say that if you desired to die you should eat cabbages in August’, that a dry cough was the ‘trumpet of death’, and ‘A cold head and warm feet insure long life’, all close to the sayings printed in 1861.",
+         "A oedd dywediadau Myddfai’n dal yn hysbys yng Nghymru’n ddiweddarach?",
+         "Oeddent. Yn 1909 cofnododd Marie Trevelyan fod yr hen bobl yn dweud mai bwyta bresych ym mis Awst oedd y ffordd i farw, mai ‘udgorn angau’ oedd peswch sych, a bod pen oer a thraed cynnes yn sicrhau hir oes, i gyd yn agos at y diarhebion a argraffwyd yn 1861."),
+        ("What were the Essentials of a Physician?",
+         "The later book lists what a physician should have and be, from ‘A lancet to bleed or open an abscess’ to a herb garden and honest weights. He was to be ‘a kind man, gentle, mild, meek, intelligent, wise, and gentlemanly’, to keep secrets, avoid intoxication and ‘keep about home as much as he can, so that he may be found when wanted’, for ‘the office of a Physician is not to slay, but to preserve from what would slay’.",
+         "Beth oedd Anhepgorion Meddyg?",
+         "Mae’r llyfr diweddarach yn rhestru’r hyn a ddylai fod gan feddyg a’r hyn a ddylai fod, o ‘Llafnen waedu, er gollwng gwaed’ i ardd lysiau a phwysau gonest. Roedd i fod yn ‘wr caredig, a mwyn, a thirion, a llaryaidd, a deallus, a doeth, a boneddigaidd’, i gadw cyfrinachau, gochel meddwdod ac aros gartref fel y’i ceid pan fyddai ei eisiau, oherwydd nid lladd yw swydd meddyg ond cadw rhag yr hyn a laddai."),
+    ],
+}
