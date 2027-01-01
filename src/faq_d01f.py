@@ -1,0 +1,42 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch d01f (1 January 2027): Camlann and Caesar writes of the Druids of Britain,
+in English and Cymraeg."""
+
+FAQ = {
+    "event-camlann.html": [
+        ("What do the Annals of Wales say about Camlann?",
+         "Under the year 537 they record ‘the battle of Camlann, in which Arthur and Medraut fell: and there was plague in Britain and Ireland’. The same Annals put Arthur’s victory at Badon in 516, twenty-one years earlier. The entry does not say that Arthur and Medrawd fought on opposite sides, or who won.",
+         "Beth a ddywed Blwyddnodau Cymru am Gamlan?",
+         "Dan y flwyddyn 537 maent yn cofnodi Gwaith Camlan, lle syrthiodd Arthur a Medrawd, a bu haint ym Mhrydain ac Iwerddon. Mae’r un Blwyddnodau yn gosod buddugoliaeth Arthur ym Maddon yn 516, un mlynedd ar hugain ynghynt. Nid yw’r cofnod yn dweud bod Arthur a Medrawd ar ochrau gwahanol, nac yn dweud pwy a orfu."),
+        ("Was Medrawd a traitor in Welsh tradition?",
+         "No. The early Welsh poets looked on Medrawd as a paragon of valour and courtesy, and a late triad names him one of the Three Royal Knights of Arthur’s court. It was Geoffrey of Monmouth, in 1136, who first made him a traitor nephew.",
+         "Ai bradwr oedd Medrawd yn nhraddodiad Cymru?",
+         "Nage. Edrychai’r beirdd Cymraeg cynnar ar Fedrawd fel patrwm o wroldeb a chwrteisi, ac mae triawd diweddar yn ei enwi’n un o Dri Marchog Brenhinol llys Arthur. Sieffre o Fynwy, yn 1136, a’i gwnaeth yn nai bradwrus gyntaf."),
+        ("Who came out of the battle of Camlann alive?",
+         "Culhwch and Olwen names three: Morfran son of Tegid, Sandde Bryd Angel, and Cynwyl Sant, the last who parted from Arthur, on his horse Hengroen. Cynwyl became a saint of the south, and Cynwyl Gaio and Cynwyl Elfed bear his name. A later list in Mostyn MS 144 names seven, among them St Pedrog and Derfel Gadarn.",
+         "Pwy a ddaeth o Waith Camlan yn fyw?",
+         "Mae Culhwch ac Olwen yn enwi tri: Morfran ab Tegid, Sandde Bryd Angel, a Chynwyl Sant, yr olaf a ymadawodd ag Arthur, ar ei farch Hengroen. Daeth Cynwyl yn sant yn y de, ac mae Cynwyl Gaio a Chynwyl Elfed yn dwyn ei enw. Mae rhestr ddiweddarach yn llawysgrif Mostyn 144 yn enwi saith, yn eu plith Sant Pedrog a Derfel Gadarn."),
+        ("Where was Camlann?",
+         "Camlann means ‘crooked glen’. O. G. S. Crawford identified it with Camboglanna, a Roman fort on Hadrian’s Wall, and Andrew Breeze places the battle at Castlesteads, north-east of Carlisle. Camlan is also a place-name near Dolgellau, and a tradition of Eryri has Arthur fall at Bwlch y Saethau, between Yr Wyddfa and Y Lliwedd.",
+         "Ble roedd Camlan?",
+         "Ystyr Camlan yw cwm cam. Nododd O. G. S. Crawford mai Camboglanna, caer Rufeinig ar Fur Hadrian, ydoedd, ac mae Andrew Breeze yn gosod y frwydr yn Castlesteads, i’r gogledd-ddwyrain o Gaerliwelydd. Mae Camlan hefyd yn enw lle ger Dolgellau, ac mae traddodiad yn Eryri yn dweud i Arthur syrthio ym Mwlch y Saethau, rhwng Yr Wyddfa a’r Lliwedd."),
+    ],
+    "event-caesar-writes-of-the-druids-of-britain.html": [
+        ("What did Julius Caesar write about the Druids and Britain?",
+         "In the sixth book of his Gallic War, the book of 53 BC, Caesar wrote that the Druids’ institution ‘is supposed to have been devised in Britain, and to have been brought over from it into Gaul’, and that those who wanted to know it more accurately generally went to Britain to study it.",
+         "Beth a ysgrifennodd Iŵl Cesar am y Derwyddon a Phrydain?",
+         "Yn chweched llyfr ei Ryfel Gâl, llyfr 53 CC, ysgrifennodd Cesar y credid mai ym Mhrydain y dyfeisiwyd trefn y Derwyddon a’i dwyn oddi yno i Âl, ac yr âi’r rhai a fynnai ei deall yn fanylach i Brydain fel arfer i’w hastudio."),
+        ("What did the Druids teach?",
+         "Caesar says they taught the stars and their motion, the size of the world and the earth, the nature of things and the power of the gods, and above all that the soul does not die. Some pupils studied for twenty years and learned a great number of verses by heart, for the Druids would not commit their teaching to writing.",
+         "Beth a ddysgai’r Derwyddon?",
+         "Dywed Cesar iddynt ddysgu’r sêr a’u symud, maint y byd a’r ddaear, natur pethau a nerth y duwiau, ac uwchlaw popeth nad yw’r enaid yn marw. Astudiai rhai disgyblion am ugain mlynedd a dysgu nifer mawr o benillion ar eu cof, oherwydd ni fynnai’r Derwyddon roi eu dysg ar glawr."),
+        ("Were the Druids judges?",
+         "Yes. Caesar says they decided nearly every dispute, public and private, including cases of killing, inheritance and boundaries, and that they met each year in the land of the Carnutes to judge. Strabo called them the most just of men, and Diodorus wrote that they could step between two armies and stop a battle.",
+         "Ai barnwyr oedd y Derwyddon?",
+         "Ie. Dywed Cesar iddynt benderfynu bron pob anghydfod, cyhoeddus a phreifat, gan gynnwys achosion o ladd, etifeddiaeth a ffiniau, ac iddynt gyfarfod bob blwyddyn yn nhir y Carnutes i farnu. Galwodd Strabo hwy y cyfiawnaf o ddynion, ac ysgrifennodd Diodorus y gallent gamu rhwng dwy fyddin ac atal brwydr."),
+        ("How were the Druids remembered in Wales?",
+         "Henry Rowlands of Llanedwen published Mona Antiqua Restaurata in 1723, seeking to prove that Anglesey was the chief seat of the Druids. Iolo Morganwg held gorseddau of the bards on Primrose Hill in London from 1791 and made the Gorsedd an essential part of the Carmarthen eisteddfod of 1819.",
+         "Sut y cofiwyd y Derwyddon yng Nghymru?",
+         "Cyhoeddodd Henry Rowlands o Lanedwen Mona Antiqua Restaurata yn 1723, gan geisio profi mai Môn oedd prif sedd y Derwyddon. Cynhaliodd Iolo Morganwg orseddau’r beirdd ar Fryn y Briallu yn Llundain o 1791 ymlaen a gwnaeth yr Orsedd yn rhan hanfodol o eisteddfod Caerfyrddin yn 1819."),
+    ],
+}

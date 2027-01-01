@@ -80,6 +80,9 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 ## New skills
 
+### Saint churches and windows from Cadw and the NLW (1 Jan 2027)
+Cadw's listed-building FullReport pages and the National Library's stained-glass catalogue (images.saints.wales) both load with plain `curl` from the cloud, unlike Coflein (403): good sources for a saint's church and windows. A "When was X founded?" search is best answered by one plain opening line in the page's In Brief plus the same question first in its FAQ (daytime batch d01, PR for 1 Jan).
+
 ### Checking the forum for new posts (1 Jan 2027)
 `curl -s https://historyofwales-quiz.historyofwales.workers.dev/forum/count` gives how many messages wait, are on the forum and were taken off, and when the newest came; no key needed. Words are read only on Ifan's checking page. After a `worker/` change, run the Action "Build and deploy to Cloudflare Pages" on `main` with worker_only ticked.
 - 1 Jan 2027, English lengths: after the checks, `/mnt/project-files/ai-citing/daily-run/n26-partial/prompts-and-sources/feet-n01.py <files>` turns "N metres" (not heights) into feet on English text; never run it on athletics pages (jump and throw marks stay metric). The death-year audit stops on "Name (d. YYYY)" when a namesake has other dates: word it "Name, dated YYYY".
