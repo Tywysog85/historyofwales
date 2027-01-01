@@ -45,9 +45,9 @@ Before writing, measure the live page (src/short_reads.words): some were grown t
 - [x] Ewenny (places/ewenny-priory): already 10+ min with In Brief and FAQ (28 Dec)
 - [x] Llanthony (places/llanthony): rebuilt, 10+ min, 28 Dec
 - [x] Penmon (places/penmon): already 10+ min with In Brief and FAQ (28 Dec)
-- [ ] Brecon Priory (with Brecon Cathedral), Abergavenny (done 28 Dec, place-abergavenny-priory), Usk and Monmouth (done 30 Dec, place-usk-priory, place-monmouth-priory), Monmouth, Usk, Chepstow, Goldcliff, Malpas,
-      Kidwelly, Carmarthen, Pembroke (Monkton), Pill, Haverfordwest, St Clears (town page has it), Cardigan, Llangenydd (new)
-- [ ] The friaries, perhaps one page: Llanfaes, Bangor, Rhuddlan, Denbigh, Carmarthen, Cardiff, Brecon, Haverfordwest, Newport
+- [ ] Brecon Priory (covered by the Brecon Cathedral page), Abergavenny (done 28 Dec, place-abergavenny-priory), Usk and Monmouth (done 30 Dec, place-usk-priory, place-monmouth-priory), Haverfordwest, Carmarthen, Llangenydd (done 1 Jan, place-haverfordwest-priory, place-carmarthen-priory, place-llangennith-priory), St Clears (town page has it).
+      Left (need pictures first): Chepstow, Goldcliff, Malpas, Kidwelly, Pembroke (Monkton), Pill, Cardigan
+- [x] The friaries, one page (done 1 Jan, place-friaries-of-wales): Llanfaes, Bangor, Rhuddlan, Denbigh, Carmarthen, Cardiff, Brecon, Haverfordwest, Newport
 
 ## Count on 28 Nov 2026
 About 50 places in all. On the site already: 20 (1 at ten minutes: St Davids; 19 shorter). To add: about 30.

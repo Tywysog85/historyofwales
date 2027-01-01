@@ -188,7 +188,7 @@ LONG["llancarfan"] = dict(
     en=[
         "Llancarfan, in the Vale of Glamorgan, is where Saint Cadog founded his monastery in the sixth century. He became renowned there for his learning and as a teacher of saints, and its church still keeps rare medieval wall paintings brought back to light in our own time.[[cite:ps-cadog,g38-bg-cadog,g38-bbc-llancarfan]]",
         "|| Founded | By Cadog, 6th century[[cite:ps-cadog,g38-bg-cadog]]",
-        "|| Old name | Nant Carfan, perhaps the stream of the deer[[cite:g45-lloyd1-carfan,g28-gray-cadog]]",
+        "|| Old name | Nant Carfan, the Stag Brook of Cadog’s Life[[cite:g45-lloyd1-carfan,g28-gray-cadog]]",
         "|| Wall paintings | 15th century, unveiled 2013[[cite:g38-bbc-llancarfan]]",
         "## Cadog’s monastery",
         "Cadog was the son of Gwynllyw and Gwladys, daughter of King Brychan of Brycheiniog. He founded his clas here at Nant Carfan, and it grew into a great school and one of the three great monastic houses of the diocese of Llandaf. Cainnech of Aghaboe came from Ireland as a boy to study here, and churches bearing Cadog’s name are found across south-east Wales (Gwent and Morgannwg), in Brittany, Cornwall, Anglesey and on the Clyde in Scotland.[[cite:ps-cadog,g45-lbs-cadog,g80-lbs-cainnech]]",
@@ -204,7 +204,7 @@ LONG["llancarfan"] = dict(
     cy=[
         "Llancarfan, ym Mro Morgannwg, yw’r lle y sefydlodd Cadog Sant ei fynachlog yn y chweched ganrif. Daeth yn enwog yno am ei ddysg ac fel athro saint, ac mae ei heglwys yn dal i gadw paentiadau wal canoloesol prin a ddaeth i’r golwg eto yn ein hoes ni.[[cite:ps-cadog,g38-bg-cadog,g38-bbc-llancarfan]]",
         "|| Sefydlwyd | Gan Gadog, 6ed ganrif[[cite:ps-cadog,g38-bg-cadog]]",
-        "|| Hen enw | Nant Carfan, nant y carw efallai[[cite:g45-lloyd1-carfan,g28-gray-cadog]]",
+        "|| Hen enw | Nant Carfan, nant y ceirw ym Muchedd Cadog[[cite:g45-lloyd1-carfan,g28-gray-cadog]]",
         "|| Paentiadau wal | 15fed ganrif, dadorchuddiwyd 2013[[cite:g38-bbc-llancarfan]]",
         "## Mynachlog Cadog",
         "Roedd Cadog yn fab i Wynllyw a Gwladys, merch y Brenin Brychan o Frycheiniog. Sefydlodd ei glas yma yn Nant Carfan, a thyfodd yn ysgol fawr ac yn un o dri thŷ mynachaidd mawr esgobaeth Llandaf. Daeth Cainnech o Aghaboe o Iwerddon yn fachgen i astudio yma, a cheir eglwysi yn dwyn enw Cadog ledled de-ddwyrain Cymru (Gwent a Morgannwg), yn Llydaw, Cernyw, Môn ac ar lan Clud yn yr Alban.[[cite:ps-cadog,g45-lbs-cadog,g80-lbs-cainnech]]",

@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read The Wales Act 2017 (1 January 2027), from the page's own text."""
+
+FAQ = {
+    "story-wales-act-2017.html": [
+        ("What was the Wales Act 2017?",
+         "An Act of the UK Parliament, given Royal Assent on 31 January 2017, that amended the Government of Wales Act 2006 and the Wales Act 2014. It made the Assembly and the Welsh Government a permanent part of the UK’s constitutional arrangements, wrote the Sewel convention into statute, recognised a body of Welsh law and moved Wales to a reserved powers model from 1 April 2018.",
+         "Beth oedd Deddf Cymru 2017?",
+         "Deddf gan Senedd y DU, a gafodd Gydsyniad Brenhinol ar 31 Ionawr 2017, a ddiwygiodd Ddeddf Llywodraeth Cymru 2006 a Deddf Cymru 2014. Gwnaeth y Cynulliad a Llywodraeth Cymru yn rhan barhaol o drefniadau cyfansoddiadol y DU, ysgrifennodd gonfensiwn Sewel i’r statud, cydnabu gorff o gyfraith Gymreig a symudodd Cymru at fodel cadw pwerau o 1 Ebrill 2018."),
+        ("What is the reserved powers model?",
+         "A settlement in which everything is devolved except the matters reserved to the UK Parliament. Before 2018 the Assembly could make laws only on subjects listed under 21 headings in Schedule 7 to the 2006 Act. The 2017 Act put in place a new section 108A with Schedule 7A, listing reserved matters, and Schedule 7B, listing general restrictions. The Silk Commission had recommended the change.",
+         "Beth yw’r model cadw pwerau?",
+         "Setliad lle datganolir popeth ond y materion a gedwir i Senedd y DU. Cyn 2018 dim ond ar bynciau a restrwyd dan 21 pennawd yn Atodlen 7 i Ddeddf 2006 y gallai’r Cynulliad wneud cyfreithiau. Gosododd Deddf 2017 adran 108A newydd yn ei lle, gydag Atodlen 7A yn rhestru materion a gedwir ac Atodlen 7B yn rhestru cyfyngiadau cyffredinol. Comisiwn Silk a argymhellodd y newid."),
+        ("What was the St David’s Day agreement?",
+         "Powers for a Purpose (Cm 9020), published on 27 February 2015 by the Secretary of State for Wales, Stephen Crabb, after talks with the four main parties in Wales on the Silk Commission’s second report. It committed the UK Government to a reserved powers model, permanence for the Assembly, powers over Assembly elections and its name, energy consents below 350MW, and onshore oil and gas licensing.",
+         "Beth oedd cytundeb Dydd Gŵyl Dewi?",
+         "Pwerau at Bwrpas (Cm 9020), a gyhoeddwyd ar 27 Chwefror 2015 gan Ysgrifennydd Gwladol Cymru, Stephen Crabb, wedi trafodaethau gyda’r pedair prif blaid yng Nghymru ar ail adroddiad Comisiwn Silk. Ymrwymodd Lywodraeth y DU i fodel cadw pwerau, parhad i’r Cynulliad, pwerau dros etholiadau’r Cynulliad a’i enw, cydsyniadau ynni dan 350MW, a thrwyddedu olew a nwy ar y tir."),
+        ("Why was the draft Wales Bill criticised in Wales?",
+         "The Assembly’s Constitutional and Legislative Affairs Committee reported in December 2015 that the weight of evidence overwhelmingly opposed the way the draft drew the boundary of the Assembly’s powers, and that it proposed a roll-back of them through necessity tests, many reservations and consents from UK Ministers. The Assembly backed every recommendation unanimously, and Stephen Crabb removed the necessity test in February 2016.",
+         "Pam y beirniadwyd Mesur Cymru drafft yng Nghymru?",
+         "Adroddodd Pwyllgor Materion Cyfansoddiadol a Deddfwriaethol y Cynulliad ym mis Rhagfyr 2015 fod pwysau’r dystiolaeth yn gwrthwynebu’n llethol y modd y tynnai’r drafft ffin pwerau’r Cynulliad, a’i fod yn cynnig cwtogi arnynt drwy brofion angenrheidrwydd, llawer o gymalau cadw a chydsyniadau gan Weinidogion y DU. Cefnogodd y Cynulliad bob argymhelliad yn unfrydol, a dileodd Stephen Crabb y prawf angenrheidrwydd ym mis Chwefror 2016."),
+        ("How did the Assembly vote on the Bill?",
+         "On 17 January 2017 the Assembly debated the Legislative Consent Motion moved by the First Minister, Carwyn Jones, and voted 38 to 17 to give its consent. Labour and the Conservatives supported it; Plaid Cymru opposed it as a roll-back of the Assembly’s powers, and UKIP opposed the removal of the income tax referendum.",
+         "Sut y pleidleisiodd y Cynulliad ar y Mesur?",
+         "Ar 17 Ionawr 2017 trafododd y Cynulliad y Cynnig Cydsyniad Deddfwriaethol a gynigiwyd gan y Prif Weinidog, Carwyn Jones, a phleidleisiodd o 38 i 17 i roi ei gydsyniad. Cefnogodd Llafur a’r Ceidwadwyr ef; gwrthwynebodd Plaid Cymru ef fel cwtogi ar bwerau’r Cynulliad, a gwrthwynebodd UKIP ddileu’r refferendwm treth incwm."),
+        ("How did the 2017 Act lead to votes at 16 and the name Senedd Cymru?",
+         "It gave the Assembly power over its own elections and name, subject to a two-thirds vote on protected subjects. The Assembly used it in the Senedd and Elections (Wales) Act 2020, passed by 41 votes to 19, which renamed it Senedd Cymru or the Welsh Parliament from 6 May 2020 and gave the vote to 16- and 17-year-olds for elections from 5 April 2021.",
+         "Sut yr arweiniodd Deddf 2017 at bleidleisio yn 16 oed a’r enw Senedd Cymru?",
+         "Rhoddodd i’r Cynulliad bŵer dros ei etholiadau a’i enw ei hun, yn amodol ar bleidlais o ddwy ran o dair ar faterion gwarchodedig. Defnyddiodd y Cynulliad hwnnw yn Neddf Senedd ac Etholiadau (Cymru) 2020, a basiwyd o 41 pleidlais i 19, a’i hailenwodd yn Senedd Cymru neu’r Welsh Parliament o 6 Mai 2020 ac a roddodd y bleidlais i bobl 16 ac 17 oed ar gyfer etholiadau o 5 Ebrill 2021."),
+    ],
+}
