@@ -170,6 +170,7 @@ LONG["lewis-jones-rugby"] = dict(
         "## The Golden Boy",
         "Lewis Jones packed two great careers into one life. Before he was twenty-one he had won two Grand Slams with Wales, flown halfway round the world to become the first Lion to travel to a tour by air, and set a Lions Test scoring record at the Gabba.[[cite:sp-lj-wru2024,sp-lj-lions,sp-lj-wru2020]] Then he went north and became one of the greatest players rugby league has known: a world record fee, a world record 496 points in a season, 15 caps for Great Britain, and the first Championship in the history of Leeds.[[cite:sp-lj-wru2024,sp-lj-rhinos,sp-lj-rfl]]",
         "He took with him the creed he had learned at Gowerton, that rugby is an attacking game, and he never let it go. From Lime Street in Gorseinon to Wembley, Odsal and the Sydney Cricket Ground, he carried the attacking spirit of Welsh rugby into both codes and onto the far side of the world. He stands with Jim Sullivan and Gus Risman among the great Welshmen of rugby league, and in Gorseinon and at Headingley alike the Golden Boy is still remembered by name.[[cite:sp-lj-wru2024,sp-lj-wru2020,sp-lj-wrl]]",
+    "-> story-llandow-air-disaster-1950.html | The Llandow air disaster of 1950",
     ],
     cy=[
         "|| Ganed | 11 Ebrill 1931, Gorseinon[[cite:sp-lj-wru2024,sp-lj-rlp]]",
@@ -253,6 +254,7 @@ LONG["lewis-jones-rugby"] = dict(
         "## Y Bachgen Euraid",
         "Gwasgodd Lewis Jones ddwy yrfa fawr i un bywyd. Cyn ei fod yn un ar hugain roedd wedi ennill dwy Gamp Lawn gyda Chymru, hedfan hanner ffordd o amgylch y byd i fod y Llew cyntaf i deithio i daith mewn awyren, a gosod record sgorio i’r Llewod mewn gêm brawf yn y Gabba.[[cite:sp-lj-wru2024,sp-lj-lions,sp-lj-wru2020]] Yna aeth i’r gogledd a dod yn un o’r chwaraewyr mwyaf a welodd rygbi’r gynghrair erioed: ffi record byd, record byd o 496 pwynt mewn tymor, 15 cap i Brydain Fawr, a’r Bencampwriaeth gyntaf yn hanes Leeds.[[cite:sp-lj-wru2024,sp-lj-rhinos,sp-lj-rfl]]",
         "Aeth â’r gred a ddysgodd yn Nhre-gŵyr gydag ef, mai gêm ymosod yw rygbi, ac ni ollyngodd ei gafael arni. O Lime Street yng Ngorseinon i Wembley, Odsal a Maes Criced Sydney, cariodd ysbryd ymosodol rygbi Cymru i’r ddwy gêm ac i ochr draw’r byd. Saif gyda Jim Sullivan a Gus Risman ymhlith Cymry mawr rygbi’r gynghrair, ac yng Ngorseinon ac yn Headingley fel ei gilydd mae’r Bachgen Euraid yn dal i gael ei gofio wrth ei enw.[[cite:sp-lj-wru2024,sp-lj-wru2020,sp-lj-wrl]]",
+    "-> story-llandow-air-disaster-1950.html | Trychineb awyr Llandŵ, 1950",
     ],
     refs=[],
 )

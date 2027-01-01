@@ -1433,6 +1433,7 @@ LONG["town-flint"] = dict(rich=True, en=[
     "Edward I began the castle in 1277, one of the first royal castles he built in Wales, on the edge of the estuary. Its lone round tower, the Donjon, set apart from the inner ward, is unique in its design.[[cite:g05-cadw-flint-more]]",
     "## A king handed over",
     "In 1399 Richard II met his cousin Henry Bolingbroke at Flint, a scene Shakespeare set in his play Richard II.[[cite:g05-cadw-flint-more]]",
+    "-> story-flintshire-bridge-dee.html | The Flintshire Bridge and the sands of Dee",
 ], cy=[
     "Saif y Fflint ar lan aber afon Dyfrdwy. Roedd ei chastell, a ddechreuwyd yn 1277, yn un o’r cestyll brenhinol cyntaf yng Nghymru, lle dechreuodd cylch caerau Edward I, ac yma yn 1399 y cyfarfu’r Brenin Richard II â’i gefnder Harri Bolingbroke.[[cite:g05-cadw-flint-more,g24-cpat-flint]]",
     "|| Enw | Y Fflint[[cite:g24-cadw-names]]",
@@ -1444,6 +1445,7 @@ LONG["town-flint"] = dict(rich=True, en=[
     "Dechreuodd Edward I y castell yn 1277, un o’r cestyll brenhinol cyntaf a gododd yng Nghymru, ar ymyl yr aber. Mae ei dŵr crwn unig, y Donjon, ar wahân i’r ward fewnol, yn unigryw ei gynllun.[[cite:g05-cadw-flint-more]]",
     "## Brenin yn cael ei drosglwyddo",
     "Yn 1399 cyfarfu Richard II â’i gefnder Harri Bolingbroke yn y Fflint, golygfa a osododd Shakespeare yn ei ddrama Richard II.[[cite:g05-cadw-flint-more]]",
+    "-> story-flintshire-bridge-dee.html | Pont Sir y Fflint a thywod Dyfrdwy",
 ])
 
 LONG["town-holywell"] = dict(rich=True, en=[
@@ -1929,6 +1931,7 @@ LONG["town-connahs-quay"] = dict(rich=True, en=[
     "## Ships of the Dee",
     "St Mark’s Church, built in 1836–7, was given its own district in 1844: Wepre, Golftyn and three more townships along the river. The Chester and Holyhead railway, opened in 1848, runs along the estuary here.[[cite:g24-lewis-northop]]",
     "By the mid-Victorian years Connah’s Quay was a busy port, linked by rail to the coal mines and potteries of Buckley, with a thriving ship-building industry. Its proudest survivor is the Kathleen & May, built here in 1900 by Ferguson and Baird as the Lizzie May. She sailed first to Rochester with 226 tons of firebricks, and she is now the last Welsh-built merchant sailing ship still in being, and the last wooden three-masted topsail schooner in the United Kingdom.[[cite:g24-ports-cq,g24-nhs-kathleenmay]]",
+    "-> story-flintshire-bridge-dee.html | The Flintshire Bridge and the sands of Dee",
 ], cy=[
     "Tyfodd Cei Connah lle gallai llongau orwedd ar y Ddyfrdwy wedi i’r afon gael sianel newydd i’r môr yn 1737. Cyn bod yn gei, Gwepra a Golftyn ydoedd, trefgorddau morwyr a physgotwyr ym mhlwyf Llaneurgain.[[cite:g24-lewis-hawarden-works,g24-lewis-northop]]",
     "|| Hen drefgorddau | Gwepra a Golftyn, ym mhlwyf Llaneurgain[[cite:g24-lewis-northop]]",
@@ -1942,6 +1945,7 @@ LONG["town-connahs-quay"] = dict(rich=True, en=[
     "## Llongau’r Ddyfrdwy",
     "Codwyd Eglwys San Marc yn 1836–7, ac yn 1844 cafodd ei dosbarth ei hun: Gwepra, Golftyn a thair trefgordd arall ar lan yr afon. Mae rheilffordd Caer a Chaergybi, a agorwyd yn 1848, yn rhedeg ar hyd yr aber yma.[[cite:g24-lewis-northop]]",
     "Erbyn canol oes Victoria roedd Cei Connah yn borthladd prysur, wedi’i gysylltu ar reilffordd â phyllau glo a chrochendai Bwcle, gyda diwydiant adeiladu llongau llewyrchus. Ei goroeswr balchaf yw’r Kathleen & May, a adeiladwyd yma yn 1900 gan Ferguson a Baird dan yr enw Lizzie May. Hwyliodd gyntaf i Rochester gyda 226 tunnell o frics tân, a hi bellach yw’r llong hwylio fasnachol olaf a adeiladwyd yng Nghymru sy’n dal mewn bod, a’r sgwner dopsail tri hwylbren bren olaf yn y Deyrnas Unedig.[[cite:g24-ports-cq,g24-nhs-kathleenmay]]",
+    "-> story-flintshire-bridge-dee.html | Pont Sir y Fflint a thywod Dyfrdwy",
 ])
 LONG["town-shotton"] = dict(rich=True, en=[
     "Shotton lies on the Dee beside Connah’s Quay, where the river runs in the new channel cut for it from Chester in 1737. Here, in 1889, the railway crossed the river on Hawarden Bridge, then the largest swing bridge in the United Kingdom.[[cite:g24-lewis-hawarden-works,g24-railengineer-hawarden]]",
@@ -1957,6 +1961,7 @@ LONG["town-shotton"] = dict(rich=True, en=[
     "Between 1754 and 1790 the Dee company enclosed more than 3,000 acres of sands on the north side of the river, across from Shotton. The won land became the township of Sealand.[[cite:g24-lewis-hawarden-works]]",
     "## The steelworks",
     "On the won land across the river, John Summers & Sons of Stalybridge opened the Hawarden Bridge works in 1896, and from 1902 it made its own steel. It grew into Shotton Steelworks, spreading over some 980 acres, and by 1908 it was the company’s headquarters. Here in the 1930s came the first Sendzimir mill in Britain and Britain’s first continuous hot-dip galvanising line, and in 1967 the works employed 13,000 people. Steelmaking at Shotton ended in 1980.[[cite:g24-coflein-shottonsteel,g24-graces-summers]] The site continues to galvanise and coat steel for use in construction and other industries.[[cite:rv7-tata-ops]]",
+    "-> story-flintshire-bridge-dee.html | The Flintshire Bridge and the sands of Dee",
 ], cy=[
     "Gorwedd Shotton ar y Ddyfrdwy wrth ymyl Cei Connah, lle mae’r afon yn llifo yn y sianel newydd a dorrwyd iddi o Gaer yn 1737. Yma, yn 1889, croesodd y rheilffordd yr afon ar Bont Penarlâg, y bont droi fwyaf yn y Deyrnas Unedig ar y pryd.[[cite:g24-lewis-hawarden-works,g24-railengineer-hawarden]]",
     "|| Sianel newydd y Ddyfrdwy | 1737[[cite:g24-lewis-hawarden-works]]",
@@ -1971,6 +1976,7 @@ LONG["town-shotton"] = dict(rich=True, en=[
     "Rhwng 1754 ac 1790 caeodd cwmni’r Ddyfrdwy fwy na 3,000 erw o draethau ar ochr ogleddol yr afon, gyferbyn â Shotton. Daeth y tir a enillwyd yn drefgordd Sealand.[[cite:g24-lewis-hawarden-works]]",
     "## Y gwaith dur",
     "Ar y tir a enillwyd dros yr afon, agorodd John Summers & Sons o Stalybridge waith Pont Penarlâg yn 1896, ac o 1902 gwnâi ei ddur ei hun. Tyfodd yn Waith Dur Shotton, dros ryw 980 erw, ac erbyn 1908 dyma bencadlys y cwmni. Yma yn y 1930au y daeth y felin Sendzimir gyntaf ym Mhrydain a llinell galfaneiddio dip-poeth ddi-dor gyntaf Prydain, ac yn 1967 roedd 13,000 o bobl yn gweithio yno. Daeth gwneud dur yn Shotton i ben yn 1980.[[cite:g24-coflein-shottonsteel,g24-graces-summers]] Mae’r safle’n dal i galfaneiddio a gorchuddio dur at waith adeiladu a diwydiannau eraill.[[cite:rv7-tata-ops]]",
+    "-> story-flintshire-bridge-dee.html | Pont Sir y Fflint a thywod Dyfrdwy",
 ])
 LONG["town-rhosllannerchrugog"] = dict(rich=True, en=[
     "Rhosllannerchrugog, known to all as Rhos, is a village of colliers and chapels above Wrexham. Its miners built their own great hall, the Stiwt, and the National Eisteddfod has come here twice.[[cite:g24-coflein-stiwt,g24-coflein-rhos-chapels,g24-eisteddfod-places]]",
