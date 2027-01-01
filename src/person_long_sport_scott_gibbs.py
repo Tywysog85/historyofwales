@@ -159,6 +159,7 @@ LONG["scott-gibbs"] = dict(
         "## Remembered at St Helen’s",
         "At St Helen’s in Swansea, the ground where he scored against the world champions in 1992, three oil paintings by the artist John Kent hang in the main bar. They show his try at Wembley on 11 April 1999.[[cite:sp-sg-swa99]]",
         "Scott Gibbs played for Wales in two codes, beat Australia with Swansea, won a cup at Wembley with St Helens and was player of the series in a winning Lions side. He is still best known for one run in injury time at Wembley, past one English tackler after another, that won a match against England in the last game of the old Five Nations. From the playing fields of Pencoed and Llanharry to Durban and Wembley, the strong young centre from Bridgend became one of the most popular players in Welsh rugby, and his Wembley try of 1999 was among the two highest scorers in the first round of the WRU’s 2020 poll for the greatest Welsh try.[[cite:sp-sg-lions,sp-sg-baa,sp-sg-wru99,sp-sg-wru04,sp-sg-wrutry]]",
+    "-> story-allan-bateman-maesteg.html | Allan Bateman of Maesteg",
     ],
     cy=[
         "Enillodd Scott Gibbs, y canolwr o Ben-y-bont ar Ogwr, 53 o gapiau i Gymru rhwng 1991 a 2001, a chwaraeodd rygbi’r gynghrair i St Helens a Chymru yn y canol. Gyda Llewod Prydain ac Iwerddon fe’i henwyd yn chwaraewr y gyfres pan gurwyd De Affrica yn 1997, ac ar 11 Ebrill 1999 yn Wembley curodd ei gais hwyr Loegr 32–31 yng ngêm olaf y Pum Gwlad.[[cite:sp-sg-baa,sp-sg-lions,sp-sg-wru99]]",
@@ -220,6 +221,7 @@ LONG["scott-gibbs"] = dict(
         "## Cofio ar San Helen",
         "Ar San Helen yn Abertawe, y maes lle sgoriodd yn erbyn pencampwyr y byd yn 1992, mae tri llun olew gan yr arlunydd John Kent yn hongian yn y prif far. Maent yn dangos ei gais yn Wembley ar 11 Ebrill 1999.[[cite:sp-sg-swa99]]",
         "Chwaraeodd Scott Gibbs i Gymru mewn dwy gamp, curodd Awstralia gydag Abertawe, enillodd gwpan yn Wembley gyda St Helens a bu’n chwaraewr y gyfres mewn tîm buddugol o Lewod. Mae’n dal yn fwyaf adnabyddus am un rhediad yn yr amser ychwanegol yn Wembley, heibio i un taclwr o Loegr ar ôl y llall, a enillodd gêm yn erbyn Lloegr yng ngêm olaf yr hen Bum Gwlad. O feysydd chwarae Pencoed a Llanhari i Durban a Wembley, daeth y canolwr ifanc cryf o Ben-y-bont yn un o chwaraewyr mwyaf poblogaidd rygbi Cymru, ac roedd ei gais yn Wembley yn 1999 ymhlith y ddau a gafodd y mwyaf o bleidleisiau yn rownd gyntaf pôl 2020 Undeb Rygbi Cymru am gais gorau Cymru.[[cite:sp-sg-lions,sp-sg-baa,sp-sg-wru99,sp-sg-wru04,sp-sg-wrutry]]",
+    "-> story-allan-bateman-maesteg.html | Allan Bateman o Faesteg",
     ],
     refs=[ENCYC],
 )

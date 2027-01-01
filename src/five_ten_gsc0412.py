@@ -110,6 +110,7 @@ ADD["town:town-abercarn"] = dict(
         "## Remembering",
         "Today the Ebbw runs green again through Abercarn, and the old canal is a path and a home for herons and dragonflies. The woods have grown back on the tips, and the Cwmcarn forest drive climbs towards Twmbarlwm, from whose top you can see the Severn sea shining beyond Newport. In the village a memorial to the disaster of 1878 keeps the memory of the men and boys who never came home.[[cite:gq-nmrs-1878]]",
         "Abercarn is a small place, but its story runs through the whole history of modern Wales. It holds the iron and the canal that built the valleys, the march of the Chartists for the vote, a church raised by Lady Llanover so that the colliers could pray in their own language, and the sacrifice of a whole generation of miners in the coal that drove the world’s ships. Stand by the Welsh Church on its wooded slope, look down on the valley where the canal water was let into the pit, and you will understand why the people of Abercarn still say the names of their dead.",
+        "-> story-llandow-air-disaster-1950.html | The Llandow air disaster of 1950",
     ],
     cy=[
         "## Lle mae’r Carn yn Cwrdd â’r Ebwy",
@@ -143,6 +144,7 @@ ADD["town:town-abercarn"] = dict(
         "## Cofio",
         "Heddiw mae Ebwy’n rhedeg yn wyrdd eto drwy Abercarn, a’r hen gamlas yn llwybr ac yn gartref i grehyrod a gweision neidr. Mae’r coed wedi tyfu’n ôl ar y tomennydd, ac mae ffordd goedwig Cwm-carn yn dringo tua Thwmbarlwm, y gellir gweld o’i gopa fôr Hafren yn disgleirio y tu hwnt i Gasnewydd. Yn y pentref mae cofeb i drychineb 1878 yn cadw’r cof am y dynion a’r bechgyn na ddaethant adref.[[cite:gq-nmrs-1878]]",
         "Lle bach yw Abercarn, ond mae ei stori’n rhedeg drwy holl hanes Cymru fodern. Mae’n dal yr haearn a’r gamlas a gododd y cymoedd, gorymdaith y Siartwyr dros y bleidlais, eglwys a godwyd gan Arglwyddes Llanofer fel y gallai’r glowyr weddïo yn eu hiaith eu hunain, ac aberth cenhedlaeth gyfan o lowyr yn y glo a yrrai longau’r byd. Safwch wrth yr Eglwys Gymraeg ar ei llethr coediog, edrychwch i lawr ar y cwm lle gollyngwyd dŵr y gamlas i’r pwll, a byddwch yn deall pam y mae pobl Abercarn yn dal i ddweud enwau eu meirw.",
+        "-> story-llandow-air-disaster-1950.html | Trychineb awyr Llandŵ, 1950",
     ],
 )
 

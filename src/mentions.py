@@ -109,6 +109,9 @@ STORY = {
     "story-saint-maelrhys-llanfaelrhys.html": {"person-john-evans-waunfawr.html": None},   # the minister in 1851, not the traveller
     "story-towyn-floods-1990.html": {"person-arthur.html": None},   # the Llys Arthur estate at Towyn
     "story-doris-hare-bargoed.html": {"person-arthur.html": None},   # Olive's husband in On the Buses
+    "story-llandow-air-disaster-1950.html": {"person-william-jones.html": None},   # one of the brothers of Abertillery
+    "story-timothy-evans-merthyr-vale.html": {"person-john-evans-waunfawr.html": None},   # Timothy John Evans himself
+    "story-harold-lloyd-welsh-descent.html": {"person-david-jones-artist.html": None},   # David Jones, the chapel historian of 1934
     "story-celts.html": {"person-william-jones.html": None},   # Edward Lhuyd's helper, not the mathematician
     "story-black-ox-bank.html": {"person-david-jones-artist.html": "person-david-jones-llandovery.html"},
     "story-vairdre-book-george-owen.html": {"place-newport-castle-gwent.html": "place-newport-castle-pembrokeshire.html"},   # Newport in Cemais
