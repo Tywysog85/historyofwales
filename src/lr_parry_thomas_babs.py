@@ -173,7 +173,7 @@ _T = [
 P_EN = _own([a for a, _ in _T])
 P_CY = _own([b for _, b in _T])
 
-STORY = dict(id="parry-thomas-babs-pendine", era="modern", art="road", mins=11, figs=FIGS, people=[], places=[],
+STORY = dict(id="parry-thomas-babs-pendine", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
   links=[("town-wrexham.html", "Wrexham", "Wrecsam"), ("town-laugharne.html", "Laugharne", "Talacharn"),
          ("story-chaz-davies-racer.html", "Chaz Davies, racer", "Chaz Davies, rasiwr")],
   en=TITLE, cy=TITLE_CY,
