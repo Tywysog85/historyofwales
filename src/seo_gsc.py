@@ -6518,6 +6518,38 @@ DC29M = {'person-mark-williams-snooker.html': 'Mark Williams o Gwm, Glynebwy: pe
 assert all(len(v) <= 65 for v in list(T29M.values()) + list(TC29M.values()))
 T.update(T29M); TC.update(TC29M); D.update(D29M); DC.update(DC29M)
 
+# Night run v33, 1 Jan 2027: sharp titles for searched and visited pages grown to ten minutes
+T33A = {"person-elidir-sais.html": "Elidir Sais: Anglesey Poet of the Welsh Princes and Poet to God",
+        "person-neville-southall.html": "Neville Southall: Everton and Wales’s Record-Breaking Goalkeeper",
+        "person-henry-v.html": "Henry V: The Monmouth-Born King Who Won Agincourt",
+        "person-morgan-john-rhys.html": "Morgan John Rhys: The Welsh Radical Who Founded Cambria",
+        "person-taron-egerton.html": "Taron Egerton: From Aberystwyth to Rocketman and Kingsman",
+        "person-sam-warburton.html": "Sam Warburton: Wales and Lions Captain from Rhiwbina",
+        "person-tommy-cooper.html": "Tommy Cooper: Caerphilly’s Comedian in the Red Fez"}
+TC33A = {"person-elidir-sais.html": "Elidir Sais: Bardd Môn i’r Tywysogion ac i Dduw",
+         "person-neville-southall.html": "Neville Southall: Gôl-geidwad Recordiau Everton a Chymru",
+         "person-henry-v.html": "Harri V: Y Brenin o Drefynwy a Enillodd Agincourt",
+         "person-morgan-john-rhys.html": "Morgan John Rhys: y radical o Gymro a sefydlodd Cambria",
+         "person-taron-egerton.html": "Taron Egerton: o Aberystwyth i Rocketman a Kingsman",
+         "person-sam-warburton.html": "Sam Warburton: capten Cymru a’r Llewod o Riwbeina",
+         "person-tommy-cooper.html": "Tommy Cooper: digrifwr Caerffili yn y fez coch"}
+D33A = {"person-elidir-sais.html": "Son of Gwalchmai and grandson of Meilyr, he mourned Rhodri ab Owain (1195) and Ednyfed Fychan (1246) and vowed to be a poet to God.",
+        "person-neville-southall.html": "Binman from Llandudno who kept goal 750 times for Everton and 92 times for Wales, won two titles and two FA Cups, and was Footballer of the Year 1985.",
+        "person-henry-v.html": "Born in Monmouth Castle in 1386 and Prince of Wales at thirteen, Henry V won Agincourt in 1415 with Welsh archers; his widow married Owain Tudur.",
+        "person-morgan-john-rhys.html": "Baptist minister from Llanbradach, first to call for Sunday schools in Wales, who fled in 1794 and founded Cambria and Beulah in Pennsylvania.",
+        "person-taron-egerton.html": "Taron Egerton grew up on Anglesey and in Aberystwyth, trained at RADA, starred in Kingsman and won a Golden Globe as Elton John in Rocketman.",
+        "person-sam-warburton.html": "Sam Warburton of Rhiwbina led Wales a record 49 times, won the 2012 Grand Slam and captained the Lions in 2013 and 2017.",
+        "person-tommy-cooper.html": "Tommy Cooper, born in Caerphilly in 1921, found his fez in Cairo and became one of Britain’s best-loved comedians; his statue stands by the castle."}
+DC33A = {"person-elidir-sais.html": "Mab Gwalchmai ac ŵyr Meilyr, galarodd am Rodri ab Owain (1195) ac Ednyfed Fychan (1246) ac addo bod yn fardd i Dduw.",
+         "person-neville-southall.html": "Dyn bins o Landudno a gadwodd gôl 750 o weithiau i Everton a 92 o weithiau dros Gymru, a enillodd ddau deitl a dau Gwpan FA, ac a fu’n Bêl-droediwr y Flwyddyn 1985.",
+         "person-henry-v.html": "Ganed Harri V yng nghastell Trefynwy yn 1386; yn Dywysog Cymru yn dair ar ddeg, enillodd Agincourt yn 1415 â saethwyr o Gymry; priododd ei weddw Owain Tudur.",
+         "person-morgan-john-rhys.html": "Gweinidog o Lanbradach, y cyntaf i alw am ysgolion Sul yng Nghymru, a ffodd yn 1794 a sefydlu Cambria a Beulah yn Pennsylvania.",
+         "person-taron-egerton.html": "Magwyd Taron Egerton ym Môn ac yn Aberystwyth; hyfforddodd yn RADA, serennodd yn Kingsman ac enillodd Golden Globe fel Elton John yn Rocketman.",
+         "person-sam-warburton.html": "Arweiniodd Sam Warburton o Riwbeina Gymru 49 o weithiau, enillodd Gamp Lawn 2012 a bu’n gapten y Llewod yn 2013 a 2017.",
+         "person-tommy-cooper.html": "Ganed Tommy Cooper yng Nghaerffili yn 1921; cafodd ei fez yng Nghairo a daeth yn un o ddigrifwyr mwyaf annwyl Prydain; saif ei gerflun ger y castell."}
+assert all(len(v) <= 65 for v in list(T33A.values()) + list(TC33A.values()))
+T.update(T33A); TC.update(TC33A); D.update(D33A); DC.update(DC33A)
+
 # Mared ferch Gruffudd, sister of Llywelyn ap Gruffudd (new page, 28 December 2026; src/people2md.py)
 TMD = {"person-mared-ferch-gruffudd.html": "Mared, Sister of Llywelyn the Last and Lady of Bromfield"}
 TCMD = {"person-mared-ferch-gruffudd.html": "Mared ferch Gruffudd: chwaer Llywelyn ein Llyw Olaf"}

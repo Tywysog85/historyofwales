@@ -243,6 +243,10 @@ PICS = {
 
 
 AT = {  # (person id, Commons file) -> a phrase from the English text the picture belongs beside (see place())
+    ('sam-warburton', 'Rugby world cup 2011 wales fidji tackle 6 octobre 2011.jpg'):
+        'In New Zealand he was the youngest captain in World Cup history',
+    ('sam-warburton', 'Sam Warburton (Zebre vs Cardiff Blues) 20.jpg'):
+        'only one regional team, the Blues of his own city',
     ('geraint-thomas', 'Geraint Thomas Homecoming after Tour de France 2018 Geraint Thomas, Digwyddiad i’w Croesawu Gartref ar ôl Tour de France 2018 (53271197857).jpg'):
         'Wales welcomed him home on 9 August 2018',
     ('alun-wyn-jones', 'Alun Wyn Jones 2008 (cropped).jpg'):
