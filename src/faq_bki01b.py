@@ -29,7 +29,7 @@ FAQ = {
         ("What was a British school?",
          "A school of the British and Foreign School Society, founded in 1814 for Nonconformist families, open to all and teaching no one sect’s doctrine. The rival National schools, from 1811, taught in the ways of the Established Church. Talgarth had both by 1846.",
          "Beth oedd ysgol Frytanaidd?",
-         "Ysgol y Gymdeithas Ysgolion Brutanaidd a Thramor, a sefydlwyd ym 1814 i deuluoedd Anghydffurfiol, yn agored i bawb heb ddysgu athrawiaeth un enwad. Dysgai’r ysgolion Cenedlaethol cystadleuol, o 1811, yn ffyrdd yr Eglwys Sefydledig. Roedd y ddwy gan Dalgarth erbyn 1846."),
+         "Ysgol y Gymdeithas Ysgolion Brytanaidd a Thramor, a sefydlwyd ym 1814 i deuluoedd Anghydffurfiol, yn agored i bawb heb ddysgu athrawiaeth un enwad. Dysgai’r ysgolion Cenedlaethol cystadleuol, o 1811, yn ffyrdd yr Eglwys Sefydledig. Roedd y ddwy gan Dalgarth erbyn 1846."),
         ("What did the Blue Books say about Talgarth?",
          "The commissioner for Breconshire in 1846–47, Jellinger Symons, named the British School at Talgarth among ‘some very good schools’ in his district, and one of only two exceptions to the weak religious teaching he found there.",
          "Beth a ddywedodd y Llyfrau Gleision am Dalgarth?",

@@ -652,7 +652,7 @@ LONG["tomen-yr-allt"] = _page([
      "the road in 1910.[[cite:cb38-williams-allt,cb38-rcm-allt]]",
      "Gadawodd tŷ Gwenwynwyn ei ôl ei hun ar Lanfyllin. Cafodd y dref ei siarter ymgorffori gyntaf gan Lywelyn ap "
      "Gruffudd ap Gwenwynwyn, mab yr arglwydd y syrthiodd ei gastell ym Modyddon yn 1257. Caniatâi’r siarter i’r "
-     "bwrdeisiaid ymlid lladron am gynghrair o’r dref, ac fe’i cadarnhawyd gan Edward de Charlton, arglwydd Powys, yn "
+     "bwrdeisiaid ymlid lladron hyd at tua thair milltir o’r dref, ac fe’i cadarnhawyd gan Edward de Charlton, arglwydd Powys, yn "
      "chweched flwyddyn Harri V, ac eto gan y Frenhines Elisabeth.[[cite:cf-mech-lewis-llanfyllin,cb38-williams-allt]] "
      "Yn yr un drefgordd, Bodyddon, cofnododd y rheithor le o’r enw’r ‘Street’, lle dywedid bod olion ffordd Rufeinig, a "
      "hen wersyll ger ffynnon Coed y Llan; ni allai’r Comisiwn Brenhinol gael gwybod dim mwy am y ffordd yn "

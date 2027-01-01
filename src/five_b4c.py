@@ -239,7 +239,7 @@ ADD["event:Battle of Bryn Glas"] = dict(
     ],
     cy=[
         "## Seren dros Gymru",
-        "Gŵr arwyddion a rhyfeddodau oedd Owain Shakespeare, a dechreuodd blwyddyn Bryn Glas ag un ohonynt. Ar 21 Chwefror 1402 ymddangosodd comed yn yr awyr, a gellid ei gweld hyd 10 Ebrill, arwydd o bwys mawr i Owain.[[cite:k5-ogs-1402]] Croesawodd beirdd Cymru hi, dan arweiniad Iolo Goch, a gwelai gwladgarwyr Cymru ei chynffon yn cyrlio ar ffurf draig, tra gwelai’r Saeson hi’n pwyntio weithiau at Gymru ac weithiau at yr Alban.[[cite:g19-bradley-pilleth]] Ddeg wythnos wedi iddi ddiflannu, safai Owain ar y bryn uwchben Pyllalai.",
+        "Yn nrama Shakespeare, gŵr arwyddion a rhyfeddodau oedd Owain. Dechreuodd blwyddyn Bryn Glas ag un o’r arwyddion hynny. Ar 21 Chwefror 1402 ymddangosodd comed yn yr awyr, a gellid ei gweld hyd 10 Ebrill, arwydd o bwys mawr i Owain.[[cite:k5-ogs-1402]] Croesawodd beirdd Cymru hi, dan arweiniad Iolo Goch, a gwelai gwladgarwyr Cymru ei chynffon yn cyrlio ar ffurf draig, tra gwelai’r Saeson hi’n pwyntio weithiau at Gymru ac weithiau at yr Alban.[[cite:g19-bradley-pilleth]] Ddeg wythnos wedi iddi ddiflannu, safai Owain ar y bryn uwchben Pyllalai.",
         "## Pyllalai a’i heglwys",
         "Nid llethr gwag oedd y fan lle cyfarfu’r byddinoedd. Bu Pyllalai yn enwog ers tro byd fel cartref delw ryfeddol o’r Forwyn, a gorweddai ger y bryn o’r enw Bryn Glas, i’r gogledd o Drefyclo.[[cite:f4c-wylie-pilleth]]",
         "## Faint a gwympodd",

@@ -2216,7 +2216,7 @@ def place_page(pl):
             + BP.section_for(BP.for_place(pl), "Battles fought here", "Brwydrau a ymladdwyd yma") + BP.connected_for(pl)  # src/battlepages.py
             + set_block(f"place:{pid}")
             + section(f'<div class="era-places">{"".join(place_tile(x) for x in near)}</div>', "Historic places nearby", "Lleoedd hanesyddol gerllaw")
-            + section(TOWNP.around(pl["lat"], pl["lon"], pl, f"map.html#lle-{pid}"), "Around here", "O amgylch y lle"))
+            + section(TOWNP.around(pl["lat"], pl["lon"], pl, f"map.html#lle-{pid}", skip={b["id"] for b in BP.for_place(pl)}), "Around here", "O amgylch y lle"))
     ld = {"@context": "https://schema.org", "@type": "TouristAttraction", "name": pl["en"], "alternateName": pl["cy"], "description": pl["dEn"],
           "geo": {"@type": "GeoCoordinates", "latitude": pl["lat"], "longitude": pl["lon"]}}
     return page(f"place-{pid}.html", f'{pl["en"]} · History of Wales', pl["dEn"], main, era=eid, ld=ld, og_type="place", track=f"place:{pid}",
@@ -6926,6 +6926,16 @@ def _tl_topics():  # app.js topicChips(), "All" chosen: one row per language, as
     return "".join(out)
 
 
+# A link to one age (timeline#era-medieval) shows that age from the first thing painted: Chrome used to paint the top of the page
+# and jump 130 to 400 ms later. The head asks the browser to wait for the end of the list (only when the address names an age or
+# an event), and the script there goes to it at once, without the smooth scroll (outside audit, 1 Jan 2027, J01-090).
+TL_WAIT = ('<script>if(/^#(?:era|ev)-/.test(location.hash)){var l=document.createElement("link");l.rel="expect";l.href="#tl-end";'
+           'l.setAttribute("blocking","render");document.head.appendChild(l)}</script>\n')
+TL_END = ('<script id="tl-end">(function(){var h=/^#(?:era|ev)-/.test(location.hash)&&document.getElementById(location.hash.slice(1)),'
+          'r=document.documentElement;if(h){r.style.scrollBehavior="auto";h.scrollIntoView(/^#ev-/.test(location.hash)?{block:"center"}:true);'
+          'addEventListener("load",function(){setTimeout(function(){r.style.scrollBehavior=""},600)})}})()</script>')
+
+
 def _tl_controls(frag):
     counts, ev0 = _tl_counts(), D.EVENTS[0]
     ages = "".join(f'<li><a href="#era-{E["id"]}" data-era="{E["id"]}" data-age="{E["id"]}"{' aria-current="true"' if E["id"] == ev0[0] else ""}><i aria-hidden="true">{k + 1}</i><b>{bi(E["en"], E["cy"])}</b><small>{bi(E["spanEn"], E["spanCy"])}'
@@ -6943,7 +6953,7 @@ def _tl_controls(frag):
         ('<div class="era-name" id="dial-era"></div>', f'<div class="era-name" id="dial-era">{bi(E0["en"], E0["cy"])}</div>'),
         ('<p class="now" id="dial-now"></p>', f'<p class="now keep-case" id="dial-now">{bi(_tl_en(ev0[5]), ev0[6])}</p>'),
         ('<div class="bar" id="dial-bar"></div>', f'<div class="bar" id="dial-bar">{bar}</div>'),
-        ('<ol class="events" id="events"></ol>', f'<ol class="events" id="events" data-ssr="full">{_tl_ssr()}</ol>'),
+        ('<ol class="events" id="events"></ol>', f'<ol class="events" id="events" data-ssr="full">{_tl_ssr()}</ol>{TL_END}'),
     ]
     for old, new in swaps:
         if old not in frag:
@@ -6953,6 +6963,9 @@ def _tl_controls(frag):
 
 
 tl_fragment = _tl_controls(tl_fragment)
+if "</script>\n" not in tl_fragment[:20000]:
+    sys.exit("Timeline: no place in the head for TL_WAIT (build.py)")
+tl_fragment = tl_fragment.replace("</script>\n", "</script>\n" + TL_WAIT, 1)
 tl_fragment = tl_fragment.replace('<h3 id="tlm-h"></h3>', f'<h3 id="tlm-h">{bi("On the map", "Ar y map")}</h3>', 1)
 _qz_hero = (f'<header class="era-hero has-art" id="top" data-era="kings"><div class="hero-art">{A.scene("book", COL["kings"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="play.html" data-cy="Chwarae">Play</a></p>'
             '<p class="span" data-cy="Cwis">Quiz</p>'
@@ -7289,6 +7302,7 @@ def castle_date_cy(s):
         t = t.strip()
         t = re.sub(r"(\d+)(?:st|nd|rd|th)", lambda m: CY_ORD.get(int(m.group(1)), m.group(1)), t)
         t = re.sub(r"\b(\d{3,4})s\b", r"\1au", t)
+        t = re.sub(r"^recorded (?=\d)", "cofnodwyd yn ", t); t = re.sub(r"^taken (?=\d)", "cipiwyd yn ", t); t = re.sub(r"^about (?=\d)", "tua ", t)   # J01-004
         t = t.replace("c. ", "tua ").replace("keep ", "gorthwr ").replace("(stone tower)", "(tŵr carreg)")
         if t.endswith(" century onwards"):
             return "o’r " + t[:-16] + " ganrif ymlaen"

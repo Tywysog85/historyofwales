@@ -335,7 +335,7 @@ LONG["haverfordwest-priory"] = dict(
         "that every canon, the prior included, should eat in the refectory and that what was left should go as alms to the "
         "poor; the prior was to be at Compline with his brethren and take his full part in the common life, and two of the "
         "canons were named treasurers to keep the accounts of the house.[[cite:hwp-mw-pecham]]",
-        "The priory lived on its churches and its lands. The king’s Taxatio of about 1291 set its net income at £17 6s 8d, "
+        "The priory lived on its churches and its lands. The Taxatio of about 1291, made on the orders of Pope Nicholas IV, set its net income at £17 6s 8d, "
         "all of it then from its estates.[[cite:hwp-mw-wealth]] The canons held a manor at Cresswell, at the head of the "
         "tidal Cresswell river in the south of the county, where Cadw finds that they raised a fortified centre for it in the "
         "thirteenth century, at the highest point the boats could reach.[[cite:cb27-cadw-cresswell]] A century later the "
@@ -522,7 +522,7 @@ LONG["haverfordwest-priory"] = dict(
         "prior yn eu plith, i fwyta yn y ffreutur ac i’r hyn a adawyd fynd yn elusen i’r tlodion; roedd y prior i fod yn y "
         "Cwmplin gyda’i frodyr a chymryd ei ran lawn yn y bywyd cyffredin, ac enwyd dau o’r canoniaid yn drysoryddion i gadw "
         "cyfrifon y tŷ.[[cite:hwp-mw-pecham]]",
-        "Roedd y priordy’n byw ar ei eglwysi a’i diroedd. Rhoddodd Taxatio’r brenin tua 1291 ei incwm clir yn £17 6s 8c, y "
+        "Roedd y priordy’n byw ar ei eglwysi a’i diroedd. Rhoddodd y Taxatio tua 1291, a wnaed ar orchymyn y Pab Nicholas IV, ei incwm clir yn £17 6s 8c, y "
         "cyfan bryd hynny o’i ystadau.[[cite:hwp-mw-wealth]] Daliai’r canoniaid faenor yn Cresswell, ym mhen afon lanw "
         "Cresswell yn ne’r sir, lle mae Cadw yn canfod iddynt godi canolfan gaerog iddi yn y drydedd ganrif ar ddeg, yn y man "
         "uchaf y gallai’r cychod ei gyrraedd.[[cite:cb27-cadw-cresswell]] Ganrif yn ddiweddarach mae’r gymuned yn hysbys wrth "

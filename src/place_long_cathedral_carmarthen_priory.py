@@ -112,15 +112,18 @@ CITES["cmp-mw-wealth"] = src(
     _MW_BY[0], _MW_BY[1],
     "The Taxatio of about 1291 assessed the priory’s net income at £13 6s 2d, all of it from temporalities (event 702). For "
     "the poll tax of 1379 the prior was to pay 30s, according to the value of the priory’s estates in the diocese of St "
-    "David’s, 240 marks a year, and eight canons 20d each (event 273). The Valor Ecclesiasticus of about 1535 put the "
-    "priory’s net income at £91 6s 3d, £29 9s 8d of it from spiritualities and £68 9s 7d from temporalities, and listed "
-    "seven chapels belonging to the house (event 708).",
+    "David’s, 240 marks a year, and eight canons 20d each (event 273). The Valor Ecclesiasticus of about 1535 listed seven chapels belonging to the house (event 708); for the valuation itself see the printed Valor, volume IV, page 409.",
     "Rhoddodd y Taxatio tua 1291 incwm clir y priordy yn £13 6s 2c, y cyfan o eiddo tymhorol (digwyddiad 702). Ar gyfer "
     "treth y pen 1379 roedd y prior i dalu 30s, yn ôl gwerth ystadau’r priordy yn esgobaeth Tyddewi, 240 marc y flwyddyn, "
-    "ac wyth canon 20c yr un (digwyddiad 273). Rhoddodd y Valor Ecclesiasticus tua 1535 incwm clir y priordy yn £91 6s 3c, "
-    "£29 9s 8c ohono o eiddo ysbrydol a £68 9s 7c o eiddo tymhorol, a rhestrodd saith capel yn perthyn i’r tŷ "
-    "(digwyddiad 708).",
+    "ac wyth canon 20c yr un (digwyddiad 273). Rhestrodd y Valor Ecclesiasticus tua 1535 saith capel yn perthyn i’r tŷ (digwyddiad 708); am y prisiad ei hun, gweler y Valor printiedig, cyfrol IV, tudalen 409.",
     url=_MW + "event/708")
+
+CITES["cmp-valor"] = src(
+    "Valor Ecclesiasticus, 1535", "Valor Ecclesiasticus, 1535", "Valor Ecclesiasticus temp. Henr. VIII, volume IV (1821), page 409",
+    "Record Commission", "Comisiwn y Cofnodion",
+    "The priory of St John the Evangelist, Carmarthen, Prior Griffin: temporalities £34 10s 8d and churches £139 10s, £174 0s 8d in all; allowances £10 0s 4d; clear value £164 0s 4d.",
+    "Priordy Sant Ioan Efengylydd, Caerfyrddin, y Prior Griffin: eiddo tymhorol £34 10s 8c ac eglwysi £139 10s, £174 0s 8c i gyd; lwfansau £10 0s 4c; gwerth clir £164 0s 4c.",
+    url="https://archive.org/details/valor-ecclesiasticus-vol-4/page/n421/mode/1up")
 
 CITES["cmp-mw-close"] = src(
     "Monastic Wales: the closing", "Monastic Wales: y cau",
@@ -337,8 +340,7 @@ LONG["carmarthen-priory"] = dict(
         "Llanllwni, Llanfihangel-ar-arth, Llanybydder and Merthyr, and chapels at Cynwyl Elfed, Llanllwch, Llandeilo "
         "Abercywyn, Llanllawddog, Pencader and other places, with the castle chapel in the town.[[cite:cmp-ac1876]] The "
         "Taxatio of about 1291 put the priory’s net income at £13 6s 2d, but by 1379 the royal tax-collectors valued its "
-        "estates in the diocese of St Davids at 240 marks a year, and on the eve of the closing the Valor Ecclesiasticus "
-        "counted a net income of £91 6s 3d and seven chapels belonging to the house.[[cite:cmp-mw-wealth]]",
+        "estates in the diocese of St Davids at 240 marks a year, and on the eve of the closing the Valor Ecclesiasticus listed seven chapels belonging to the house.[[cite:cmp-mw-wealth]]",
         "-> place-talley.html | Talley Abbey, the canons’ neighbours up the Towy valley",
         "## The Black Book of Carmarthen",
         "The greatest thing the priory gave to Wales is a small book of fifty-four leaves of parchment. The Black Book of "
@@ -385,9 +387,7 @@ LONG["carmarthen-priory"] = dict(
         "-> battle-owain-takes-carmarthen.html | Owain Glyndŵr takes Carmarthen, 1403",
         "## The Closing of 1537",
         "The end came under Henry VIII. In July 1534 Prior Griffith Williams acknowledged the king as supreme head of the "
-        "church, and that same month he was granted a pension.[[cite:cmp-mw-close]] The king’s commissioners valued the "
-        "house in the Valor Ecclesiasticus of 1535 at a net income of £91 6s 3d, £29 9s 8d of it from its churches and tithes "
-        "and £68 9s 7d from its lands, and in 1536 twelve canons still lived there.[[cite:cmp-mw-wealth,cmp-mw-close]] On 17 "
+        "church, and that same month he was granted a pension.[[cite:cmp-mw-close]] In the Valor Ecclesiasticus of 1535 the king’s commissioners recorded £34 10s 8d a year from the priory’s property and £139 10s from its churches, £174 0s 8d in all, which left £164 0s 4d once the dues on it were paid.[[cite:cmp-valor]] In 1536 twelve canons still lived there.[[cite:cmp-mw-close]] On 17 "
         "February 1537 the priory of St John the Evangelist and St Teulyddog was suppressed. Samuel Lewis gave its revenue "
         "at the closing as £174 8s 8d.[[cite:cmp-mw-close,cmp-lewis]]",
         "The buildings went the way of most of the Welsh houses. The priory church was pulled down after the closing, and "
@@ -401,8 +401,7 @@ LONG["carmarthen-priory"] = dict(
         "was also one of the first collectors of Welsh manuscripts.[[cite:cmp-dwb-price]] At the closing of the houses the "
         "treasurer of the church of St Davids gave him a manuscript that had belonged to the priory at Carmarthen, the "
         "Black Book, and Price quoted the last verse of its first poem in his Historiae Britannicae Defensio, his defence "
-        "of the British history of Brutus and Arthur.[[cite:pt1222r-sk-bbnotes,cmp-dwb-price]] The same Price gave Wales its "
-        "first printed book, Yn y Lhyvyr hwnn, in 1546.[[cite:cmp-dwb-price]]",
+        "of the British history of Brutus and Arthur.[[cite:pt1222r-sk-bbnotes,cmp-dwb-price]] The same Price gave Wales its first printed book in Cymraeg, Yn y Lhyvyr hwnn, in 1546.[[cite:cmp-dwb-price]]",
         "From Price the book passed to Robert Vaughan of Hengwrt, the great collector of Merioneth, who made a full copy of "
         "it in his own hand; it is listed at Hengwrt in William Maurice’s catalogue of 1658, and Edward Lhuyd was allowed a "
         "hurried look at it in 1696. With the Hengwrt books it went to W. W. E. Wynne of Peniarth. Sir John Williams bought it in 1904, "
@@ -516,8 +515,7 @@ LONG["carmarthen-priory"] = dict(
         "Llanfihangel-ar-arth, Llanybydder a Merthyr, a chapeli yng Nghynwyl Elfed, Llanllwch, Llandeilo Abercywyn, "
         "Llanllawddog, Pencader a mannau eraill, gyda chapel y castell yn y dref.[[cite:cmp-ac1876]] Rhoddodd y Taxatio tua "
         "1291 incwm clir y priordy yn £13 6s 2c, ond erbyn 1379 roedd casglwyr treth y brenin yn prisio’i ystadau yn "
-        "esgobaeth Tyddewi yn 240 marc y flwyddyn, ac ar drothwy’r cau cyfrifodd y Valor Ecclesiasticus incwm clir o £91 6s "
-        "3c a saith capel yn perthyn i’r tŷ.[[cite:cmp-mw-wealth]]",
+        "esgobaeth Tyddewi yn 240 marc y flwyddyn, ac ar drothwy’r cau rhestrodd y Valor Ecclesiasticus saith capel a berthynai i’r tŷ.[[cite:cmp-mw-wealth]]",
         "-> place-talley.html | Abaty Talyllychau, cymdogion y canoniaid i fyny dyffryn Tywi",
         "## Llyfr Du Caerfyrddin",
         "Y peth mwyaf a roddodd y priordy i Gymru yw llyfr bychan o bedair dalen a deugain ar ddeg o femrwn. Credir mai "
@@ -531,7 +529,7 @@ LONG["carmarthen-priory"] = dict(
         "gyffiniau agos y priordy. Mae ei gerddi crefyddol, ei emynau a’i weddïau, gyda Benedicite y Cymry yn eu plith, "
         "yn llefaru am y tŷ lle’i hysgrifennwyd.[[cite:pt1222q-ev-intro]] Mae’n agor ag ymddiddan Myrddin a Thaliesin, ac "
         "yn cadw’r Afallennau, penillion y coed afalau yn llais Myrddin, marwnad Geraint yn Llongborth, a Pa Gŵr, lle "
-        "mae Arthur yn enwi ei arwyr i’r porthor wrth borth dan warchae.[[cite:pt1222q-ev-intro,am6-bbc-afallennau,sp-cado-geraint,td2611i-skene-pagur]] Darllenodd W. "
+        "mae Arthur yn enwi ei arwyr i’r porthor sy’n gwarchod y porth.[[cite:pt1222q-ev-intro,am6-bbc-afallennau,sp-cado-geraint,td2611i-skene-pagur]] Darllenodd W. "
         "F. Skene gerdd Ysgolan, y marchog yn y cop du ar y march du, fel darlun o Ganon Du, un o ganoniaid y priordy ei "
         "hun.[[cite:pt1222r-sk-yscolan]]",
         "-> event-the-black-book-of-carmarthen.html | Llyfr Du Caerfyrddin",
@@ -564,9 +562,7 @@ LONG["carmarthen-priory"] = dict(
         "-> battle-owain-takes-carmarthen.html | Owain Glyndŵr yn cipio Caerfyrddin, 1403",
         "## Y Cau yn 1537",
         "Daeth y diwedd dan Harri VIII. Ym mis Gorffennaf 1534 cydnabu’r Prior Griffith Williams y brenin yn ben goruchaf "
-        "ar yr eglwys, a’r un mis cafodd bensiwn.[[cite:cmp-mw-close]] Prisiodd comisiynwyr y brenin y tŷ yn y Valor "
-        "Ecclesiasticus yn 1535 ar incwm clir o £91 6s 3c, £29 9s 8c ohono o’i eglwysi a’i ddegymau a £68 9s 7c o’i "
-        "diroedd, ac yn 1536 roedd deuddeg canon yn dal i fyw yno.[[cite:cmp-mw-wealth,cmp-mw-close]] Ar 17 Chwefror 1537 "
+        "ar yr eglwys, a’r un mis cafodd bensiwn.[[cite:cmp-mw-close]] Yn y Valor Ecclesiasticus yn 1535 cofnododd comisiynwyr y brenin £34 10s 8c y flwyddyn o eiddo’r priordy a £139 10s o’i eglwysi, £174 0s 8c i gyd, ac roedd £164 0s 4c ar ôl wedi talu’r taliadau arno.[[cite:cmp-valor]] Yn 1536 roedd deuddeg canon yn dal i fyw yno.[[cite:cmp-mw-close]] Ar 17 Chwefror 1537 "
         "diddymwyd priordy Sant Ioan Efengylydd a Sant Teulyddog. Rhoddodd Samuel Lewis ei incwm adeg y cau yn £174 8s "
         "8c.[[cite:cmp-mw-close,cmp-lewis]]",
         "Aeth yr adeiladau’r un ffordd â’r rhan fwyaf o dai Cymru. Tynnwyd eglwys y priordy i lawr wedi’r cau, a chludwyd "
@@ -580,7 +576,7 @@ LONG["carmarthen-priory"] = dict(
         "casglwyr cyntaf o lawysgrifau Cymraeg.[[cite:cmp-dwb-price]] Adeg cau’r tai rhoddodd trysorydd eglwys Tyddewi "
         "iddo lawysgrif a fu’n eiddo i’r priordy yng Nghaerfyrddin, y Llyfr Du, a dyfynnodd Prys bennill olaf ei cherdd "
         "gyntaf yn ei Historiae Britannicae Defensio, ei amddiffyniad o hanes Brutus ac Arthur.[[cite:pt1222r-sk-bbnotes,cmp-dwb-price]] "
-        "Yr un Prys a roddodd i Gymru ei llyfr printiedig cyntaf, Yn y Lhyvyr hwnn, yn 1546.[[cite:cmp-dwb-price]]",
+        "Yr un Prys a roddodd i Gymru ei llyfr printiedig cyntaf yn Gymraeg, Yn y Lhyvyr hwnn, yn 1546.[[cite:cmp-dwb-price]]",
         "O ddwylo Prys aeth y llyfr i Robert Vaughan o’r Hengwrt, casglwr mawr Meirionnydd, a wnaeth gopi cyflawn ohono "
         "yn ei law ei hun; mae wedi’i restru yn yr Hengwrt yng nghatalog William Maurice yn 1658, a chafodd Edward Lhuyd "
         "olwg frysiog arno yn 1696. Gyda llyfrau’r Hengwrt aeth at W. W. E. Wynne o Beniarth. Prynodd Syr John Williams ef yn 1904, "

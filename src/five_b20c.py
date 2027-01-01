@@ -808,7 +808,7 @@ _c("f20c-dwb-gomer", ("DWB", "Y Bywgraffiadur"),
     "hefyd Y Beibl Dwy-ieithawg."),
    "https://biography.wales/article/s-HARR-JOS-1773")
 _c("f20c-gower-seren", ("Gower Hidden History", "Gower Hidden History"),
-   "Religious revival helped inspire first Welsh language newspaper", ("Gower Hidden History, October 2016", "Gower Hidden History, Hydref 2016"),
+   "Religious revival helped inspire first Welsh language newspaper", ("Gower Hidden History, 17 September 2016", "Gower Hidden History, 17 Medi 2016"),
    ("Before Joseph Harris died in 1825 the paper passed to David Evans of Carmarthen, and it became a quarterly "
     "Baptist magazine, which continued until 1983; Lewis Valentine, its editor from 1951 to 1975, was a founder of Plaid "
     "Cymru; Harris’s congregation later divided into Mount Pleasant (1827) and Bethesda (1831); Capel Gomer, opened in 1891, "

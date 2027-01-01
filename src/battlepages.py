@@ -136,6 +136,7 @@ NOT_SITE = {"pilckem", "bosworth", "edgecote"}  # fought outside Wales: the plac
 # Where each battle was fought, in words, when the place page it links to is only a related place (audit, 21 Dec 2026, D01:
 # Campstone Hill was sending visitors to Machynlleth). The location row shows this; the related place keeps its own card.
 WHERE = {
+    "denbigh1294": ("Near Denbigh; neither chronicler names the field", "Ger Dinbych; nid yw’r naill groniclwr na’r llall yn enwi maes y frwydr"),
     "campstone": ("Campstone Hill, near Grosmont", "Bryn Campstone, ger y Grysmwnt"),
     "mon987": ("Anglesey", "Môn"),
     "colbymoor": ("Colby Moor, near Wiston", "Rhos Colby, ger Cas-wis"),

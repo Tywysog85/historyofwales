@@ -401,7 +401,7 @@ LONG["glyndyfrdwy"] = dict(
         "wlad harddaf. Roedd Sycharth yn hyfryd, meddai, ond ni ellid ei chymharu â ‘gem bron yn ddigymar golygfeydd Cymru’, "
         "lle mae dyffrynnoedd Edeirnion a Llangollen yn cwrdd ymhlith coed a cheunentydd swnllyd Glyndyfrdwy. Gwelai hi’n grud "
         "addas i’r ffigur mwyaf rhamantus yn hanes Cymru.[[cite:gdw-brad-estates]]",
-        "Nid pennaeth o gefn gwlad oedd arglwydd ifanc Glyndyfrdwy. Treuliodd amser yn Llundain yn Ysbytai’r Frawdlys, yn dysgu’r "
+        "Nid pennaeth o gefn gwlad oedd arglwydd ifanc Glyndyfrdwy. Treuliodd amser yn Llundain yn yr Inns of Court, yn dysgu’r "
         "gyfraith a ffyrdd y llys. Priododd Marged, merch Syr Dafydd Hanmer o Faelor, barnwr Mainc y Brenin, tua 1383, a "
         "dwy flynedd yn ddiweddarach marchogodd gyda byddin y brenin i’r Alban. Yn ei wlad ei hun roedd yn enwog am ei groeso, "
         "ac roedd y beirdd wrth ei fwrdd bob amser.[[cite:gl-owain-dwb,gdw-brad-estates]]",
@@ -435,7 +435,7 @@ LONG["glyndyfrdwy"] = dict(
         "Dechreuodd y rhyfel â chweryl am ddarn o fryn. Ar y tir uchel rhwng Dyfrdwy a Chlwyd roedd comin Croesau, a berthynai "
         "i arglwyddiaeth Owain yng Nglyndyfrdwy. Ei gymydog i’r gogledd oedd Reginald Grey, arglwydd Rhuthun, ac yn amser y "
         "Brenin Rhisiart II cymerodd Grey ef yn syml, ar yr esgus ei fod yn ffinio â’i dir ei hun.[[cite:gdw-brad-croesau]]",
-        "Gwnaeth Owain yr hyn a wnâi cyfreithiwr o Ysbytai’r Frawdlys. Aeth â’r achos i lys y brenin yn Llundain, ac enillodd. "
+        "Gwnaeth Owain yr hyn a wnâi cyfreithiwr o’r Inns of Court. Aeth â’r achos i lys y brenin yn Llundain, ac enillodd. "
         "Bu’n rhaid i Grey dynnu ei wŷr yn ôl o’r comin, ac ni faddeuodd byth i’r Cymro a’i curodd mewn llys yn Lloegr gerbron "
         "llygaid y byd.[[cite:gdw-brad-croesau]]",
         "Yna daeth brenin newydd i’r orsedd. Yn 1399 cymerodd Harri o Bolingbroke y goron oddi ar Risiart, a gyrrodd Grey, "

@@ -5,9 +5,9 @@ Cymraeg, drawn from the page's own text."""
 FAQ = {
     "event-the-curriculum-for-wales.html": [
         ("When did the Curriculum for Wales begin?",
-         "It began in September 2022 in every publicly funded nursery setting and primary school, and in Year 7 in nearly half of the secondary schools. In September 2023 it became compulsory for Years 7 and 8 in all maintained secondary schools, and year by year it reaches Year 11 in 2026–27.",
+         "It began in September 2022 in every publicly funded nursery setting and primary school, and in Year 7 in nearly half of the secondary schools. In September 2023 it became compulsory for Years 7 and 8 in all maintained secondary schools, and on 1 September 2026 it became mandatory for Year 11.",
          "Pryd y dechreuodd y Cwricwlwm i Gymru?",
-         "Dechreuodd ym mis Medi 2022 ym mhob lleoliad meithrin a ariennir yn gyhoeddus ac ym mhob ysgol gynradd, ac ym Mlwyddyn 7 mewn bron i hanner yr ysgolion uwchradd. Ym mis Medi 2023 daeth yn orfodol i Flynyddoedd 7 ac 8 ym mhob ysgol uwchradd a gynhelir, a blwyddyn wrth flwyddyn mae’n cyrraedd Blwyddyn 11 yn 2026–27."),
+         "Dechreuodd ym mis Medi 2022 ym mhob lleoliad meithrin a ariennir yn gyhoeddus ac ym mhob ysgol gynradd, ac ym Mlwyddyn 7 mewn bron i hanner yr ysgolion uwchradd. Ym mis Medi 2023 daeth yn orfodol i Flynyddoedd 7 ac 8 ym mhob ysgol uwchradd a gynhelir, ac ar 1 Medi 2026 daeth yn orfodol i Flwyddyn 11."),
         ("What law set up the Curriculum for Wales?",
          "The Curriculum and Assessment (Wales) Act 2021. Kirsty Williams, the Minister for Education, introduced the Bill on 6 July 2020, the Senedd passed it on 9 March 2021, and it received Royal Assent on 29 April 2021. It was the first time that schools in Wales had a national curriculum set in Welsh law.",
          "Pa gyfraith a sefydlodd y Cwricwlwm i Gymru?",
