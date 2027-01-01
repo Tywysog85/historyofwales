@@ -108,12 +108,12 @@ ADD["hendregadredd"] = dict(en=[
 
 ADD["llandaf"] = dict(en=[
     "## The figure on the cover",
-    "The book is bound in oak boards, and on its cover is a bronze figure in high relief. An old catalogue of the Hengwrt books in the 1650s called it ‘Teilio’s picture in brass on the lid’, and John Gwenogvryn Evans too thought it more likely Teilo than Christ, holding a book that may stand for Teilo’s Book, the old name of the manuscript. Robert Davies of Llanerch and Gwysaney had the book rebound in 1696, and the date is set in small brass nails on its cover.[[cite:g04-evans-llandav-pref]]",
+    "The bronze figure on its cover, in high relief, has not always been read as Christ. An old catalogue of the Hengwrt books in the 1650s called it ‘Teilio’s picture in brass on the lid’, and John Gwenogvryn Evans too thought it more likely Teilo than Christ, holding a book that may stand for Teilo’s Book, the old name of the manuscript. Robert Davies of Llanerch and Gwysaney had the book rebound in 1696, and the date is set in small brass nails on its cover.[[cite:g04-evans-llandav-pref]]",
     "## Braint Teilo and the scholars",
     "Braint Teilo, the Privilege of Teilo, is written in Welsh, and John Gwenogvryn Evans held that no one in Geoffrey of Monmouth’s day could have written the Cymraeg of it, or of the boundaries of the lands. Evans printed The Text of the Book of Llan Dâv between 1890 and 1893, with John Rhys reading the original beside him.[[cite:g07-evans-llandav,g04-evans-llandav-pref]]",
 ], cy=[
     "## Y ddelw ar y clawr",
-    "Mae’r llyfr wedi’i rwymo mewn byrddau derw, ac ar ei glawr mae delw efydd mewn cerfwedd uchel. Galwodd hen gatalog o lyfrau Hengwrt yn y 1650au hi’n ‘Teilio’s picture in brass on the lid’, ac roedd John Gwenogvryn Evans yntau’n credu mai Teilo yn hytrach na Christ oedd hi, yn dal llyfr a all fod yn arwydd o Lyfr Teilo, hen enw’r llawysgrif. Ailrwymwyd y llyfr i Robert Davies o Lannerch a Gwysane yn 1696, a gosodwyd y dyddiad mewn hoelion pres bach ar ei glawr.[[cite:g04-evans-llandav-pref]]",
+    "Nid fel Crist y darllenwyd y ddelw efydd mewn cerfwedd uchel ar ei glawr bob amser. Galwodd hen gatalog o lyfrau Hengwrt yn y 1650au hi’n ‘Teilio’s picture in brass on the lid’, ac roedd John Gwenogvryn Evans yntau’n credu mai Teilo yn hytrach na Christ oedd hi, yn dal llyfr a all fod yn arwydd o Lyfr Teilo, hen enw’r llawysgrif. Ailrwymwyd y llyfr i Robert Davies o Lannerch a Gwysane yn 1696, a gosodwyd y dyddiad mewn hoelion pres bach ar ei glawr.[[cite:g04-evans-llandav-pref]]",
     "## Braint Teilo a’r ysgolheigion",
     "Mae Braint Teilo wedi’i ysgrifennu yn Gymraeg, a daliai John Gwenogvryn Evans na allai neb yn oes Sieffre o Fynwy fod wedi ysgrifennu ei Chymraeg, na Chymraeg ffiniau’r tiroedd. Argraffodd Evans The Text of the Book of Llan Dâv rhwng 1890 a 1893, gyda John Rhys yn darllen y gwreiddiol wrth ei ochr.[[cite:g07-evans-llandav,g04-evans-llandav-pref]]",
 ])

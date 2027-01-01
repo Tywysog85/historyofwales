@@ -31,7 +31,7 @@ cy/brenhinoedd/chart	2992	17	0	0	13	45	1	1	5	5
 cy/brenhinoedd/deheubarth	8175	49	0	0	8	289	16	1	31	36
 cy/brenhinoedd/dyfed	6801	48	1	0	8	260	10	1	32	28
 cy/brenhinoedd/efrog	7129	24	0	0	7	329	7	1	39	39
-cy/brenhinoedd/elfed	5659	24	0	0	7	276	8	1	39	29
+cy/brenhinoedd/elfed	5665	24	0	0	7	276	9	1	39	29
 cy/brenhinoedd/ergyng	8083	32	0	0	6	394	5	1	46	49
 cy/brenhinoedd/glywysing	7578	45	0	0	6	258	12	1	32	28
 cy/brenhinoedd/gododdin	6270	32	0	0	7	217	9	1	26	23
@@ -2986,7 +2986,7 @@ cy/pobl/geraint-evans	6465	27	0	0	1	359	29	1	39	49
 cy/pobl/geraint-fab-erbin	8437	42	0	0	5	205	152	1	23	27
 cy/pobl/geraint-h-jenkins	5517	24	3	0	5	336	16	1	47	38
 cy/pobl/geraint-thomas	6326	27	0	0	1	434	28	1	53	56
-cy/pobl/gerald-davies	6179	32	1	0	1	489	16	1	50	73
+cy/pobl/gerald-davies	6164	32	1	0	1	489	17	1	50	73
 cy/pobl/gerallt-gymro	6604	62	3	0	10	39	88	1	7	3
 cy/pobl/gethin-jenkins	8358	30	9	0	5	785	18	1	94	104
 cy/pobl/gildas	7417	62	0	0	6	129	119	1	15	16
@@ -5286,7 +5286,7 @@ en/kings/chart	3131	17	0	0	13	45	1	1	5	5
 en/kings/deheubarth	8799	49	0	0	8	289	16	1	31	36
 en/kings/dyfed	7398	48	1	0	8	260	10	1	32	28
 en/kings/efrog	7932	24	0	0	7	329	7	1	39	39
-en/kings/elfed	6380	24	0	0	7	276	8	1	39	29
+en/kings/elfed	6386	24	0	0	7	276	9	1	39	29
 en/kings/ergyng	8634	32	0	0	6	394	5	1	46	49
 en/kings/glywysing	8388	45	0	0	6	258	12	1	32	28
 en/kings/gododdin	6741	32	0	0	7	217	9	1	26	23
@@ -6693,7 +6693,7 @@ en/people/geraint-evans	6591	27	0	0	1	359	29	1	39	49
 en/people/geraint-fab-erbin	8884	42	0	0	5	205	152	1	23	27
 en/people/geraint-h-jenkins	5853	24	3	0	5	336	16	1	47	38
 en/people/geraint-thomas	6264	27	0	0	1	434	28	1	53	56
-en/people/gerald-davies	6323	32	1	0	1	489	16	1	50	73
+en/people/gerald-davies	6311	32	1	0	1	489	17	1	50	73
 en/people/gerallt-gymro	7175	62	3	0	10	39	88	1	7	3
 en/people/gethin-jenkins	7940	30	9	0	5	785	18	1	94	104
 en/people/gildas	7965	62	0	0	6	129	119	1	15	16

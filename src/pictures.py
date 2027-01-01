@@ -251,7 +251,7 @@ PAGE = {
     "kings-rheged.html": "g:trea-book-taliesin",
     "kings-gododdin.html": "g:trea-book-aneirin",
     "kings-ystrad-clud.html": "c:Castle from pier, Dumbarton, Scotland-LCCN2001705975.jpg",
-    "kings-elfed.html": "g:land-tryfan",
+    "kings-elfed.html": "g:trea-book-taliesin",
     "kings-efrog.html": "g:anci-tomen-y-mur",
     "saints.html": "g:holy-st-govans",
     "saints-dyfed.html": "g:place-stdavids",

@@ -400,7 +400,7 @@ FAQ = {
         ("Where is the chronicle kept?",
          "It is in the National Library of Wales in two volumes, NLW MS 5276D and NLW MS 3054D, the second once called Mostyn 158, all of it in Elis’s own hand. When it was finished in 1552 he sent it home to Tomas son of Tomas at Pantyllongdy in Gwespyr, and the Library has photographed every page.",
          "Ble cedwir y cronicl?",
-         "Mae yn Llyfrgell Genedlaethol Cymru mewn dwy gyfrol, LlGC 5276D a LlGC 3054D, a elwid gynt yn Mostyn 158, y cyfan yn llaw Elis ei hun. Pan orffennwyd ef yn 1552 anfonodd ef adref at Domas ap Tomas ym Mhantyllongdy yng Ngwesbyr, ac mae’r Llyfrgell wedi tynnu llun o bob tudalen."),
+         "Mae yn Llyfrgell Genedlaethol Cymru mewn dwy gyfrol, LlGC 5276D a LlGC 3054D, a elwid gynt yn Mostyn 158, y cyfan yn llaw Elis ei hun. Pan orffennwyd ef yn 1552 anfonodd ef adref at Domas fab Tomas ym Mhantyllongdy yng Ngwesbyr, ac mae’r Llyfrgell wedi tynnu llun o bob tudalen."),
     ],
     "legend-twm.html": [
         ("Who was Twm Siôn Cati?",
@@ -486,7 +486,7 @@ FAQ = {
         ("What is the Sagranus stone?",
          "The Sagranus stone, in St Thomas’s church, was carved in the fifth or sixth century and speaks in two alphabets: SAGRANI FILI CVNOTAMI in Latin and SAGRAGNI MAQI CUNATAMI in Ogham. It once served as a footbridge over the village stream, and Graves compared it to the Rosetta Stone.",
          "Beth yw carreg Sagranus?",
-         "Cerfiwyd carreg Sagranus, yn eglwys San Tomos, yn y bumed neu’r chweched ganrif, ac mae’n llefaru mewn dwy wyddor: SAGRANI FILI CVNOTAMI mewn Lladin a SAGRAGNI MAQI CUNATAMI mewn Ogam. Bu unwaith yn bont droed dros nant y pentref, a’i chymharodd Graves â Charreg Rosetta."),
+         "Cerfiwyd carreg Sagranus, yn eglwys Sant Tomos, yn y bumed neu’r chweched ganrif, ac mae’n llefaru mewn dwy wyddor: SAGRANI FILI CVNOTAMI mewn Lladin a SAGRAGNI MAQI CUNATAMI mewn Ogam. Bu unwaith yn bont droed dros nant y pentref, a’i chymharodd Graves â Charreg Rosetta."),
         ("When was St Dogmaels Abbey founded?",
          "About 1113 Robert fitz Martin, lord of Cemais, gave the ancient church of Dogfael to the abbey of Tiron in France, for a prior and twelve monks, keeping the wish of his father Martin. In 1120 the house became an abbey, and on 10 September 1120 the bishop of St Davids made Fulchard its first abbot.",
          "Pryd y sefydlwyd Abaty Llandudoch?",
