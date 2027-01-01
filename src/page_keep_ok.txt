@@ -244,30 +244,6 @@ en/towns/newport-pembrokeshire | citations 319->311, claims 47->46, sources 33->
 cy/trefi/newport-pembrokeshire | citations 319->311, claims 47->46, sources 33->32 | 2026-12-24 | recheck r1-01 read-through: repeated lines cut and the closing paragraph moved to the end; the kiln line and its BBC source put back, so every source stays on the page
 en/long-reads/welsh-names-return | pictures 10->9 | 2026-12-25 | related card now Llygad Gŵr, whose photo is being fetched
 cy/erthyglau/yr-enwau-cymraeg-adref | pictures 10->9 | 2026-12-25 | related card now Llygad Gŵr, whose photo is being fetched
-en/long-reads/william-davies-evans-gambit | pictures 6->5 | 2026-12-28 | outside audit, 27 Dec 2026, J21: the card of John Evans of Waunfawr, a namesake with no part in the story, removed
-cy/erthyglau/william-davies-evans-gwyddbwyll | pictures 6->5 | 2026-12-28 | outside audit, 27 Dec 2026, J21: the card of John Evans of Waunfawr, a namesake with no part in the story, removed
-en/long-reads/william-jones-monmouth-almshouses | pictures 5->4 | 2026-12-28 | outside audit, 27 Dec 2026, J31: the card of William Jones the Chartist, a namesake, removed
-cy/erthyglau/william-jones-elusendai-trefynwy | pictures 5->4 | 2026-12-28 | outside audit, 27 Dec 2026, J31: the card of William Jones the Chartist, a namesake, removed
-en/people/gwyn-thomas | pictures 18->17 | 2026-12-28 | outside audit, 27 Dec 2026, J34: Cwmorthin names another Gwyn Thomas, so its card left this page
-cy/pobl/gwyn-thomas | pictures 18->17 | 2026-12-28 | outside audit, 27 Dec 2026, J34: Cwmorthin names another Gwyn Thomas, so its card left this page
-en/people/lewis-jones-rugby | words 9499->8225 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
-en/people/lewis-jones-rugby | citations 844->786 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
-en/people/lewis-jones-rugby | pictures 22->17 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
-en/people/lewis-jones-rugby | claims 116->111 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
-en/people/lewis-jones-rugby | sources 100->92 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
-cy/pobl/lewis-jones-rugby | words 9233->7987 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
-cy/pobl/lewis-jones-rugby | citations 844->786 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
-cy/pobl/lewis-jones-rugby | pictures 22->17 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
-cy/pobl/lewis-jones-rugby | claims 116->111 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
-cy/pobl/lewis-jones-rugby | sources 100->92 | 2026-12-28 | outside audit, 27 Dec 2026, J78: five timeline cards of Lewis Jones of Patagonia, a namesake, removed
-en/people/thomas-jones-pencerrig | pictures 17->16 | 2026-12-28 | outside audit, 27 Dec 2026, J78: the timeline card of Twm Siôn Cati, a namesake, removed
-cy/pobl/thomas-jones-pencerrig | pictures 17->16 | 2026-12-28 | outside audit, 27 Dec 2026, J78: the timeline card of Twm Siôn Cati, a namesake, removed
-en/people/lewis-jones-rugby | source g33-dp-lewisjones, source g33-pcw-lewisjones, source g41-gov-fmpatagonia, source pi-ljp-dwb, source wl-dwb-edwyn, source wl-merco-2005 | 2026-12-28 | outside audit, 27 Dec 2026, J78: the sources of those five cards, all on Lewis Jones of Patagonia
-cy/pobl/lewis-jones-rugby | source g33-dp-lewisjones, source g33-pcw-lewisjones, source g41-gov-fmpatagonia, source pi-ljp-dwb, source wl-dwb-edwyn, source wl-merco-2005 | 2026-12-28 | outside audit, 27 Dec 2026, J78: the sources of those five cards, all on Lewis Jones of Patagonia
-en/ages/glyndwr | pictures 116->115 | 2026-12-28 | Goronwy ab Ednyfed (died 1268) moved to the Age of Princes, his card with him
-cy/oesoedd/glyndwr | pictures 116->115 | 2026-12-28 | Goronwy ab Ednyfed (died 1268) moved to the Age of Princes, his card with him
-en/people/robert-vaughan-hengwrt | source mu2-walescom | 2026-12-28 | audit J419: the National Library's own account of the Hengwrt manuscripts takes the place of a tourism page
-cy/pobl/robert-vaughan-hengwrt | source mu2-walescom | 2026-12-28 | audit J419: the National Library's own account of the Hengwrt manuscripts takes the place of a tourism page
 en/people/dominic-dale | quotes 11->0, citations 782->400, claims 97->26, sources 103->92 | 2026-12-29 | Ifan: page too broken up; short paragraphs joined, quotes woven into the text, sources grouped at paragraph ends (no fact or source lost)
 cy/pobl/dominic-dale | quotes 11->0, citations 782->400, claims 97->26, sources 103->92 | 2026-12-29 | Ifan: page too broken up; short paragraphs joined, quotes woven into the text, sources grouped at paragraph ends (no fact or source lost)
 en/places/hafod | citations 403->387, claims 51->50, sources 50->47 | 2026-12-29 | audit W29-131: the leftover note "[Delete this paragraph.]" taken out; its three sources now stand by the grant sentence
@@ -303,3 +279,64 @@ en/people/llywelyn-goch-ap-meurig-hen | picture Eglwys%20Pennal%20-%20Pennal%20C
 cy/pobl/llywelyn-goch-ap-meurig-hen | picture Eglwys%20Pennal%20-%20Pennal%20Church%20-%20geograph.org.uk%20-%204056566.jpg | 2026-12-30 | same Commons picture, now the PC's local copy (photos job day 17); new page
 en/people/gruffudd-llwyd-poet | picture The%20motte%20and%20bailey%20of%20Sycharth%20-%20geograph.org.uk%20-%201635616.jpg | 2026-12-30 | same Commons picture, now the PC's local copy (photos job day 17); new page
 cy/pobl/gruffudd-llwyd-poet | picture The%20motte%20and%20bailey%20of%20Sycharth%20-%20geograph.org.uk%20-%201635616.jpg | 2026-12-30 | same Commons picture, now the PC's local copy (photos job day 17); new page
+# 31 Dec 2026: thin sections joined under fewer headings (src/joined.py); no source, picture or link taken out
+en/people/r-w-morgan | headings 40->35 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/pobl/r-w-morgan | headings 40->35 | 2026-12-31 | thin sections joined (src/joined.py)
+en/people/ray-milland | headings 36->26 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/pobl/ray-milland | headings 36->26 | 2026-12-31 | thin sections joined (src/joined.py)
+en/places/castellhenllys | headings 47->41 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/lleoedd/castellhenllys | headings 47->41 | 2026-12-31 | thin sections joined (src/joined.py)
+en/places/strataflorida | headings 57->50 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/lleoedd/strataflorida | headings 57->50 | 2026-12-31 | thin sections joined (src/joined.py)
+en/events/the-methodist-revival | headings 46->34 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/digwyddiadau/the-methodist-revival | headings 46->34 | 2026-12-31 | thin sections joined (src/joined.py)
+en/places/celyn | headings 50->44 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/lleoedd/celyn | headings 50->44 | 2026-12-31 | thin sections joined (src/joined.py)
+en/places/pentreifan | headings 48->41 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/lleoedd/pentreifan | headings 48->41 | 2026-12-31 | thin sections joined (src/joined.py)
+en/people/elen-luyddog | headings 49->45 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/pobl/elen-luyddog | headings 49->45 | 2026-12-31 | thin sections joined (src/joined.py)
+en/people/isaac-carter | headings 34->27 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/pobl/isaac-carter | headings 34->27 | 2026-12-31 | thin sections joined (src/joined.py)
+en/events/tinopolis | headings 41->30 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/digwyddiadau/tinopolis | headings 41->30 | 2026-12-31 | thin sections joined (src/joined.py)
+en/events/owain-is-never-taken | headings 48->31, citations 343->334, sources 40->38 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+cy/digwyddiadau/owain-is-never-taken | headings 48->31, citations 343->334, sources 40->38 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+en/events/parliament-at-machynlleth | headings 47->31 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/digwyddiadau/parliament-at-machynlleth | headings 47->31 | 2026-12-31 | thin sections joined (src/joined.py)
+en/events/radio-cymru | citations 259->248, claims 47->46, sources 22->20 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+cy/digwyddiadau/radio-cymru | citations 259->248, claims 47->46, sources 22->20 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+en/events/richard-gwyn-executed | citations 389->383, sources 48->46 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+cy/digwyddiadau/richard-gwyn-executed | citations 389->383, sources 48->46 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+en/events/the-family-at-trefeca | citations 222->216, claims 47->42 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+cy/digwyddiadau/the-family-at-trefeca | citations 222->216, claims 47->42 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+en/events/the-french-land | headings 46->30 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/digwyddiadau/the-french-land | headings 46->30 | 2026-12-31 | thin sections joined (src/joined.py)
+en/events/the-history-of-the-kings-of-britain | citations 192->183, sources 17->15 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+cy/digwyddiadau/the-history-of-the-kings-of-britain | citations 192->183, sources 17->15 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+en/events/the-tripartite-indenture | citations 313->310, claims 51->50 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+cy/digwyddiadau/the-tripartite-indenture | citations 313->310, claims 51->50 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+en/events/victory-at-cadfan | headings 47->30 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/digwyddiadau/victory-at-cadfan | headings 47->30 | 2026-12-31 | thin sections joined (src/joined.py)
+en/events/victory-at-hyddgen | citations 264->253, claims 33->31, sources 30->29 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+cy/digwyddiadau/victory-at-hyddgen | citations 264->253, claims 33->31, sources 30->29 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+en/places/cilmeri | citations 383->379, claims 46->45 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+cy/lleoedd/cilmeri | citations 383->379, claims 46->45 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+en/places/nanhyfer | sources 41->40 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+cy/lleoedd/nanhyfer | sources 41->40 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+en/people/dylan-thomas | citations 250->249, sources 29->28 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+cy/pobl/dylan-thomas | citations 250->249, sources 29->28 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+en/people/gwyn-nicholls | headings 40->23, citations 526->523, claims 87->86 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+cy/pobl/gwyn-nicholls | headings 40->23, citations 526->523, claims 87->86 | 2026-12-31 | thin sections joined, a fact told twice now told once, its source still beside it (src/joined.py)
+en/people/jonathan-thomas-rugby | quotes 14->3 | 2026-12-31 | set-apart quotes put inside their paragraphs, word for word, with their sources (src/joined.py)
+cy/pobl/jonathan-thomas-rugby | quotes 14->3 | 2026-12-31 | set-apart quotes put inside their paragraphs, word for word, with their sources (src/joined.py)
+en/people/non-evans | quotes 12->3 | 2026-12-31 | set-apart quotes put inside their paragraphs, word for word, with their sources (src/joined.py)
+cy/pobl/non-evans | quotes 12->3 | 2026-12-31 | set-apart quotes put inside their paragraphs, word for word, with their sources (src/joined.py)
+en/people/percy-thomas | headings 38->24 | 2026-12-31 | thin sections joined (src/joined.py)
+cy/pobl/percy-thomas | headings 38->24 | 2026-12-31 | thin sections joined (src/joined.py)
+en/events/the-caerwys-eisteddfod | source g24-dwb-simwnt | 2026-12-31 | the same web page is still cited there as g1c-dwb-simwnt (src/joined.py)
+cy/digwyddiadau/the-caerwys-eisteddfod | source g24-dwb-simwnt | 2026-12-31 | the same web page is still cited there as g1c-dwb-simwnt (src/joined.py)
+en/places/pilleth | source b3h-nt-glyndwrsway | 2026-12-31 | the same web page is still cited there as g02-nt-glyndwrsway (src/joined.py)
+cy/lleoedd/pilleth | source b3h-nt-glyndwrsway | 2026-12-31 | the same web page is still cited there as g02-nt-glyndwrsway (src/joined.py)
+en/people/dylan-thomas | source g15-dt-returnjourney | 2026-12-31 | the same web page is still cited there as tbkl7-dt-blitz (src/joined.py)
+cy/pobl/dylan-thomas | source g15-dt-returnjourney | 2026-12-31 | the same web page is still cited there as tbkl7-dt-blitz (src/joined.py)

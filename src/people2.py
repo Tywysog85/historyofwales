@@ -146,6 +146,8 @@ import people2edm as _EDM
 ALL = ALL + _EDM.PEOPLE  # Sir Edmund Mortimer, Owain Glyndŵr's son-in-law, 29 December 2026 (src/people2edm.py)
 import people2mhan as _MHAN
 ALL = ALL + _MHAN.PEOPLE  # Margaret Hanmer, Owain Glyndŵr's wife, 30 December 2026 (src/people2mhan.py)
+import people2dsi as _DSI
+ALL = ALL + _DSI.PEOPLE  # Dafydd ap Siencyn, outlaw and poet of Nant Conwy, 31 December 2026 (src/people2dsi.py)
 import people2z as _Z
 ALL = ALL + _Z.PEOPLE  # Thomas Stephens, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews, David Jones, Dictionary research of 7 December 2026 (src/people2z.py)
 import people2t as _T
@@ -159,7 +161,7 @@ import people2sp_liza_burgess as _SP_LIZA_BURGESS
 ALL = ALL + _SP_LIZA_BURGESS.PEOPLE  # sport pages night 1, 15 December 2026 (src/people2sp_liza_burgess.py)
 import people2sp_billy_boston as _SP_BILLY_BOSTON
 ALL = ALL + _SP_BILLY_BOSTON.PEOPLE  # sport pages night 1, 15 December 2026 (src/people2sp_billy_boston.py)
-for _sp in ("ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton", "mervyn_davies", "jonathan_davies", "gareth_thomas_rugby", "ieuan_evans", "neil_jenkins", "arthur_gould", "leigh_halfpenny", "phil_woosnam", "jim_sullivan", "scott_gibbs", "george_north", "jasmine_joyce", "carwyn_james", "bleddyn_williams", "jj_williams", "gus_risman", "dan_biggar", "colin_charvis", "jonathan_thomas_rugby", "rob_howley", "adam_jones_rugby", "lewis_jones_rugby", "jamie_roberts", "gethin_jenkins", "haydn_tanner", "non_evans", "john_dawes", "dominic_dale", "graham_price", "ken_jones_rugby", "clive_rowlands", "david_watkins"):  # sport pages nights 2-4, 17, 19 and 22 December 2026
+for _sp in ("ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton", "mervyn_davies", "jonathan_davies", "gareth_thomas_rugby", "ieuan_evans", "neil_jenkins", "arthur_gould", "leigh_halfpenny", "phil_woosnam", "jim_sullivan", "scott_gibbs", "george_north", "jasmine_joyce", "carwyn_james", "bleddyn_williams", "jj_williams", "gus_risman", "dan_biggar", "colin_charvis", "jonathan_thomas_rugby", "rob_howley", "adam_jones_rugby", "lewis_jones_rugby", "jamie_roberts", "gethin_jenkins", "haydn_tanner", "non_evans", "john_dawes", "dominic_dale", "graham_price", "ken_jones_rugby", "clive_rowlands", "david_watkins", "sioned_harries", "martyn_williams"):  # sport pages nights 2-4, 17, 19 and 22 December 2026
     ALL = ALL + __import__("people2sp_" + _sp).PEOPLE
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)

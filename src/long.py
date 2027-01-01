@@ -325,3 +325,7 @@ for _k, _v in _PLL.GROW_REST.items():  # more text for places whose text comes f
     if _k not in PLACE_LONG:
         raise SystemExit(f"src/place_long: '{_k}' is grown but has no text to grow")
     PLACE_LONG[_k] = (list(PLACE_LONG[_k][0]) + list(_v["en"]), list(PLACE_LONG[_k][1]) + list(_v["cy"]))
+for _k, _v in _PLL.WOVEN_WHOLE.items():  # woven places whose text comes from elsewhere (factplaces ...): the whole text replaced (31 Dec 2026)
+    if _k not in PLACE_LONG:
+        raise SystemExit(f"src/woven_*.py: place '{_k}' has no write-up anywhere")
+    PLACE_LONG[_k] = (list(_v["en"]), list(_v["cy"]))

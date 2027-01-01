@@ -1473,10 +1473,18 @@ T34 = {"place-harlech.html": "Harlech Castle History: Owain Glyndŵr’s Court a
        "town-brymbo.html": "Brymbo: History and Name of the Iron and Steel Village",
        "town-cwmgwili.html": "Cwmgwili: History and Name of the Colliers’ Village",
        "town-risca.html": "Risca (Rhisga): History and Name of the Town Below Twmbarlwm",
-       "town-abertillery.html": "Abertillery (Abertyleri): History and Name of the Ebbw Fach Town"}
+       "town-abertillery.html": "Abertillery (Abertyleri): History and Name of the Ebbw Fach Town",
+       "town-newbridge.html": "Newbridge (Trecelyn): History and Name of the Celynen Town",
+       "town-abersychan.html": "Abersychan: History and Name of the British Ironworks Town",
+       "town-nantyglo.html": "Nantyglo (Nant-y-glo): History and Name of the Iron Village",
+       "town-blaina.html": "Blaina (Blaenau): History and Name of the Upper Ebbw Fach Town"}
 T.update(T34)
 D.update({"town-risca.html": "Risca in the Ebbw valley: Twmbarlwm, the church on a Roman site, the canal of 1797, the Chartists of 1839, the Black Vein explosion of 1860 and Welsh chapels.",
-          "town-abertillery.html": "Abertillery, where the Tyleri meets the Ebbw Fach: the name, Edmund Jones and Blaenau Gwent chapel, tinplate in 1846, Cwmtillery coal and the war memorial."})
+          "town-abertillery.html": "Abertillery, where the Tyleri meets the Ebbw Fach: the name, Edmund Jones and Blaenau Gwent chapel, tinplate in 1846, Cwmtillery coal and the war memorial.",
+          "town-newbridge.html": "Newbridge (Trecelyn) in the Ebbw valley: the new bridge and the holly, Beulah chapel, Hall’s tramroad, the Chartists of 1839, the Celynen pits and the Memo.",
+          "town-abersychan.html": "Abersychan on the Afon Lwyd: the dry stream that named it, Forge Row, the British Ironworks of 1827, Noddfa chapel, Llanerch 1890 and Roy Jenkins.",
+          "town-nantyglo.html": "Nantyglo, the coal brook: the Bailey ironworks, the Round Towers, Hermon and Salem chapels, Zephaniah Williams and the Chartists of 1839, and Coalbrook Vale.",
+          "town-blaina.html": "Blaina, the uplands: Ty Gronw, St Peter’s, the Blaina and Cwm Celyn ironworks, Salem and Nefydd, Berea and Mostyn Thomas, and the Griffin pits."})
 
 # 14 Dec (Ifan 12 Dec: "all the searched pages get good titles"): visited/searched pages 9–12 Dec with plain titles
 T35 = {"event-aberfans-money-returned.html": "Aberfan’s Money Returned, 1997: The £150,000 Paid Back",
@@ -6142,6 +6150,10 @@ TCSWR = {"battle-aber-tywi.html": "Aber Tywi, 1044: Gruffudd ap Llywelyn yn enni
         "town-aberaeron.html": "Hanes Aberaeron: tref gynlluniedig a’i harbwr Sioraidd",
         "town-abercarn.html": "Hanes Abercarn: haearn, glo a’r Eglwys Gymraeg",
         "town-abertillery.html": "Hanes Abertyleri: aber y Tyleri, glo Cwmtyleri a Blaenau Gwent",
+        "town-newbridge.html": "Hanes Trecelyn: y bont newydd, capel Beulah a glofeydd Celynen",
+        "town-abersychan.html": "Hanes Abersychan: Gwaith Haearn y British, Noddfa a Llanerch",
+        "town-nantyglo.html": "Hanes Nant-y-glo: haearn y Baileys, y Tyrau Crwn a’r Siartwyr",
+        "town-blaina.html": "Hanes Blaenau: Tŷ Gronw, gwaith haearn Cwm Celyn, Salem a Nefydd",
         "town-abercynon.html": "Hanes Abercynon: taith reilffordd ager gyntaf y byd",
         "town-aberdulais.html": "Hanes Aberdulais: y rhaeadr a yrrodd waith copr a thunplat",
         "town-aberdyfi.html": "Hanes Aberdyfi: senedd Llywelyn Fawr yn 1216",
@@ -6361,6 +6373,11 @@ T25N = {'book-laws.html': 'The Books of the Law: The Manuscripts of Hywel Dda’
 TC25N = {'book-laws.html': 'Llyfrau’r Gyfraith: Llawysgrifau Cyfraith Hywel Dda', 'book-basingwerk.html': 'Llyfr Du Basing: hanes y Cymry hyd 1461 yn llaw Gutun Owain', 'book-bardd-cwsc.html': 'Gweledigaetheu y Bardd Cwsc, 1703: gwaith Ellis Wynne o’r Lasynys'}
 assert all(len(v) <= 65 for v in list(T25N.values()) + list(TC25N.values()))
 T.update(T25N); TC.update(TC25N)
+# 31 Dec 2026 night run (n31a/b): sharp titles for grown pages from the most-searched-first list
+T31N = {'person-tysul.html': 'Saint Tysul of Llandysul: Bishop of the Line of Cunedda', 'person-morfydd-owen.html': 'Morfydd Owen (1891–1918): Treforest Composer of Gweddi Pechadur', 'person-prydydd-y-moch.html': 'Prydydd y Moch: Chief Poet of Llywelyn the Great', 'person-lifris.html': 'Lifris of Llancarfan: Author of the Life of Saint Cadog'}
+TC31N = {'person-tysul.html': 'Sant Tysul, Llandysul: Esgob o Linach Cunedda', 'person-morfydd-owen.html': 'Morfydd Owen (1891–1918): Cyfansoddwraig Gweddi Pechadur', 'person-prydydd-y-moch.html': 'Prydydd y Moch: Prif Fardd Llywelyn Fawr', 'person-lifris.html': 'Lifris o Lancarfan: Awdur Buchedd Sant Cadog'}
+assert all(len(v) <= 65 for v in list(T31N.values()) + list(TC31N.values()))
+T.update(T31N); TC.update(TC31N)
 
 # Night run v27 (26 Dec 2026): the Plague at Haverfordwest (coordinator, titles thread closed) and two grown pages
 T26A = {'story-plague-at-haverfordwest.html': 'The Plague at Haverfordwest, 1651–52: A County Saves Its Town',
@@ -6533,6 +6550,15 @@ DCMHAN = {"person-margaret-hanmer.html": "Marged Hanmer, merch y barnwr a briodo
 assert all(len(v) <= 65 for v in list(TMHAN.values()) + list(TCMHAN.values()))
 assert all(len(v) <= 160 for v in list(DMHAN.values()) + list(DCMHAN.values()))
 T.update(TMHAN); TC.update(TCMHAN); D.update(DMHAN); DC.update(DCMHAN)
+
+# Dafydd ap Siencyn, outlaw and poet of Nant Conwy (31 December 2026)
+TDSI = {"person-dafydd-ap-siencyn.html": "Dafydd ap Siencyn, the Welsh Robin Hood of Llanrwst"}
+TCDSI = {"person-dafydd-ap-siencyn.html": "Dafydd ap Siencyn, Robin Hood Cymru"}
+DDSI = {"person-dafydd-ap-siencyn.html": "Dafydd ap Siencyn, poet and outlaw of Carreg y Gwalch near Llanrwst: his cave, the men in green, the burning of Denbigh and the ruined feast of 1468."}
+DCDSI = {"person-dafydd-ap-siencyn.html": "Dafydd ap Siencyn, bardd a herwr Carreg y Gwalch ger Llanrwst: ei ogof, y gwŷr mewn gwyrdd, llosgi Dinbych a’r wledd a ddifethwyd yn 1468."}
+assert all(len(v) <= 65 for v in list(TDSI.values()) + list(TCDSI.values()))
+assert all(len(v) <= 160 for v in list(DDSI.values()) + list(DCDSI.values()))
+T.update(TDSI); TC.update(TCDSI); D.update(DDSI); DC.update(DCDSI)
 # Glynneath and Pencoed, new town pages (every-town phase 2, batch t1229b, 29 December 2026; src/town_glynneath.py, src/town_pencoed.py)
 TT1229B = {"town-glynneath.html": "Glynneath (Glyn-nedd): History and Name, Aberpergwm and the Canal",
            "town-pencoed.html": "Pencoed (Pen-coed): History and Name, Salem and Tregroes"}
@@ -6577,3 +6603,15 @@ DCCRDW = {"person-clive-rowlands.html": "Bu Clive Rowlands o Gwmtwrch Uchaf yn g
 assert all(len(v) <= 65 for v in list(TCRDW.values()) + list(TCCRDW.values()))
 assert all(len(v) <= 160 for v in list(DCRDW.values()) + list(DCCRDW.values()))
 T.update(TCRDW); TC.update(TCCRDW); D.update(DCRDW); DC.update(DCCRDW)
+# Sioned Harries and Martyn Williams, new sport pages (1 January 2027)
+TSHMW = {"person-sioned-harries.html": "Sioned Harries of Aberaeron: Four World Cups for Wales",
+         "person-martyn-williams-rugby.html": "Martyn Williams of Pontypridd: 100 Caps, Two Grand Slams, Lion"}
+TCSHMW = {"person-sioned-harries.html": "Sioned Harries o Aberaeron: Pedwar Cwpan y Byd i Gymru",
+          "person-martyn-williams-rugby.html": "Martyn Williams o Bontypridd: 100 Cap, Dwy Gamp Lawn, Llew"}
+DSHMW = {"person-sioned-harries.html": "Sioned Harries of Pennant, near Aberaeron: 78 caps and 28 tries for Wales, four World Cups, a 2014 hat-trick and Wales captain.",
+         "person-martyn-williams-rugby.html": "Martyn Williams, the Pontypridd openside: 100 Wales caps, tries in Paris in 2005, Player of the Championship, the 2008 Grand Slam try, three Lions tours."}
+DCSHMW = {"person-sioned-harries.html": "Sioned Harries o Bennant, ger Aberaeron: 78 o gapiau a 28 o geisiau i Gymru, pedwar Cwpan y Byd, hatric yn 2014 a chapten Cymru.",
+          "person-martyn-williams-rugby.html": "Martyn Williams, blaenasgellwr Pontypridd: 100 cap i Gymru, dau gais ym Mharis 2005, Chwaraewr y Bencampwriaeth, cais Camp Lawn 2008, tair taith i’r Llewod."}
+assert all(len(v) <= 65 for v in list(TSHMW.values()) + list(TCSHMW.values()))
+assert all(len(v) <= 160 for v in list(DSHMW.values()) + list(DCSHMW.values()))
+T.update(TSHMW); TC.update(TCSHMW); D.update(DSHMW); DC.update(DCSHMW)

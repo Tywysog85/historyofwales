@@ -33,7 +33,7 @@ for _c in CASTLES:
             raise
 
 # The cathedrals, abbeys and churches (Ifan, 27 November 2026), one file per place: place_long_cathedral_<place>.py
-CATHEDRALS = ("stdavids", "llandaf", "newport", "stilltud_church", "llanbedr_mynydd", "llanelwy", "bangor", "brecon", "cardiff_rc", "wrexham_rc", "swansea_rc", "tintern", "vallecrucis", "basingwerk", "cymer", "talley", "st_dogmaels_abbey", "whitland_abbey", "strata_marcella", "aberconwy_abbey", "llantarnam_abbey", "caldey_island", "llanllugan_llanllyr", "beddgelert_priory", "ynys_seiriol", "llanthony", "abergavenny_priory", "usk_priory", "monmouth_priory")
+CATHEDRALS = ("stdavids", "llandaf", "newport", "stilltud_church", "llanbedr_mynydd", "llanelwy", "bangor", "brecon", "cardiff_rc", "wrexham_rc", "swansea_rc", "tintern", "vallecrucis", "basingwerk", "cymer", "talley", "st_dogmaels_abbey", "whitland_abbey", "strata_marcella", "aberconwy_abbey", "llantarnam_abbey", "caldey_island", "llanllugan_llanllyr", "beddgelert_priory", "ynys_seiriol", "llanthony", "abergavenny_priory", "usk_priory", "monmouth_priory", "haverfordwest_priory", "llangennith_priory", "carmarthen_priory", "friaries_of_wales")
 for _c in CATHEDRALS:
     FILES.append(importlib.import_module("place_long_cathedral_" + _c))
 
@@ -129,14 +129,15 @@ for _k, _v in _five.adds("place").items():
         GROW_REST[_k] = dict(GROW_REST[_k], en=list(GROW_REST[_k]["en"]) + list(_v["en"]), cy=list(GROW_REST[_k]["cy"]) + list(_v["cy"]))
     else:
         GROW_REST[_k] = _v
+WOVEN_WHOLE = {}
 # Woven places (7 Dec 2026): the whole write-up rewritten as one story replaces the old text and its top-ups
 for _k, _v in _five.woven("place").items():
     if _k in LONG:
         LONG[_k] = dict(LONG[_k], en=list(_v["en"]), cy=list(_v["cy"]))
     elif _k in GROW_REST:
         GROW_REST[_k] = dict(GROW_REST[_k], en=list(_v["en"]), cy=list(_v["cy"]))
-    else:
-        raise SystemExit(f"src/woven_*.py: place '{_k}' has no write-up in src/place_long*.py")
+    else:  # a place whose whole text comes from elsewhere (factplaces ...): src/long.py puts it in place of that text (31 Dec 2026)
+        WOVEN_WHOLE[_k] = dict(en=list(_v["en"]), cy=list(_v["cy"]))
 import joined as _joined; _joined.apply([LONG, GROW_REST], "place")  # noqa: E402  thin sections joined (src/joined.py)
 import place_pics_fb19 as _ppf; _ppf.place(LONG)  # noqa: E402  pictures in the text, Llansteffan Castle (19 Dec 2026)
 import place_pics_fb22 as _ppf22; _ppf22.place(LONG)  # noqa: E402  pictures in the text, Nant-y-moch (22 Dec 2026)

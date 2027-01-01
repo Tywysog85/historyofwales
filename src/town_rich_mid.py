@@ -1596,7 +1596,7 @@ LONG["town-pembroke-dock"] = dict(rich=True, en=[
     "|| Ships built | 268 for the Royal Navy, five of them royal yachts[[cite:g03-rmg-pdock]]",
     "|| Defensible Barracks | 1841–46[[cite:g03-cadw-pdock-barracks]]",
     "## Paterchurch",
-    "Talk of building warships on Milford Haven began in 1758. In 1796 the Navy Board set up a yard across the water at Hubberston Pill, where seven ships were built, and in 1814 the Navy moved its dockyard here, beside the fishing village of Paterchurch.[[cite:g03-rmg-pdock,g03-heneb-milford]]",
+    "Talk of building warships on Milford Haven began in 1758. In 1796 the Navy Board set up a yard across the water at Hubberston Pill, where seven ships were built, and in 1814 the Navy moved its dockyard here.[[cite:g03-rmg-pdock,g03-heneb-milford]]",
     "## The dockyard",
     "The Royal Dockyard operated from 1814 to 1926. Its first ships, the 20-gun Valorous and Ariadne, were launched in February 1816. The yard built 268 vessels for the Royal Navy, including five royal yachts, and the last was launched in 1922.[[cite:g03-rmg-pdock]]",
     "## Barracks and towers",
@@ -1613,7 +1613,7 @@ LONG["town-pembroke-dock"] = dict(rich=True, en=[
     "|| Llongau a godwyd | 268 i’r Llynges Frenhinol, pump ohonynt yn gychod brenhinol[[cite:g03-rmg-pdock]]",
     "|| Y Barics Amddiffynadwy | 1841–46[[cite:g03-cadw-pdock-barracks]]",
     "## Paterchurch",
-    "Dechreuodd y sôn am adeiladu llongau rhyfel ar Aberdaugleddau yn 1758. Yn 1796 sefydlodd Bwrdd y Llynges iard dros y dŵr ym Mhwll Hubberston, lle codwyd saith llong, ac yn 1814 symudodd y Llynges ei hiard yma, ger pentref pysgota Paterchurch.[[cite:g03-rmg-pdock,g03-heneb-milford]]",
+    "Dechreuodd y sôn am adeiladu llongau rhyfel ar Aberdaugleddau yn 1758. Yn 1796 sefydlodd Bwrdd y Llynges iard dros y dŵr ym Mhwll Hubberston, lle codwyd saith llong, ac yn 1814 symudodd y Llynges ei hiard yma.[[cite:g03-rmg-pdock,g03-heneb-milford]]",
     "## Yr iard longau",
     "Bu’r Iard Longau Frenhinol ar waith o 1814 hyd 1926. Lansiwyd ei llongau cyntaf, y Valorous a’r Ariadne, dwy long 20 gwn, ym mis Chwefror 1816. Adeiladodd yr iard 268 o longau i’r Llynges Frenhinol, gan gynnwys pum cwch brenhinol, a lansiwyd yr olaf yn 1922.[[cite:g03-rmg-pdock]]",
     "## Barics a thyrau",
@@ -2241,6 +2241,7 @@ LONG["town-llanybydder"] = dict(rich=True, en=[
     "The poet Lewys Glyn Cothi took his bardic name from the forest of Glyn Cothi, where he was probably born, perhaps at Pwllcynbyd in this parish. One of the greatest of the fifteenth-century poets, he made Jasper Tudor his hero and became an outlaw for him after Mortimer’s Cross in 1461. About 230 of his poems survive, and the White Book of Hergest is said to have been largely written by him.[[cite:pg-lewys-dwb]]",
     "## People",
     "The strolling ballad-singer David Jones was born on the Dolau Bach estate here in 1803; blinded by an accident, he was known all over Wales as Dewi Dywyll, and seventy of his ballads survive.[[cite:g03-dwb-dewidywyll]] John Gwenogvryn Evans, born at Ffynnon-felfed in the parish in 1852, transcribed the Red Book of Hergest and published faithful editions of the great medieval Welsh manuscripts, from the Black Book of Carmarthen to the Books of Aneirin and Taliesin.[[cite:g03-dwb-gwenogvryn]]",
+    "-> story-welsh-mormons-1849.html | The Welsh Mormons who sailed for America in 1849",
 ], cy=[
     "Mae Llanybydder, wrth ei phont dros y Teifi, yn cynnal un o ffeiriau ceffylau mwyaf y wlad, a rhoddodd ei phlwyf un o feirdd mawr yr Oesoedd Canol i Gymru.[[cite:g03-nmw-fair-1994,g03-blb-llanybydder,pg-lewys-dwb]]",
     "|| Ffair geffylau | dydd Iau olaf pob mis[[cite:g03-nmw-fair-1994]]",
@@ -2254,4 +2255,5 @@ LONG["town-llanybydder"] = dict(rich=True, en=[
     "Cymerodd y bardd Lewys Glyn Cothi ei enw barddol o fforest Glyn Cothi, lle ganed ef yn ôl pob tebyg, efallai ym Mhwllcynbyd yn y plwyf hwn. Yn un o feirdd mwyaf y bymthegfed ganrif, gwnaeth Siasbar Tudur yn arwr iddo a mynd yn herwr drosto wedi brwydr Mortimer’s Cross yn 1461. Mae tua 230 o’i gerddi wedi goroesi, a dywedir mai ef a ysgrifennodd y rhan fwyaf o Lyfr Gwyn Hergest.[[cite:pg-lewys-dwb]]",
     "## Pobl",
     "Ganed y baledwr crwydrol David Jones ar ystad Dolau Bach yma yn 1803; collodd ei olwg drwy ddamwain, ac fe’i hadwaenid drwy Gymru gyfan fel Dewi Dywyll, ac mae saith deg o’i faledi ar gael.[[cite:g03-dwb-dewidywyll]] Trawsgrifiodd John Gwenogvryn Evans, a aned yn Ffynnon-felfed yn y plwyf yn 1852, Lyfr Coch Hergest a chyhoeddi argraffiadau ffyddlon o lawysgrifau Cymraeg mawr yr Oesoedd Canol, o Lyfr Du Caerfyrddin i Lyfrau Aneirin a Thaliesin.[[cite:g03-dwb-gwenogvryn]]",
+    "-> story-welsh-mormons-1849.html | Mormoniaid Cymru a hwyliodd i America yn 1849",
 ])

@@ -281,7 +281,7 @@ CITES = {
 
 WIRE = {
  "llyfr-silin": dict(cy_slug="llyfr-silin", picture="c:Church of St Silin, Llansilin - geograph.org.uk - 3671458.jpg",
-   related=["gentry-houses", "timber-houses-powys", "aneurin-owen-ancient-laws"], subjects=["books"], dwb=[],
+   related=["gentry-houses", "timber-houses-powys", "aneurin-owen-ancient-laws", "morris-kyffin"], subjects=["books"], dwb=[],
    refs=[
    (_W, "Archaeologia Cambrensis", "Llyfr Silin yn cynnwys achau amryw deuluoedd yn Ngwynedd, Powys, etc.", "5th series, volume 4, 1887, pages 58–73, 131–145, 214–224 and 301–317, continued in 1888 and 1889 (Internet Archive)",
     "The whole text of the book as copied by Ifor Ceri, with the notes of Gwallter Mechain and the journal’s editor.",

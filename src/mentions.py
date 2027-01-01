@@ -103,6 +103,8 @@ STORY = {
     "story-benbow-phillips-brazil.html": {"person-arthur.html": None},   # Arthur, small son of T. B. Phillips, not King Arthur
     "story-bulkeley-papers-baron-hill.html": {"person-william-jones.html": None},   # a servant in the wage list of 1706
     "story-male-voice-choirs.html": {"person-caratacus.html": "person-caradog-griffith-rhys-jones.html"},
+    "story-deck-the-halls-nos-galan.html": {"person-david-jones-artist.html": None},   # the stonemason of Barmouth, not the artist
+    "story-welsh-mormons-1849.html": {"person-john-jones-seryddwr.html": None},   # Dan Jones’s brother, the minister and printer, not the astronomer
     "story-celts.html": {"person-william-jones.html": None},   # Edward Lhuyd's helper, not the mathematician
     "story-black-ox-bank.html": {"person-david-jones-artist.html": "person-david-jones-llandovery.html"},
     "story-vairdre-book-george-owen.html": {"place-newport-castle-gwent.html": "place-newport-castle-pembrokeshire.html"},   # Newport in Cemais

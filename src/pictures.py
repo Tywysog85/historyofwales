@@ -251,7 +251,7 @@ PAGE = {
     "kings-rheged.html": "g:trea-book-taliesin",
     "kings-gododdin.html": "g:trea-book-aneirin",
     "kings-ystrad-clud.html": "c:Castle from pier, Dumbarton, Scotland-LCCN2001705975.jpg",
-    "kings-elfed.html": "g:land-tryfan",
+    "kings-elfed.html": "g:trea-book-taliesin",
     "kings-efrog.html": "g:anci-tomen-y-mur",
     "saints.html": "g:holy-st-govans",
     "saints-dyfed.html": "g:place-stdavids",
@@ -429,6 +429,7 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Coedwig betraidd Borth ger Aberystwyth - The Borth petrified, submerged forest 01.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "Stumps of the sunken forest at low tide on the beach at Borth, with the village beyond", "Bonion y goedwig foddedig ar drai ar draeth y Borth, a’r pentref y tu hwnt"),
     "Brinore Tramroad - geograph.org.uk - 7209674.jpg": ("Derek Harper", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The trackbed of the Brinore Tramroad near Talybont-on-Usk, the horse railway of 1814–15 from Trefil to the canal, now a track through the woods of Bannau Brycheiniog", "Gwely Tramffordd Brinore ger Tal-y-bont ar Wysg, rheilffordd geffylau 1814–15 o Drefil i’r gamlas, sydd bellach yn llwybr drwy goed Bannau Brycheiniog"),
     "Dylife from Penycrocbren - geograph.org.uk - 2470720.jpg": ("David Purchase", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Dylife and its old lead workings, seen from Penycrocbren, the hill of the Roman fortlet and the gibbet", "Dylife a’i hen weithfeydd plwm, o Benycrocbren, bryn y gaer Rufeinig fach a’r grocbren"),
     "GVT waiting room at Pontfadog - geograph.org.uk - 1307484.jpg": ("Richard Green", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The Glyn Valley Tramway waiting room of 1893 at Pontfadog, restored by the Glyn Valley Tramway Group", "Ystafell aros Tramffordd Dyffryn Glyn o 1893 ym Mhontfadog, wedi’i hadfer gan y Glyn Valley Tramway Group"),
@@ -611,6 +612,14 @@ EXTRA = {
            "The old hall in the middle of Denbigh, now the library", "Yr hen neuadd yng nghanol Dinbych, y llyfrgell erbyn hyn"),
     "Window - Lancaster Dropping Window.jpg": ("Royal Air Force official photographer", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "A Lancaster dropping ‘Window’ in March 1945. The strips of foil make the pale cloud on the left", "Lancaster yn gollwng ‘Window’ ym mis Mawrth 1945. Y stribedi ffoil yw’r cwmwl golau ar y chwith"),
+    "John_Parry,_harpist.jpeg": ("William Parry", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "John Parry, Parri Ddall, the blind harper, painted by his son William Parry", "John Parry, Parri Ddall, y telynor dall, gan ei fab William Parry"),
+    "Y Gop (Bryn y Saethau), Trelawnyd, Bryniau Clwyd, Sir y Fflint - Gop Hill, Trelawnyd, Flintshire, Moelydd Clwyd (Clwydian Hills), Wales 21.png": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "The Gop above Trelawnyd from the air, July 2023, with the cave mouth in the white rock below the cairn", "Y Gop uwchben Trelawnyd o’r awyr, Gorffennaf 2023, a cheg yr ogof yn y graig wen islaw’r garnedd"),
+    "BALLINGER(1896) p049 CARDIFF DOCKS, 1894.jpg": ("From John Ballinger, Cardiff, 1896", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "The Cardiff docks in 1894", "Dociau Caerdydd yn 1894"),
+    "George Childs Dowlais Ironworks 1840.jpg": ("George Childs", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "The Dowlais ironworks, above Merthyr Tydfil, painted by George Childs in 1840", "Gwaith haearn Dowlais, uwchlaw Merthyr Tudful, gan George Childs yn 1840"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -2004,7 +2013,7 @@ EXTRA["A4240 Alexandra Road, Gorseinon - geograph.org.uk - 1480632.jpg"] = ("Rut
     "Alexandra Road, Gorseinon, the town where Lewis Jones was born and where he signed for Leeds in 1952", "Heol Alexandra, Gorseinon, y dref lle ganed Lewis Jones ac lle arwyddodd i Leeds yn 1952")
 PAGE["person-lewis-jones-rugby.html"] = "c:A4240 Alexandra Road, Gorseinon - geograph.org.uk - 1480632.jpg@50% 50%"
 EXTRA["Rodney Parade Newport 2020.jpg"] = ("COYB01", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
-    "Rodney Parade, Newport, where Jamie Roberts watched rugby from the terraces as a boy and where he played for the Dragons from 2020", "Rodney Parade, Casnewydd, lle gwyliodd Jamie Roberts rygbi o’r terasau’n fachgen a lle chwaraeodd i’r Dreigiau o 2020")
+    "Rodney Parade, Newport, in 2020", "Rodney Parade, Casnewydd, yn 2020")
 PAGE["person-jamie-roberts.html"] = "c:Rodney Parade Newport 2020.jpg@50% 50%"
 EXTRA["Wales v France rugby at the Principality Stadium - geograph.org.uk - 7726760.jpg"] = ("Peter Evans", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
     "Wales at home in the national stadium in Cardiff, where Gethin Jenkins scored a try in the win over Ireland that sealed the 2005 Grand Slam and captained Wales to a 30–3 win over England in 2013", "Cymru gartref yn y stadiwm cenedlaethol yng Nghaerdydd, lle sgoriodd Gethin Jenkins gais yn y fuddugoliaeth dros Iwerddon a seliodd Gamp Lawn 2005 ac y bu’n gapten ar Gymru yn y fuddugoliaeth o 30–3 dros Loegr yn 2013")
@@ -2028,6 +2037,10 @@ EXTRA["Upper Cwmtwrch - geograph.org.uk - 3205400.jpg"] = ("David Lewis", "CC BY
 PAGE["person-clive-rowlands.html"] = "c:Upper Cwmtwrch - geograph.org.uk - 3205400.jpg@50% 50%"
 EXTRA["Blaina Rugby Club - geograph.org.uk - 497761.jpg"] = ("Andy Dolman", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The rugby field at Blaina, where David Watkins, born in the town on 5 March 1942, played for Blaina before Newport, Wales, the Lions and Salford", "Maes rygbi Blaenau (Blaina), lle chwaraeodd David Watkins, a aned yn y dref ar 5 Mawrth 1942, i Flaenau cyn Casnewydd, Cymru, y Llewod a Salford")
 PAGE["person-david-watkins-rugby.html"] = "c:Blaina Rugby Club - geograph.org.uk - 497761.jpg@50% 50%"
+EXTRA["Aberaeron Harbour - geograph.org.uk - 4575238.jpg"] = ("Stephen McKay", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The harbour at Aberaeron in Ceredigion, where Sioned Harries, from nearby Pennant, went to school and began the rugby that took her to 78 caps and four World Cups for Wales", "Yr harbwr yn Aberaeron, Ceredigion, lle’r aeth Sioned Harries, o Bennant gerllaw, i’r ysgol a dechrau’r rygbi a’i harweiniodd at 78 o gapiau a phedwar Cwpan y Byd i Gymru")
+PAGE["person-sioned-harries.html"] = "c:Aberaeron Harbour - geograph.org.uk - 4575238.jpg@50% 50%"
+EXTRA["The Old Bridge, Pontypridd.jpg"] = ("Varitek", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/", "The Old Bridge at Pontypridd, the town where Martyn Williams was born in 1975 and learned the rugby at Sardis Road that took him to 100 caps for Wales and three Lions tours", "Yr Hen Bont ym Mhontypridd, y dref lle ganed Martyn Williams yn 1975 ac y dysgodd y rygbi ar Heol Sardis a’i harweiniodd at 100 o gapiau i Gymru a thair taith gyda’r Llewod")
+PAGE["person-martyn-williams-rugby.html"] = "c:The Old Bridge, Pontypridd.jpg@50% 50%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
@@ -2208,3 +2221,19 @@ EXTRA.update({
 })
 PAGE["place-usk-priory.html"] = "c:Usk Priory Church, from the Castle.jpg"
 PAGE["place-monmouth-priory.html"] = "c:Geoffrey of Monmouth, Historia regum Britanniae, dedication.jpg@50% 30%"
+
+# Abbeys night 8 (1 Jan 2027): Haverfordwest, Llangennith, Carmarthen priories and the friaries
+EXTRA.update({
+    "Haverford West castle, (with the Priory) Pembrokeshire Octr 1 1824.jpeg": ("William Woolnoth, after Henry Gastineau (National Library of Wales)", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+        "Haverfordwest from the Cleddau in 1824: the ruined priory on the left, the town climbing the hill and the castle keep above the river", "Hwlffordd o’r Cleddau yn 1824: y priordy adfeiliedig ar y chwith, y dref yn dringo’r bryn a gorthwr y castell uwchben yr afon"),
+    "St Cenydd's Church, Llangennith - geograph.org.uk - 7407463.jpg": ("Eirian Evans", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "St Cenydd's church at Llangennith, the largest church in Gower", "Eglwys Sant Cenydd yn Llangynydd, yr eglwys fwyaf yng Ngŵyr"),
+    "Black Book of Carmarthen (f.29.v).jpg": ("Unknown medieval scribe", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+        "A page of the Black Book of Carmarthen, written at the priory of St John in the thirteenth century", "Tudalen o Lyfr Du Caerfyrddin, a ysgrifennwyd ym mhriordy Sant Ioan yn y drydedd ganrif ar ddeg"),
+    "The Sarcophagus of Siwan - geograph.org.uk - 915206.jpg": ("Eric Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "The stone coffin of Siwan, brought from the friary at Llanfaes, now in the porch of Beaumaris church", "Arch garreg Siwan, a ddaeth o frodordy Llan-faes, sydd heddiw yng nghyntedd eglwys Biwmares"),
+})
+PAGE["place-haverfordwest-priory.html"] = "c:Haverford West castle, (with the Priory) Pembrokeshire Octr 1 1824.jpeg"
+PAGE["place-llangennith-priory.html"] = "c:St Cenydd's Church, Llangennith - geograph.org.uk - 7407463.jpg"
+PAGE["place-carmarthen-priory.html"] = "c:Black Book of Carmarthen (f.29.v).jpg"
+PAGE["place-friaries-of-wales.html"] = "c:The Sarcophagus of Siwan - geograph.org.uk - 915206.jpg"
