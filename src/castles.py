@@ -246,6 +246,18 @@ add("Q2630723", "welsh", "Sir William ap Thomas and his son William Herbert, Ear
 add("Q24660542", "welsh", "The lords of Afan", "Arglwyddi Afan", "12th–13th century",
     "The stone court of the heirs of Iestyn ap Gwrgant above Cwm Baglan.", "Llys carreg etifeddion Iestyn ap Gwrgant uwchben Cwm Baglan.",
     ["place-plas-baglan.html", "story-lords-of-afan.html"])
+add("Q13132074", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A motte at Rhiwbina below the Wenallt, on the edge of the hill country of Senghenydd held by the line of Ifor Bach.", "Mwnt yn Rhiwbeina islaw’r Wenallt, ar ymyl bryndir Senghennydd a ddaliai llinach Ifor Bach.",
+    ["place-twmpath-motte.html", "person-ifor-bach.html"])
+add("Q13126928", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "12th century",
+    "A motte in a ravine by Gelligaer, the hall of the Welsh lords of Senghenydd until 1267.", "Mwnt mewn ceunant ger Gelli-gaer, llys arglwyddi Cymreig Senghennydd hyd 1267.",
+    ["place-twyn-castell.html", "town-gelligaer.html"])
+add("Q20601446", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A castle mound in the Tanat valley in Lower Pennant, in Mochnant, below Melangell’s sanctuary.", "Tomen castell yn nyffryn Tanat ym Mhennant Isaf, ym Mochnant, islaw noddfa Melangell.",
+    ["place-tyn-y-celyn-castle-mound.html", "place-pennantmelangell.html"])
+add("Q20601378", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A great mound beside St Tudur’s church at Mynyddislwyn, in the hill country of Gwynllŵg.", "Tomen fawr wrth eglwys Sant Tudur ym Mynyddislwyn, ym mryndir Gwynllŵg.",
+    ["place-twyn-tudur.html", "town-newbridge.html"])
 add("Q20601865", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
     "A castle mound on Moel Frochas above Llanfyllin, in the commote of Mochnant, land of the house of Gwenwynwyn.", "Tomen castell ar Foel Frochas uwchlaw Llanfyllin, yng nghwmwd Mochnant, tir tylwyth Gwenwynwyn.",
     ["place-tomen-y-cefnlloer.html", "town-llanfyllin.html"])

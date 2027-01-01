@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Question-and-answer sets for two pages Ifan posts on Facebook on 1 January 2027 (Writer A, English and Cymraeg):
-Seren Gomer (Swansea, 1 January 1814) and Saint Gwynhoedl of Llangwnnadl (feast 1 January)."""
+Seren Gomer (Swansea, 1 January 1814); the Gwynhoedl set moved to src/faq_n01e.py (1 January 2027)."""
 
 FAQ = {
     "event-seren-gomer.html": [
@@ -24,27 +24,5 @@ FAQ = {
          "In one shape or another it lasted until 1983, as the quarterly magazine of the Baptists of Wales. Lewis Valentine, the first president of Plaid Cymru, edited it from 1951 to 1975, and in its pages published his war recollections, ‘Dyddiadur Milwr’, from 1969 to 1972.",
          "Am ba hyd y parhaodd Seren Gomer?",
          "Mewn rhyw ffurf neu’i gilydd parhaodd hyd 1983, yn gylchgrawn chwarterol Bedyddwyr Cymru. Golygwyd hi o 1951 hyd 1975 gan Lewis Valentine, llywydd cyntaf Plaid Cymru, a chyhoeddodd ef ei atgofion rhyfel, ‘Dyddiadur Milwr’, ar ei thudalennau o 1969 hyd 1972."),
-    ],
-    "person-gwynhoedl.html": [
-        ("Who was Saint Gwynhoedl?",
-         "Gwynhoedl is the saint of Llangwnnadl in Llŷn. Bonedd y Saint makes him one of the sons of Seithenin, king of Maes Gwyddno, whose land the sea overflowed, and with his brothers he became a saint at Bangor Is-coed before founding his church at the far end of Llŷn. His name means ‘him of the blessed life’.",
-         "Pwy oedd Sant Gwynhoedl?",
-         "Gwynhoedl yw sant Llangwnnadl yn Llŷn. Mae Bonedd y Saint yn ei wneud yn un o feibion Seithenin, brenin Maes Gwyddno, y goresgynnodd y môr ei dir, a gyda’i frodyr daeth yn sant ym Mangor Is-coed cyn sefydlu ei eglwys ym mhen draw Llŷn. Ystyr ei enw yw ‘un y fuchedd wynfydedig’."),
-        ("When is Saint Gwynhoedl’s day?",
-         "His feast is 1 January. It is not in the Welsh calendars, but Browne Willis gave it as 1 January in his survey of Bangor Cathedral in 1721, and the Cambrian Register of 1818 gives the same day, so the new year at Llangwnnadl begins with its own saint.",
-         "Pryd mae dydd Sant Gwynhoedl?",
-         "Ei ŵyl yw 1 Ionawr. Nid yw yn y calendrau Cymraeg, ond rhoddodd Browne Willis hi ar 1 Ionawr yn ei arolwg o Eglwys Gadeiriol Bangor yn 1721, ac mae’r Cambrian Register yn 1818 yn rhoi’r un dydd, felly mae’r flwyddyn newydd yn Llangwnnadl yn dechrau gyda’i sant ei hun."),
-        ("What is the link between Gwynhoedl and Cantref y Gwaelod?",
-         "His father, Seithenin, was king of Maes Gwyddno, the low land under Cardigan Bay that the old Welsh telling calls Cantref y Gwaelod, the realm of Gwyddno Garanhir drowned when the sea came in through its gates. The Black Book of Carmarthen keeps a poem on the drowning that names Seithenin and his grave, and in the old telling some of those who escaped fled to Llŷn.",
-         "Beth yw’r cysylltiad rhwng Gwynhoedl a Chantref y Gwaelod?",
-         "Roedd ei dad, Seithenin, yn frenin Maes Gwyddno, y tir isel dan Fae Ceredigion a eilw’r hen draddodiad Cymraeg yn Gantref y Gwaelod, teyrnas Gwyddno Garanhir a foddwyd pan ddaeth y môr i mewn drwy ei dorau. Ceidw Llyfr Du Caerfyrddin gerdd ar y boddi sy’n enwi Seithenin a’i fedd, ac yn yr hen draddodiad ffodd rhai o’r rhai a ddihangodd i Lŷn."),
-        ("What is special about the church at Llangwnnadl?",
-         "Cadw lists it at Grade I as one of the outstanding medieval churches of Llŷn. Two aisles as large as the old nave were added in 1520 and about 1530, giving it three bodies side by side under a triple east gable, and an inscription of about 1520 on a pier records that Saint Gwynhoedl is buried there.",
-         "Beth sy’n arbennig am yr eglwys yn Llangwnnadl?",
-         "Mae Cadw yn ei rhestru’n Radd I fel un o eglwysi canoloesol rhagorol Llŷn. Ychwanegwyd dwy eil mor fawr â’r hen gorff yn 1520 a thua 1530, gan roi iddi dri chorff ochr yn ochr dan dalcen dwyreiniol triphlyg, ac mae arysgrif o tua 1520 ar biler yn cofnodi bod Sant Gwynhoedl wedi’i gladdu yno."),
-        ("Was Llangwnnadl on the pilgrims’ road to Bardsey?",
-         "Cadw records that it is said to have been a pilgrimage church on the route to Bardsey, the island of twenty thousand saints, where three pilgrimages were counted equal to one to Rome. The church’s bronze hand-bell, St Gwynhoedl’s bell, dated to between 900 and 1200, has been in the National Museum since 1910.",
-         "A oedd Llangwnnadl ar ffordd y pererinion i Enlli?",
-         "Mae Cadw yn cofnodi y dywedir iddi fod yn eglwys bererindod ar y ffordd i Enlli, ynys yr ugain mil o saint, lle cyfrifid tair pererindod yn gyfwerth ag un i Rufain. Mae cloch law efydd yr eglwys, cloch Sant Gwynhoedl, a ddyddir rhwng 900 a 1200, yn yr Amgueddfa Genedlaethol er 1910."),
     ],
 }
