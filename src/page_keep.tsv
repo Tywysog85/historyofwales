@@ -16,7 +16,7 @@ cy/3d/sycharth	359	1	0	0	0	0	2	1	0	0
 cy/athrawon/ancient	2288	22	0	0	0	0	6	1	0	0
 cy/athrawon/britons	3359	27	1	0	0	31	11	1	2	5
 cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
-cy/athrawon/industrial	3057	27	1	0	0	9	11	1	1	1
+cy/athrawon/industrial	2938	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
 cy/athrawon/medieval	3003	27	1	0	0	0	11	1	0	0
 cy/athrawon/modern	2686	27	1	0	0	0	11	1	0	0
@@ -3000,7 +3000,6 @@ cy/pobl/geraint-h-jenkins	5517	24	3	0	5	336	16	1	47	38
 cy/pobl/geraint-thomas	6326	27	0	0	1	434	28	1	53	56
 cy/pobl/gerald-davies	6164	32	1	0	1	489	17	1	50	73
 cy/pobl/gerallt-gymro	6741	63	3	0	10	39	89	1	7	3
-cy/pobl/gerallt-gymro	6604	62	3	0	10	39	88	1	7	3
 cy/pobl/gethin-jenkins	8358	30	9	0	5	785	18	1	94	104
 cy/pobl/gildas	7417	62	0	0	6	129	119	1	15	16
 cy/pobl/gilfaethwy	5171	36	0	0	5	133	72	1	30	8
@@ -6717,7 +6716,6 @@ en/people/geraint-h-jenkins	5853	24	3	0	5	336	16	1	47	38
 en/people/geraint-thomas	6264	27	0	0	1	434	28	1	53	56
 en/people/gerald-davies	6311	32	1	0	1	489	17	1	50	73
 en/people/gerallt-gymro	7318	63	3	0	10	39	89	1	7	3
-en/people/gerallt-gymro	7175	62	3	0	10	39	88	1	7	3
 en/people/gethin-jenkins	7940	30	9	0	5	785	18	1	94	104
 en/people/gildas	7965	62	0	0	6	129	119	1	15	16
 en/people/gilfaethwy	5562	36	0	0	5	133	72	1	30	8
