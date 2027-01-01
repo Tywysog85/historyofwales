@@ -16,7 +16,7 @@ cy/3d/sycharth	359	1	0	0	0	0	2	1	0	0
 cy/athrawon/ancient	2288	22	0	0	0	0	6	1	0	0
 cy/athrawon/britons	3359	27	1	0	0	31	11	1	2	5
 cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
-cy/athrawon/industrial	2938	27	1	0	0	9	11	1	1	1
+cy/athrawon/industrial	3057	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
 cy/athrawon/medieval	3003	27	1	0	0	0	11	1	0	0
 cy/athrawon/modern	2686	27	1	0	0	0	11	1	0	0
@@ -1089,6 +1089,7 @@ cy/erthyglau/horace-lyne-casnewydd	5660	21	0	0	0	356	5	1	40	46
 cy/erthyglau/hu-gadarn	4914	24	0	0	0	120	8	1	22	9
 cy/erthyglau/hynafiaethau-arfon	6707	25	0	0	0	285	9	1	57	19
 cy/erthyglau/hywel	4110	27	1	0	0	41	8	1	4	5
+cy/erthyglau/iechyd-drwy-r-flwyddyn-meddygon-myddfai	6322	26	0	0	0	165	5	1	24	16
 cy/erthyglau/industry	8799	29	1	0	0	456	18	1	43	60
 cy/erthyglau/ingotau-plwm-ceredigion	4349	23	0	0	0	204	10	1	46	12
 cy/erthyglau/inscribed	10659	34	1	0	0	239	65	60	30	25
@@ -1123,6 +1124,7 @@ cy/erthyglau/llanegryn-a-i-chroglofft	7941	26	1	0	0	393	10	1	95	18
 cy/erthyglau/llangurig	5961	23	0	0	0	273	9	1	69	12
 cy/erthyglau/llanwrtyd-wells	8029	26	0	0	0	591	6	1	76	70
 cy/erthyglau/llanwynno	9202	30	0	0	0	676	6	1	109	70
+cy/erthyglau/llawysgrifau-meddygol-cymraeg	6957	25	0	0	0	259	5	1	31	32
 cy/erthyglau/llif-tynewydd-1877	9005	30	0	0	0	531	6	1	80	56
 cy/erthyglau/llinach-arthur-ym-morgannwg	6673	25	0	0	0	215	9	1	29	25
 cy/erthyglau/llinach-y-greal-sanctaidd	4849	25	0	0	0	138	9	1	27	10
@@ -1160,6 +1162,7 @@ cy/erthyglau/map-ser-gorllewin-cymru	4397	24	0	0	0	90	7	1	28	1
 cy/erthyglau/mari-lwyd	5199	25	2	0	0	229	9	1	40	20
 cy/erthyglau/maria-leijerstam-pegwn-y-de	5485	20	0	0	0	589	6	1	82	68
 cy/erthyglau/mary-quant-rhieni-o-gymru	4949	19	0	0	0	547	8	1	66	73
+cy/erthyglau/meddyg-y-llys-yng-nghyfraith-hywel	7047	26	0	0	0	283	5	1	24	44
 cy/erthyglau/meddyginiaethau-afu-arennau-a-charreg	6290	26	0	0	0	234	5	1	39	21
 cy/erthyglau/meddyginiaethau-brathiadau-a-llosgiadau	5672	26	0	0	0	177	5	1	31	14
 cy/erthyglau/meddyginiaethau-brest-a-chalon	5718	27	0	0	0	167	5	1	26	15
@@ -1360,6 +1363,7 @@ cy/erthyglau/y-teirw-scotch	6892	29	0	0	0	276	5	1	44	26
 cy/erthyglau/y-ty-hir	6216	25	0	0	0	357	11	1	47	41
 cy/erthyglau/ynys-hir	5130	26	0	0	0	201	10	1	54	7
 cy/erthyglau/ynys-wen-hen-enwau-prydain	5673	23	1	0	0	234	9	1	29	27
+cy/erthyglau/ynyslas-coedwig-foddedig-borth	7806	27	0	0	0	517	5	1	74	57
 cy/erthyglau/yr-ail-ryfel	9302	26	0	0	0	513	9	1	69	57
 cy/erthyglau/yr-ann-francis	4965	22	0	0	0	199	11	1	27	23
 cy/erthyglau/yr-awen	4499	24	2	0	0	94	11	1	10	11
@@ -2224,7 +2228,7 @@ cy/llyfrgell/campeu-charlymaen-2	23340	10	0	0	0	0	6	1	0	0
 cy/llyfrgell/campeu-charlymaen-3	20149	10	0	0	0	0	6	1	0	0
 cy/llyfrgell/campeu-charlymaen-4	19031	10	0	0	0	0	6	1	0	0
 cy/llyfrgell/campeu-charlymaen-5	17351	8	0	0	0	0	6	1	0	0
-cy/llyfrgell/cyfraith-hywel	1284	7	0	0	0	0	6	1	0	0
+cy/llyfrgell/cyfraith-hywel	1338	7	0	0	0	0	6	1	0	0
 cy/llyfrgell/cyfraith-hywel-d1	20895	66	0	0	0	0	6	1	0	0
 cy/llyfrgell/cyfraith-hywel-d2-1	24797	23	0	0	0	0	6	1	0	0
 cy/llyfrgell/cyfraith-hywel-d2-2	16874	27	0	0	0	0	6	1	0	0
@@ -2855,7 +2859,7 @@ cy/pobl/dafydd-elis-thomas	6347	24	1	0	1	478	18	1	58	62
 cy/pobl/dafydd-gam	7258	32	2	0	9	322	21	1	53	31
 cy/pobl/dafydd-iwan	6742	29	1	0	1	437	30	1	49	59
 cy/pobl/dafydd-llwyd-mathafarn	7634	23	0	0	7	330	16	1	61	27
-cy/pobl/dafydd-nanmor	7891	29	1	0	7	370	21	1	60	35
+cy/pobl/dafydd-nanmor	8069	30	1	0	7	370	22	1	60	35
 cy/pobl/dafydd-wigley	6422	24	0	0	1	428	19	1	53	51
 cy/pobl/dai-rees	5511	22	0	0	1	296	18	1	48	28
 cy/pobl/dan-biggar	7012	33	10	0	5	497	19	1	73	57
@@ -2916,7 +2920,7 @@ cy/pobl/edmwnd-prys	6588	31	0	0	3	385	28	1	37	55
 cy/pobl/ednyfed-fychan	6827	28	0	0	5	254	24	1	35	28
 cy/pobl/edward-bowen	6356	25	0	0	1	348	17	1	53	37
 cy/pobl/edward-hughes-kinmel	6382	27	0	0	2	392	21	1	56	43
-cy/pobl/edward-lhuyd	5777	50	1	0	4	108	40	1	7	17
+cy/pobl/edward-lhuyd	5922	51	1	0	4	108	41	1	7	17
 cy/pobl/edward-thomas	6700	25	1	0	5	379	18	1	76	27
 cy/pobl/edwen	5946	21	1	0	1	235	9	1	28	30
 cy/pobl/edwyn-cynrig-roberts	6158	31	0	0	6	271	20	1	60	17
@@ -2938,7 +2942,7 @@ cy/pobl/elen-luyddog	8068	45	0	0	7	193	86	1	22	25
 cy/pobl/eleri	5969	29	4	0	1	216	12	1	36	19
 cy/pobl/elfan	5155	29	2	0	7	230	9	1	35	23
 cy/pobl/elfed	6156	24	0	0	5	370	19	1	82	22
-cy/pobl/elffin	7163	33	1	0	3	230	79	1	27	31
+cy/pobl/elffin	7275	35	1	0	3	230	80	1	27	31
 cy/pobl/elfoddw	7418	32	0	0	3	341	33	1	38	44
 cy/pobl/elgar	5859	22	2	0	1	193	15	1	32	17
 cy/pobl/elidir-mwynfawr	7405	31	0	0	7	319	49	1	48	33
@@ -2992,6 +2996,7 @@ cy/pobl/geraint-fab-erbin	8437	42	0	0	5	205	152	1	23	27
 cy/pobl/geraint-h-jenkins	5517	24	3	0	5	336	16	1	47	38
 cy/pobl/geraint-thomas	6326	27	0	0	1	434	28	1	53	56
 cy/pobl/gerald-davies	6164	32	1	0	1	489	17	1	50	73
+cy/pobl/gerallt-gymro	6741	63	3	0	10	39	89	1	7	3
 cy/pobl/gerallt-gymro	6604	62	3	0	10	39	88	1	7	3
 cy/pobl/gethin-jenkins	8358	30	9	0	5	785	18	1	94	104
 cy/pobl/gildas	7417	62	0	0	6	129	119	1	15	16
@@ -3065,7 +3070,7 @@ cy/pobl/gwyar	6779	36	0	0	9	223	75	1	23	30
 cy/pobl/gwyddalus	3402	19	0	0	1	135	9	1	27	10
 cy/pobl/gwyddelan	6830	21	0	0	1	292	12	1	37	36
 cy/pobl/gwyddfarch	5197	37	0	0	1	181	14	1	42	10
-cy/pobl/gwyddno-garanhir	7977	38	0	0	5	241	81	1	26	32
+cy/pobl/gwyddno-garanhir	8075	39	0	0	5	241	82	1	26	32
 cy/pobl/gwyddyn	2637	18	0	0	1	93	10	1	22	5
 cy/pobl/gwydion	5052	40	1	0	5	81	82	1	21	3
 cy/pobl/gwydre	6506	30	1	0	13	200	74	1	29	22
@@ -3114,8 +3119,8 @@ cy/pobl/huw-morys	6101	26	0	0	4	229	18	1	37	21
 cy/pobl/huw-t-edwards	8219	37	0	0	6	358	19	1	78	22
 cy/pobl/hywel-ab-owain	7308	34	0	0	4	306	29	1	45	33
 cy/pobl/hywel-ap-goronwy	8480	34	1	0	9	402	21	1	53	48
-cy/pobl/hywel-dda	14252	80	2	0	5	582	105	1	75	68
-cy/pobl/hywel-fychan	6964	41	0	0	5	229	96	1	20	32
+cy/pobl/hywel-dda	14331	81	2	0	5	582	106	1	75	68
+cy/pobl/hywel-fychan	7074	42	0	0	5	229	97	1	20	32
 cy/pobl/hywel-sant	4329	16	1	0	1	196	6	1	18	27
 cy/pobl/hywel-y-fwyall	7944	33	6	0	4	500	21	1	76	53
 cy/pobl/hywyn	3251	19	2	0	1	122	11	1	22	10
@@ -3141,7 +3146,7 @@ cy/pobl/ilar	5488	27	3	0	1	226	16	1	33	24
 cy/pobl/illtud	7776	66	1	0	13	61	138	1	9	6
 cy/pobl/ioan-gruffudd	5542	22	0	0	1	326	28	1	40	42
 cy/pobl/iolo-goch	6870	44	0	0	4	221	36	1	32	22
-cy/pobl/iolo-morganwg	10972	80	0	0	4	287	59	1	27	39
+cy/pobl/iolo-morganwg	11143	81	0	0	4	287	60	1	27	39
 cy/pobl/iorwerth-drwyndwn	10540	25	0	0	9	514	17	1	54	66
 cy/pobl/iorwerth-peate	5976	33	0	0	1	286	25	1	37	33
 cy/pobl/isaac-carter	6245	27	0	0	4	249	18	1	37	25
@@ -3202,7 +3207,7 @@ cy/pobl/john-rhys	3346	31	0	0	1	70	25	1	16	4
 cy/pobl/john-thomas-pencerdd-gwalia	5655	23	0	0	3	268	16	1	48	21
 cy/pobl/john-trefor	5550	22	0	0	4	279	14	1	46	27
 cy/pobl/john-viriamu-jones	4953	22	0	0	3	312	16	1	63	21
-cy/pobl/john-williams-ab-ithel	6231	34	2	0	3	332	15	1	60	29
+cy/pobl/john-williams-ab-ithel	6346	35	2	0	3	332	16	1	60	29
 cy/pobl/john-williams-archbishop	6848	30	0	0	4	364	22	1	43	49
 cy/pobl/john-wynn-gwydir	6085	33	5	0	4	258	20	1	53	19
 cy/pobl/johnny-owen	5850	25	0	0	3	441	18	1	63	48
@@ -3235,7 +3240,7 @@ cy/pobl/lewis-edwards	5183	22	0	0	3	252	16	1	44	22
 cy/pobl/lewis-evans-mapmaker	5285	19	0	0	3	203	15	1	34	17
 cy/pobl/lewis-jones-patagonia	8557	34	0	0	3	563	32	1	71	70
 cy/pobl/lewis-jones-rugby	7987	34	5	0	7	786	17	1	111	92
-cy/pobl/lewis-morris	4907	35	0	0	4	119	29	1	17	12
+cy/pobl/lewis-morris	5047	36	0	0	4	119	30	1	17	12
 cy/pobl/lewis-valentine	3287	25	0	0	1	132	18	1	22	13
 cy/pobl/lewsyn-yr-heliwr	4018	28	0	0	3	182	20	1	18	26
 cy/pobl/lewys-glyn-cothi	5443	38	1	0	3	176	37	1	23	20
@@ -3320,7 +3325,7 @@ cy/pobl/math	4392	36	0	0	5	93	73	1	17	7
 cy/pobl/matholwch	5352	37	0	0	5	140	73	1	25	13
 cy/pobl/maurice-turnbull	6727	31	2	0	1	552	17	1	50	87
 cy/pobl/max-boyce	6021	30	1	0	1	330	19	1	43	39
-cy/pobl/meddygon-myddfai	8310	47	0	0	3	276	29	1	35	32
+cy/pobl/meddygon-myddfai	8575	50	0	0	3	276	32	1	35	32
 cy/pobl/medrawd	7588	50	1	0	5	195	89	1	25	23
 cy/pobl/medwy	5777	26	2	0	7	266	8	1	34	31
 cy/pobl/megan-lloyd-george	6349	27	1	0	1	334	21	1	32	49
@@ -3447,7 +3452,7 @@ cy/pobl/rhys-ap-maredudd	7727	30	2	0	7	409	17	1	58	45
 cy/pobl/rhys-ap-tewdwr	10473	51	0	0	5	321	83	1	27	49
 cy/pobl/rhys-ap-thomas	5766	31	0	0	4	233	33	1	37	24
 cy/pobl/rhys-davies	6967	25	0	0	1	418	16	1	47	54
-cy/pobl/rhys-gryg	8261	46	4	0	6	342	65	1	41	43
+cy/pobl/rhys-gryg	8347	47	4	0	6	342	66	1	41	43
 cy/pobl/rhys-gwilym-ap-tudur	9243	31	0	0	11	515	16	1	46	75
 cy/pobl/rhys-prichard	3415	26	1	0	3	134	21	1	17	16
 cy/pobl/richard-amerike	3814	25	0	0	4	160	27	1	18	21
@@ -3539,7 +3544,7 @@ cy/pobl/t-llew-jones	3128	22	0	0	1	116	16	1	19	11
 cy/pobl/t-rowland-hughes	7203	27	0	0	1	386	18	1	41	50
 cy/pobl/talhaearn	6486	33	3	0	3	254	52	1	40	24
 cy/pobl/talhaiarn	4975	25	0	0	3	263	15	1	44	23
-cy/pobl/taliesin	8561	70	1	0	5	136	205	1	7	23
+cy/pobl/taliesin	8669	71	1	0	5	136	206	1	7	23
 cy/pobl/taliesin-ab-iolo	6383	25	0	0	4	269	18	1	46	22
 cy/pobl/tangwn	3111	16	2	0	1	97	10	1	17	8
 cy/pobl/tanni-grey-thompson	4215	23	0	0	1	224	37	1	26	29
@@ -3634,7 +3639,7 @@ cy/pobl/william-morris-anglesey	5674	19	0	0	3	202	15	1	39	15
 cy/pobl/william-owen-pughe	4233	36	1	0	3	70	27	1	12	6
 cy/pobl/william-preece	6490	26	0	0	1	355	26	1	39	49
 cy/pobl/william-price	6573	25	0	0	4	350	18	1	35	50
-cy/pobl/william-salesbury	6057	37	2	0	4	270	36	1	31	35
+cy/pobl/william-salesbury	6151	38	2	0	4	270	37	1	31	35
 cy/pobl/william-wroth	4148	29	1	0	4	155	21	1	19	18
 cy/pobl/wynford-vaughan-thomas	8602	33	0	0	4	406	16	1	78	30
 cy/pobl/ynyr-gwent	6174	33	3	0	1	232	16	1	37	23
@@ -5410,7 +5415,7 @@ en/library/campeu-charlymaen-2	23397	10	0	0	0	0	6	1	0	0
 en/library/campeu-charlymaen-3	20187	10	0	0	0	0	6	1	0	0
 en/library/campeu-charlymaen-4	19080	10	0	0	0	0	6	1	0	0
 en/library/campeu-charlymaen-5	17400	8	0	0	0	0	6	1	0	0
-en/library/cyfraith-hywel	1345	7	0	0	0	0	6	1	0	0
+en/library/cyfraith-hywel	1428	7	0	0	0	0	6	1	0	0
 en/library/cyfraith-hywel-d1	20941	66	0	0	0	0	6	1	0	0
 en/library/cyfraith-hywel-d2-1	24846	23	0	0	0	0	6	1	0	0
 en/library/cyfraith-hywel-d2-2	16926	27	0	0	0	0	6	1	0	0
@@ -6189,10 +6194,12 @@ en/long-reads/red-kites	7356	24	1	0	0	506	6	1	69	60
 en/long-reads/relicks-of-the-welsh-bards	5891	24	0	0	0	211	10	1	36	20
 en/long-reads/remedies-bites-and-burns	7010	26	0	0	0	177	5	1	31	14
 en/long-reads/remedies-chest-and-heart	7120	27	0	0	0	167	5	1	26	15
+en/long-reads/remedies-court-physician-laws-of-hywel	8809	26	0	0	0	283	5	1	24	44
 en/long-reads/remedies-ears-teeth-and-throat	7823	27	0	0	0	207	5	1	33	18
 en/long-reads/remedies-eyes	7180	25	0	0	0	175	5	1	30	15
 en/long-reads/remedies-fevers-agues-and-plague	7639	27	0	0	0	184	5	1	28	17
 en/long-reads/remedies-head-and-sleep	7324	25	0	0	0	190	6	1	28	18
+en/long-reads/remedies-health-through-the-year	7337	26	0	0	0	165	5	1	24	16
 en/long-reads/remedies-herbs-of-the-physicians	7831	27	0	0	0	197	5	1	32	17
 en/long-reads/remedies-joints-gout-and-cramp	7358	26	0	0	0	162	5	1	28	13
 en/long-reads/remedies-liver-kidneys-and-stone	7725	26	0	0	0	234	5	1	39	21
@@ -6200,6 +6207,7 @@ en/long-reads/remedies-mothers-birth-and-children	7323	26	0	0	0	185	5	1	31	17
 en/long-reads/remedies-oxymel	6822	28	0	0	0	215	6	1	36	18
 en/long-reads/remedies-skin-hair-and-sores	7428	25	0	0	0	171	5	1	29	15
 en/long-reads/remedies-stomach-and-bowels	8073	27	0	0	0	220	5	1	36	20
+en/long-reads/remedies-welsh-medical-manuscripts	8159	25	0	0	0	259	5	1	31	32
 en/long-reads/remedies-wounds	7339	25	0	0	0	222	5	1	34	20
 en/long-reads/renaissance-houses-glamorgan-gwent	6693	25	0	0	0	202	8	1	29	23
 en/long-reads/researching-the-war	5608	30	0	0	0	288	7	1	37	31
@@ -6344,6 +6352,7 @@ en/long-reads/ww-price-aberdare	5640	27	0	0	0	302	7	1	67	18
 en/long-reads/wynne-history-of-wales	5282	26	0	0	0	186	12	1	33	15
 en/long-reads/ynys-hir	5389	26	0	0	0	201	10	1	54	7
 en/long-reads/ynys-wen-white-island	6046	23	1	0	0	234	9	1	29	27
+en/long-reads/ynyslas-borth-sunken-forest	8011	27	0	0	0	517	5	1	74	57
 en/long-reads/ystafell-fach-stone	6444	26	0	0	0	237	8	1	53	13
 en/mabinogion/branwen	5095	30	1	0	8	51	16	1	7	5
 en/mabinogion/culhwch	4150	30	1	0	8	33	18	1	7	2
@@ -6567,7 +6576,7 @@ en/people/dafydd-elis-thomas	6853	24	1	0	1	478	18	1	58	62
 en/people/dafydd-gam	7738	32	2	0	9	322	21	1	53	31
 en/people/dafydd-iwan	7119	29	1	0	1	437	30	1	49	59
 en/people/dafydd-llwyd-mathafarn	8675	23	0	0	7	330	16	1	61	27
-en/people/dafydd-nanmor	8448	29	1	0	7	370	21	1	60	35
+en/people/dafydd-nanmor	8656	30	1	0	7	370	22	1	60	35
 en/people/dafydd-wigley	6649	24	0	0	1	428	19	1	53	51
 en/people/dai-rees	5552	22	0	0	1	296	18	1	48	28
 en/people/dan-biggar	6664	33	10	0	5	497	19	1	73	57
@@ -6628,7 +6637,7 @@ en/people/edmwnd-prys	7142	31	0	0	3	385	28	1	37	55
 en/people/ednyfed-fychan	7402	28	0	0	5	254	24	1	35	28
 en/people/edward-bowen	6814	25	0	0	1	348	17	1	53	37
 en/people/edward-hughes-kinmel	6728	27	0	0	2	392	21	1	56	43
-en/people/edward-lhuyd	6054	50	1	0	4	108	40	1	7	17
+en/people/edward-lhuyd	6244	51	1	0	4	108	41	1	7	17
 en/people/edward-thomas	7215	25	1	0	5	379	18	1	76	27
 en/people/edwen	6393	21	1	0	1	235	9	1	28	30
 en/people/edwyn-cynrig-roberts	6672	31	1	0	6	271	20	1	60	17
@@ -6650,7 +6659,7 @@ en/people/elen-luyddog	8705	45	0	0	7	193	86	1	22	25
 en/people/eleri	6360	29	4	0	1	216	12	1	36	19
 en/people/elfan	6233	29	2	0	7	230	9	1	35	23
 en/people/elfed	6778	24	0	0	5	369	19	1	82	22
-en/people/elffin	7671	33	1	0	3	230	79	1	27	31
+en/people/elffin	7793	35	1	0	3	230	80	1	27	31
 en/people/elfoddw	8120	32	0	0	3	341	33	1	38	44
 en/people/elgar	6295	22	2	0	1	193	15	1	32	17
 en/people/elidir-mwynfawr	8032	31	0	0	7	319	49	1	48	33
@@ -6704,6 +6713,7 @@ en/people/geraint-fab-erbin	8884	42	0	0	5	205	152	1	23	27
 en/people/geraint-h-jenkins	5853	24	3	0	5	336	16	1	47	38
 en/people/geraint-thomas	6264	27	0	0	1	434	28	1	53	56
 en/people/gerald-davies	6311	32	1	0	1	489	17	1	50	73
+en/people/gerallt-gymro	7318	63	3	0	10	39	89	1	7	3
 en/people/gerallt-gymro	7175	62	3	0	10	39	88	1	7	3
 en/people/gethin-jenkins	7940	30	9	0	5	785	18	1	94	104
 en/people/gildas	7965	62	0	0	6	129	119	1	15	16
@@ -6777,7 +6787,7 @@ en/people/gwyar	7389	36	0	0	9	223	75	1	23	30
 en/people/gwyddalus	3584	19	0	0	1	135	9	1	27	10
 en/people/gwyddelan	7270	21	0	0	1	292	12	1	37	36
 en/people/gwyddfarch	5720	37	0	0	1	181	14	1	42	10
-en/people/gwyddno-garanhir	8520	38	0	0	5	241	81	1	26	32
+en/people/gwyddno-garanhir	8633	39	0	0	5	241	82	1	26	32
 en/people/gwyddyn	2860	18	0	0	1	93	10	1	22	5
 en/people/gwydion	5695	40	1	0	5	81	82	1	21	3
 en/people/gwydre	7012	30	1	0	13	200	74	1	29	22
@@ -6826,8 +6836,8 @@ en/people/huw-morys	6616	26	0	0	4	229	18	1	37	21
 en/people/huw-t-edwards	8778	37	0	0	6	358	19	1	78	22
 en/people/hywel-ab-owain	8017	34	0	0	4	306	29	1	45	33
 en/people/hywel-ap-goronwy	9198	34	1	0	9	402	21	1	53	48
-en/people/hywel-dda	15351	80	2	0	5	582	105	1	75	68
-en/people/hywel-fychan	7433	41	0	0	5	229	96	1	20	32
+en/people/hywel-dda	15465	81	2	0	5	582	106	1	75	68
+en/people/hywel-fychan	7569	42	0	0	5	229	97	1	20	32
 en/people/hywel-sant	4566	16	1	0	1	196	6	1	18	27
 en/people/hywel-y-fwyall	8466	33	6	0	4	500	21	1	76	53
 en/people/hywyn	3445	19	2	0	1	122	11	1	22	10
@@ -6853,7 +6863,7 @@ en/people/ilar	6019	27	3	0	1	226	16	1	33	24
 en/people/illtud	8441	66	1	0	13	61	138	1	9	6
 en/people/ioan-gruffudd	5738	22	0	0	1	326	28	1	40	42
 en/people/iolo-goch	7380	44	0	0	4	221	36	1	32	22
-en/people/iolo-morganwg	11759	80	0	0	4	287	59	1	27	39
+en/people/iolo-morganwg	11980	81	0	0	4	287	60	1	27	39
 en/people/iorwerth-drwyndwn	11328	25	0	0	9	514	17	1	54	66
 en/people/iorwerth-peate	6479	33	0	0	1	286	25	1	37	33
 en/people/isaac-carter	6526	27	0	0	4	249	18	1	37	25
@@ -6914,7 +6924,7 @@ en/people/john-rhys	3644	31	0	0	1	70	25	1	16	4
 en/people/john-thomas-pencerdd-gwalia	6459	23	0	0	3	268	16	1	48	21
 en/people/john-trefor	5947	22	0	0	4	279	14	1	46	27
 en/people/john-viriamu-jones	5245	22	0	0	3	312	16	1	63	21
-en/people/john-williams-ab-ithel	6900	34	2	0	3	332	15	1	60	29
+en/people/john-williams-ab-ithel	7018	35	2	0	3	332	16	1	60	29
 en/people/john-williams-archbishop	7493	30	0	0	4	364	22	1	43	49
 en/people/john-wynn-gwydir	6736	33	5	0	4	258	20	1	53	19
 en/people/johnny-owen	5913	25	0	0	3	441	18	1	63	48
@@ -6947,7 +6957,7 @@ en/people/lewis-edwards	5643	22	0	0	3	252	16	1	44	22
 en/people/lewis-evans-mapmaker	5577	19	0	0	3	203	15	1	34	17
 en/people/lewis-jones-patagonia	8962	34	0	0	3	563	32	1	71	70
 en/people/lewis-jones-rugby	8225	34	5	0	7	786	17	1	111	92
-en/people/lewis-morris	5312	35	0	0	4	119	29	1	17	12
+en/people/lewis-morris	5477	36	0	0	4	119	30	1	17	12
 en/people/lewis-valentine	3486	25	0	0	1	132	18	1	22	13
 en/people/lewsyn-yr-heliwr	4200	28	0	0	3	182	20	1	18	26
 en/people/lewys-glyn-cothi	5998	38	1	0	3	176	37	1	23	20
@@ -7032,7 +7042,7 @@ en/people/math	4788	36	0	0	5	93	73	1	17	7
 en/people/matholwch	5898	37	0	0	5	140	73	1	25	13
 en/people/maurice-turnbull	6658	31	2	0	1	552	17	1	50	87
 en/people/max-boyce	6109	30	1	0	1	330	19	1	43	39
-en/people/meddygon-myddfai	9006	47	0	0	3	276	29	1	35	32
+en/people/meddygon-myddfai	9322	50	0	0	3	276	32	1	35	32
 en/people/medrawd	8135	50	1	0	5	195	89	1	25	23
 en/people/medwy	7167	26	2	0	7	266	8	1	34	31
 en/people/megan-lloyd-george	6768	27	1	0	1	334	21	1	32	49
@@ -7159,7 +7169,7 @@ en/people/rhys-ap-maredudd	8390	30	2	0	7	409	17	1	58	45
 en/people/rhys-ap-tewdwr	11418	51	0	0	5	321	83	1	27	49
 en/people/rhys-ap-thomas	6116	31	0	0	4	233	33	1	37	24
 en/people/rhys-davies	7061	25	0	0	1	418	16	1	47	54
-en/people/rhys-gryg	8904	46	4	0	6	342	65	1	41	43
+en/people/rhys-gryg	9019	47	4	0	6	342	66	1	41	43
 en/people/rhys-gwilym-ap-tudur	9701	31	0	0	11	515	16	1	46	75
 en/people/rhys-prichard	3693	26	1	0	3	134	21	1	17	16
 en/people/richard-amerike	3908	25	0	0	4	160	27	1	18	21
@@ -7251,7 +7261,7 @@ en/people/t-llew-jones	3261	22	0	0	1	116	16	1	19	11
 en/people/t-rowland-hughes	7790	27	0	0	1	386	18	1	41	50
 en/people/talhaearn	7345	33	3	0	3	254	52	1	40	24
 en/people/talhaiarn	5475	25	0	0	3	263	15	1	44	23
-en/people/taliesin	9470	70	1	0	5	136	205	1	7	23
+en/people/taliesin	9589	71	1	0	5	136	206	1	7	23
 en/people/taliesin-ab-iolo	7274	25	0	0	4	269	18	1	46	22
 en/people/tangwn	3379	16	2	0	1	97	10	1	17	8
 en/people/tanni-grey-thompson	4262	23	0	0	1	224	37	1	26	29
@@ -7346,7 +7356,7 @@ en/people/william-morris-anglesey	6222	19	0	0	3	202	15	1	39	15
 en/people/william-owen-pughe	4509	36	1	0	3	70	27	1	12	6
 en/people/william-preece	7066	26	0	0	1	355	26	1	39	49
 en/people/william-price	6884	25	0	0	4	350	18	1	35	50
-en/people/william-salesbury	6490	37	2	0	4	270	36	1	31	35
+en/people/william-salesbury	6578	38	2	0	4	270	37	1	31	35
 en/people/william-wroth	4520	29	1	0	4	155	21	1	19	18
 en/people/wynford-vaughan-thomas	9251	33	0	0	4	406	16	1	78	30
 en/people/ynyr-gwent	6709	33	3	0	1	232	16	1	37	23
@@ -8076,7 +8086,7 @@ en/teachers/britons	3433	27	1	0	0	31	11	1	2	5
 en/teachers/glyndwr	2662	27	1	0	0	0	11	1	0	0
 en/teachers/industrial	2972	27	1	0	0	9	11	1	1	1
 en/teachers/kings	2824	27	1	0	0	0	11	1	0	0
-en/teachers/medieval	3099	27	1	0	0	0	11	1	0	0
+en/teachers/medieval	3232	27	1	0	0	0	11	1	0	0
 en/teachers/modern	2679	27	1	0	0	0	11	1	0	0
 en/teachers/revival	2991	27	1	0	0	0	11	1	0	0
 en/teachers/roman	3276	27	1	0	0	0	11	1	0	0

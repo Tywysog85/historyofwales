@@ -71,6 +71,7 @@ STORIES = [
     ("pontypool-folly", "torfaen"),
     ("point-of-ayr-talacre", "flintshire"),
     ("nine-mile-point-stay-down", "caerphilly"),
+    ("ynyslas-borth-sunken-forest", "ceredigion"),
     ("brinore-tramroad", "powys"),
     ("dylife-lead-village", "powys"),
     ("glyn-valley-tramway", "wrexham"),
