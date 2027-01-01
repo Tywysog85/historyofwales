@@ -11,6 +11,18 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", "New Long Read: The Wales Act 2017", "Erthygl Newydd: Deddf Cymru 2017",
+     "The Act that made the Assembly and the Welsh Government a permanent part of the UK’s constitution, wrote in the body of Welsh law and moved Wales to reserved powers from 1 April 2018.",
+     "Y Ddeddf a wnaeth y Cynulliad a Llywodraeth Cymru’n rhan barhaol o gyfansoddiad y DU, a gydnabu gorff o gyfraith Gymreig ac a symudodd Gymru at fodel cadw pwerau o 1 Ebrill 2018.",
+     "story-wales-act-2017.html"),
+    ("2027-01-01", "The Curriculum for Wales: the Page Has Grown", "Cwricwlwm i Gymru: Mae’r Dudalen wedi Tyfu",
+     "The page on the Curriculum for Wales has grown: from Successful Futures in 2015 and the Pioneer Schools to the Curriculum and Assessment (Wales) Act 2021 and the history of Wales taught in every school.",
+     "Mae’r dudalen ar Gwricwlwm i Gymru wedi tyfu: o Ddyfodol Llwyddiannus yn 2015 a’r Ysgolion Arloesi hyd Ddeddf Cwricwlwm ac Asesu (Cymru) 2021 a hanes Cymru’n cael ei ddysgu ym mhob ysgol.",
+     "event-the-curriculum-for-wales.html"),
+    ("2027-01-01", "Welsh in the Courts, 1942: the Page Has Grown", "Y Gymraeg yn y Llysoedd, 1942: Mae’r Dudalen wedi Tyfu",
+     "The page on the Welsh Courts Act 1942 has grown: the language clause of 1535, the national petition of 1938 to 1941, the Act’s passage in October 1942 and the road to equal validity in 1967.",
+     "Mae’r dudalen ar Ddeddf Llysoedd Cymru 1942 wedi tyfu: cymal iaith 1535, deiseb genedlaethol 1938 i 1941, taith y Ddeddf ym mis Hydref 1942 a’r ffordd at ddilysrwydd cyfartal yn 1967.",
+     "event-welsh-in-the-courts.html"),
     ("2027-01-01", "Haverfordwest Priory", "Priordy Hwlffordd",
      "A new page on Haverfordwest Priory: Robert fitz Richard's house of Augustinian canons by the Cleddau, the armies of Wales at Haverford, and the only medieval monastic garden left in Britain.",
      "Tudalen newydd am Briordy Hwlffordd: tŷ canoniaid Awstinaidd Robert fab Richard ar lan y Cleddau, byddinoedd Cymru yn Hwlffordd, a’r unig ardd fynachaidd ganoloesol sydd ar ôl ym Mhrydain.",
