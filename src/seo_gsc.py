@@ -6559,6 +6559,9 @@ DCDSI = {"person-dafydd-ap-siencyn.html": "Dafydd ap Siencyn, bardd a herwr Carr
 assert all(len(v) <= 65 for v in list(TDSI.values()) + list(TCDSI.values()))
 assert all(len(v) <= 160 for v in list(DDSI.values()) + list(DCDSI.values()))
 T.update(TDSI); TC.update(TCDSI); D.update(DDSI); DC.update(DCDSI)
+# The Battle of Denbigh, 1294 (src/battle_long_denbigh1294.py, 1 January 2027): the Cymraeg title and description
+TC.update({"battle-denbigh-1294.html": "Brwydr Dinbych, 1294: y tenantiaid a drechodd iarll"})
+DC.update({"battle-denbigh-1294.html": "Ar 11 Tachwedd 1294 cyfarfu Cymry Dinbych â’u harglwydd, Iarll Lincoln, ger ei gastell a’i yrru ar ffo. Hanes y frwydr a’i phobl."})
 # Glynneath and Pencoed, new town pages (every-town phase 2, batch t1229b, 29 December 2026; src/town_glynneath.py, src/town_pencoed.py)
 TT1229B = {"town-glynneath.html": "Glynneath (Glyn-nedd): History and Name, Aberpergwm and the Canal",
            "town-pencoed.html": "Pencoed (Pen-coed): History and Name, Salem and Tregroes"}

@@ -92,6 +92,7 @@ cy/brwydrau/cymryd-dial-rhodri	s0233077f s234dc1d4 s240a0e2f s36c04569 s4d18e9b5
 cy/brwydrau/cynfael-castle	s2face15b s3094f243 sc6552067 scdfb935c se614b97b se81941c0 sf6356bfb
 cy/brwydrau/degannwy	s2be3bcf3 s31d02121 s32b552c1 s37bc2d4f s469ce7a7 s5165dc5b s5175638d s649c2147 s66fd5777 s84fc56af sdce7e272
 cy/brwydrau/degannwy-and-diserth-taken	s3c2c3a48 s469ce7a7 s502a43ef s768b0277 s77863af9 s8d061157 s9e6d64b1 sae5055c3 sb7f7e3f0 sce9c6cc8 se63861db se82e981f se8313178 sedc2562c sf373ec0b
+cy/brwydrau/denbigh-1294	p111be172 p7cd35190 p8b732eae s08b06980 s20d67169 s29d38a9b s620e70dd s6369868f s6691b2e8 s6908cebb s7e9994c2 s97dcd01d sab024439 sb1708b37 sc4f4b18a sec73375a sf06ec632 sf28ed69e sfbf83c8b
 cy/brwydrau/denbigh-green	s0982c8b2 s0e1cd490 s182eb6c5 s3b2093c7 s5451f3d5 s54aa53e1 s64129737 s86fcc77d sdce8980d se416b281 sed211192 sfd7edac5
 cy/brwydrau/dettingen	p9cda4a4b s05ac680e s1ca5bcc3 s234dbe88 s4df70df4 s6e5bd169 sa92d5480 sed6f39e1 sf566af1f sf6f2a3db
 cy/brwydrau/dinas-newydd	p2c2190db pec584381 s03d1fc3c s08238aeb s08f00a80 s1d16c4fc s210eec8c s236c89ae s30de4a6d s32832162 s4313c01c s60c27688 s645df1a7 s76e92390 s781eb273 s86c38a10 s951f6f49 sa4d3974d sb65eb645 sc565381f sf2f40d5c sf77b9f19 sfd6be94c
@@ -4009,6 +4010,7 @@ en/battles/cymryd-dial-rhodri	s0233077f s234dc1d4 s240a0e2f s36c04569 s4d18e9b5 
 en/battles/cynfael-castle	s2face15b s3094f243 sc6552067 scdfb935c se614b97b se81941c0 sf6356bfb
 en/battles/degannwy	s2be3bcf3 s31d02121 s32b552c1 s37bc2d4f s469ce7a7 s5165dc5b s5175638d s649c2147 s66fd5777 s84fc56af sdce7e272
 en/battles/degannwy-and-diserth-taken	s3c2c3a48 s469ce7a7 s502a43ef s768b0277 s77863af9 s8d061157 s9e6d64b1 sae5055c3 sb7f7e3f0 sce9c6cc8 se63861db se82e981f se8313178 sedc2562c sf373ec0b
+en/battles/denbigh-1294	p111be172 p7cd35190 p8b732eae s08b06980 s20d67169 s29d38a9b s620e70dd s6369868f s6691b2e8 s6908cebb s7e9994c2 s97dcd01d sab024439 sb1708b37 sc4f4b18a sec73375a sf06ec632 sf28ed69e sfbf83c8b
 en/battles/denbigh-green	s0982c8b2 s0e1cd490 s182eb6c5 s3b2093c7 s5451f3d5 s54aa53e1 s64129737 s86fcc77d sdce8980d se416b281 sed211192 sfd7edac5
 en/battles/dettingen	p9cda4a4b s05ac680e s1ca5bcc3 s234dbe88 s4df70df4 s6e5bd169 sa92d5480 sed6f39e1 sf566af1f sf6f2a3db
 en/battles/dinas-newydd	p2c2190db pec584381 s03d1fc3c s08238aeb s08f00a80 s1d16c4fc s210eec8c s236c89ae s30de4a6d s32832162 s4313c01c s60c27688 s645df1a7 s76e92390 s781eb273 s86c38a10 s951f6f49 sa4d3974d sb65eb645 sc565381f sf2f40d5c sf77b9f19 sfd6be94c

@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", "The Battle of Denbigh, 1294", "Brwydr Dinbych, 1294",
+     "A new page on the Battle of Denbigh: on 11 November 1294 the Earl of Lincoln’s own Welsh tenants beat him in open battle near his half-built castle, with the widow Lleucu, the ale brewed in William Howel’s house and the people of the Vale of Clwyd from the court rolls.",
+     "Tudalen newydd am Frwydr Dinbych: ar 11 Tachwedd 1294 trechodd tenantiaid Cymreig Iarll Lincoln eu harglwydd mewn brwydr agored ger ei gastell hanner-adeiledig, gyda Lleucu’r weddw, y cwrw a fragwyd yn nhŷ William Howel a phobl Dyffryn Clwyd o’r rholiau llys.",
+     "battle-denbigh-1294.html"),
     ("2027-01-01", "New Page: Sioned Harries", "Tudalen Newydd: Sioned Harries", "The number eight from Pennant, near Aberaeron, who won 78 caps and scored 28 tries for Wales, played in four World Cups, captained her country and signed off with a try and a drop goal at Parc y Scarlets.", "Yr wythwr o Bennant, ger Aberaeron, a enillodd 78 o gapiau a sgorio 28 o geisiau i Gymru, a chwaraeodd mewn pedwar Cwpan y Byd, a fu’n gapten ei gwlad ac a ffarweliodd gyda chais a gôl adlam ym Mharc y Scarlets.", "person-sioned-harries.html"),
     ("2027-01-01", "New Page: Martyn Williams", "Tudalen Newydd: Martyn Williams", "The Pontypridd openside who won 100 caps for Wales, scored two tries in Paris on the way to the 2005 Grand Slam, was voted Player of the Championship, scored the try that sealed the 2008 Grand Slam, toured three times with the Lions and became Wales team manager.", "Y blaenasgellwr o Bontypridd a enillodd 100 o gapiau i Gymru, a sgoriodd ddau gais ym Mharis ar y ffordd i Gamp Lawn 2005, a ddewiswyd yn Chwaraewr y Bencampwriaeth, a sgoriodd y cais a seliodd Gamp Lawn 2008, a aeth ar daith dair gwaith gyda’r Llewod ac a ddaeth yn rheolwr tîm Cymru.", "person-martyn-williams-rugby.html"),
     ("2027-01-01", "Three reservoirs: Llyn y Fan Fach, Alwen and Llyn Aled Isaf", "Tair cronfa: Llyn y Fan Fach, Alwen a Llyn Aled Isaf",
