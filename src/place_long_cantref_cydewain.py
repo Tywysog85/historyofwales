@@ -279,7 +279,7 @@ ROWS["cantref-cydewain"] = dict(en="The Cantref of Cydewain", cy="Cantref Cedewa
     lat=52.530, lon=-3.280, era="kings",
     dEn="The cantref of southern Powys between the Rhiw and the Severn: St Beuno at Berriew, the house of Trahaearn and the nunnery of Llanllugan, Llywelyn ap Gruffudd’s castle and borough of Dolforwyn (1273), and Newtown, Llanfair yng Nghedewain, home of Robert Owen.",
     dCy="Cantref de Powys rhwng y Rhiw a Hafren: Sant Beuno yn Aberriw, tŷ Trahaearn a lleiandy Llanllugan, castell a bwrdeistref Llywelyn ap Gruffudd yn Nolforwyn (1273), a’r Drenewydd, Llanfair yng Nghedewain, cartref Robert Owen.",
-    photo=("Castell Dolforwyn - Dolforwyn Castle, Powys, Cymru (Wales) 22.jpg", "Dolforwyn Castle, Llywelyn ap Gruffudd’s challenge to Montgomery, above the Severn in Cydewain", "Castell Dolforwyn, her Llywelyn ap Gruffudd i Drefaldwyn, uwchben Hafren yng Nghedewain", "Llywelyn2000, CC BY-SA 4.0"),
+    photo=("Castell_Dolforwyn_-_Dolforwyn_Castle,_Powys,_Cymru_(Wales)_05.jpg", "Dolforwyn Castle, Llywelyn ap Gruffudd’s challenge to Montgomery, above the Severn in Cydewain", "Castell Dolforwyn, her Llywelyn ap Gruffudd i Drefaldwyn, uwchben Hafren yng Nghedewain", "Llywelyn2000, CC BY-SA 4.0"),
     links=[("cantrefi.html", "The Cantrefi of Wales", "Cantrefi Cymru"),
            ("kings-powys.html", "The Kings of Powys", "Brenhinoedd Powys"),
            ("place-dolforwyn.html", "Dolforwyn Castle", "Castell Dolforwyn"),

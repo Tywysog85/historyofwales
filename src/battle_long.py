@@ -31,6 +31,8 @@ import battle_long_arthur_a as _ar1  # noqa: E402  (Arthur's battles: Glein, Dub
 FILES.append(_ar1)
 import battle_long_arthur_b as _ar2  # noqa: E402  (Arthur's battles: Guinnion, Legion, Tribruit, Agned, 23 Dec 2026)
 FILES.append(_ar2)
+import battle_long_denbigh1294 as _d94  # noqa: E402  (the Battle of Denbigh, 1294, 1 Jan 2027)
+FILES.append(_d94)
 # three-minute write-ups for the battles that had only their short line (Ifan, 18 November 2026: "all pages are meant to
 # be at least a 3 minute read"): battle_long_3min_<a..l>.py, same format
 import importlib as _il  # noqa: E402

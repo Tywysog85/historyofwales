@@ -597,6 +597,8 @@ LONG["crosses-and-holy-well-of-cwm-gwaun"] = _page([
      "-> story-calennig.html | Calennig a’r Hen Galan"),
     ("-> town-fishguard.html | Fishguard",
      "-> town-fishguard.html | Abergwaun"),
+    ("-> place-holy-wells-of-carncwn-llanfyrnach-new-moat-and-st-caradog.html | Holy Wells of Carncwn, Llanfyrnach, New Moat and St Caradog",
+     "-> place-holy-wells-of-carncwn-llanfyrnach-new-moat-and-st-caradog.html | Ffynhonnau Sanctaidd Carncwn, Llanfyrnach, y Mot a Charadog"),
 ])
 
 PLACES = [

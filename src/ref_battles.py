@@ -1467,6 +1467,9 @@ VS.update(_AA.VS)
 import battles_arthur_b as _AB  # Arthur's battles 8-11, 23 Dec 2026 (src/battles_arthur_b.py)
 BATTLES += [B(**_r) for _r in _AB.ROWS]
 VS.update(_AB.VS)
+import battle_long_denbigh1294 as _D94  # the Battle of Denbigh, 11 November 1294 (Medieval Realms list, 1 Jan 2027)
+BATTLES += [B(**_r) for _r in _D94.ROWS]
+VS.update(_D94.VS)
 VS.update(_RAID_VS)
 for _b in BATTLES:  # the Civil War battles point on to the Civil War long read (src/civilwar.py)
     if _b["id"] in ("montgomery1644", "colbymoor", "denbighgreen", "raglan1646", "harlech1647", "stfagans", "pembroke1648", "dalarhir", "redhill1648", "highnam1643"):
