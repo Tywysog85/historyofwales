@@ -171,6 +171,7 @@ LONG["town-newtown"] = dict(rich=True, en=[
     "## Robert Owen",
     "Robert Owen was born in Newtown on 14 May 1771, the son of a saddler. At New Lanark he became the pioneer of factory reform, the father of distributive co-operation and the founder of nursery schools.[[cite:pi-owen-dwb]]",
     "-> story-ice-storm-1940.html | The ice storm of 1940",
+    "-> story-george-latham-newtown.html | George Latham of Newtown, the trainer who played at forty-one",
 ], cy=[
     "Llanfair-yng-Nghedewain oedd enw arall y Drenewydd. Yma y ganed Robert Owen, ac oddi yma yr anfonodd Pryce Pryce-Jones y catalogau a’i gwnaeth yn un o arloeswyr archebu drwy’r post y byd.[[cite:g02-hpn-newtown,pi-owen-dwb,g02-bbc-ppj-2020]]",
     "|| Tref farchnad | ers 1279[[cite:g02-bbc-legacies-wool]]",
@@ -187,6 +188,7 @@ LONG["town-newtown"] = dict(rich=True, en=[
     "## Robert Owen",
     "Ganed Robert Owen yn y Drenewydd ar 14 Mai 1771, yn fab i gyfrwywr. Yn New Lanark daeth yn arloeswr diwygio’r ffatrïoedd, yn dad cydweithrediad dosbarthol ac yn sylfaenydd ysgolion meithrin.[[cite:pi-owen-dwb]]",
     "-> story-ice-storm-1940.html | Storm iâ 1940",
+    "-> story-george-latham-newtown.html | George Latham o’r Drenewydd, yr hyfforddwr a chwaraeodd yn 41",
 ])
 LONG["town-llandrindod-wells"] = dict(rich=True, en=[
     "Llandrindod grew in a short time from wild common land into a spa town of hotels and new streets, and in 2017 the Church in Wales chose its archbishop here.[[cite:g02-powys-llandrindod,g02-bbc-archbishop2017]]",
@@ -317,6 +319,7 @@ LONG["town-hay-on-wye"] = dict(rich=True, en=[
     "In 1962, the year the railway station closed, Richard Booth bought the old fire station in Church Street for £700, and in 1969 the empty Plaza Cinema. So began the change of a small market town into the largest trading centre for second-hand and out-of-print books in the world. In 1977, in an April Fools’ publicity stunt, Booth declared Hay an independent kingdom of books with himself as its king, and in 2004 he was made an MBE for his services to tourism.[[cite:g02-bbnpa-hay,g02-brecon-booth]]",
     "## The festival",
     "Norman Florence, Rhoda Lewis and their son Peter began the Hay Festival. The first festival was held in 1988, and the twenty-fifth in 2012.[[cite:g02-bbnpa-hay]]",
+    "-> story-kilvert-diary-clyro.html | Kilvert’s Diary and the people of Clyro",
 ], cy=[
     "Tref farchnad ar y Gwy ar union ymyl Cymru yw’r Gelli Gandryll, a chyda rhyw ddeg ar hugain o siopau llyfrau daeth yn gyfystyr â llyfrau ail-law.[[cite:g02-bbnpa-hay]]",
     "|| Y castell carreg cyntaf | diwedd y 12fed ganrif[[cite:g02-cpat-midwye]]",
@@ -330,6 +333,7 @@ LONG["town-hay-on-wye"] = dict(rich=True, en=[
     "Yn 1962, y flwyddyn y caeodd yr orsaf reilffordd, prynodd Richard Booth yr hen orsaf dân yn Stryd yr Eglwys am £700, ac yn 1969 Sinema’r Plaza wag. Felly y dechreuodd tref farchnad fach droi’n ganolfan fasnach fwyaf y byd i lyfrau ail-law a llyfrau allan o brint. Yn 1977, mewn stynt cyhoeddusrwydd Ffŵl Ebrill, cyhoeddodd Booth y Gelli yn deyrnas lyfrau annibynnol gydag ef ei hun yn frenin, ac yn 2004 fe’i gwnaed yn MBE am ei wasanaeth i dwristiaeth.[[cite:g02-bbnpa-hay,g02-brecon-booth]]",
     "## Yr ŵyl",
     "Norman Florence, Rhoda Lewis a’u mab Peter a ddechreuodd Ŵyl y Gelli. Cynhaliwyd yr ŵyl gyntaf yn 1988, a’r bumed ar hugain yn 2012.[[cite:g02-bbnpa-hay]]",
+    "-> story-kilvert-diary-clyro.html | Dyddiadur Kilvert a phobl Cleirwy",
 ])
 LONG["town-crickhowell"] = dict(rich=True, en=[
     "Crickhowell, Crucywel, lies below Crug Hywel, ‘Hywel’s fort’, the flat-topped hill crowned by an Iron Age hillfort that looms above the town and the Usk.[[cite:g02-cadw-prehistoric]]",
@@ -605,6 +609,7 @@ LONG["town-rhayader"] = dict(rich=True, en=[
     "## Rhayader today",
     "Rhayader is still the market town of the upper Wye, the place where the farmers of the hills come to buy and sell, and the starting point for the thousands who visit the lakes and dams of the Elan valley. Its clock tower stands at the crossroads where Lewis saw the market house, its four streets still run to the four points of the compass, and above the river the rock-cut ditch of the Lord Rhys’s castle still marks the place where the town began, more than eight hundred years ago.[[cite:t10t3-lewis-rhayader,g02-coflein-rhayadercastle]]",
     "-> story-rhayader-coldest-night-1940.html | The coldest night ever recorded in Wales",
+    "-> story-kilvert-diary-clyro.html | Kilvert’s Diary and the people of Clyro",
 ], cy=[
     "Saif Rhaeadr Gwy uwchben rhaeadr afon Gwy wrth borth Cwm Elan. Mae ei hanes yn dechrau gyda chastell yr Arglwydd Rhys.[[cite:g02-gerald-rhayader,g02-coflein-rhayadercastle,g02-brut-rhayader,g02-powys-elan]]",
     "|| Castell yr Arglwydd Rhys | 1177[[cite:g02-brut-rhayader,g02-coflein-rhayadercastle]]",
@@ -649,6 +654,7 @@ LONG["town-rhayader"] = dict(rich=True, en=[
     "## Rhaeadr heddiw",
     "Rhaeadr yw tref farchnad blaenau Gwy o hyd, y lle y daw ffermwyr y bryniau i brynu a gwerthu, a’r man cychwyn i’r miloedd sy’n ymweld â llynnoedd ac argaeau Cwm Elan. Saif tŵr ei chloc ar y groesffordd lle gwelodd Lewis neuadd y farchnad, mae ei phedair stryd yn dal i redeg i bedwar pwynt y cwmpawd, ac uwchlaw’r afon mae ffos graig castell yr Arglwydd Rhys yn dal i nodi’r fan lle dechreuodd y dref, fwy nag wyth can mlynedd yn ôl.[[cite:t10t3-lewis-rhayader,g02-coflein-rhayadercastle]]",
     "-> story-rhayader-coldest-night-1940.html | Y noson oeraf a gofnodwyd yng Nghymru",
+    "-> story-kilvert-diary-clyro.html | Dyddiadur Kilvert a phobl Cleirwy",
 ])
 LONG["town-llanfyllin"] = dict(rich=True, en=[
     "Llanfyllin, named after the seventh-century St Myllin, is a market town of Maldwyn on the River Cain, and at Dolwar Fach, in the parish of Llanfihangel-yng-Ngwynfa, was born the hymn-writer Ann Griffiths.[[cite:g02-coflein-llanfyllin,pv-anng-dwb]]",
@@ -982,6 +988,7 @@ LONG["town-tregaron"] = dict(rich=True, en=[
     "Tregaron is a truly Welsh town: more than 60% of its people can speak Welsh, and the National Eisteddfod came here in 2022.[[cite:g02-discover-tregaron]]",
     "-> story-benbow-phillips-brazil.html | Nova Cambria, the Welsh in Brazil",
     "-> story-operation-julie.html | Operation Julie, the police watch of 1976–77",
+    "-> story-joseph-jenkins-welsh-swagman.html | Joseph Jenkins, the Welsh Swagman",
 ], cy=[
     "Bu Tregaron, ‘tref Sant Caron’, yn fan casglu i borthmyn Cymru, yn gartref i Twm Siôn Cati ac yn fan geni Henry Richard, gŵr yr heddwch.[[cite:g02-discover-tregaron,pt-twm-dwb,pi-hrich-dwb]]",
     "|| Siarter marchnad | 1292[[cite:g02-discover-tregaron]]",
@@ -1001,6 +1008,7 @@ LONG["town-tregaron"] = dict(rich=True, en=[
     "Mae Tregaron yn dref wirioneddol Gymreig: gall dros 60% o’i phobl siarad Cymraeg, a daeth yr Eisteddfod Genedlaethol yma yn 2022.[[cite:g02-discover-tregaron]]",
     "-> story-benbow-phillips-brazil.html | Nova Cambria, Cymry Brasil",
     "-> story-operation-julie.html | Operation Julie, gwylio cudd 1976–77",
+    "-> story-joseph-jenkins-welsh-swagman.html | Joseph Jenkins, y Swagman o Gymro",
 ])
 LONG["town-llandysul"] = dict(rich=True, en=[
     "Llandysul stands on a beautiful reach of the Teifi, where, as Samuel Lewis wrote in 1833, bold and richly wooded heights close round the vale in scenery of great beauty and grandeur.[[cite:g02-chs-llandysul]]",
@@ -1124,6 +1132,8 @@ LONG["town-st-davids"] = dict(rich=True, en=[
     "## The city",
     "The charters that would have proved St Davids a city had long been lost, but in July 1994 it was announced that the Queen would make it a city for its venerable Christian traditions, and on 1 June 1995 she presented the Letters Patent at a service in the cathedral, where they are now kept in the Treasury.[[cite:g02-stdavids-city]]",
     "-> story-william-the-conqueror-and-wales.html | William the Conqueror and Wales",
+    "-> story-nimrod-wreck-st-davids-head-1860.html | The wreck of the Nimrod, 1860",
+    "-> story-flag-of-st-david.html | The flag of St David",
 ], cy=[
     "Tyddewi, tŷ Dewi, yw dinas leiaf Prydain, a dyfodd o amgylch mynachlog Dewi ei hun.[[cite:g02-visitwales-stdavids,g02-cadw-stdavidscathedral]]",
     "|| Pererindodau | dwy i Dyddewi gyfwerth ag un i Rufain, trwy ddyfarniad y Pab Calixtus II[[cite:sa-dewi-dwb,g02-cadw-stdavidspalace]]",
@@ -1140,6 +1150,8 @@ LONG["town-st-davids"] = dict(rich=True, en=[
     "## Y ddinas",
     "Roedd y siarteri a fyddai wedi profi mai dinas oedd Tyddewi wedi’u colli ers tro, ond ym mis Gorffennaf 1994 cyhoeddwyd y byddai’r Frenhines yn ei gwneud yn ddinas oherwydd ei thraddodiadau Cristnogol hybarch, ac ar 1 Mehefin 1995 cyflwynodd y Llythyrau Patent mewn gwasanaeth yn yr eglwys gadeiriol, lle cedwir hwy bellach yn y Drysorfa.[[cite:g02-stdavids-city]]",
     "-> story-william-the-conqueror-and-wales.html | Gwilym Goncwerwr a Chymru",
+    "-> story-nimrod-wreck-st-davids-head-1860.html | Llongddrylliad y Nimrod, 1860",
+    "-> story-flag-of-st-david.html | Baner Dewi Sant",
 ])
 LONG["town-pembroke"] = dict(rich=True, en=[
     "Pembroke, Penfro, grew up along its ridge beside the great castle on its rock above the river, where in 1457 Henry Tudor was born.[[cite:g03-cadw-pembroke-castle,lp-penfro-coflein,pt-harri-dwb]]",
@@ -1936,6 +1948,7 @@ LONG["town-laugharne"] = dict(rich=True, en=[
     "Dylan Thomas came to live in Laugharne in May 1938. From May 1949 until his death in 1953 he lived with Caitlin and their three children at the Boathouse above the shore, writing in a shed on the cliff edge looking over the Taf estuary, where he wrote ‘Over Sir John’s Hill’.[[cite:pm-dyth-dwb,g03-cadw-boathouse,g03-bbc-dylan-shed]]",
     "## The castle summerhouse",
     "Dylan Thomas wrote Portrait of the Artist as a Young Dog, his greatest prose work, in the summerhouse of Laugharne Castle, the castle ‘brown as owls’ that he loved.[[cite:g03-cadw-laugharne-castle,pm-dyth-dwb]]",
+    "-> story-parry-thomas-babs-pendine.html | Parry Thomas and Babs at Pendine",
 ], cy=[
     "Mae Talacharn, ar aber afon Taf, yn cadw tyrau ei chastell canoloesol, a hi oedd cartref olaf Dylan Thomas.[[cite:g03-cadw-laugharne-castle,g03-cadw-boathouse]]",
     "|| Harri II yn cyfarfod â’r Arglwydd Rhys yma | 1172[[cite:g03-brut-laugharne]]",
@@ -1951,6 +1964,7 @@ LONG["town-laugharne"] = dict(rich=True, en=[
     "Daeth Dylan Thomas i fyw i Dalacharn ym mis Mai 1938. O fis Mai 1949 hyd ei farw yn 1953 bu’n byw gyda Caitlin a’u tri phlentyn yn y Boathouse uwchben y traeth, gan ysgrifennu mewn sied ar ymyl y clogwyn yn edrych dros aber afon Taf, lle ysgrifennodd ‘Over Sir John’s Hill’.[[cite:pm-dyth-dwb,g03-cadw-boathouse,g03-bbc-dylan-shed]]",
     "## Heulfa’r castell",
     "Ysgrifennodd Dylan Thomas Portrait of the Artist as a Young Dog, ei waith rhyddiaith mwyaf, yn heulfa Castell Talacharn, y castell ‘brown as owls’ a garai.[[cite:g03-cadw-laugharne-castle,pm-dyth-dwb]]",
+    "-> story-parry-thomas-babs-pendine.html | Parry Thomas a Babs ym Mhentywyn",
 ])
 LONG["town-whitland"] = dict(rich=True, en=[
     "Whitland, Hendy-gwyn ar Daf, ‘the old white house on the Taf’, is where the laws of King Hywel Dda are held to have been set down, at the Tŷ Gwyn on the Taf.[[cite:k3-hywel-dwb,lp-hendygwyn-coflein]]",

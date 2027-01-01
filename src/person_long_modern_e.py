@@ -686,6 +686,7 @@ LONG["emlyn-williams"] = dict(
         "He told the story of his early life in two books, George in 1961 and Emlyn in 1974. His friends included Richard Burton, Noël Coward, John Gielgud and Sybil Thorndike.[[cite:pm-emwi-nlw]]",
         "## Honours",
         "In 1962 he was made a CBE. Emlyn Williams died at his home in London on 25 September 1987, aged eighty-one.[[cite:pm-emwi-nlw,g54-nyt-emwi-obit,g54-nypl-emwi]]",
+    "-> story-doris-hare-bargoed.html | Doris Hare of Bargoed",
     ],
     cy=[
         "Daeth Emlyn Williams, y bachgen o Sir y Fflint a siaradai Gymraeg yn unig pan ddechreuodd yn yr ysgol, yn ddramodydd ac actor disglair ar lwyfannau Llundain, Broadway a’r sinema. Bu ei ddrama The Corn Is Green, hanes bachgen o Gymro a’r athrawes a agorodd y byd iddo, yn llwyddiant hirhoedlog ar Broadway ac fe’i ffilmiwyd gyda Bette Davis, ac Emlyn Williams a roddodd i Richard Burton ei ffilm gyntaf.[[cite:pm-emwi-nlw,g54-latimes-emwi,g54-nyt-corn]]",
@@ -717,6 +718,7 @@ LONG["emlyn-williams"] = dict(
         "Adroddodd hanes ei fywyd cynnar mewn dau lyfr, George yn 1961 ac Emlyn yn 1974. Ymhlith ei gyfeillion roedd Richard Burton, Noël Coward, John Gielgud a Sybil Thorndike.[[cite:pm-emwi-nlw]]",
         "## Anrhydeddau",
         "Yn 1962 fe’i gwnaed yn CBE. Bu farw Emlyn Williams yn ei gartref yn Llundain ar 25 Medi 1987, yn wyth deg un oed.[[cite:pm-emwi-nlw,g54-nyt-emwi-obit,g54-nypl-emwi]]",
+    "-> story-doris-hare-bargoed.html | Doris Hare o Fargod",
     ],
     refs=[ENCYC],
 )
