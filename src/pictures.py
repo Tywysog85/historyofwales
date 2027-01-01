@@ -251,7 +251,7 @@ PAGE = {
     "kings-rheged.html": "g:trea-book-taliesin",
     "kings-gododdin.html": "g:trea-book-aneirin",
     "kings-ystrad-clud.html": "c:Castle from pier, Dumbarton, Scotland-LCCN2001705975.jpg",
-    "kings-elfed.html": "g:land-tryfan",
+    "kings-elfed.html": "g:trea-book-taliesin",
     "kings-efrog.html": "g:anci-tomen-y-mur",
     "saints.html": "g:holy-st-govans",
     "saints-dyfed.html": "g:place-stdavids",
@@ -429,6 +429,7 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Coedwig betraidd Borth ger Aberystwyth - The Borth petrified, submerged forest 01.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "Stumps of the sunken forest at low tide on the beach at Borth, with the village beyond", "Bonion y goedwig foddedig ar drai ar draeth y Borth, a’r pentref y tu hwnt"),
     "Brinore Tramroad - geograph.org.uk - 7209674.jpg": ("Derek Harper", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The trackbed of the Brinore Tramroad near Talybont-on-Usk, the horse railway of 1814–15 from Trefil to the canal, now a track through the woods of Bannau Brycheiniog", "Gwely Tramffordd Brinore ger Tal-y-bont ar Wysg, rheilffordd geffylau 1814–15 o Drefil i’r gamlas, sydd bellach yn llwybr drwy goed Bannau Brycheiniog"),
     "Dylife from Penycrocbren - geograph.org.uk - 2470720.jpg": ("David Purchase", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Dylife and its old lead workings, seen from Penycrocbren, the hill of the Roman fortlet and the gibbet", "Dylife a’i hen weithfeydd plwm, o Benycrocbren, bryn y gaer Rufeinig fach a’r grocbren"),
     "GVT waiting room at Pontfadog - geograph.org.uk - 1307484.jpg": ("Richard Green", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The Glyn Valley Tramway waiting room of 1893 at Pontfadog, restored by the Glyn Valley Tramway Group", "Ystafell aros Tramffordd Dyffryn Glyn o 1893 ym Mhontfadog, wedi’i hadfer gan y Glyn Valley Tramway Group"),
@@ -2220,3 +2221,19 @@ EXTRA.update({
 })
 PAGE["place-usk-priory.html"] = "c:Usk Priory Church, from the Castle.jpg"
 PAGE["place-monmouth-priory.html"] = "c:Geoffrey of Monmouth, Historia regum Britanniae, dedication.jpg@50% 30%"
+
+# Abbeys night 8 (1 Jan 2027): Haverfordwest, Llangennith, Carmarthen priories and the friaries
+EXTRA.update({
+    "Haverford West castle, (with the Priory) Pembrokeshire Octr 1 1824.jpeg": ("William Woolnoth, after Henry Gastineau (National Library of Wales)", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+        "Haverfordwest from the Cleddau in 1824: the ruined priory on the left, the town climbing the hill and the castle keep above the river", "Hwlffordd o’r Cleddau yn 1824: y priordy adfeiliedig ar y chwith, y dref yn dringo’r bryn a gorthwr y castell uwchben yr afon"),
+    "St Cenydd's Church, Llangennith - geograph.org.uk - 7407463.jpg": ("Eirian Evans", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "St Cenydd's church at Llangennith, the largest church in Gower", "Eglwys Sant Cenydd yn Llangynydd, yr eglwys fwyaf yng Ngŵyr"),
+    "Black Book of Carmarthen (f.29.v).jpg": ("Unknown medieval scribe", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+        "A page of the Black Book of Carmarthen, written at the priory of St John in the thirteenth century", "Tudalen o Lyfr Du Caerfyrddin, a ysgrifennwyd ym mhriordy Sant Ioan yn y drydedd ganrif ar ddeg"),
+    "The Sarcophagus of Siwan - geograph.org.uk - 915206.jpg": ("Eric Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "The stone coffin of Siwan, brought from the friary at Llanfaes, now in the porch of Beaumaris church", "Arch garreg Siwan, a ddaeth o frodordy Llan-faes, sydd heddiw yng nghyntedd eglwys Biwmares"),
+})
+PAGE["place-haverfordwest-priory.html"] = "c:Haverford West castle, (with the Priory) Pembrokeshire Octr 1 1824.jpeg"
+PAGE["place-llangennith-priory.html"] = "c:St Cenydd's Church, Llangennith - geograph.org.uk - 7407463.jpg"
+PAGE["place-carmarthen-priory.html"] = "c:Black Book of Carmarthen (f.29.v).jpg"
+PAGE["place-friaries-of-wales.html"] = "c:The Sarcophagus of Siwan - geograph.org.uk - 915206.jpg"

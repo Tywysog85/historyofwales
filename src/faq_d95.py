@@ -58,9 +58,9 @@ FAQ = {
     ],
     "story-brittany.html": [
         ("Why is Brittany called Llydaw?",
-         "In Cymraeg it has always been Llydaw; the French call it Bretagne and its own people Breizh. In every one of those languages the name means one thing: the land of the Britons. Before that the peninsula was Armorica, ‘the land by the sea’, the same mor that is môr in Cymraeg.",
+         "In Cymraeg it has always been Llydaw; the French call it Bretagne and its own people Breizh. Bretagne and Breizh both mean one thing: the land of the Britons. Before that the peninsula was Armorica, ‘the land by the sea’, the same mor that is môr in Cymraeg.",
          "Pam y gelwir Llydaw yn Llydaw?",
-         "Yn y Gymraeg Llydaw fu ei henw erioed; Bretagne yw hi i’r Ffrancwyr a Breizh i’w phobl ei hun. Ym mhob un o’r ieithoedd hynny mae’r enw’n golygu un peth: gwlad y Brythoniaid. Cyn hynny Armorica oedd y penrhyn, ‘y wlad wrth y môr’, gyda’r un gair mor sy’n fôr yn y Gymraeg."),
+         "Yn y Gymraeg Llydaw fu ei henw erioed; Bretagne yw hi i’r Ffrancwyr a Breizh i’w phobl ei hun. Mae Bretagne a Breizh ill dau’n golygu un peth: gwlad y Brythoniaid. Cyn hynny Armorica oedd y penrhyn, ‘y wlad wrth y môr’, gyda’r un gair mor sy’n fôr yn y Gymraeg."),
         ("Who was Cynan Meiriadog?",
          "Welsh tradition names him as the leader of Macsen Wledig’s men who stayed across the sea. He was the brother of Elen Luyddog, Macsen’s empress from Caernarfon. In Breton tradition he is Konan Meriadeg, the first king of Brittany, and a stone coffin in the cathedral of Saint-Pol-de-Léon is still shown as his.",
          "Pwy oedd Cynan Meiriadog?",

@@ -48,6 +48,9 @@ PLACES = [
  ("lluest-wen", "Lluest-wen Reservoir", "Cronfa Lluest-wen", "industrial", 51.7035, -3.5210, "1890s", "arches", "", "An earth dam of the 1890s at the head of the Rhondda Fach above Maerdy, whose near failure in 1969–1970 led to emergency works across the valley and the checking of every old dam in Wales.", "Argae pridd o’r 1890au ym mhen y Rhondda Fach uwchben Maerdy, y bu bron iddo dorri yn 1969–1970, gan arwain at waith brys ar draws y cwm ac archwilio pob hen argae yng Nghymru."),
  ("llanishen-lisvane", "Llanishen and Lisvane Reservoirs", "Cronfeydd Llanisien a Llys-faen", "industrial", 51.5261, -3.1743, "1886", "arches", "", "Two reservoirs in north Cardiff: Lisvane, built by the town’s first water company in the 1860s, and Llanishen, built by the Corporation in 1884–1886 at the end of the Taf Fawr pipeline, saved by a long local campaign and reopened in 2023.", "Dwy gronfa yng ngogledd Caerdydd: Llys-faen, a godwyd gan gwmni dŵr cyntaf y dref yn y 1860au, a Llanisien, a godwyd gan y Gorfforaeth yn 1884–1886 ym mhen pibell Taf Fawr, a achubwyd gan ymgyrch leol hir ac a ailagorwyd yn 2023."),
  ("eglwys-nunydd", "Eglwys Nunydd Reservoir", "Cronfa Ddŵr Eglwys Nunydd", "modern", 51.5510, -3.7370, "1963", "arches", "", "A shallow lake walled in on the Margam marshes in 1963 by the Steel Company of Wales to cool the steel of the Abbey Works, on the old grange of Margam Abbey.", "Llyn bas a godwyd ar gorsydd Margam yn 1963 gan Gwmni Dur Cymru i oeri dur Gwaith yr Abaty, ar hen faenor Abaty Margam."),
+ ("llyn-y-fan-fach-reservoir", "Llyn y Fan Fach Reservoir", "Cronfa Llyn y Fan Fach", "modern", 51.8836, -3.7401, "1920", "arches", "", "A concrete dam built from 1914 by Llanelli Rural District Council on the lake of the Lady of Llyn y Fan Fach, raising it ten feet to send water 25 miles to Llannon; much of it was built by conscientious objectors, and it was listed Grade II in 2022.", "Argae concrit a godwyd o 1914 gan Gyngor Dosbarth Gwledig Llanelli ar lyn Morwyn Llyn y Fan Fach, gan ei godi ddeg troedfedd i anfon dŵr 25 milltir i Lan-non; gwrthwynebwyr cydwybodol a gododd lawer ohono, ac fe’i rhestrwyd yn Radd II yn 2022."),
+ ("alwen-reservoir", "Alwen Reservoir", "Cronfa Alwen", "modern", 53.0636, -3.5599, "1916", "arches", "", "The curved concrete dam with twelve arches and an Italianate tower, begun on Mynydd Hiraethog in 1911 for Birkenhead; it now serves north-east Wales.", "Yr argae concrit crwm â deuddeg bwa a thŵr Eidalaidd, a ddechreuwyd ar Fynydd Hiraethog yn 1911 i Benbedw; mae’n gwasanaethu gogledd-ddwyrain Cymru heddiw."),
+ ("aled-isaf-reservoir", "Llyn Aled Isaf Reservoir", "Cronfa Llyn Aled Isaf", "modern", 53.1268, -3.6262, "1938", "arches", "", "A tall curving concrete dam of 1938 on Mynydd Hiraethog above Llansannan, built with Llyn Aled for Rhyl and Prestatyn and now regulating the river Aled.", "Argae concrit uchel crwm o 1938 ar Fynydd Hiraethog uwchben Llansannan, a godwyd gyda Llyn Aled i’r Rhyl a Phrestatyn ac sydd bellach yn rheoleiddio afon Aled."),
 ]
 
 _DRV = ("story-drowned-valleys.html", "Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn",
@@ -105,6 +108,12 @@ LINKS = {
                        ("place-cardiff-bay-barrage.html", "Cardiff Bay Barrage", "Morglawdd Bae Caerdydd"), ("story-cholera-in-wales.html", "Cholera in Wales", "Y Colera yng Nghymru")],
  "eglwys-nunydd": [_HUB, ("town-port-talbot.html", "Port Talbot", "Port Talbot"), ("town-margam.html", "Margam", "Margam"),
                    ("place-margam.html", "Margam", "Margam"), ("event-the-abbey-works.html", "The Abbey Works", "Gwaith yr Abaty")],
+ "llyn-y-fan-fach-reservoir": [_HUB, ("legend-llynyfan.html", "The Lady of Llyn y Fan Fach", "Morwyn Llyn y Fan Fach"), ("town-myddfai.html", "Myddfai", "Myddfai"),
+                               ("town-llanelli.html", "Llanelli", "Llanelli"), ("place-usk-reservoir.html", "Usk Reservoir", "Cronfa Wysg")],
+ "alwen-reservoir": [_HUB, ("place-brenig.html", "Llyn Brenig", "Llyn Brenig"), ("town-denbigh.html", "Denbigh", "Dinbych"),
+                     ("place-vyrnwy.html", "Lake Vyrnwy", "Llyn Efyrnwy"), ("town-corwen.html", "Corwen", "Corwen")],
+ "aled-isaf-reservoir": [_HUB, ("person-tudur-aled.html", "Tudur Aled", "Tudur Aled"), ("town-rhyl.html", "Rhyl", "Y Rhyl"),
+                         ("town-denbigh.html", "Denbigh", "Dinbych"), ("place-brenig.html", "Llyn Brenig", "Llyn Brenig")],
 }
 PEOPLE = {"brianne": ["twm-sion-cati", "henry-richard"]}
 
@@ -155,6 +164,15 @@ FIGS = {
  "eglwys-nunydd": ("Eglwys Nunydd Reservoir - geograph.org.uk - 5346218.jpg", "Alan Hughes", *_SA2,
                    "Eglwys Nunydd Reservoir on the Margam marshes",
                    "Cronfa Ddŵr Eglwys Nunydd ar gorsydd Margam", 2592, 1627),
+ "llyn-y-fan-fach-reservoir": ("Llyn y Fan Fach Dam - geograph.org.uk - 8079907.jpg", "Thomas Roberts", *_SA2,
+                               "The dam at Llyn y Fan Fach below the Carmarthen Fans",
+                               "Yr argae yn Llyn y Fan Fach o dan Fannau Sir Gâr", 4000, 3000),
+ "alwen-reservoir": ("Alwen Reservoir Dam (12456959123).jpg", "Jonny Williams", *_BY2,
+                     "The arched concrete dam of the Alwen Reservoir on Mynydd Hiraethog",
+                     "Argae concrit bwaog Cronfa Alwen ar Fynydd Hiraethog", 3976, 3007),
+ "aled-isaf-reservoir": ("Aled Isaf dam - geograph.org.uk - 156065.jpg", "Dot Potter", *_SA2,
+                         "The Aled Isaf dam on Mynydd Hiraethog above Llansannan",
+                         "Argae Aled Isaf ar Fynydd Hiraethog uwchben Llansannan", 640, 480),
  "lliw-reservoirs": ("The embankment of Lower Lliw reservoir (geograph 3005144).jpg", "john bristow", *_SA2,
                      "The embankment of the Lower Lliw reservoir above Felindre",
                      "Arglawdd cronfa Lliw Isaf uwchben Felindre", 1785, 1151),
