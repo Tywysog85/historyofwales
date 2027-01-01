@@ -201,6 +201,10 @@ def grow(short):
         LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_wd27u.FIGS)
     import woven_v31b as _wv31b  # T. E. Lawrence: Jesus College founder and Merthyr Mawr pictures in the text (night run v31)
     LONG["t-e-lawrence"]["figs"] = dict(LONG["t-e-lawrence"].get("figs") or {}, **_wv31b.FIGS)
+    import woven_v33i as _wv33i  # Morgan John Rhys: Pontypool and Merion pictures in the text (night run v33)
+    LONG["morgan-john-rhys"]["figs"] = dict(LONG["morgan-john-rhys"].get("figs") or {}, **_wv33i.FIGS)
+    import woven_v33j as _wv33j  # Tommy Cooper: Caerphilly Castle from the air in the text (night run v33)
+    LONG["tommy-cooper"]["figs"] = dict(LONG["tommy-cooper"].get("figs") or {}, **_wv33j.FIGS)
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people

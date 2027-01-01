@@ -109,6 +109,9 @@ LONG["The McKinley tariff"]["figs"] = dict(LONG["The McKinley tariff"].get("figs
 import woven_v32b as _wv32b  # noqa: E402  Cadwaladr, Annals, Red Book, Alleluia pictures in the text (night run v32)
 for _t, _ids in _wv32b.FIGS_BY_PAGE.items():
     LONG[_t]["figs"] = dict(LONG[_t].get("figs") or {}, **{k: _wv32b.FIGS[k] for k in _ids})
+import woven_v33g as _wv33g  # noqa: E402  Barti Ddu: Strumble Head picture in the text (night run v33)
+for _t, _ids in _wv33g.FIGS_BY_PAGE.items():
+    LONG[_t]["figs"] = dict(LONG[_t].get("figs") or {}, **{k: _wv33g.FIGS[k] for k in _ids})
 
 
 def check(events):
