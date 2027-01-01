@@ -922,6 +922,7 @@ cy/erthyglau/claddedigaeth-cerbyd	p21b7cee3 p5af21014 p7c36ae26 p9554824c p95699
 cy/erthyglau/clawdd-llywarch-hen	p2633233b p403b7b28 p845fd462 p96986363 pbec65ccf pf2e0ed07 s112e8559 s1c607ee5 s38cded18 s7d8b5b40 s92bda923 s97124e70 sa37d34bc se6651a8e se9887cc0 sec62a7ab
 cy/erthyglau/clegyr-boia	p289b8ab3 p3b6a7357 pdf2c6e59 pe24cfea8 s2a4d14de s2f04e75a s3bfa00d7 s4cf0e0dd sabed861a sf35f8a24
 cy/erthyglau/cloddiau-bryn-ceri	p6f242ce7 p8207d448 p860842e9 pd4b78961 s1f0ede25 s33e61abf s3a31cc17 s44bae010 s4a4f7208 s4ec2a883 s70260cb5 s745a559e s8277635b s85f72d0e s9e115757 sac391ddb saf7031b8 sc34d76fa se02bcc68 sf699568e sf8841018
+cy/erthyglau/clwb-criced-crucywel	s0307ac53 s16413fa5 s6405934b s701b7516 s754158ce s914b22e8 sa4042f54 sc961c8cb scb283ca6 sd32a779a sdc76a69c se04bf6c8 se4e21a06 se81db20f
 cy/erthyglau/clychau-r-saint	p5a61cd29 p995ec7be pa33333e5 pf0e66bcb s023d904f s1460742b s1749b102 s221eacd2 s2ffc25e0 s3726d7a7 s3c98838c s46280b91 s50e7fd10 s6adddccb s6b3185a4 s6bcb1fae s6d14e965 s70e32371 s7956b74a sad241a6c sb2594b8b sb59d22f3 sbaf8a1f1 scf5928ca se576d6c5 se79ce75d se7e2cac4 sf1fe8366 sf6289d1c
 cy/erthyglau/coal	s08837a72 s0ee29ea7 s1be9fd89 s1f302e23 s21786a2e s22ef7979 s24c22e87 s3cc38f4c s45f9b723 s4a1370fe s4c51a98a s50700bd6 s6472886c s70783b35 s7b93b887 s8a159ad3 s8d402295 s93325aad s960a369a s9df05de0 s9f5128e9 sa42ffbf5 sa45d3074 sa9c77f0a sab627b44 safdf4533 sb80076a0 sb8760d4a sba5f653c sbc85c38f sbdfd8b18 sce7e28b0 sd207088a sdfe17985 se8082181 sf1e2c12e sf3f489f0 sfa68e315
 cy/erthyglau/coelbren	p9d07cd85 pd8b44199 pfcf1b863 s23f731da s3ba2b2f8 s42f9b722 s5670bb39 s625f5c50 s6466003b s67fcdb76 s7a862a40 s7ba6f739 s7f7329ba s87c7ac6b sa6af3b13 sbfb430b2 sc32b4c06 sd33f86de se846566e sf3d6b297
@@ -936,6 +937,7 @@ cy/erthyglau/corris-ac-aberllefenni	p79367217 p7f02e415 s065649c2 s0ce57239 s18d
 cy/erthyglau/creiriau-beirdd-cymru	p1e3d6b93 p4238728a p6552d5bc p9288b651 p95087ee0 s0c3997d9 sb4460688 sbb3dabca sbdc7cb3e sc6f05a25 scd0d1ae3 sf48d2428
 cy/erthyglau/croes-naid	s3306a2e5 s34776053 s3de195fc s49e81d12 s4ec0f7f0 s50ff4b31 s6f84d0ef s77df6da8 s909ca82f s91dec0b5 saa165f5f sae86ab0a sf23b73af
 cy/erthyglau/croniclydd-cwm-hir	p20a4c376 p79429d87 p8cf3b294 s005d437f s33af91bd s34b11994 s44014552 s5a4480f1 s614a6541 s6254c740 s6ddc2441 s73e7a081 s9392951d seae463e8 sf5c1d03d
+cy/erthyglau/crucywel-yn-y-cyfrifiad-1851-1901	p51a06a07 s10fce1a4 s34353874 s37f1a9e6 s4de10486 s56c09ab8 s57964178 s69b34cc7 s8d658d9a scf99c549 sd282f7a1 se93ad94f
 cy/erthyglau/crug-merddyn-gwyn	p19666b6c p787ca65e pf42b8769 s1b1156b8 s27619285 s27da1e4a s3e014e5b s51140c9b s5da1ba52 s5ded46c8 s6ed8983b s70541c99 s73b0520e s85266bd6 sac29a74d sc80f6446 se2c2afa8 sf423e180
 cy/erthyglau/curo-ffiniau-tretwr-a-chrucywel	s2fb6dcb4 s31d1b03c s86d68d00 s8b8cea74 s8ccdf832 s95cdbb9d sadb85ddc
 cy/erthyglau/cwmorthin-pentref-coll-y-chwarel	s133388b8 s17c5e852 s25f22b36 s2e7cd501 s3342b5e0 s454a8561 s4c6b564e s5513d605 s56c12deb s74f730e5 s7ab03923 s92ba3bd4 s9e6c075d s9f4d05ed s9f6471b2 sa506c622 sad5edd99 sb4cb0120 sb8182cd7 sb8cf2a9d sd13fbc61 sde5bc39e se3c48439 sf94cebe5
@@ -1001,6 +1003,7 @@ cy/erthyglau/ffatri-rwber-bryn-mawr	s20b0ded8 s23f591a0 s3f2fa179 s80c8b8f7 s969
 cy/erthyglau/ffeiriau-cyflogi	p27d1b198 p92bfbf33 pcd53e315 pdad18d5e s12c2fe7e s3de4463a s45a24d60 s49df3017 s696f4c12 s6f38e83f s9c9373a7 sccdbbc88 scd962e6d
 cy/erthyglau/fferm-rufeinig-cwmbrwyn	p6b8c5bb8 p864cc122 p9554824c pccdc5535 s2f79b8b7 s33aae362 s4b08ad2b s715af58a s840f70c2 s8eca29ae s96617e40 sbd13177d scd9df1f7 sd266fc9a
 cy/erthyglau/ffermwyr-afon-taf	p24353ee9 p2e6fda59 p50e09afe pea00fc20 pf70302fb s01ae7b17 s25ae8ea4 s65b1f548 s779883f6 s7b8433d9 s7f32c3aa sa8e2d87e scb20d742 sd1c49f9d sdaec3b71 sf1fc03ee
+cy/erthyglau/ffermydd-a-chartrefi-r-mynyddoedd-duon-1840-1983	p51a06a07 pa5373d4e pcf3c714e s020819d4 s1c95ea9b s27d671d9 s2c3e9d1d s36a54d20 s37a2578f s410f1d05 s721ed5c2 s7a2e1cfd s857f1473 s90005134 sa271a339 sc02e14a6 sf626454f
 cy/erthyglau/ffermydd-bannau-brycheiniog	p1bdccd6d padd153f8 s06011131 s236f2c44 s271d0804 s2981158c s2b9dc071 s5bbd7f94 s7495246d sa0de2fa9 sb66b63d3 sbfbd7cc3 sed481237
 cy/erthyglau/fferreg	p2259c93b p9699753e s0503e25a s52aa2ea0 s54c9481a s5acd192d s60be4347 s60f6c375 s77af8211 sb8edfe01 sc0f509d1 sc45ca9aa sdb9166f7 se16270a5 se8bf7ff7 sed05204a sf8198fda
 cy/erthyglau/ffoli-pont-y-pwl	s0476e07c s0baccace s1d98872c s2567e759 s379495d8 s5b555482 s73c99d2e sa44abab2 sb2998c20 sbbe1dce6 sf4c61b3c sfec72e7e
@@ -1264,6 +1267,7 @@ cy/erthyglau/teyrnas-y-copr	p132a0cb9 p39133846 p3c35e230 p3d98539b p7c101f04 p8
 cy/erthyglau/teyrnas-y-mor-ladron-carawn	p797b79aa pd8b44199 s2b773e7a s47e11e01 s7a326ebd sc9dc416c sce161846 sfb647e8e
 cy/erthyglau/thirteen-treasures	p20d0d08f p307db84d p4816d8a5 p66055dc6 p6808c881 p7bd9f617 p9601b3f7 p96ec07d5 p9d07cd85 pb0b8b59e pd131e797 pef0775d7 pf706254e pfe7754c5 s008c1225 s0679a8bb s0dc63d6e s0f78cfae s106b0fc4 s1b99f809 s2efde711 s3719cfda s37fc3f65 s4cab6301 s4ec0f7f0 s64b38a5f s6edf653b s7b0797a7 s7c30aa34 s80907a6a s823a104e s8596448a s898702d8 s8df45924 s9c18ab7c s9d72a11c s9e611289 sa80cd1ac sa9f3c7c7 sc1ef1d3c sc35ca711 sd3efa74e sd59fd680 se128dd09 sf3425b76 sf354ffd7 sf63d4879
 cy/erthyglau/tlotai-cymru	p102545a2 p5b36cda6 pa83196e8 s020d1191 s0341e203 s25cc0976 s75899310 s9b0d4663 sd23bea54 sf16437ac sf27977ad sfa5a3120
+cy/erthyglau/tloty-undeb-brycheiniog	p7a5e124a s026769b7 s153abd9e s1b23185f s25533f31 s356f97cd s3ce0e45a s50e81b2e s8f49081a s9b1b8a06 sa3921969 sd2f06ebb sffd86877
 cy/erthyglau/tolkien-a-r-gymraeg	p534ae836 p66055dc6 s15dbfc2c s23d50027 s281f8331 s3cea3217 s4653a956 s4a57909c s55ed2a72 s59f6ed0d s6014c442 s6f844371 s7a2046df s8bdb244b s9cb66860 sa3774fae sbd91fb55 sbdb3b17c sc36941f2 sc49fc700 sebb74fad sed930db3 see3ee3d0 sf2ec142b sf516c4f1 sfacecb98
 cy/erthyglau/tramffordd-brinore	s05ed4781 s062e0c6c s08f059b5 s0eb84dab s2404d9e5 s2959ced7 s3d0fda99 s3edea195 s4b9e31e9 s584f9859 s589adafd s5c999057 s70fa316c s72c3dce0 s77be2fd4 s7972961e s7c5a5541 s81a2faeb sa3b2b1fa sab3de1dc sb0e42a23 sb206827a sb62e3ec0 sc1c439c5 sd77d2fcf
 cy/erthyglau/tramffordd-dyffryn-glyn	s08ddce89 s2bc752c1 s36982eb4 s72c1e0ff s8dc99ad0 s9700c3ff sa015f913 sac2b496e safcef0d8 sbb8b19a7 sd3d4a451 sde918500
@@ -1343,6 +1347,7 @@ cy/erthyglau/yr-enwau-cymraeg-adref	p8a3f85a7 p9699753e pad24ab05 pb98a7e1c pd64
 cy/erthyglau/yr-odyseia-yn-yr-iwerydd	p167f8d5c p6808c881 pf41dd291 s1cd4e6c5 s22da9a4b s45d4091c s47f3b5a7 s54c44512 s5f145875 s6189a3bf s6a698ed1 s89973c49 scc6defb3 sd4f8b600 sd8807b98 se98a7589
 cy/erthyglau/yr-oes-aur	p057ae525 p2259c93b p95087ee0 p9c9762a1 pd8b44199 pe91daa82 pec584381 s01f77588 s0363a7fa s07a00fff s1461b465 s151db7f5 s153f55da s17669e5d s1ec07a07 s2196ecd6 s24fd49ef s255abf73 s29929097 s2db51229 s39b31c4d s3ff99e01 s41b35e35 s422c7985 s436a6cac s4b7ef32c s4ea7987c s53d7a76d s545f3a08 s5a4308d6 s5dbf0bef s6396b212 s678766e4 s6c19814d s736a3694 s77ffccd1 s7ba6f739 s80d31524 s8e2c813e s8e4b65f7 s90c3588d s95925439 sa2aaf3c7 sa78a790b sa7b0b1d2 saac4ccab sb81bcdfb sc005bedd scdf8d7d7 sd376f116 sd8800642 sdb821381 sdbef099c se130151b se37b102b se45c9127 seee3a1ed
 cy/erthyglau/yr-ymryson-am-yr-orsedd-wedi-arthur	p09d0b4e1 p572fd628 p7c01806d p8d74394a pd8b44199 s0a20f1b1 s4f7bf3ce s518f5e79 s5e7d18b9 s6307eed0 sc02d5248 sc784b615 scd068872 se8e39cf7 sfce94b3d
+cy/erthyglau/ysgol-frytanaidd-talgarth	p29bbb172 pe62285a1 s0b556b60 s188e3749 s2b15e87a s346aada2 s372a67f0 s6217da0e s78c1658f s8ff3a14c s915c51a0 s94b56c71 sb3111756 sdf5e6923
 cy/lleoedd/aber-castle-mound	pe63c4ff7 s0e0dbedd s0f0d2816 s1edc2735 s2905b3ce s747b2155 s7d074e68 s8958c6b1 s8b862ea0 s8e934b18 s9e582ff8 sa03e3de5 sb2b5d3ed sc211d9d4 sc5581d66 sc6811a63 sd78cd2dc se4f8ef46 se76d5904
 cy/lleoedd/aberconwy-abbey	s06d5c3d9 s0727c073 s0be05835 s0c61f79e s22c079a6 s26f9108e s2e5b4bf4 s3e2f21bf s4288ebc8 s42ae74b1 s5450b66d s634c98f7 s75727ecd s85f85a2d s9816a2c1 s98630de5 s9f519808 sa66e7e5f sb7980cd6 sc0db03ee scf33a093 sdbb3e618 se0fbf534 se1147880 sea5a4795 see93c233
 cy/lleoedd/aberconwy-house	pd3f13eb3 s041ea4cc s05d9fdf4 s1af8a939 s1c43f0e1 s26a58420 s2892f024 s297b8a2b s2de65aad s2fbdf508 s372c2511 s3b2093c7 s3e2f21bf s40b0a324 s42ae74b1 s4fe0ee54 s65a867df s6a147acf s6c5ec5c7 s85db91df sa2b7d21c sab30a38e safa429cd sb0809b5a sb7980cd6 sdd4b47a6 se08209db se0fbf534 se7b6e6ac see942f71 sf76023d1 sfb711353 sfc379843
@@ -4806,6 +4811,7 @@ en/long-reads/benbow-phillips-brazil	p47561a06 p5d5c778d p9b39563b s07777002 s0c
 en/long-reads/berwyn-mountain-1974	pa1775c08 pb92be9eb pea315840 s011b4977 s1fc3f39a s23689c93 s3bded863 s4ca4f09a s53f5f188 s6dca819a sa491b6a1 sc9149946 sccc14040 sdfa93e3e sf7b09378
 en/long-reads/bill-cooper-after-the-flood	s03b0e365 s59669fff sc4ff322c sd8d999d9 sdfec0ec4 sf474fa75
 en/long-reads/black-friars-of-cardiff	p5388239c pa12d40ac pdd04f436 s06704eb2 s1cd73af0 s46f145cd s55295c75 s6a7d1d7a s7005d484 s846f7147 s8a951531 s9f3d57b1 sb0c1deba sc79dccb9 sd24bec46 sd6341356 sdb8852e8 seab4968a seea6a141 sef4b9427 sf1f35145
+en/long-reads/black-mountains-homes-1840-1983	p51a06a07 pa5373d4e pcf3c714e s020819d4 s1c95ea9b s27d671d9 s2c3e9d1d s36a54d20 s37a2578f s410f1d05 s721ed5c2 s7a2e1cfd s857f1473 s90005134 sa271a339 sc02e14a6 sf626454f
 en/long-reads/black-ox-bank	p53f551ee p58b0f59a p7093faa1 paa9f4edb pacc65183 s016a1b60 s030d74c6 s1c351552 s1d235898 s1ea67123 s21ca1a14 s24afe6c2 s38105f00 s38b917d5 s3acf3cb5 s3b07f924 s43b31716 s5c030eb9 s6540e987 s7920d9c4 s85572f70 s872d4ead s8870a891 s8f06e41f s9313b2f0 s941d163c sa7d648d9 sb623e69e sbc6ca25f sbf7dee77 sc4be1002 scaf0f300 sd476459a sdb055bd3 seafb662d sf3bd50ba sfa471691 sfcef2d30 sfd325d64 sfda45f78
 en/long-reads/bladud	p26088cba p347606bd s403f8b7f s6794688b s78f14636 s7bae40d7 s87214e34 sb502292d sde34bdea se4aa5c54
 en/long-reads/bleddyn-ap-maenarch	p1403dd1c p251a5e05 p65649782 pea74816d s12f3fc98 s388999ef s97e8d0b8 sc173a028
@@ -4816,6 +4822,7 @@ en/long-reads/boyd-dawkins-cave-hunter	p27a597ff p3bc1e5ab p406dd7d5 s0403787f s
 en/long-reads/bran	s300cc933 s5f101d9f sd0e944c1
 en/long-reads/brecknock-abergavenny-canal	p7a5e124a pbbda3de6 s01b2e198 s05ed4781 s1245f21a s1ee4b2b7 s2b1c61ea s3fbd3ea4 s550a0701 s99fcb8c3 sbff1f9b4 sc1c439c5 secd5f547
 en/long-reads/brecknock-agricultural-society	p1d56da8b p754c3dfc pdad18d5e pdc41d641 pf34d0142 s271d0804 s37eb2916 s4ae1674c s4d9d049a sb94e15aa se8be40ca
+en/long-reads/brecknock-union-workhouse	p7a5e124a s026769b7 s153abd9e s1b23185f s25533f31 s356f97cd s3ce0e45a s50e81b2e s8f49081a s9b1b8a06 sa3921969 sd2f06ebb sffd86877
 en/long-reads/brecon-forest-tramroad	s02b8c80e s172f7125 s343f0407 s5cd5c162 s69613654 s7b5b6e55 s85af5418 s8c294843 saa83b69e sb5bcb22f sb8f34305 sc2c6577c scc000881 scce5bd8d se1412b3e sf1a78567
 en/long-reads/brecon-priory-monasteries	p79429d87 p7a5e124a pcf3c714e s312f48d5 s32fc7f98 s362722b2 s3d67aae5 s425ea864 s4521b874 s4fbb1274 s566e0a5e s5cb6ac6c s6e203928 s77531233 s80946ef3 sa2419113 sa49ecee0 sa59a427a sa5df7e7a sae3c1e28 sb44d9af3 sbd71560f sbe3a6893 se65668a3 sf2ad7adb sf3f6a587 sf9442c2d sfee19538
 en/long-reads/brecon-priory-woollen-mill	p53f551ee p7a5e124a s3b3b8df0 s3e7d68ce s5db27337 sb510654b sfb12d418
@@ -4873,6 +4880,8 @@ en/long-reads/corris-aberllefenni	p79367217 p7f02e415 s065649c2 s0ce57239 s18d97
 en/long-reads/corris-railway	p0c72b398 p79367217 p7b74cb13 s16b34b0b s2f8d4a00 s3d431357 s94500fcc sa722df7e sda46bc7a
 en/long-reads/cosmeston-lost-village	s0b6a3178 s0d44d6cc s2bc3accb s4796a81d s4980ae5d s5a8a0c28 s5ff75c1f s6d2a8356 s6e93e92f s71f900e8 s779c7c04 s81e0df7c sa06e5043 sa31ee299 saa03ead4 sad69f0ad sc719c7bf scca2e404 sd86bd297 sd9078d11
 en/long-reads/cottages	p8e9d2421 pa21809da pb1fb70c3 pbc8f9a14 pc8644118 s00674a95 s39f49b59 s45ac0e32 s48b056fe s66660b2b s69698a5e s722f6887 sb351c1f4 sb506e830 sb7caeab9 sd9dc578d sdcf275ce se173d025 se5ba7dc7 secd45f23
+en/long-reads/crickhowell-census-1851-1901	p51a06a07 s10fce1a4 s34353874 s37f1a9e6 s4de10486 s56c09ab8 s57964178 s69b34cc7 s8d658d9a scf99c549 sd282f7a1 se93ad94f
+en/long-reads/crickhowell-cricket-club	s0307ac53 s16413fa5 s6405934b s701b7516 s754158ce s914b22e8 sa4042f54 sc961c8cb scb283ca6 sd32a779a sdc76a69c se04bf6c8 se4e21a06 se81db20f
 en/long-reads/croes-naid	s3306a2e5 s34776053 s3de195fc s49e81d12 s4ec0f7f0 s50ff4b31 s6f84d0ef s77df6da8 s909ca82f s91dec0b5 saa165f5f sae86ab0a sf23b73af
 en/long-reads/cromwell-welsh-roots	p1775a0d0 p1aeba9e3 p1e196511 p38403134 pbf729bff pdb16a905 s10ad0583 s3ee101b2 s423c4735 s51e9caa3 s55cbe563 s70bb6512 s7c719036 s876b3bf7 sb4783d83
 en/long-reads/crwth-and-pibgorn	p0bb34ad5 p1bdccd6d p25a500f3 p295ef22d p9d07cd85 pb035bd61 s0a2ac4be s1f73f446 s31546b86 s502cefc5 s548269d6 s6512ea84 s7bedf4fc s80e2e8cf sabf09341 sd0a5b4a9 se5559a1f
@@ -5210,6 +5219,7 @@ en/long-reads/struggle-for-the-throne-after-arthur	p09d0b4e1 p572fd628 p7c01806d
 en/long-reads/sun-stones	p06c04f72 p13a87ac5 p19b1b5d2 p65287f22 p6c90e63c p6f318478 p807de806 pa98b03c9 pb2414178 pb29a3e88 pba0e5a34 pf42b8769 s0512ff2f s0ab69d3e s14fb4e1e s2c713a46 s33f61d33 s45c8dd5e s4efb06a9 s5061b3ab s6bdd8e93 s6e382c18 s70ad8af6 s72d3b8b1 s78b4d0ff s859ca5c0 s87c7ac6b s9532bc9a s97f6782c s9c14c663 s9e507877 sa019b4aa sa3dfe80b sb00a3754 sb05cfa87 sbffc32c0 sc32b4c06 sca04a7b6 scb7f6a03 sd4895fcf sd5d2836d sdd33dc58 sdf7f4fcd sfca02ea4
 en/long-reads/sutton-hoo-british-king	s0e8f0cc0 s0f22f5dd s221e1e06 s2f42eb40 s32e81895 s36023191 s48164d33 s720d56a4 s725e4c59 s7484c52d s75011dd5 s89075ae5 s9b416369 sab36d5f4 sc20bf212 scefcb31b sd8f01bae sdbf6fae8 sdf0fa7e2 sef9075a8 sf1fe5931 sf8d2377a sfdb0b5c7 sffd7e2ab
 en/long-reads/swansea-copper-1850	p17df76c7 p9287e372 s265a9624 s2a119b4b s6ffd5e45 s77eaf2fc s78469409 s821d1021 s897a5207 sdd9a7ba3 sf23f6455 sf52aebef
+en/long-reads/talgarth-british-school	p29bbb172 pe62285a1 s0b556b60 s188e3749 s2b15e87a s346aada2 s372a67f0 s6217da0e s78c1658f s8ff3a14c s915c51a0 s94b56c71 sb3111756 sdf5e6923
 en/long-reads/ted-lewis-machynlleth-baseball	p27d1b198 pbc420cda s1ba4d731 s1bef5c5c s5e714fe7 s6495b5bd s87ef89d6 s9bb634b7 sb9c1c485 scd962e6d sd46127a0
 en/long-reads/temples-laid-out-by-the-stars	p0bb34ad5 p555bb04f p572fd628 s1edb9058 s21686131 s678b44d9 s7477caa5 sa3d5bb53 scd6883f8 sdaac427a sff5376f1
 en/long-reads/terraces	p5b67f8e9 p66919e1b pa83196e8 pcd742506 pd53b8f19 s20a6bc5c s23e0c955 s48871308 s75e9c25e s7ec437fc saf3fc63d sf10cbc56 sf7c9f3e6 sfd650e96

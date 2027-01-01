@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Two writers in one worktree** (1 Jan 2027): on a night with 5 book pages, give each writer its own file names and In Brief/FAQ suffix (`_bki01`, `_bki01b`) and tell each which files are the other's; one build covers both. Start each checker as soon as its writer reports.
 - **Laws of Hywel and medieval Welsh medicine sources** (1 Jan 2027): archive.org `ancientlawsinsti0001vari` is Aneurin Owen's 1841 Ancient Laws (all three codes, the page numbers Pughe cites); Diana Luft, Medieval Welsh Medical Texts (2020) is open access at iiif.wellcomecollection.org/file/b32277842_0001.pdf. Check OCR Welsh against the scan page images.
 - **31 Dec, build** (full text archive lines 4084–4088): a place whose text lives only in `src/factplaces.py` can now be woven (`place_long.WOVEN_WHOLE`, keeping every old fact and cite); several event pages share one woven file through `FIGS_BY_PAGE` and a loop in `src/event_long.py`; monuments hub groups in `src/monumentshub.py`; a picture used only by `src/thennow.py` is not in `src/photo_files.json`, so check there first.
 - **31 Dec, searched-not-clicked pages:** rework, not growth: answer in the first lines, a quick-facts table with an "as of" date, FAQs worded as the searches, one new title in `src/seo_gsc.py`, then leave it to measure. Sources: Gwydir Family, Evans's Wales and the Wars of the Roses, Powys Fadog and snooker.org's Score Centre; web.archive.org and Springer need the PC browser.
