@@ -38,7 +38,7 @@ cy/brwydrau/arfderydd	s0531a497 s2efde711 s30b4a17d s3719cfda s4046ede8 s6d80851
 cy/brwydrau/argoed-llwyfain	s059e3bd0 sc1aa777b sd68f960f sde4f88a9 secac6ed8
 cy/brwydrau/bannguolou	s09f66e56 s11d817f8 s27eb6bd6 s42f5bdb6 s44b7e6c3 s7ee0b375 s800c57cc s8a577306 s8d1f0aa1 s90a04ba4 s9ecfbc90 sc222c970 see50ac16 sfc5ef9e4
 cy/brwydrau/blenheim	s035be4d0 s4e60fdce s74b315d4 s8db41534 sa4f3c465
-cy/brwydrau/bosworth	s0b4f9518 s14031a5d s2bea24b2 s2fb9cb4a s442b2e38 s44fd682e s7881ee3e saaf54a8b sc4402b07 sde7dcee7 sf50594b5
+cy/brwydrau/bosworth	p8a927c0b pbf729bff s0b4f9518 s14031a5d s2bea24b2 s2fb9cb4a s442b2e38 s44fd682e s7881ee3e saaf54a8b sc4402b07 sde7dcee7 sf50594b5
 cy/brwydrau/boulogne	s66356c72 s9733c2f3 s9a4caf14 sb50b8e7c sc6ba351e sf4c1d158
 cy/brwydrau/bron-yr-erw	s50f901d0 s6083edfd s6f587d27 s922c2547 sa4fc150e sabf8a57d sb6064ed9 scb8bc481 sea533a8f
 cy/brwydrau/brunanburh	s1890b90f s4313c01c s63b3b137 s809d25d2 s831832d8 s9818d843 sc024ba0b se214e9ce se6c2a8ef
@@ -119,7 +119,7 @@ cy/brwydrau/frontinus-and-the-silures	p797b79aa s14372f96 s218f2d17 s3e244f4d s4
 cy/brwydrau/gaza-and-jerusalem	s07e5bbfc s2a00badf s2e2a2c1a s5b05899a s6d4f5f60 s810404e8 s8f7b2fba s96de0952 sada05cae sbb80f46d sd73c0ae6 se0fa5b78 sf5cdb2f8
 cy/brwydrau/gelli-carnant	s0f1c73e8 s1ea7a640 s4793dc61 s57160fc6 s5c960e79 s77ca1717 s972ca8b8 sa94ce331 sb80d8fa2 sb82bbcba sdb55c400
 cy/brwydrau/gerald-of-windsors-raid	s103bf674 s11f6c18b s6a91ddd8 s7364a211 s77ca1717 s7dbf329a s9127deb4 sb4407fbc sbce99f21 sbffec509 sd0c22ba2 se4797c01 se927e7c5 seb9f4efc sf8904b31
-cy/brwydrau/gheluvelt	s22eb4b7e s9c798bf8 sabfb7452 sb0eef5c7 sdb287372
+cy/brwydrau/gheluvelt	p6627b677 s22eb4b7e s233b2f4c s9c798bf8 sabfb7452 sb0eef5c7 sd1f05fb0 sdb287372
 cy/brwydrau/glasbury	s58242c77 s7ab6dbc9 s86a4d9ff s920019b1 s9bae1e96 s9dbd7416 sbe6e5fb1 sc4ba5b82
 cy/brwydrau/glywysing-laid-waste	p2fd41c3c pd8b44199 s0233077f s0a3f4e30 s2d031c57 s4d49147e s521070a2 s68134263 s6becfe33 s709a020f s7ee069a8 s85c2ec69 s9785a214 sa5b291d2 sa5bfc40a sb3174120 sb849caab sc2361013 sce4ac283 sf1667235 sfeab6fd2
 cy/brwydrau/gothfriths-raid-on-mon	s0202e17f s19de5296 s1fcb9579 s65fd6b0f s69a5d8bf s76e1b183 saba2da76 sae24a769 sb97124fe sc3ed19fb
@@ -245,7 +245,7 @@ cy/brwydrau/suvla-bay-gallipoli	s20537540 s6101e617 sd413eebb
 cy/brwydrau/tenby-taken-by-night	s0dfaaf63 s12410858 s13484d7f s1e6a9238 s322a0cab s4abad678 s4e61baca s5e3dbecf s86b88494 s94429b03 s9f13e864 sa59cb611 sa903bb8e saa300200 sbeeda071 sd8ece176 sea40d150 sf5b7f351 sf89f8076
 cy/brwydrau/the-alma	s00ddafc4 s0f3cca16 s4d072af4
 cy/brwydrau/the-arrow-at-henry-i	s2a84b885 s7c835dd0 sd5a660d9 sd7caae66 se0bab371
-cy/brwydrau/the-attack-on-ynys-mon	s16859749 s2c713a46 s3a5f2180 s3cfa97de s4112a9c9 s413d49b6 s448d23ec s52155c93 s6ab36f21 s72d3b8b1 s78d72771 s7c193058 sa7918cb8
+cy/brwydrau/the-attack-on-ynys-mon	p1e124f6c p4abb0da1 peba13518 s071f0808 s16859749 s2c713a46 s36c1bf18 s3a5f2180 s3cfa97de s4112a9c9 s413d49b6 s448d23ec s52155c93 s6ab36f21 s72d3b8b1 s78d72771 s7c193058 sa7918cb8 sc82144d1 sf43dc9e4
 cy/brwydrau/the-banks-of-the-rhymni	s116986b5 s4168186f s4e4c8a98 s5c960e79 s6ec34159 s6f587d27 s909c9782 sb9104d32 sdc6f72ee sef38e86e
 cy/brwydrau/the-city-of-the-legion	pd26b1b8b s245dd414 s51877ee3 s52ee849b s5a1d56c5 s6884a51f sc3b7ead2 sd0729fdc sd0e0f7bf sd5176950 se04bc63b sfeb50d2a
 cy/brwydrau/the-fall-of-cadwgan-ab-owain	s024d2deb s306ca424 s8dfe66a5 s9c9a9528 s9cf64fd4
@@ -350,7 +350,7 @@ cy/digwyddiadau/a-world-record	p6c09843a s04029020 s0a6178b8 s123c2f0e s1e1522b6
 cy/digwyddiadau/aberfan	p3c473ba9 p47ace8c5 s0dd45c0e s19add8fc s1b007499 s27481880 s27bd03be s2d94e075 s2f68ffdd s4567d85a s4c1621e4 s4c51a98a s519a9179 s560d2011 s5752a313 s5a0815b1 s5b45d7b5 s6c2d7b34 s6c4182df s6f554bc7 s73e79fb3 s7619ba34 s7d6dd3a9 s875cc383 s87ea1f89 s8a4edd15 sa29af462 sbc85c38f sbea3baab sbf2f7a0d scabea53c scee72ed4 scf360d79 sd0713bb7 sd0860641 sdfcb01aa sdfe17985 sf3f489f0 sf558a70d sf5eb292f sf9b76528
 cy/digwyddiadau/aberfans-money-returned	pa494cfcd pf43135ee s0541f2ee s0c531891 s0f358377 s19add8fc s2921369e s3380ae54 s3e4b2040 s409eaf9a s4168c931 s4567d85a s47b5c017 s4c51a98a s52389286 s64dd9148 s66aaceed s7fe7e0ed s83052723 s875cc383 s97a1c49e s9e7ad8da sb75d1aa1 sdfe17985 se2a0dbbb
 cy/digwyddiadau/agricola-completes-the-conquest	p845575dc pb7b1d36f s04ceb0d0 s396a1ab7 s4112a9c9 s413d49b6 s52155c93 s6dc334d2 s998188cb sbcf1fbb4 sc064a223 sc5824537
-cy/digwyddiadau/an-act-for-the-bible-in-welsh	p1830d46b s06577ea8 s585948a7 s62c3488e s7d3817a0 sa6a30623 sa6e115ab sa8c42e4e sab1a4ad4 sebf09646 sf1be4463
+cy/digwyddiadau/an-act-for-the-bible-in-welsh	p1830d46b p231a1eec pd8369ed8 s06577ea8 s585948a7 s5dd72b91 s62c3488e s7d3817a0 sa6a30623 sa6e115ab sa8c42e4e sab1a4ad4 sebf09646 sf1be4463
 cy/digwyddiadau/an-english-prince-of-wales	p555bb04f p9cda4a4b s046e9dad s0fedcefa s1d13d248 s259241ec s26919338 s2e157061 s3bee30ec s549bd0d5 s573f3261 s5751dea6 s604f3d62 s7ddac1ad s7de5c59b s883e4854 s93a71c04 sa75ba0ad sac82fc23 sada4bc00 saff8079e sbedf13b6 sc8460d25 sd557e02d se8b62d3a sf4bf9498 sfff4e45b
 cy/digwyddiadau/another-grand-slam	p68d609d0 s03b8322e s06021271 s0e1bf62a s24d189cd s403dc482 s470821c7 s475504b6 s47cb21f3 s4c4bd15b s54052e21 s59fb6371 s72e613b3 s73d2f71c sa705c2ba scfc47af1 sdc647104 se1407ad1 sebe48358
 cy/digwyddiadau/armes-prydein	s12a1ba40 s12b5675f s1f38951e s20bc9d0c s24fd49ef s4a6b1d7d s50077082 s5287134a s5c011f86 s6546149c s68b7c663 sc993072d scd38dd15 scf003488 sd032c8fa sdb2187c0 sde7b2fe7 sed81e6d2 sef81303e sf7044161
@@ -359,7 +359,7 @@ cy/digwyddiadau/asser-writes-alfreds-life	p0260de89 s0233077f s0d33a884 s151db7f
 cy/digwyddiadau/back-at-the-world-cup	pf6f40535 s0948fa0b s15917328 s2dddba20 s36128c49 s39837e50 s4313a7f9 s46f40c80 s4fa57a8e s57c50876 s5ee1a152 s64faebc6 s794b1a5e s7b83408d s80796575 s8427ab8e s8be15bc1 s9781c641 sa1b0058a sa9fd4b45 saef69744 sb51d2138 sb91265f2 sc8ab7f05 sc9607848 scc5dbea2 scd2e5475 scfe3fbaf sd31f4fcf sdde6d071 se698150b se7a55b2e se9648431 sf5758298
 cy/digwyddiadau/barclodiad-y-gawres	p6c90e63c s046ece46 s0dbb2412 s22913c62 s2616ca58 s3727cb12 s434f33a7 s5061b3ab s6bdd8e93 s6cb00cbe s85671c0c s87b0221a sa61cacdb sb05cfa87
 cy/digwyddiadau/barry-docks-open	p7218d81f pac64eb16 pc1aa8d0c s09b8e0ba s0c4f68a2 s1adb71dc s1d80d99e s26c97e94 s3e459ae1 s5b2598e8 s757a1e43 s7bdeadaa s829978aa s93bdbea8 sa462fc1e sabe90be2 sadfcd8c0 sd2debbb5 se33c2572 se6081d19 se6708977 se8082181 seef2cf73
-cy/digwyddiadau/barti-ddu	pea28ddaa s0615cab5 s1898a1df s57646a73 s7ba37486 s9ce1ef56
+cy/digwyddiadau/barti-ddu	pb8bc8d99 pea28ddaa s0615cab5 s1898a1df s57646a73 s7ba37486 s9ce1ef56
 cy/digwyddiadau/battle-of-bryn-glas	p3a01041c s1602ff1e s165a823a s2348ef42 s3ceeae1e s4e17e406 s788c66dd s865e35dc s8bd52e20 s909fa6b3 s99d2ccf0 sa1ca1a5a sdb80aaef sed14f20b sf9fd94ce sfdc3601b
 cy/digwyddiadau/battle-of-chester	p99f90c00 pd3157fe4 s02cfa32e s115d8316 s122a8a9d s1e15fa93 s2eb27e4b s3486d834 s34abd9c5 s5d5da3e7 s669f213c s705d0760 s91d23808 sd1f3dcb2 sd376f116 se37b102b seda06af3 sfb4c2284
 cy/digwyddiadau/battle-of-mynydd-carn	p057ae525 p1b89e570 s1a202838 s25ad4a9a s2b71e03a s44e697bd s5c686fce s5c960e79 s69006a83 s6f587d27 s7c3f68e4 s8e03b761 sa05c711a sa0e69a13 sa4fc150e sd18bbd76 se63cfc47 sf1f9da2e sf33b02e5 sff27ce0b
@@ -670,7 +670,7 @@ cy/digwyddiadau/the-great-revival	p244779d5 p7c5e4384 pa5bde6d5 s10364421 s17421
 cy/digwyddiadau/the-guns-fall-silent	p8b8ebf43 pc8dd60c1 s0d190df6 s1602ae19 s233b2f4c s5b9cfef4 s5c39a8bf sa9bd7388 sf502c69e
 cy/digwyddiadau/the-henges-of-llandygai	peba13518 s1803145d s433bd3dc s47a9aad0 s501b92e0 s75b9ec61 s76c9991a sb4bf7323 sc66ae01b se56a80f0 sebb69154 sf104dbdb sf8f051ae
 cy/digwyddiadau/the-hillfort-tribes	p3a42c8f2 pf86069af s0f042a1f s13c2fbfa s1530d2c8 s1da41802 s4512a6b8 s69bbdfa6 s88c805e9 s8a70439c s8d7db857 sa06f75d4 safa8023f sb28c126e sbcf1fbb4 scd9df1f7 sce073bea sd27ee461 sd87dca7e sdbab4512 sdfb89343 se43c1abb se8c56881 sf8f2359d
-cy/digwyddiadau/the-history-of-the-britons	s06f11e4b s1b7124cd s27ec629e s59c8f64b s76761e62 s880fae40 sa8a11960 sb864c296 scdf8d7d7 sd368981e sea7a24a3 sf68a5982
+cy/digwyddiadau/the-history-of-the-britons	p4238728a p47ee6935 s06f11e4b s097684b3 s1b7124cd s27ec629e s59c8f64b s76761e62 s880fae40 sa8a11960 sb864c296 scdf8d7d7 sd368981e sea7a24a3 sf68a5982
 cy/digwyddiadau/the-history-of-the-kings-of-britain	p1bd9389d p814fc6fd s0c642cdd s182d70ba s1eab9d29 s1ef18542 s39e16a8e s7b80ec5b s957d11ff s9c31d00d s9f6c2cd8 sa0cf7df1 sc59aa1ff scc707042 se62f34c6 se8d82b51 se963a943
 cy/digwyddiadau/the-ice-retreats	s07397aa3 s0c467f4b s45c8dd5e s7aefa765 s8f576099 se51f8121 sea630949 sf4b226ff
 cy/digwyddiadau/the-king-who-became-prince	p1b89e570 s1a569172 s1afc6335 s1dee4fb6 s2e157061 s2ed7813f s40cdae7e s573f3261 s5751dea6 s63b1f8d4 s63eed2ff s747f0976 s84f74365 s852b9e49 s982b9ba3 saac1febb saf1e48dd sb6bfe778 sbdb6e322 scb26080b sdaf52332 sdc9738aa sdcad2206 sde5de95a sf15dfe11 sf43f4c11
@@ -2455,7 +2455,7 @@ cy/pobl/elffin	p7fea73a6 p8d74394a pd5d39d1b s0a37757a s124cc8b8 s15805530 s8ca1
 cy/pobl/elfoddw	p04dd2e2f peb267569 pf23c3c0a s05a29cd3 s16aacdf9 s18007e98 s1ff64b8f s22901a45 s27ec629e s31aa66b8 s56ca4c68 s5c686fce s5dfe84d5 s78204ff6 s81111be5 s87ccfef7 s8ac85bfa s91033a5f s9e97312b saa751adf sb39a6971 scdf8d7d7 scecf2eb3 sdb63ac54 sea7a24a3 seacc4a80 see8a56e9 sf39a47eb
 cy/pobl/elgar	p215d4d3a p572fd628 s1420fa95 s280b7758 s29b53961 s2b6e2a76 s4ad72c87 s5b16c184 s805ed169 sa3889f0e sa848fee7 sc9833274 scc9c4ec0 see8a56e9
 cy/pobl/elidir-mwynfawr	p0a7a41d0 p0bb34ad5 p8d74394a pf33b9c5e s129663f2 s1e5ac235 s26a26488 s2b09f139 s30b4a17d s31d3b5af s38ac9bee s482b0360 s6c19814d s8409b74e s85f15e2c s8f63ea41 s91b056eb sa86dbf6a sb32f255b sbe2fb3ed sc0de8434 sc24035ff se2dbcf84 sf354ffd7
-cy/pobl/elidir-sais	pebda57bc s1678705f s210e2a12 s330ed51b s432a4384 s45db1a58 s97b796b9 sa14e06ad sc006bc05 se84b2e5e
+cy/pobl/elidir-sais	p1ee61c3c p66055dc6 pebda57bc s1678705f s210e2a12 s330ed51b s432a4384 s45db1a58 s8e03b761 s97b796b9 sa14e06ad sc006bc05 se84b2e5e
 cy/pobl/eliffer-gosgorddfawr	p09d0b4e1 p50985282 p66055dc6 s00667c58 s131cc960 s1e10880c s707ae11b s7b0797a7 s7bba25a8 s85b91db9 s85f15e2c s8aa863f5 s964ba1db saee9f276 se12992c4 se37b102b se3dd488c seb2b7c0a sf1c9bbad
 cy/pobl/elihu-yale	p6907f170 pa678503b s02f23d89 s0e4a7f30 s105b560d s171b26aa s28fca001 s3c4fff09 s4ef05895 s52784093 s6b135aa6 s86a8daf2 s9e268113 s9fd8d6ba sbdbe46f5 sdf3f212a sf144806f
 cy/pobl/elined	p69556f8c p7042af1a pe9f6bef7 s10dd1cdb s15e9b161 s3ef157f9 s41efa77f s46f6ffb8 s4ef0abca s5cbe7002 s9925822a sa2379138 sbe5d0991 sc699cc6d sda04dc40
@@ -2609,10 +2609,10 @@ cy/pobl/helena	p986ef743 pbeb4096a pcec660c0 s2b3824f5 s30d63b9b s3bd5c566 s3de1
 cy/pobl/helig	p4117aecd p4387c60f pdda9f437 s039406c2 s0db7c3b0 s0f2a5a1b s1498c5db s3515d9ab s389d1707 s398a0e97 s5387ec28 s5486fb5f s871a36d7 sb55b2d35 sbbf84537 sbe77d507 sde0c9553 sefa5bfc3 sfe18b286
 cy/pobl/henry-jones	p1ccb6ed5 s0276daf7 s0bd85382 s3c4f4a5c s43a7b487 s43ee9f52 s4c80dce1 s5028c569 s83ed387a s86aa580f s8b34e81b s9294964c sa50c3df7 sa6026384 sabf14c17 sb167789d sb9cd8f98 sb9e8d4b6 sc3a24f51 sc8854b80 sc89a042c scec86ff0 se4ce3b74
 cy/pobl/henry-morgan	p58d6029d pb27325d7 pb766397b pbe91a294 s1fcf553d s54c5586a s95418c7d s9a4410f6 sa0f8e40c sac2c3cdf sc9c7c967 sf6432f97
-cy/pobl/henry-morton-stanley	p2fb10970 s03448abf s79faf7c8 s8d8cd154 s9faa8fed sa8ff2d2c sd81200c7
+cy/pobl/henry-morton-stanley	p2fb10970 pc8528a38 pd8369ed8 s03448abf s79faf7c8 s8829647e s8d8cd154 s9faa8fed sa8ff2d2c sd81200c7
 cy/pobl/henry-richard	p72e55d05 s2fa534e0 s69e974e0 s9d91e721 sa0fe5820 sdc5258a6 se5af4c48 sf7444ddc
 cy/pobl/henry-somerset-worcester	p12c56fbc p5549a166 p7f40605a s21724d5b s2592f0c4 s2faa1d9d s35d8905b s6f5bd6f2 s7bf9d2ea s83df27c2 sa098b4f5 sb498f9d3 se0fbfe41 se8f144aa sf850148d
-cy/pobl/henry-v	pc6b092a2 s363bcda3 s808c0408 saf2fba28 sb94072c4 scdb9fba7 sd7b29702 sdf66a261 se250c0cb
+cy/pobl/henry-v	p079a37ce pa9badd27 pc6b092a2 s310c5a4f s363bcda3 s808c0408 s8ca83249 sa19d5f73 saf2fba28 sb94072c4 scdb9fba7 sd7b29702 sdcad2206 sdf66a261 se250c0cb se76153c7 sef4b9427 sf83b35f6
 cy/pobl/henry-vaughan	p09e01141 p0c58ed2c p9699753e s1cda9428 s23c824de s483ac4cd s536cd074 s5f401702 s83b3c1c0 s94e9cab9 safdc9f19 sb81fa564 sb9ea3a2e scae3764e scaff5912 sf589dcf0 sfb0f81a8
 cy/pobl/henwg	p4238728a p797b79aa p7c01806d s04d4b16a s06a3aaf6 s3e82c618 s47776278 s56993f6a s7b077cae s83cec3ac s971e06b5 sa659d4d0 sac4c3594 sada08a25
 cy/pobl/hopcyn-ap-tomos	p49e439af p78b048d0 p79c098a0 pe4075bdb s0880f6f8 s10e055d0 s1d4106db s2aa732a5 s3ba1bc20 s3f4e431b s47f0289a s4d0777e8 s57f85c0e s5845ef35 s7d9dfc74 s938a0995 sa4106d7c saaa83add sb1e84309 sb6c88ffc sd8caf734
@@ -2688,7 +2688,7 @@ cy/pobl/jj-williams	p40de8a8b p853b36af p9d9d2f37 s06194887 s51b58264 s5d7323e1 
 cy/pobl/joe-calzaghe	pa15d2dc0 pa6136a54 pc5622633 s001aa37e s00c103a9 s015a2d47 s0c3f73b3 s1031be8a s1954a852 s2063e89c s3113fef5 s3531801a s386431d6 s3e1bdadb s4f85fde1 s4f9e8070 s56ce0db8 s57823d3a s5f97a420 s6108af69 s6f474ef8 s7f9c392b s80f50a2c s919647d2 s97f97193 s9b4d3394 s9d65af96 sa2ffbba6 sa9e53a6b saaa10e8a sad14eed4 sbba8b0da sc0f69d14 scae553e4 scbbb3e7d sd104983c sd2e5ee0c sd3c4c6de sd3c5d20b sdb673600 sdde6e233 se579bfb6 se809ee66 sf27e6dbf sfdd6a7a4
 cy/pobl/joe-cordina	p34450cef p43ca8fe9 s43b4883f s50c97789 s5f598de2 s70225fac s75b32cee s9959be79 safc787d6 se7111c00 sf06f1fff
 cy/pobl/john-ap-john	p44ebc9e8 pb725ce84 pe446bc1c s1fb3b964 s3ee101b2 s4fa4822f s80ce80b5 sa047fa3c sa5299d98 scfeb573f sd43b8df1 sd9b88946 sdc09663c sf6d2a261
-cy/pobl/john-barnard-jenkins	p2ac10edd s0e3cc1d8 s1a372c60 s513cfb73 s595c1035 s6622c523 s85b8e75d scac13f9e scbb6362c
+cy/pobl/john-barnard-jenkins	p2ac10edd p9cda4a4b pef119a97 s0e3cc1d8 s1a372c60 s513cfb73 s595c1035 s6622c523 s85b8e75d sb76c046e scac13f9e scbb6362c sf5fd3021
 cy/pobl/john-cale	pe49d92e6 s07188de6 s2926c958 s490f00f3 s4c8dc921 s4fa2e8c5 s52b39ab8 s533c97f1 s63fa0986 s6ae9c859 s6c84d7f9 s82e9d323 s9f201472 sa3852449 sa81508e7 sce51a4e2 se9110434
 cy/pobl/john-charles	p585bc3c7 p61edce57 pd3adefc5 s204ed101 s239ee569 s2d01c98d s38f3c1b0 s4a767c6f s75eff7cc s78e8ebfa s85592166 s88e27f59 sa53644b6 sa72dbdd7 sacb8573a sbf4a2f28 sca043cc9 sf3698192
 cy/pobl/john-collis	p3a42c8f2 p4b09aa1d pc19e46b4 pcf4e8d20 s0e323353 s0e727330 s151c9855 s19f35898 s205b852f s72dd7334 s876b85e6 s8b0f747d s9a563437 sa7b6ce6b sb28c126e sd74dd0a6 sff1e507e
@@ -2735,7 +2735,7 @@ cy/pobl/keir-hardie	p102545a2 p25dd5582 p72e55d05 p9d093222 s00a0eae8 s04897b4f 
 cy/pobl/kelly-jones	p321a2213 s001781a7 s07bd6ea3 s0ed257de s1b390369 s209dfd5c s28aa9847 s32563737 s3cca3700 s551090f7 s5bd7a1fb s5d16789d s716d5391 s826fb8bf s83052723 s9545def4 saa68c49f sb6a63bae sc799de61 scb846da0 sd0bb6965 sf89334dd
 cy/pobl/ken-follett	p27779c48 s02a5e65f s09b8e0ba s101111e8 s1915f41b s1b390369 s1be9fd89 s29d55ddb s2ffc15d9 s3993dc87 s497a7ec1 s4b7f8195 s538eee0b s78f11b59 s7c9d94c5 s8a159ad3 s9541fe5a s99a9ca59 sb4ad68c2 sb83ed6cb sbf8414eb sc610f699 scabf8b29 sdac6dc73 sed4fc22e seeb35a96 sef2709d5
 cy/pobl/ken-jones-rugby	p3f8938d3 p60e24200 p64f0f8b8 p853b36af s19633448 s1a11a21a s2098df20 s2718c026 s288a7333 s31f367bc s35cb04bb s386ff585 s42cedb07 s60d7d008 s693dda04 s78f30b25 s9074e2c2 sa2971058 sd9273ca1 sfb1f1ea8
-cy/pobl/kyffin-williams	p2b448a81 s17f451a9 s1ec62313 sb250b7c0 scfd0a117 sdc45531c sf5fdc769
+cy/pobl/kyffin-williams	p05a755ca p2b448a81 p8dcebee0 s17f451a9 s1ec62313 sb250b7c0 scfd0a117 sdc45531c sf5fdc769
 cy/pobl/lady-charlotte-guest	p877bd45e s38e3b476 s5293f6c9 s67ecc4b6 s7f2dbcf8 s98dbdca0 sc8403e8f sffd9f807
 cy/pobl/lady-llanover	pee799f6d s004456d0 s013bf9d3 s0dd7729e s0ea4694d s15819dbb s3448f2f9 s6d607a4b s6eb59d78 s83b88746 s9edd4b79 sa8d074e2 sc4552771 scc786132 sd312bd89 sdb84c7dc sdeab674c se25487f7 sf5591e12
 cy/pobl/lady-rhondda	p85c5b194 s04f39dd0 s25a6e097 s38aa0e5c s3954dccd s60a2833a s86d9113a sd42b4e55
@@ -2802,6 +2802,13 @@ cy/pobl/madog-ap-maredudd	p25a500f3 p9a8acf85 pc40d9d26 s074fac58 s0b69525b s175
 cy/pobl/madog-ap-uthr	pf0ac1810 s04101dea s3df23ad3 s44721a81 s49993740 s5d687bab s64691647 s77768d5e s8da03c43 sb4bd4a32 sbcedf045 sca9150f8 sef56e286
 cy/pobl/madog-benfras	p7c36791f s0ec4074e s15b82b23 s174cec7a s17731553 s30b1f9f0 s53dd8c0a s58364590 sccacfe81 sde15a579 sef287e85
 cy/pobl/madrun	s00f64469 s378f7a58 s3c54eede s5ce9dd5a s5f2ee138 s61fae070 s65678e3e sa2b251f9 sa5051e90 sb7ca8830 sd385ecc8 sd519fd75 sd6d467d8
+cy/pobl/maelgwn-ap-rhys	p6b4affe3 pb035bd61 pc9dc4775 s0d464dcf s13484d7f s262d56e8 s4e61baca s5cb2820c s65541fe1 s8061f941 s86bd7208 sab366174 sd9a12ba7 se5ddfdbe sf7bad034
+cy/pobl/maelgwn-gwynedd	p8d74394a s091ec256 s17198ff3 s19ee6615 s323c3625 s34756f4a s5a397915 s5ad4c5ee s6c19814d s6e7b3b71 s8409b74e sca75d433 sd9dd0f72 se37b102b sef9825af
+cy/pobl/maelog	s05603aa6 s30cbff83 s31aa66b8 s3d32226f s3eb3f632 s411d2ee4 s43c1ef9d s5dddca91 s629835a7 s67125983 s6b52b6be s8261ec2d s8b68d4e3 sa382123d saeb41739 saf74f2c3 scb8a7faf sd37159f9 sd771a21b sf2c4269c
+cy/pobl/maethlu	s0bfe704d s2cd3b26b s51c2017c s603a7097 s65bc5d6d s6bc023ff s93930c03 s9f88c6c4 sa36e17aa sc10faac3 sc5450a8c sf6718de6 sf6f404cc
+cy/pobl/malo	p77e5cb1c p7c01806d pbd752f80 s193616fd s1f112907 s235e3a13 s3efdba76 s4db6923b s6337562f s79597cf7 s8355bce2 s8a29a252 s8b68d4e3 sab10d08d sbea80ee5 scc03716c sd862d36e se544ac1b sf64e98f1
+cy/pobl/manawydan	p09d0b4e1 p66055dc6 pc8b7f570 s22bc4b26 s6755428f s6f282b84 s70f41c04 s77f5a3ee s8535526a s8ed93b09 s95e5927d sda59e051
+cy/pobl/manic-street-preachers	p14fea24d s1ca0993a s25e316ff s38df0ed8 s3de5331e s4ce8587a s4f331d3e s643036a3 s65e99ce4 s9385f730 s95da5634 s9833488f sa8305fbd sb4aef562 sb55d283b sc198a62d sda7bf01b se764f554 sf0647185 sf1098866 sf8184a36
 cy/pobl/maelgwn-ap-rhys	pc9dc4775 s0d464dcf s13484d7f s262d56e8 s4e61baca s5cb2820c s65541fe1 s8061f941 s86bd7208 sab366174 sd9a12ba7 se5ddfdbe sf7bad034
 cy/pobl/maelgwn-gwynedd	p1dda3669 p2ff29e89 p7503ab36 p8d74394a s091ec256 s17198ff3 s19ee6615 s323c3625 s34756f4a s5a397915 s5ad4c5ee s6c19814d s6e7b3b71 s8409b74e sca75d433 sd9dd0f72 se37b102b sef9825af
 cy/pobl/maelog	p4743f123 paa88415c pf23c3c0a s05603aa6 s30cbff83 s31aa66b8 s3d32226f s3eb3f632 s411d2ee4 s43c1ef9d s5dddca91 s629835a7 s67125983 s6b52b6be s8261ec2d s8b68d4e3 sa382123d saeb41739 saf2d96d3 saf74f2c3 scb8a7faf sd37159f9 sd771a21b sf2c4269c
@@ -2861,9 +2868,9 @@ cy/pobl/mordaf-hael	p0bb34ad5 p3826a1c6 p95087ee0 s01fae044 s106b0fc4 s19b0471d 
 cy/pobl/mordeyrn	s143762d0 s722a2862 s9659fa52 sa097c288 sa3889f0e scdea9cfc sdcca9faf
 cy/pobl/morfydd-owen	p2d1f481b pcc7630c2 pe70601fb s05e9d427 s0815e0f7 s117fb4ef s14e4c67f s18207867 s26a48eff s3a4f28ec s4106f487 s50e8d109 s5371eb47 s65a930dc s9fddf3ca sa7de3c43 sabdd2889 scf53edab sddc50e1b
 cy/pobl/morgan-ab-owain	p00815e0c p797b79aa s16a45f24 s17afca8c s1e094d17 s28bac02e s2a3dffe9 s3008ec09 s40324b35 s43979a19 s5253dd9e s535da3e2 s564416ef s57a995bd s5c30dfe8 s5c960e79 s62403081 s6fadb85a s723d9e31 s7c0a8fd5 s80ecd470 s872904ef s8b9dacd3 s99903066 s9c16478d sbd1a2f9f sc13b2f9f sc96d7fd1 sd7df034e sf123a0f9
-cy/pobl/morgan-ap-maredudd	p1fe1fd98 s0418dc23 s133088b8 s1b20be26 s208b7fd6 s228d8bbe s3a47185b s6e0f1e2a s78e4649c s7d83ed58 s7ee92bab s87affa19 sc8dfaa26 sddf3d112 se8b62d3a seabeaf88
+cy/pobl/morgan-ap-maredudd	p1fe1fd98 p797b79aa peee916f5 s0418dc23 s133088b8 s1b20be26 s208b7fd6 s228d8bbe s3a47185b s6e0f1e2a s78e4649c s7d83ed58 s7ee92bab s87affa19 sc8dfaa26 sddf3d112 se8b62d3a seabeaf88
 cy/pobl/morgan-hen	p5388239c p572fd628 s10b7982c s1766b570 s243b7b90 s432348aa s514764e2 s7af1a652 s8676c766 s8b960487 s9818d843 s9d1da2ef sa7e2b480 saf86e9f6 sbfcfd853 se45c9127 sf3c51b15
-cy/pobl/morgan-john-rhys	pc74e1aac s627f0890 s74d7818d sf7ae3be5
+cy/pobl/morgan-john-rhys	p1f31046a p25717b04 pc74e1aac s627f0890 s74d7818d sd43b8df1 sf7ae3be5
 cy/pobl/morgan-llwyd	pd6ca4abd s068db7c4 s3bd566d3 s3ee101b2 s433514a5 sc872546a sfa41549e
 cy/pobl/morgan-mwynfawr	p372c20d0 p845fd462 p90dd33bb p96ec07d5 s0164fab0 s01b76520 s28cb9245 s4ab7d23f s4b14c8f5 s4c8c9fed s78f11b59 s7cd012e8 s7d890d7b s85c2ec69 s9053e27d s94d00aa3 s96e84892 s9ee34af0 sbfcfd853 sd232dfe9 sd8864368 sed4fc22e sf3425b76
 cy/pobl/mwrog	p0d4e7c4a p44a961b1 p4f21f749 s01414651 s0b5f1945 s3191696d s3715b5fe s4cefb370 s67da0aa1 s8405add0 s9486b726 sa16fbebd saeb41739 se26a1a10 sed357707 sf9814911 sfd86bae0
@@ -2877,7 +2884,7 @@ cy/pobl/neil-jenkins	p37cf149e p50451063 pa15d2dc0 s141d1f9a s29e444cf s3b5f4f5e
 cy/pobl/neil-kinnock	p825c4dec s0bb7f6ce s335d773f s3cc38f4c s48a6fa45 s491a2103 s4a1370fe s8fda4aea s923a974c sbee21b7f sc1b7c598 sc51d4fd9 sca5c0a47 sdb4e677f se8b18fd3 sf0287107
 cy/pobl/nennius	p965d5d52 pd4bee2e6 pd50c27c8 pdc4190dc s1a6e65bd s9848e457 sac579841 scdf8d7d7 se10ca8d1
 cy/pobl/nest	p8a927c0b pb0134669 s0b4cf1dd s1b717c14 s1b8ad172 s3b2bde87 s581dfecc s66eaecb9 s731d95ca s7ab70903 s8061f941 s88fb6ecd s8cd9b6a1 s96ea324a s9e247ddb sa772914d sabbddd45 sb235ce25 sbffec509 sc976eebf sdbf8038e se50e20ad
-cy/pobl/neville-southall	p9e985a5a pb8421cf8 pc21e4c3f s120a5582 s17cc4f3e s26d4e1e2 s465999a9 s531fef90 s6ad49e5d s7cd1b39e s8ec81615 s920a9bff sa398bd82 sc6f8fece sd8eeb328 sef53720c
+cy/pobl/neville-southall	p9e985a5a pb8421cf8 pc21e4c3f pf41dd291 s120a5582 s17cc4f3e s26d4e1e2 s465999a9 s531fef90 s6ad49e5d s7cd1b39e s8ec81615 s920a9bff sa398bd82 sc6f8fece sd8eeb328 sef53720c sf511e7b9
 cy/pobl/nicole-cooke	p44bc0055 p5ed1190e pf78b3a19 s0f9d30e1 s1fc18010 s2e654cff s34d0586f s4ba3dd7a s58cd9fce s6ae2fed4 s6bee350e s6d30628f s6fd2c623 s74bdb699 s7bbb4928 s87943038 s8aae293e sa40ad163 sa5ca90d6 sa5d9ad1d sae55ef4f saf753a7a sbb3010e3 sbdd657d2 sc15b8a18 sc537d03e sd15f119a sd18e1c08 sd7a74b5c sd8892342 se7dc9c79 se933e0f7 sfa2ff4d6 sfc918e4f
 cy/pobl/nidan	s2a427c2d s6b9782e4 saa1ff803 seaf06b04
 cy/pobl/noethon	s038fe362 s2699bf65 s2dae92b9 s541afae3 s66e15131 s740f33f1 s948816dd s9dd7f4ca
@@ -2893,7 +2900,7 @@ cy/pobl/owain-ap-cadwgan	p47794d09 s0a6bcb35 s389947a2 s3ae56f02 s3ed1c8fe s446b
 cy/pobl/owain-ap-hywel	p20a4c376 pea66a131 s06f11e4b s1a405688 s2068b580 s24fd49ef s2eec66da s3aad3c29 s42f5bdb6 s5280cb63 s53de120e s586e5f9a s5c3e08fc s63501bd7 s65541fe1 s69b8e803 s6b63df70 s7c0620b7 s82eba180 s951f6f49 s9d1da2ef sa6e80cc5 saba2da76 safd6e919 sc664ceda sd30aa36f se7428205 sf51a5ec4
 cy/pobl/owain-brogyntyn	p31e94c1b p59955a4e pbc5e27b0 s051ce498 s07cb45ef s0b69525b s0dbe1a08 s1aa3eddb s2f7b09b9 s2f920546 s4ff27cc7 s50a22a3e s5771e3d9 s74da57e3 s8a646f55 s941f8d43 s9734a001 sabe8ad24 sb44999d4 sb83d0047 sc9e872d6 scd2de1ef sd2d6191b sda5a2258 sdc8aa974 sde35326c se2df6d79 se9262a66 sfb311797
 cy/pobl/owain-cyfeiliog	p66055dc6 pa03aa2cf pf5819f64 s0b192e52 s250fa893 s6083f557 s64b38a5f s6713a384 s78a0125e s80ce80b5 s80ecd470 s909b99c7 s9d72a11c s9fc3a59b s9fd9fe7c sa3bb65a8 scc758c30 sd3cec7af sd9977308
-cy/pobl/owain-ddantgwyn	p14217923 p4117aecd pb7ad37a7 s01c6b9ba s1a73124a s1ce38712 s1fad58e5 s2077ede8 s2fdbb191 s58405646 s843acd2f s997ab2a3 s9b91c8bf sa97003b2 saabecee5 sb819382a sba011eb0 sd2d3d955 sd364e1b7 sdc5c9233 sdca4f669 se0b14bea seb09fe48 sf0dbcce1
+cy/pobl/owain-ddantgwyn	p1075a92f p14217923 p4117aecd pb7ad37a7 s01c6b9ba s19ee6615 s1a73124a s1ce38712 s1fad58e5 s2077ede8 s2fdbb191 s58405646 s652f0c56 s7473f47e s843acd2f s93fbbac5 s997ab2a3 s9b91c8bf s9f00bd79 sa97003b2 saabecee5 sb819382a sba011eb0 sc7b6c9f3 sd2d3d955 sd364e1b7 sdc5c9233 sdca4f669 se0b14bea seb09fe48 sf0dbcce1
 cy/pobl/owain-foel	pbed3d70c s1fbdfcdf s23b484d2 s266b7cb8 s30b7b840 s4b78c091 s669f213c s6ceb2b34 s806bdec3 sc111d553 sc1d656f8 sf5e7af4f
 cy/pobl/owain-glyndwr	p15c7bb83 p29ae8023 p7be9bce5 s0c5e3e28 s0fc7a2cb s165a823a s340121bc s350df5f2 s4508af72 s47f0289a s5486c65d s549bd0d5 s6e4b569b s788c66dd s982b9ba3 s9a497700 sab0a99c5 sbeeda071 sc55bed17 sc815367e scb5bbd1e sccd65688 scd241141 sdb413572 sdcad2206 se0d3d5c1 se16e9469 se399be79 se8ab46a0 sf5b7f351 sfef97598
 cy/pobl/owain-gwynedd	p02805eed p76c0d1fb p8c8b1e7c pb92be9eb sf15dfe11
@@ -3008,7 +3015,7 @@ cy/pobl/saints-of-dyffryn-clwyd	s02d59848 s237ae489 s380c2511 s46c02767 s47e366a
 cy/pobl/saints-of-gower-and-glamorgan	s099b899d s0ca2ffbf s15af3b31 s2c17e9a9 s34a33b0e s34e9889b s4bf8c022 s52d86b9b s612d9d53 s643ec918 s6afa0804 s736766fe s8b5e09f9 s8bb18e7d s8dc9dffd s90a844e2 sa13cfab8 sa25c64d5 sa693e7e2 sa7c7bc4c saca941af sbe2fb3ed sc6a29052 sd04db5fe sd68f960f sdd99d64c sde4f88a9 sde69d646 se377a87b se8a4da4d sed659481
 cy/pobl/saints-of-llandeilo-fawr	s136881ef s166df855 s180c163b s379ef46c s60240903 s63cef636 s80e2f615 s891df9db sadf96f54 sb5421d6e sbdbff4de sd2f4aa2d sd70d221d sdd62b8d0 se8edc992 se9bfd039 sf34bc5a1 sf99069c9 sf9aa2e63
 cy/pobl/saints-of-north-pembrokeshire	s021b43c6 s0f9329e2 s265b9cdb s29196edd s3692a05e s8a7abeca s8cc15820 s8d7981ad s930efb9c s94b13e96 s9a483f6b s9d542c69 sa0786518 sa4fc1eb4 sa6ff0cb4 sb48c4e38 sc368c6d7 sdfa25668 se4797c01 sf611e4dc sfa6a3bac
-cy/pobl/sam-warburton	p470b5e34 p72a099f4 pea4b6825 s03a00976 s06021271 s07993130 s0a06b074 s15102283 s275e94d1 s2ab7aacf s3e460421 s4e759b67 s5c1c8ecc s75e0e5b2 s824699e0 s884649af s88a42a89 s89c4acd7 s9f27387a sa66e827d saaed122d sad9135f8 se4d23bd8
+cy/pobl/sam-warburton	p470b5e34 p72a099f4 pea4b6825 s03a00976 s06021271 s07993130 s0a06b074 s15102283 s275e94d1 s2ab7aacf s3e460421 s4e759b67 s5c1c8ecc s75e0e5b2 s824699e0 s884649af s88a42a89 s89c4acd7 s9f27387a sa66e827d saaed122d sad9135f8 se4d23bd8 se9184487
 cy/pobl/samson	p15555219 p4745ceba pd8b44199 s23f731da s39b31c4d s69d6bd5d s90c3588d sc9ac7b93 sd00e30ff see85313c
 cy/pobl/samuel-griffith	p4eb129a2 s301e75e9 s497a7ec1 sa1cc7ba5 sb537fced sc03abf43 sc6820a93 se11771d7 se1994e3a se54225f7 sf7c9f3e6 sfd650e96
 cy/pobl/samuel-roberts-sr	pe0294437 s186e6ec8 s32a29f85 s5d05ef66 s68738ab7 s6dce99d1 s7b29607e s86bb02f8 sc153a8df scb8865be sd2cc8dca se382ab4f sf3e6d3fa
@@ -3059,8 +3066,8 @@ cy/pobl/taliesin-ab-iolo	pc5de6bbb s05cbbc2d s0dd7729e s11b18b45 s301e75e9 s38e3
 cy/pobl/tangwn	s016816c3 s108d0a07 s8ecac9e0 s9c50c77f s9f60b46d scf7a7f33
 cy/pobl/tanni-grey-thompson	p00013f9e p65f597de pd509b79c s0bcfb5d9 s0ea5c0bc s1178a0df s1fc18010 s2aa3074a s34ab2563 s3d17852d s47b31f29 s4afb1be6 s7c9b93a5 sb1fbd81e sbfbad374 sc996f65f sff595513
 cy/pobl/tanwg	s2ed7230c s5bae98a0 sa71fd4b6 sb92ee1d4 scd88f957 sef8290ad
-cy/pobl/taron-egerton	p49e4c5e3 s0a8540ac s2d53787c s434d0c1b s4355848f s4d4f69ec s5362a112 s538eee0b s6e1904bd s6fae1a83 s8b850316 s8c175980 s8ce73c7e s8ee70bca s9090eb9c s9173ab77 s982b9ba3 s9eb6468d sa00ecb33 sb3c024a5 sc1526c0e sc4a59565 scd3ac968 sda10d568 sda7907f5 sdef92972 se7ba0310 seb4be031 sf42d777d
-cy/pobl/tasker-watkins	pb3b30a3d s0f253326 s15eaa0d1 s411c8081 s7110d760 s82493f40 scccbabf2 sd2ff6f1e se4883765
+cy/pobl/taron-egerton	p49e4c5e3 p517eee27 p9288b651 s0a8540ac s2d53787c s2d54c38e s434d0c1b s4355848f s4d4f69ec s5362a112 s538eee0b s6e1904bd s6fae1a83 s8b850316 s8c175980 s8ce73c7e s8ee70bca s9090eb9c s9173ab77 s982b9ba3 s9eb6468d sa00ecb33 sae9caff3 sb3c024a5 sc1526c0e sc4a59565 scd3ac968 sda10d568 sda7907f5 sdef92972 se7ba0310 seb4be031 sf42d777d
+cy/pobl/tasker-watkins	p572fd628 pb3b30a3d pf19d4b2e s0f253326 s15eaa0d1 s411c8081 s7110d760 s82493f40 scccbabf2 sd2ff6f1e se4883765
 cy/pobl/tathan	p8973c9f0 s09ae848a s3b124d8e s411b6426 s52732124 s57d229e0 s5be4d1d3 sa43e52cc sa4cecc84 sbdac48db scdcd208b sfc4a93f5
 cy/pobl/tegai	s115f8bee s11c46000 s5139c019 s6a0d9c1d s8c31d0ef sa12d5d0c sd5144035
 cy/pobl/tegau-eurfron	p5579ee94 s01fae044 s0ddae53a s27fdfb38 s2efde711 s37fc3f65 s39efc8ad s4cab6301 s6b90e6d9 s7fa6a66f saab7af06 sae5fc809 sce1d19fe
@@ -3077,7 +3084,7 @@ cy/pobl/teyrnog	s462db808 s470dfc83 s51f7e08d sacd3e14d sc046a736 sc55f58af
 cy/pobl/teyrnon	pba43a997 s2ff531c7 s3643f8c3 s95dcd063 sc3b7073c se12e6d23 sf5a025f7 sfae2e6cf
 cy/pobl/theophilus-evans	p9ff87f3d s2b526721 s3bd9b7a9 s4b00b48e s52c32ab9 s54be7204 s6b7ef3ce sa8628d75 sdf5794fb se73beb7d seb0f67c9 sf1ca8558 sfa71ec85
 cy/pobl/theophilus-jones	p7d08a7c5 s00a0dd1f s299430b4 s2b526721 s2ffac323 s43084f63 s555b3bd1 s601a7647 s7e492409 sdeffef76 see553788
-cy/pobl/thomas-bushell	p5c89f77f p88eaa3df s04fce840 s12ed5ffd s361b2ce4 s49588e87 s59f751aa sd296fe66 se3bef42e sfce730c1 sfd5695c8
+cy/pobl/thomas-bushell	p5c89f77f p88eaa3df s04fce840 s12ed5ffd s361b2ce4 s42709242 s49588e87 s59f751aa sd296fe66 se3bef42e sfd5695c8 sfe406fa6
 cy/pobl/thomas-button	p758cc030 p8539f07d p87b35004 s230317c2 s39c17901 s542345f8 s5cf220ac s7f12e902 s8366741a s8453ea70 s9c927ba9 sdb8d7e70 sdcd89082 se5efd487
 cy/pobl/thomas-charles	p1e3d6b93 p35624802 s048d6f93 s060acf38 s09a181d7 s116ffaf6 s1350bd20 s1e6e6540 s35c70723 s6f591615 s85666b90 s90e48459 sae9caff3 scffe5aba sd0ae9edc sf0f913f1 sf76fb739
 cy/pobl/thomas-coke	pf8175e68 s0e47db61 s116ffaf6 s12ff79ea s363bcda3 s3749d56f s417c6eb5 s43417c03 s43b95545 s43d97f93 s48eb9f36 s5bc958ed s65b99ae6 s67edcd48 s681cad3a s71f19721 s796c64fa s7deb6326 s8ca1552c sa36740ab sa815bf72 sc324174c sca991a42 sd20dc952 sd9398463 sefa5d21f sf76fb739 sfba50226 sfdc73f2d
@@ -3096,7 +3103,7 @@ cy/pobl/timothy-richard	p8ec2cded s27674e6f s2c4401ea s3b2f0fa3 s7b3de236 s7f600
 cy/pobl/tom-ellis	p0f99a6f0 p939fce04 s04aa0dbc s051e8d29 s1e1cdc98 s2769cf8f s47e088e3 s4c235dff s62b1dde7 s6b3b5f77 s748841f4 s77e0f677 s79ecb317 s8aa0689a s8e5e161c s918532fd s924e8da8 s9b12d796 s9b72f515 sb34dcd57 sc4deac95 seb80b56a sf0a4ace7 sfe88294f
 cy/pobl/tom-jones	p30c0835b p551f4dd0 p6c1deb66 s04d23748 s117fb4ef s1496eed4 s15e02af6 s179ad2a5 s26d2b760 s2715b2cb s271e3acc s31dc69ca s31e841d7 s450afaab s4630df30 s469b1240 s46aeff09 s51bfb1ac s53751c5d s55be311a s576cade3 s587226da s597c8897 s635b4084 s657bd6f5 s66b2d00c s6813acc1 s69c32683 s713b22dc s796b01dd s7a796fc1 s80887755 s827cc56f s89b03b0c s94494b4a sa1f9f7bb sa384d3e1 sb71f2fa8 scd2a77e8 sce5dd61f sddc50e1b se2f3984f sf00a9f1f sfdb20cc3
 cy/pobl/tom-parry-jones	p55d5b18d p89b0b627 pfaddb413 s0938ee5c s2bb22359 s55b0541c s5abd2b92 s89cc577d s8f6e4383 sa47010a8 sb28d5b7b sbb232d81 sbe9772c6 scb338e2e sdb3d510b se90ba8b9 sf0e792fb sf3f1d8ff
-cy/pobl/tommy-cooper	pc8d993d8 s0a371836 s2a3f4642 s41bf0b38 s597b1449 s6a1e8854 s6d285ef7 s7241dc41 s838fdc6b s93096bb0 s9f2fc351 sb0a321db sb3fe4e27 sf0c81ec0
+cy/pobl/tommy-cooper	p555bb04f pb0c46aa9 pc8d993d8 s0a371836 s2a3f4642 s41bf0b38 s597b1449 s6a1e8854 s6d285ef7 s7241dc41 s838fdc6b s851f30d2 s93096bb0 s9f2fc351 sb0a321db sb393e873 sb3fe4e27 sbedf13b6 sf0c81ec0 sf8e6a956
 cy/pobl/tommy-farr	pd305b9d1 pe67a48b1 s1031be8a s1551f233 s312475bc s34603bca s3531801a s6d1b409d s74297940 s7a35887a s9d65af96 sc111d7cc se6f1e065
 cy/pobl/tori-james	p4f09dfc3 s14691d94 s16873e41 s2ee48749 s42a0193f s4b924ab3 s7dea1a59 s7f5b6a09 s98463834 sa0616acd sa903bb8e sb660a8e2 sbbf836e5 sbc4e9855 sbdd29ae8 sbeeda071 sc136fda2 sd5cb7693 sea40d150
 cy/pobl/trillo	s0c1821ea s0c339622 s2d287cfe s31639d10 s3d954f5c s6cbfee32 s6fd3e2fc s76630850 s86ba3a4d s935d2883 s978a0f86 sa8ff84dc sc458ced1 sc56d058a scdc730f6 sd4344fed sda3792c5 sef8290ad sf10fefac sfa638592
@@ -3970,7 +3977,7 @@ en/battles/arfderydd	s0531a497 s2efde711 s30b4a17d s3719cfda s4046ede8 s6d808510
 en/battles/argoed-llwyfain	s059e3bd0 sc1aa777b sd68f960f sde4f88a9 secac6ed8
 en/battles/bannguolou	s09f66e56 s11d817f8 s27eb6bd6 s42f5bdb6 s44b7e6c3 s7ee0b375 s800c57cc s8a577306 s8d1f0aa1 s90a04ba4 s9ecfbc90 sc222c970 see50ac16 sfc5ef9e4
 en/battles/blenheim	s035be4d0 s4e60fdce s74b315d4 s8db41534 sa4f3c465
-en/battles/bosworth	s0b4f9518 s14031a5d s2bea24b2 s2fb9cb4a s442b2e38 s44fd682e s7881ee3e saaf54a8b sc4402b07 sde7dcee7 sf50594b5
+en/battles/bosworth	p8a927c0b pbf729bff s0b4f9518 s14031a5d s2bea24b2 s2fb9cb4a s442b2e38 s44fd682e s7881ee3e saaf54a8b sc4402b07 sde7dcee7 sf50594b5
 en/battles/boulogne	s66356c72 s9733c2f3 s9a4caf14 sb50b8e7c sc6ba351e sf4c1d158
 en/battles/bron-yr-erw	s50f901d0 s6083edfd s6f587d27 s922c2547 sa4fc150e sabf8a57d sb6064ed9 scb8bc481 sea533a8f
 en/battles/brunanburh	s1890b90f s4313c01c s63b3b137 s809d25d2 s831832d8 s9818d843 sc024ba0b se214e9ce se6c2a8ef
@@ -4051,7 +4058,7 @@ en/battles/frontinus-and-the-silures	p797b79aa s14372f96 s218f2d17 s3e244f4d s41
 en/battles/gaza-and-jerusalem	s07e5bbfc s2a00badf s2e2a2c1a s5b05899a s6d4f5f60 s810404e8 s8f7b2fba s96de0952 sada05cae sbb80f46d sd73c0ae6 se0fa5b78 sf5cdb2f8
 en/battles/gelli-carnant	s0f1c73e8 s1ea7a640 s4793dc61 s57160fc6 s5c960e79 s77ca1717 s972ca8b8 sa94ce331 sb80d8fa2 sb82bbcba sdb55c400
 en/battles/gerald-of-windsors-raid	s103bf674 s11f6c18b s6a91ddd8 s7364a211 s77ca1717 s7dbf329a s9127deb4 sb4407fbc sbce99f21 sbffec509 sd0c22ba2 se4797c01 se927e7c5 seb9f4efc sf8904b31
-en/battles/gheluvelt	s22eb4b7e s9c798bf8 sabfb7452 sb0eef5c7 sdb287372
+en/battles/gheluvelt	p6627b677 s22eb4b7e s233b2f4c s9c798bf8 sabfb7452 sb0eef5c7 sd1f05fb0 sdb287372
 en/battles/glasbury	s58242c77 s7ab6dbc9 s86a4d9ff s920019b1 s9bae1e96 s9dbd7416 sbe6e5fb1 sc4ba5b82
 en/battles/glywysing-laid-waste	p2fd41c3c pd8b44199 s0233077f s0a3f4e30 s2d031c57 s4d49147e s521070a2 s68134263 s6becfe33 s709a020f s7ee069a8 s85c2ec69 s9785a214 sa5b291d2 sa5bfc40a sb3174120 sb849caab sc2361013 sce4ac283 sf1667235 sfeab6fd2
 en/battles/gothfriths-raid-on-mon	s0202e17f s19de5296 s1fcb9579 s65fd6b0f s69a5d8bf s76e1b183 saba2da76 sae24a769 sb97124fe sc3ed19fb
@@ -4177,7 +4184,7 @@ en/battles/suvla-bay-gallipoli	s20537540 s6101e617 sd413eebb
 en/battles/tenby-taken-by-night	s0dfaaf63 s12410858 s13484d7f s1e6a9238 s322a0cab s4abad678 s4e61baca s5e3dbecf s86b88494 s94429b03 s9f13e864 sa59cb611 sa903bb8e saa300200 sbeeda071 sd8ece176 sea40d150 sf5b7f351 sf89f8076
 en/battles/the-alma	s00ddafc4 s0f3cca16 s4d072af4
 en/battles/the-arrow-at-henry-i	s2a84b885 s7c835dd0 sd5a660d9 sd7caae66 se0bab371
-en/battles/the-attack-on-ynys-mon	s16859749 s2c713a46 s3a5f2180 s3cfa97de s4112a9c9 s413d49b6 s448d23ec s52155c93 s6ab36f21 s72d3b8b1 s78d72771 s7c193058 sa7918cb8
+en/battles/the-attack-on-ynys-mon	p1e124f6c p4abb0da1 peba13518 s071f0808 s16859749 s2c713a46 s36c1bf18 s3a5f2180 s3cfa97de s4112a9c9 s413d49b6 s448d23ec s52155c93 s6ab36f21 s72d3b8b1 s78d72771 s7c193058 sa7918cb8 sc82144d1 sf43dc9e4
 en/battles/the-banks-of-the-rhymni	s116986b5 s4168186f s4e4c8a98 s5c960e79 s6ec34159 s6f587d27 s909c9782 sb9104d32 sdc6f72ee sef38e86e
 en/battles/the-city-of-the-legion	pd26b1b8b s245dd414 s51877ee3 s52ee849b s5a1d56c5 s6884a51f sc3b7ead2 sd0729fdc sd0e0f7bf sd5176950 se04bc63b sfeb50d2a
 en/battles/the-fall-of-cadwgan-ab-owain	s024d2deb s306ca424 s8dfe66a5 s9c9a9528 s9cf64fd4
@@ -4304,7 +4311,7 @@ en/events/a-world-record	p6c09843a s04029020 s0a6178b8 s123c2f0e s1e1522b6 s2a37
 en/events/aberfan	p3c473ba9 p47ace8c5 s0dd45c0e s19add8fc s1b007499 s27481880 s27bd03be s2d94e075 s2f68ffdd s4567d85a s4c1621e4 s4c51a98a s519a9179 s560d2011 s5752a313 s5a0815b1 s5b45d7b5 s6c2d7b34 s6c4182df s6f554bc7 s73e79fb3 s7619ba34 s7d6dd3a9 s875cc383 s87ea1f89 s8a4edd15 sa29af462 sbc85c38f sbea3baab sbf2f7a0d scabea53c scee72ed4 scf360d79 sd0713bb7 sd0860641 sdfcb01aa sdfe17985 sf3f489f0 sf558a70d sf5eb292f sf9b76528
 en/events/aberfans-money-returned	pa494cfcd pf43135ee s0541f2ee s0c531891 s0f358377 s19add8fc s2921369e s3380ae54 s3e4b2040 s409eaf9a s4168c931 s4567d85a s47b5c017 s4c51a98a s52389286 s64dd9148 s66aaceed s7fe7e0ed s83052723 s875cc383 s97a1c49e s9e7ad8da sb75d1aa1 sdfe17985 se2a0dbbb
 en/events/agricola-completes-the-conquest	p845575dc pb7b1d36f s04ceb0d0 s396a1ab7 s4112a9c9 s413d49b6 s52155c93 s6dc334d2 s998188cb sbcf1fbb4 sc064a223 sc5824537
-en/events/an-act-for-the-bible-in-welsh	p1830d46b s06577ea8 s585948a7 s62c3488e s7d3817a0 sa6a30623 sa6e115ab sa8c42e4e sab1a4ad4 sebf09646 sf1be4463
+en/events/an-act-for-the-bible-in-welsh	p1830d46b p231a1eec pd8369ed8 s06577ea8 s585948a7 s5dd72b91 s62c3488e s7d3817a0 sa6a30623 sa6e115ab sa8c42e4e sab1a4ad4 sebf09646 sf1be4463
 en/events/an-english-prince-of-wales	p555bb04f p9cda4a4b s046e9dad s0fedcefa s1d13d248 s259241ec s26919338 s2e157061 s3bee30ec s549bd0d5 s573f3261 s5751dea6 s604f3d62 s7ddac1ad s7de5c59b s883e4854 s93a71c04 sa75ba0ad sac82fc23 sada4bc00 saff8079e sbedf13b6 sc8460d25 sd557e02d se8b62d3a sf4bf9498 sfff4e45b
 en/events/another-grand-slam	p68d609d0 s03b8322e s06021271 s0e1bf62a s24d189cd s403dc482 s470821c7 s475504b6 s47cb21f3 s4c4bd15b s54052e21 s59fb6371 s72e613b3 s73d2f71c sa705c2ba scfc47af1 sdc647104 se1407ad1 sebe48358
 en/events/armes-prydein	s12a1ba40 s12b5675f s1f38951e s20bc9d0c s24fd49ef s4a6b1d7d s50077082 s5287134a s5c011f86 s6546149c s68b7c663 sc993072d scd38dd15 scf003488 sd032c8fa sdb2187c0 sde7b2fe7 sed81e6d2 sef81303e sf7044161
@@ -4313,7 +4320,7 @@ en/events/asser-writes-alfreds-life	p0260de89 s0233077f s0d33a884 s151db7f5 s308
 en/events/back-at-the-world-cup	pf6f40535 s0948fa0b s15917328 s2dddba20 s36128c49 s39837e50 s4313a7f9 s46f40c80 s4fa57a8e s57c50876 s5ee1a152 s64faebc6 s794b1a5e s7b83408d s80796575 s8427ab8e s8be15bc1 s9781c641 sa1b0058a sa9fd4b45 saef69744 sb51d2138 sb91265f2 sc8ab7f05 sc9607848 scc5dbea2 scd2e5475 scfe3fbaf sd31f4fcf sdde6d071 se698150b se7a55b2e se9648431 sf5758298
 en/events/barclodiad-y-gawres	p6c90e63c s046ece46 s0dbb2412 s22913c62 s2616ca58 s3727cb12 s434f33a7 s5061b3ab s6bdd8e93 s6cb00cbe s85671c0c s87b0221a sa61cacdb sb05cfa87
 en/events/barry-docks-open	p7218d81f pac64eb16 pc1aa8d0c s09b8e0ba s0c4f68a2 s1adb71dc s1d80d99e s26c97e94 s3e459ae1 s5b2598e8 s757a1e43 s7bdeadaa s829978aa s93bdbea8 sa462fc1e sabe90be2 sadfcd8c0 sd2debbb5 se33c2572 se6081d19 se6708977 se8082181 seef2cf73
-en/events/barti-ddu	pea28ddaa s0615cab5 s1898a1df s57646a73 s7ba37486 s9ce1ef56
+en/events/barti-ddu	pb8bc8d99 pea28ddaa s0615cab5 s1898a1df s57646a73 s7ba37486 s9ce1ef56
 en/events/battle-of-bryn-glas	p3a01041c s1602ff1e s165a823a s2348ef42 s3ceeae1e s4e17e406 s788c66dd s865e35dc s8bd52e20 s909fa6b3 s99d2ccf0 sa1ca1a5a sdb80aaef sed14f20b sf9fd94ce sfdc3601b
 en/events/battle-of-chester	p99f90c00 pd3157fe4 s02cfa32e s115d8316 s122a8a9d s1e15fa93 s2eb27e4b s3486d834 s34abd9c5 s5d5da3e7 s669f213c s705d0760 s91d23808 sd1f3dcb2 sd376f116 se37b102b seda06af3 sfb4c2284
 en/events/battle-of-mynydd-carn	p057ae525 p1b89e570 s1a202838 s25ad4a9a s2b71e03a s44e697bd s5c686fce s5c960e79 s69006a83 s6f587d27 s7c3f68e4 s8e03b761 sa05c711a sa0e69a13 sa4fc150e sd18bbd76 se63cfc47 sf1f9da2e sf33b02e5 sff27ce0b
@@ -4624,7 +4631,7 @@ en/events/the-great-revival	p244779d5 p7c5e4384 pa5bde6d5 s10364421 s174215ed s2
 en/events/the-guns-fall-silent	p8b8ebf43 pc8dd60c1 s0d190df6 s1602ae19 s233b2f4c s5b9cfef4 s5c39a8bf sa9bd7388 sf502c69e
 en/events/the-henges-of-llandygai	peba13518 s1803145d s433bd3dc s47a9aad0 s501b92e0 s75b9ec61 s76c9991a sb4bf7323 sc66ae01b se56a80f0 sebb69154 sf104dbdb sf8f051ae
 en/events/the-hillfort-tribes	p3a42c8f2 pf86069af s0f042a1f s13c2fbfa s1530d2c8 s1da41802 s4512a6b8 s69bbdfa6 s88c805e9 s8a70439c s8d7db857 sa06f75d4 safa8023f sb28c126e sbcf1fbb4 scd9df1f7 sce073bea sd27ee461 sd87dca7e sdbab4512 sdfb89343 se43c1abb se8c56881 sf8f2359d
-en/events/the-history-of-the-britons	s06f11e4b s1b7124cd s27ec629e s59c8f64b s76761e62 s880fae40 sa8a11960 sb864c296 scdf8d7d7 sd368981e sea7a24a3 sf68a5982
+en/events/the-history-of-the-britons	p4238728a p47ee6935 s06f11e4b s097684b3 s1b7124cd s27ec629e s59c8f64b s76761e62 s880fae40 sa8a11960 sb864c296 scdf8d7d7 sd368981e sea7a24a3 sf68a5982
 en/events/the-history-of-the-kings-of-britain	p1bd9389d p814fc6fd s0c642cdd s182d70ba s1eab9d29 s1ef18542 s39e16a8e s7b80ec5b s957d11ff s9c31d00d s9f6c2cd8 sa0cf7df1 sc59aa1ff scc707042 se62f34c6 se8d82b51 se963a943
 en/events/the-ice-retreats	s07397aa3 s0c467f4b s45c8dd5e s7aefa765 s8f576099 se51f8121 sea630949 sf4b226ff
 en/events/the-king-who-became-prince	p1b89e570 s1a569172 s1afc6335 s1dee4fb6 s2e157061 s2ed7813f s40cdae7e s573f3261 s5751dea6 s63b1f8d4 s63eed2ff s747f0976 s84f74365 s852b9e49 s982b9ba3 saac1febb saf1e48dd sb6bfe778 sbdb6e322 scb26080b sdaf52332 sdc9738aa sdcad2206 sde5de95a sf15dfe11 sf43f4c11
@@ -5668,7 +5675,7 @@ en/people/elffin	p7fea73a6 p8d74394a pd5d39d1b s0a37757a s124cc8b8 s15805530 s8c
 en/people/elfoddw	p04dd2e2f peb267569 pf23c3c0a s05a29cd3 s16aacdf9 s18007e98 s1ff64b8f s22901a45 s27ec629e s31aa66b8 s56ca4c68 s5c686fce s5dfe84d5 s78204ff6 s81111be5 s87ccfef7 s8ac85bfa s91033a5f s9e97312b saa751adf sb39a6971 scdf8d7d7 scecf2eb3 sdb63ac54 sea7a24a3 seacc4a80 see8a56e9 sf39a47eb
 en/people/elgar	p215d4d3a p572fd628 s1420fa95 s280b7758 s29b53961 s2b6e2a76 s4ad72c87 s5b16c184 s805ed169 sa3889f0e sa848fee7 sc9833274 scc9c4ec0 see8a56e9
 en/people/elidir-mwynfawr	p0a7a41d0 p0bb34ad5 p8d74394a pf33b9c5e s129663f2 s1e5ac235 s26a26488 s2b09f139 s30b4a17d s31d3b5af s38ac9bee s482b0360 s6c19814d s8409b74e s85f15e2c s8f63ea41 s91b056eb sa86dbf6a sb32f255b sbe2fb3ed sc0de8434 sc24035ff se2dbcf84 sf354ffd7
-en/people/elidir-sais	pebda57bc s1678705f s210e2a12 s330ed51b s432a4384 s45db1a58 s97b796b9 sa14e06ad sc006bc05 se84b2e5e
+en/people/elidir-sais	p1ee61c3c p66055dc6 pebda57bc s1678705f s210e2a12 s330ed51b s432a4384 s45db1a58 s8e03b761 s97b796b9 sa14e06ad sc006bc05 se84b2e5e
 en/people/eliffer-gosgorddfawr	p09d0b4e1 p50985282 p66055dc6 s00667c58 s131cc960 s1e10880c s707ae11b s7b0797a7 s7bba25a8 s85b91db9 s85f15e2c s8aa863f5 s964ba1db saee9f276 se12992c4 se37b102b se3dd488c seb2b7c0a sf1c9bbad
 en/people/elihu-yale	p6907f170 pa678503b s02f23d89 s0e4a7f30 s105b560d s171b26aa s28fca001 s3c4fff09 s4ef05895 s52784093 s6b135aa6 s86a8daf2 s9e268113 s9fd8d6ba sbdbe46f5 sdf3f212a sf144806f
 en/people/elined	p69556f8c p7042af1a pe9f6bef7 s10dd1cdb s15e9b161 s3ef157f9 s41efa77f s46f6ffb8 s4ef0abca s5cbe7002 s9925822a sa2379138 sbe5d0991 sc699cc6d sda04dc40
@@ -5822,10 +5829,10 @@ en/people/helena	p986ef743 pbeb4096a pcec660c0 s2b3824f5 s30d63b9b s3bd5c566 s3d
 en/people/helig	p4117aecd p4387c60f pdda9f437 s039406c2 s0db7c3b0 s0f2a5a1b s1498c5db s3515d9ab s389d1707 s398a0e97 s5387ec28 s5486fb5f s871a36d7 sb55b2d35 sbbf84537 sbe77d507 sde0c9553 sefa5bfc3 sfe18b286
 en/people/henry-jones	p1ccb6ed5 s0276daf7 s0bd85382 s3c4f4a5c s43a7b487 s43ee9f52 s4c80dce1 s5028c569 s83ed387a s86aa580f s8b34e81b s9294964c sa50c3df7 sa6026384 sabf14c17 sb167789d sb9cd8f98 sb9e8d4b6 sc3a24f51 sc8854b80 sc89a042c scec86ff0 se4ce3b74
 en/people/henry-morgan	p58d6029d pb27325d7 pb766397b pbe91a294 s1fcf553d s54c5586a s95418c7d s9a4410f6 sa0f8e40c sac2c3cdf sc9c7c967 sf6432f97
-en/people/henry-morton-stanley	p2fb10970 s03448abf s79faf7c8 s8d8cd154 s9faa8fed sa8ff2d2c sd81200c7
+en/people/henry-morton-stanley	p2fb10970 pc8528a38 pd8369ed8 s03448abf s79faf7c8 s8829647e s8d8cd154 s9faa8fed sa8ff2d2c sd81200c7
 en/people/henry-richard	p72e55d05 s2fa534e0 s69e974e0 s9d91e721 sa0fe5820 sdc5258a6 se5af4c48 sf7444ddc
 en/people/henry-somerset-worcester	p12c56fbc p5549a166 p7f40605a s21724d5b s2592f0c4 s2faa1d9d s35d8905b s6f5bd6f2 s7bf9d2ea s83df27c2 sa098b4f5 sb498f9d3 se0fbfe41 se8f144aa sf850148d
-en/people/henry-v	pc6b092a2 s363bcda3 s808c0408 saf2fba28 sb94072c4 scdb9fba7 sd7b29702 sdf66a261 se250c0cb
+en/people/henry-v	p079a37ce pa9badd27 pc6b092a2 s310c5a4f s363bcda3 s808c0408 s8ca83249 sa19d5f73 saf2fba28 sb94072c4 scdb9fba7 sd7b29702 sdcad2206 sdf66a261 se250c0cb se76153c7 sef4b9427 sf83b35f6
 en/people/henry-vaughan	p09e01141 p0c58ed2c p9699753e s1cda9428 s23c824de s483ac4cd s536cd074 s5f401702 s83b3c1c0 s94e9cab9 safdc9f19 sb81fa564 sb9ea3a2e scae3764e scaff5912 sf589dcf0 sfb0f81a8
 en/people/henwg	p4238728a p797b79aa p7c01806d s04d4b16a s06a3aaf6 s3e82c618 s47776278 s56993f6a s7b077cae s83cec3ac s971e06b5 sa659d4d0 sac4c3594 sada08a25
 en/people/hopcyn-ap-tomos	p49e439af p78b048d0 p79c098a0 pe4075bdb s0880f6f8 s10e055d0 s1d4106db s2aa732a5 s3ba1bc20 s3f4e431b s47f0289a s4d0777e8 s57f85c0e s5845ef35 s7d9dfc74 s938a0995 sa4106d7c saaa83add sb1e84309 sb6c88ffc sd8caf734
@@ -5901,7 +5908,7 @@ en/people/jj-williams	p40de8a8b p853b36af p9d9d2f37 s06194887 s51b58264 s5d7323e
 en/people/joe-calzaghe	pa15d2dc0 pa6136a54 pc5622633 s001aa37e s00c103a9 s015a2d47 s0c3f73b3 s1031be8a s1954a852 s2063e89c s3113fef5 s3531801a s386431d6 s3e1bdadb s4f85fde1 s4f9e8070 s56ce0db8 s57823d3a s5f97a420 s6108af69 s6f474ef8 s7f9c392b s80f50a2c s919647d2 s97f97193 s9b4d3394 s9d65af96 sa2ffbba6 sa9e53a6b saaa10e8a sad14eed4 sbba8b0da sc0f69d14 scae553e4 scbbb3e7d sd104983c sd2e5ee0c sd3c4c6de sd3c5d20b sdb673600 sdde6e233 se579bfb6 se809ee66 sf27e6dbf sfdd6a7a4
 en/people/joe-cordina	p34450cef p43ca8fe9 s43b4883f s50c97789 s5f598de2 s70225fac s75b32cee s9959be79 safc787d6 se7111c00 sf06f1fff
 en/people/john-ap-john	p44ebc9e8 pb725ce84 pe446bc1c s1fb3b964 s3ee101b2 s4fa4822f s80ce80b5 sa047fa3c sa5299d98 scfeb573f sd43b8df1 sd9b88946 sdc09663c sf6d2a261
-en/people/john-barnard-jenkins	p2ac10edd s0e3cc1d8 s1a372c60 s513cfb73 s595c1035 s6622c523 s85b8e75d scac13f9e scbb6362c
+en/people/john-barnard-jenkins	p2ac10edd p9cda4a4b pef119a97 s0e3cc1d8 s1a372c60 s513cfb73 s595c1035 s6622c523 s85b8e75d sb76c046e scac13f9e scbb6362c sf5fd3021
 en/people/john-cale	pe49d92e6 s07188de6 s2926c958 s490f00f3 s4c8dc921 s4fa2e8c5 s52b39ab8 s533c97f1 s63fa0986 s6ae9c859 s6c84d7f9 s82e9d323 s9f201472 sa3852449 sa81508e7 sce51a4e2 se9110434
 en/people/john-charles	p585bc3c7 p61edce57 pd3adefc5 s204ed101 s239ee569 s2d01c98d s38f3c1b0 s4a767c6f s75eff7cc s78e8ebfa s85592166 s88e27f59 sa53644b6 sa72dbdd7 sacb8573a sbf4a2f28 sca043cc9 sf3698192
 en/people/john-collis	p3a42c8f2 p4b09aa1d pc19e46b4 pcf4e8d20 s0e323353 s0e727330 s151c9855 s19f35898 s205b852f s72dd7334 s876b85e6 s8b0f747d s9a563437 sa7b6ce6b sb28c126e sd74dd0a6 sff1e507e
@@ -5948,7 +5955,7 @@ en/people/keir-hardie	p102545a2 p25dd5582 p72e55d05 p9d093222 s00a0eae8 s04897b4
 en/people/kelly-jones	p321a2213 s001781a7 s07bd6ea3 s0ed257de s1b390369 s209dfd5c s28aa9847 s32563737 s3cca3700 s551090f7 s5bd7a1fb s5d16789d s716d5391 s826fb8bf s83052723 s9545def4 saa68c49f sb6a63bae sc799de61 scb846da0 sd0bb6965 sf89334dd
 en/people/ken-follett	p27779c48 s02a5e65f s09b8e0ba s101111e8 s1915f41b s1b390369 s1be9fd89 s29d55ddb s2ffc15d9 s3993dc87 s497a7ec1 s4b7f8195 s538eee0b s78f11b59 s7c9d94c5 s8a159ad3 s9541fe5a s99a9ca59 sb4ad68c2 sb83ed6cb sbf8414eb sc610f699 scabf8b29 sdac6dc73 sed4fc22e seeb35a96 sef2709d5
 en/people/ken-jones-rugby	p3f8938d3 p60e24200 p64f0f8b8 p853b36af s19633448 s1a11a21a s2098df20 s2718c026 s288a7333 s31f367bc s35cb04bb s386ff585 s42cedb07 s60d7d008 s693dda04 s78f30b25 s9074e2c2 sa2971058 sd9273ca1 sfb1f1ea8
-en/people/kyffin-williams	p2b448a81 s17f451a9 s1ec62313 sb250b7c0 scfd0a117 sdc45531c sf5fdc769
+en/people/kyffin-williams	p05a755ca p2b448a81 p8dcebee0 s17f451a9 s1ec62313 sb250b7c0 scfd0a117 sdc45531c sf5fdc769
 en/people/lady-charlotte-guest	p877bd45e s38e3b476 s5293f6c9 s67ecc4b6 s7f2dbcf8 s98dbdca0 sc8403e8f sffd9f807
 en/people/lady-llanover	pee799f6d s004456d0 s013bf9d3 s0dd7729e s0ea4694d s15819dbb s3448f2f9 s6d607a4b s6eb59d78 s83b88746 s9edd4b79 sa8d074e2 sc4552771 scc786132 sd312bd89 sdb84c7dc sdeab674c se25487f7 sf5591e12
 en/people/lady-rhondda	p85c5b194 s04f39dd0 s25a6e097 s38aa0e5c s3954dccd s60a2833a s86d9113a sd42b4e55
@@ -6015,6 +6022,13 @@ en/people/madog-ap-maredudd	p25a500f3 p9a8acf85 pc40d9d26 s074fac58 s0b69525b s1
 en/people/madog-ap-uthr	pf0ac1810 s04101dea s3df23ad3 s44721a81 s49993740 s5d687bab s64691647 s77768d5e s8da03c43 sb4bd4a32 sbcedf045 sca9150f8 sef56e286
 en/people/madog-benfras	p7c36791f s0ec4074e s15b82b23 s174cec7a s17731553 s30b1f9f0 s53dd8c0a s58364590 sccacfe81 sde15a579 sef287e85
 en/people/madrun	s00f64469 s378f7a58 s3c54eede s5ce9dd5a s5f2ee138 s61fae070 s65678e3e sa2b251f9 sa5051e90 sb7ca8830 sd385ecc8 sd519fd75 sd6d467d8
+en/people/maelgwn-ap-rhys	p6b4affe3 pb035bd61 pc9dc4775 s0d464dcf s13484d7f s262d56e8 s4e61baca s5cb2820c s65541fe1 s8061f941 s86bd7208 sab366174 sd9a12ba7 se5ddfdbe sf7bad034
+en/people/maelgwn-gwynedd	p8d74394a s091ec256 s17198ff3 s19ee6615 s323c3625 s34756f4a s5a397915 s5ad4c5ee s6c19814d s6e7b3b71 s8409b74e sca75d433 sd9dd0f72 se37b102b sef9825af
+en/people/maelog	s05603aa6 s30cbff83 s31aa66b8 s3d32226f s3eb3f632 s411d2ee4 s43c1ef9d s5dddca91 s629835a7 s67125983 s6b52b6be s8261ec2d s8b68d4e3 sa382123d saeb41739 saf74f2c3 scb8a7faf sd37159f9 sd771a21b sf2c4269c
+en/people/maethlu	s0bfe704d s2cd3b26b s51c2017c s603a7097 s65bc5d6d s6bc023ff s93930c03 s9f88c6c4 sa36e17aa sc10faac3 sc5450a8c sf6718de6 sf6f404cc
+en/people/malo	p77e5cb1c p7c01806d pbd752f80 s193616fd s1f112907 s235e3a13 s3efdba76 s4db6923b s6337562f s79597cf7 s8355bce2 s8a29a252 s8b68d4e3 sab10d08d sbea80ee5 scc03716c sd862d36e se544ac1b sf64e98f1
+en/people/manawydan	p09d0b4e1 p66055dc6 pc8b7f570 s22bc4b26 s6755428f s6f282b84 s70f41c04 s77f5a3ee s8535526a s8ed93b09 s95e5927d sda59e051
+en/people/manic-street-preachers	p14fea24d s1ca0993a s25e316ff s38df0ed8 s3de5331e s4ce8587a s4f331d3e s643036a3 s65e99ce4 s9385f730 s95da5634 s9833488f sa8305fbd sb4aef562 sb55d283b sc198a62d sda7bf01b se764f554 sf0647185 sf1098866 sf8184a36
 en/people/maelgwn-ap-rhys	pc9dc4775 s0d464dcf s13484d7f s262d56e8 s4e61baca s5cb2820c s65541fe1 s8061f941 s86bd7208 sab366174 sd9a12ba7 se5ddfdbe sf7bad034
 en/people/maelgwn-gwynedd	p1dda3669 p2ff29e89 p7503ab36 p8d74394a s091ec256 s17198ff3 s19ee6615 s323c3625 s34756f4a s5a397915 s5ad4c5ee s6c19814d s6e7b3b71 s8409b74e sca75d433 sd9dd0f72 se37b102b sef9825af
 en/people/maelog	p4743f123 paa88415c pf23c3c0a s05603aa6 s30cbff83 s31aa66b8 s3d32226f s3eb3f632 s411d2ee4 s43c1ef9d s5dddca91 s629835a7 s67125983 s6b52b6be s8261ec2d s8b68d4e3 sa382123d saeb41739 saf2d96d3 saf74f2c3 scb8a7faf sd37159f9 sd771a21b sf2c4269c
@@ -6074,9 +6088,9 @@ en/people/mordaf-hael	p0bb34ad5 p3826a1c6 p95087ee0 s01fae044 s106b0fc4 s19b0471
 en/people/mordeyrn	s143762d0 s722a2862 s9659fa52 sa097c288 sa3889f0e scdea9cfc sdcca9faf
 en/people/morfydd-owen	p2d1f481b pcc7630c2 pe70601fb s05e9d427 s0815e0f7 s117fb4ef s14e4c67f s18207867 s26a48eff s3a4f28ec s4106f487 s50e8d109 s5371eb47 s65a930dc s9fddf3ca sa7de3c43 sabdd2889 scf53edab sddc50e1b
 en/people/morgan-ab-owain	p00815e0c p797b79aa s16a45f24 s17afca8c s1e094d17 s28bac02e s2a3dffe9 s3008ec09 s40324b35 s43979a19 s5253dd9e s535da3e2 s564416ef s57a995bd s5c30dfe8 s5c960e79 s62403081 s6fadb85a s723d9e31 s7c0a8fd5 s80ecd470 s872904ef s8b9dacd3 s99903066 s9c16478d sbd1a2f9f sc13b2f9f sc96d7fd1 sd7df034e sf123a0f9
-en/people/morgan-ap-maredudd	p1fe1fd98 s0418dc23 s133088b8 s1b20be26 s208b7fd6 s228d8bbe s3a47185b s6e0f1e2a s78e4649c s7d83ed58 s7ee92bab s87affa19 sc8dfaa26 sddf3d112 se8b62d3a seabeaf88
+en/people/morgan-ap-maredudd	p1fe1fd98 p797b79aa peee916f5 s0418dc23 s133088b8 s1b20be26 s208b7fd6 s228d8bbe s3a47185b s6e0f1e2a s78e4649c s7d83ed58 s7ee92bab s87affa19 sc8dfaa26 sddf3d112 se8b62d3a seabeaf88
 en/people/morgan-hen	p5388239c p572fd628 s10b7982c s1766b570 s243b7b90 s432348aa s514764e2 s7af1a652 s8676c766 s8b960487 s9818d843 s9d1da2ef sa7e2b480 saf86e9f6 sbfcfd853 se45c9127 sf3c51b15
-en/people/morgan-john-rhys	pc74e1aac s627f0890 s74d7818d sf7ae3be5
+en/people/morgan-john-rhys	p1f31046a p25717b04 pc74e1aac s627f0890 s74d7818d sd43b8df1 sf7ae3be5
 en/people/morgan-llwyd	pd6ca4abd s068db7c4 s3bd566d3 s3ee101b2 s433514a5 sc872546a sfa41549e
 en/people/morgan-mwynfawr	p372c20d0 p845fd462 p90dd33bb p96ec07d5 s0164fab0 s01b76520 s28cb9245 s4ab7d23f s4b14c8f5 s4c8c9fed s78f11b59 s7cd012e8 s7d890d7b s85c2ec69 s9053e27d s94d00aa3 s96e84892 s9ee34af0 sbfcfd853 sd232dfe9 sd8864368 sed4fc22e sf3425b76
 en/people/mwrog	p0d4e7c4a p44a961b1 p4f21f749 s01414651 s0b5f1945 s3191696d s3715b5fe s4cefb370 s67da0aa1 s8405add0 s9486b726 sa16fbebd saeb41739 se26a1a10 sed357707 sf9814911 sfd86bae0
@@ -6090,7 +6104,7 @@ en/people/neil-jenkins	p37cf149e p50451063 pa15d2dc0 s141d1f9a s29e444cf s3b5f4f
 en/people/neil-kinnock	p825c4dec s0bb7f6ce s335d773f s3cc38f4c s48a6fa45 s491a2103 s4a1370fe s8fda4aea s923a974c sbee21b7f sc1b7c598 sc51d4fd9 sca5c0a47 sdb4e677f se8b18fd3 sf0287107
 en/people/nennius	p965d5d52 pd4bee2e6 pd50c27c8 pdc4190dc s1a6e65bd s9848e457 sac579841 scdf8d7d7 se10ca8d1
 en/people/nest	p8a927c0b pb0134669 s0b4cf1dd s1b717c14 s1b8ad172 s3b2bde87 s581dfecc s66eaecb9 s731d95ca s7ab70903 s8061f941 s88fb6ecd s8cd9b6a1 s96ea324a s9e247ddb sa772914d sabbddd45 sb235ce25 sbffec509 sc976eebf sdbf8038e se50e20ad
-en/people/neville-southall	p9e985a5a pb8421cf8 pc21e4c3f s120a5582 s17cc4f3e s26d4e1e2 s465999a9 s531fef90 s6ad49e5d s7cd1b39e s8ec81615 s920a9bff sa398bd82 sc6f8fece sd8eeb328 sef53720c
+en/people/neville-southall	p9e985a5a pb8421cf8 pc21e4c3f pf41dd291 s120a5582 s17cc4f3e s26d4e1e2 s465999a9 s531fef90 s6ad49e5d s7cd1b39e s8ec81615 s920a9bff sa398bd82 sc6f8fece sd8eeb328 sef53720c sf511e7b9
 en/people/nicole-cooke	p44bc0055 p5ed1190e pf78b3a19 s0f9d30e1 s1fc18010 s2e654cff s34d0586f s4ba3dd7a s58cd9fce s6ae2fed4 s6bee350e s6d30628f s6fd2c623 s74bdb699 s7bbb4928 s87943038 s8aae293e sa40ad163 sa5ca90d6 sa5d9ad1d sae55ef4f saf753a7a sbb3010e3 sbdd657d2 sc15b8a18 sc537d03e sd15f119a sd18e1c08 sd7a74b5c sd8892342 se7dc9c79 se933e0f7 sfa2ff4d6 sfc918e4f
 en/people/nidan	s2a427c2d s6b9782e4 saa1ff803 seaf06b04
 en/people/noethon	s038fe362 s2699bf65 s2dae92b9 s541afae3 s66e15131 s740f33f1 s948816dd s9dd7f4ca
@@ -6106,7 +6120,7 @@ en/people/owain-ap-cadwgan	p47794d09 s0a6bcb35 s389947a2 s3ae56f02 s3ed1c8fe s44
 en/people/owain-ap-hywel	p20a4c376 pea66a131 s06f11e4b s1a405688 s2068b580 s24fd49ef s2eec66da s3aad3c29 s42f5bdb6 s5280cb63 s53de120e s586e5f9a s5c3e08fc s63501bd7 s65541fe1 s69b8e803 s6b63df70 s7c0620b7 s82eba180 s951f6f49 s9d1da2ef sa6e80cc5 saba2da76 safd6e919 sc664ceda sd30aa36f se7428205 sf51a5ec4
 en/people/owain-brogyntyn	p31e94c1b p59955a4e pbc5e27b0 s051ce498 s07cb45ef s0b69525b s0dbe1a08 s1aa3eddb s2f7b09b9 s2f920546 s4ff27cc7 s50a22a3e s5771e3d9 s74da57e3 s8a646f55 s941f8d43 s9734a001 sabe8ad24 sb44999d4 sb83d0047 sc9e872d6 scd2de1ef sd2d6191b sda5a2258 sdc8aa974 sde35326c se2df6d79 se9262a66 sfb311797
 en/people/owain-cyfeiliog	p66055dc6 pa03aa2cf pf5819f64 s0b192e52 s250fa893 s6083f557 s64b38a5f s6713a384 s78a0125e s80ce80b5 s80ecd470 s909b99c7 s9d72a11c s9fc3a59b s9fd9fe7c sa3bb65a8 scc758c30 sd3cec7af sd9977308
-en/people/owain-ddantgwyn	p14217923 p4117aecd pb7ad37a7 s01c6b9ba s1a73124a s1ce38712 s1fad58e5 s2077ede8 s2fdbb191 s58405646 s843acd2f s997ab2a3 s9b91c8bf sa97003b2 saabecee5 sb819382a sba011eb0 sd2d3d955 sd364e1b7 sdc5c9233 sdca4f669 se0b14bea seb09fe48 sf0dbcce1
+en/people/owain-ddantgwyn	p1075a92f p14217923 p4117aecd pb7ad37a7 s01c6b9ba s19ee6615 s1a73124a s1ce38712 s1fad58e5 s2077ede8 s2fdbb191 s58405646 s652f0c56 s7473f47e s843acd2f s93fbbac5 s997ab2a3 s9b91c8bf s9f00bd79 sa97003b2 saabecee5 sb819382a sba011eb0 sc7b6c9f3 sd2d3d955 sd364e1b7 sdc5c9233 sdca4f669 se0b14bea seb09fe48 sf0dbcce1
 en/people/owain-foel	pbed3d70c s1fbdfcdf s23b484d2 s266b7cb8 s30b7b840 s4b78c091 s669f213c s6ceb2b34 s806bdec3 sc111d553 sc1d656f8 sf5e7af4f
 en/people/owain-glyndwr	p15c7bb83 p29ae8023 p7be9bce5 s0c5e3e28 s0fc7a2cb s165a823a s340121bc s350df5f2 s4508af72 s47f0289a s5486c65d s549bd0d5 s6e4b569b s788c66dd s982b9ba3 s9a497700 sab0a99c5 sbeeda071 sc55bed17 sc815367e scb5bbd1e sccd65688 scd241141 sdb413572 sdcad2206 se0d3d5c1 se16e9469 se399be79 se8ab46a0 sf5b7f351 sfef97598
 en/people/owain-gwynedd	p02805eed p76c0d1fb p8c8b1e7c pb92be9eb sf15dfe11
@@ -6221,7 +6235,7 @@ en/people/saints-of-dyffryn-clwyd	s02d59848 s237ae489 s380c2511 s46c02767 s47e36
 en/people/saints-of-gower-and-glamorgan	s099b899d s0ca2ffbf s15af3b31 s2c17e9a9 s34a33b0e s34e9889b s4bf8c022 s52d86b9b s612d9d53 s643ec918 s6afa0804 s736766fe s8b5e09f9 s8bb18e7d s8dc9dffd s90a844e2 sa13cfab8 sa25c64d5 sa693e7e2 sa7c7bc4c saca941af sbe2fb3ed sc6a29052 sd04db5fe sd68f960f sdd99d64c sde4f88a9 sde69d646 se377a87b se8a4da4d sed659481
 en/people/saints-of-llandeilo-fawr	s136881ef s166df855 s180c163b s379ef46c s60240903 s63cef636 s80e2f615 s891df9db sadf96f54 sb5421d6e sbdbff4de sd2f4aa2d sd70d221d sdd62b8d0 se8edc992 se9bfd039 sf34bc5a1 sf99069c9 sf9aa2e63
 en/people/saints-of-north-pembrokeshire	s021b43c6 s0f9329e2 s265b9cdb s29196edd s3692a05e s8a7abeca s8cc15820 s8d7981ad s930efb9c s94b13e96 s9a483f6b s9d542c69 sa0786518 sa4fc1eb4 sa6ff0cb4 sb48c4e38 sc368c6d7 sdfa25668 se4797c01 sf611e4dc sfa6a3bac
-en/people/sam-warburton	p470b5e34 p72a099f4 pea4b6825 s03a00976 s06021271 s07993130 s0a06b074 s15102283 s275e94d1 s2ab7aacf s3e460421 s4e759b67 s5c1c8ecc s75e0e5b2 s824699e0 s884649af s88a42a89 s89c4acd7 s9f27387a sa66e827d saaed122d sad9135f8 se4d23bd8
+en/people/sam-warburton	p470b5e34 p72a099f4 pea4b6825 s03a00976 s06021271 s07993130 s0a06b074 s15102283 s275e94d1 s2ab7aacf s3e460421 s4e759b67 s5c1c8ecc s75e0e5b2 s824699e0 s884649af s88a42a89 s89c4acd7 s9f27387a sa66e827d saaed122d sad9135f8 se4d23bd8 se9184487
 en/people/samson	p15555219 p4745ceba pd8b44199 s23f731da s39b31c4d s69d6bd5d s6e1e4e54 s90c3588d sc9ac7b93 sd00e30ff see85313c
 en/people/samuel-griffith	p4eb129a2 s301e75e9 s497a7ec1 sa1cc7ba5 sb537fced sc03abf43 sc6820a93 se11771d7 se1994e3a se54225f7 sf7c9f3e6 sfd650e96
 en/people/samuel-roberts-sr	pe0294437 s186e6ec8 s32a29f85 s5d05ef66 s68738ab7 s6dce99d1 s7b29607e s86bb02f8 sc153a8df scb8865be sd2cc8dca se382ab4f sf3e6d3fa
@@ -6272,8 +6286,8 @@ en/people/taliesin-ab-iolo	pc5de6bbb s05cbbc2d s0dd7729e s11b18b45 s301e75e9 s38
 en/people/tangwn	s016816c3 s108d0a07 s8ecac9e0 s9c50c77f s9f60b46d scf7a7f33
 en/people/tanni-grey-thompson	p00013f9e p65f597de pd509b79c s0bcfb5d9 s0ea5c0bc s1178a0df s1fc18010 s2aa3074a s34ab2563 s3d17852d s47b31f29 s4afb1be6 s7c9b93a5 sb1fbd81e sbfbad374 sc996f65f sff595513
 en/people/tanwg	s2ed7230c s5bae98a0 sa71fd4b6 sb92ee1d4 scd88f957 sef8290ad
-en/people/taron-egerton	p49e4c5e3 s0a8540ac s2d53787c s434d0c1b s4355848f s4d4f69ec s5362a112 s538eee0b s6e1904bd s6fae1a83 s8b850316 s8c175980 s8ce73c7e s8ee70bca s9090eb9c s9173ab77 s982b9ba3 s9eb6468d sa00ecb33 sb3c024a5 sc1526c0e sc4a59565 scd3ac968 sda10d568 sda7907f5 sdef92972 se7ba0310 seb4be031 sf42d777d
-en/people/tasker-watkins	pb3b30a3d s0f253326 s15eaa0d1 s411c8081 s7110d760 s82493f40 scccbabf2 sd2ff6f1e se4883765
+en/people/taron-egerton	p49e4c5e3 p517eee27 p9288b651 s0a8540ac s2d53787c s2d54c38e s434d0c1b s4355848f s4d4f69ec s5362a112 s538eee0b s6e1904bd s6fae1a83 s8b850316 s8c175980 s8ce73c7e s8ee70bca s9090eb9c s9173ab77 s982b9ba3 s9eb6468d sa00ecb33 sae9caff3 sb3c024a5 sc1526c0e sc4a59565 scd3ac968 sda10d568 sda7907f5 sdef92972 se7ba0310 seb4be031 sf42d777d
+en/people/tasker-watkins	p572fd628 pb3b30a3d pf19d4b2e s0f253326 s15eaa0d1 s411c8081 s7110d760 s82493f40 scccbabf2 sd2ff6f1e se4883765
 en/people/tathan	p8973c9f0 s09ae848a s3b124d8e s411b6426 s52732124 s57d229e0 s5be4d1d3 sa43e52cc sa4cecc84 sbdac48db scdcd208b sfc4a93f5
 en/people/tegai	s115f8bee s11c46000 s5139c019 s6a0d9c1d s8c31d0ef sa12d5d0c sd5144035
 en/people/tegau-eurfron	p5579ee94 s01fae044 s0ddae53a s27fdfb38 s2efde711 s37fc3f65 s39efc8ad s4cab6301 s6b90e6d9 s7fa6a66f saab7af06 sae5fc809 sce1d19fe
@@ -6290,7 +6304,7 @@ en/people/teyrnog	s462db808 s470dfc83 s51f7e08d sacd3e14d sc046a736 sc55f58af
 en/people/teyrnon	pba43a997 s2ff531c7 s3643f8c3 s95dcd063 sc3b7073c se12e6d23 sf5a025f7 sfae2e6cf
 en/people/theophilus-evans	p9ff87f3d s2b526721 s3bd9b7a9 s4b00b48e s52c32ab9 s54be7204 s6b7ef3ce sa8628d75 sdf5794fb se73beb7d seb0f67c9 sf1ca8558 sfa71ec85
 en/people/theophilus-jones	p7d08a7c5 s00a0dd1f s299430b4 s2b526721 s2ffac323 s43084f63 s555b3bd1 s601a7647 s7e492409 sdeffef76 see553788
-en/people/thomas-bushell	p5c89f77f p88eaa3df s04fce840 s12ed5ffd s361b2ce4 s49588e87 s59f751aa sd296fe66 se3bef42e sfce730c1 sfd5695c8
+en/people/thomas-bushell	p5c89f77f p88eaa3df s04fce840 s12ed5ffd s361b2ce4 s42709242 s49588e87 s59f751aa sd296fe66 se3bef42e sfd5695c8 sfe406fa6
 en/people/thomas-button	p758cc030 p8539f07d p87b35004 s230317c2 s39c17901 s542345f8 s5cf220ac s7f12e902 s8366741a s8453ea70 s9c927ba9 sdb8d7e70 sdcd89082 se5efd487
 en/people/thomas-charles	p1e3d6b93 p35624802 s048d6f93 s060acf38 s09a181d7 s116ffaf6 s1350bd20 s1e6e6540 s35c70723 s6f591615 s85666b90 s90e48459 sae9caff3 scffe5aba sd0ae9edc sf0f913f1 sf76fb739
 en/people/thomas-coke	pf8175e68 s0e47db61 s116ffaf6 s12ff79ea s363bcda3 s3749d56f s417c6eb5 s43417c03 s43b95545 s43d97f93 s48eb9f36 s5bc958ed s65b99ae6 s67edcd48 s681cad3a s71f19721 s796c64fa s7deb6326 s8ca1552c sa36740ab sa815bf72 sc324174c sca991a42 sd20dc952 sd9398463 sefa5d21f sf76fb739 sfba50226 sfdc73f2d
@@ -6309,7 +6323,7 @@ en/people/timothy-richard	p8ec2cded s27674e6f s2c4401ea s3b2f0fa3 s7b3de236 s7f6
 en/people/tom-ellis	p0f99a6f0 p939fce04 s04aa0dbc s051e8d29 s1e1cdc98 s2769cf8f s47e088e3 s4c235dff s62b1dde7 s6b3b5f77 s748841f4 s77e0f677 s79ecb317 s8aa0689a s8e5e161c s918532fd s924e8da8 s9b12d796 s9b72f515 sb34dcd57 sc4deac95 seb80b56a sf0a4ace7 sfe88294f
 en/people/tom-jones	p30c0835b p551f4dd0 p6c1deb66 s04d23748 s117fb4ef s1496eed4 s15e02af6 s179ad2a5 s26d2b760 s2715b2cb s271e3acc s31dc69ca s31e841d7 s450afaab s4630df30 s469b1240 s46aeff09 s51bfb1ac s53751c5d s55be311a s576cade3 s587226da s597c8897 s635b4084 s657bd6f5 s66b2d00c s6813acc1 s69c32683 s713b22dc s796b01dd s7a796fc1 s80887755 s827cc56f s89b03b0c s94494b4a sa1f9f7bb sa384d3e1 sb71f2fa8 scd2a77e8 sce5dd61f sddc50e1b se2f3984f sf00a9f1f sfdb20cc3
 en/people/tom-parry-jones	p55d5b18d p89b0b627 pfaddb413 s0938ee5c s2bb22359 s55b0541c s5abd2b92 s89cc577d s8f6e4383 sa47010a8 sb28d5b7b sbb232d81 sbe9772c6 scb338e2e sdb3d510b se90ba8b9 sf0e792fb sf3f1d8ff
-en/people/tommy-cooper	pc8d993d8 s0a371836 s2a3f4642 s41bf0b38 s597b1449 s6a1e8854 s6d285ef7 s7241dc41 s838fdc6b s93096bb0 s9f2fc351 sb0a321db sb3fe4e27 sf0c81ec0
+en/people/tommy-cooper	p555bb04f pb0c46aa9 pc8d993d8 s0a371836 s2a3f4642 s41bf0b38 s597b1449 s6a1e8854 s6d285ef7 s7241dc41 s838fdc6b s851f30d2 s93096bb0 s9f2fc351 sb0a321db sb393e873 sb3fe4e27 sbedf13b6 sf0c81ec0 sf8e6a956
 en/people/tommy-farr	pd305b9d1 pe67a48b1 s1031be8a s1551f233 s312475bc s34603bca s3531801a s6d1b409d s74297940 s7a35887a s9d65af96 sc111d7cc se6f1e065
 en/people/tori-james	p4f09dfc3 s14691d94 s16873e41 s2ee48749 s42a0193f s4b924ab3 s7dea1a59 s7f5b6a09 s98463834 sa0616acd sa903bb8e sb660a8e2 sbbf836e5 sbc4e9855 sbdd29ae8 sbeeda071 sc136fda2 sd5cb7693 sea40d150
 en/people/trillo	s0c1821ea s0c339622 s2d287cfe s31639d10 s3d954f5c s6cbfee32 s6fd3e2fc s76630850 s86ba3a4d s935d2883 s978a0f86 sa8ff84dc sc458ced1 sc56d058a scdc730f6 sd4344fed sda3792c5 sef8290ad sf10fefac sfa638592

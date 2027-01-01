@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch v33h (1 January 2027): Henry V and Thomas Bushell, in English and Cymraeg."""
+
+FAQ = {
+    "person-henry-v.html": [
+        ("Where was Henry V born?",
+         "Henry V was born on 16 September 1386 in the tower of Monmouth Castle, the castle of his grandfather John of Gaunt, and all his life he was known as Henry of Monmouth. Cadw counts his birth as the most notable event in the tower’s history.",
+         "Ble ganed Harri V?",
+         "Ganed Harri V ar 16 Medi 1386 yn nhŵr castell Trefynwy, castell ei daid John o Gaunt, a thrwy ei oes fe’i gelwid yn Harri o Fynwy. Mae Cadw yn cyfrif ei eni fel y digwyddiad pwysicaf yn hanes y tŵr."),
+        ("What part did the Welsh play at Agincourt?",
+         "Archers formed the largest part of Henry’s army, and all agreed that the honours of the day rested with them. Some 500 archers from south Wales fought there, with Welsh squires in the Earl of Arundel’s retinue, and the Welsh squire Dafydd Gam of Brecon fell fighting for the king.",
+         "Pa ran a chwaraeodd y Cymry yn Agincourt?",
+         "Y saethwyr oedd rhan fwyaf byddin Harri, a chytunai pawb mai iddynt hwy y perthynai clod y dydd. Ymladdodd tua 500 o saethwyr o dde Cymru yno, gydag ysweiniaid o Gymry ym mintai Iarll Arundel, a syrthiodd yr yswain o Gymro Dafydd Gam o Aberhonddu yn ymladd dros y brenin."),
+        ("Did Owain Glyndŵr ever submit to Henry V?",
+         "No. Before sailing for France in 1415 Henry authorised Gilbert Talbot to treat with Owain if he would seek a pardon, but no record remains of any pardon received or submission accepted. Owain’s son Maredudd received his pardon on 30 April 1417.",
+         "A ymostyngodd Owain Glyndŵr erioed i Harri V?",
+         "Naddo. Cyn hwylio am Ffrainc yn 1415 awdurdododd Harri Gilbert Talbot i drafod ag Owain pe bai’n ceisio pardwn, ond nid oes cofnod o unrhyw bardwn a dderbyniwyd nac ymostyngiad a gafwyd. Cafodd Maredudd, mab Owain, ei bardwn ar 30 Ebrill 1417."),
+        ("How is Henry V linked to the Tudors?",
+         "Henry married Catherine of Valois in 1420 and died in 1422. His widow later married the Welshman Owain Tudur of Penmynydd, who had served in Henry’s household, and their grandson became King Henry VII.",
+         "Sut mae Harri V yn gysylltiedig â’r Tuduriaid?",
+         "Priododd Harri Catrin o Valois yn 1420 a bu farw yn 1422. Priododd ei weddw yn ddiweddarach â’r Cymro Owain Tudur o Benmynydd, a fu’n gwasanaethu yn llys Harri, a daeth eu hŵyr yn Frenin Harri VII."),
+    ],
+    "person-thomas-bushell.html": [
+        ("Who was Thomas Bushell?",
+         "Thomas Bushell, born about 1594 at Cleeve Prior in Worcestershire, was a servant and pupil of Sir Francis Bacon who became lessee of the royal mines of Cardiganshire in 1636 and set up the King’s mint in Aberystwyth Castle in 1637.",
+         "Pwy oedd Thomas Bushell?",
+         "Roedd Thomas Bushell, a aned tua 1594 yn Cleeve Prior yn Swydd Gaerwrangon, yn was ac yn ddisgybl i Syr Francis Bacon a ddaeth yn ddeiliad prydles mwyngloddiau brenhinol Sir Aberteifi yn 1636 ac a sefydlodd fathdy’r Brenin yng Nghastell Aberystwyth yn 1637."),
+        ("How did Bushell drain the Cardiganshire mines?",
+         "Instead of pumping the water up from the top, he drove long levels, or adits, through the lowest part of the mountain at the Darren, Goginan and Cwmsymlog, so that the water ran out by itself. He also carried air through the mountain with pipe and bellows.",
+         "Sut y sychodd Bushell fwyngloddiau Sir Aberteifi?",
+         "Yn lle pwmpio’r dŵr i fyny o’r brig, gyrrodd lefelau hir drwy ran isaf y mynydd yn y Darren, Goginan a Chwmsymlog, fel bod y dŵr yn rhedeg allan ohono’i hun. Dygodd awyr hefyd drwy’r mynydd â phibell a megin."),
+        ("What coins did the Aberystwyth mint make?",
+         "From 1638 it struck every coin from the half-crown down to the halfpenny. Each carried the three feathers of the Prince of Wales and Bushell’s own mark, a little open book.",
+         "Pa ddarnau arian a wnaeth bathdy Aberystwyth?",
+         "O 1638 bathodd bob darn o’r hanner coron i lawr at y ddimai. Dygai pob un dair pluen Tywysog Cymru a nod Bushell ei hun, llyfr bach agored."),
+        ("What happened to the mint in the Civil War?",
+         "In September 1642 Charles I summoned the mint to Shrewsbury, and in December Bushell was told to bring it to Oxford, where he set it up in New Inn Hall in the first days of January 1643 and brought silver ore from his Welsh mines.",
+         "Beth a ddigwyddodd i’r bathdy yn y Rhyfel Cartref?",
+         "Ym mis Medi 1642 galwodd Siarl I y bathdy i’r Amwythig, ac ym mis Rhagfyr gorchmynnwyd Bushell i ddod ag ef i Rydychen, lle gosododd ef yn New Inn Hall yn nyddiau cyntaf Ionawr 1643 a dod â mwyn arian o’i fwyngloddiau yng Nghymru."),
+    ],
+}

@@ -61,7 +61,7 @@ cy/brwydrau/arfderydd	5956	29	1	0	3	245	10	1	40	24
 cy/brwydrau/argoed-llwyfain	3210	23	1	0	3	111	9	1	19	10
 cy/brwydrau/bannguolou	4203	18	1	0	3	175	6	1	22	20
 cy/brwydrau/blenheim	2896	17	0	0	3	126	5	1	23	10
-cy/brwydrau/bosworth	3978	25	1	0	3	164	12	1	25	16
+cy/brwydrau/bosworth	5620	31	1	0	3	215	14	1	39	18
 cy/brwydrau/boulogne	3143	19	1	0	3	116	5	1	23	8
 cy/brwydrau/bron-yr-erw	3589	21	1	0	3	137	7	1	21	14
 cy/brwydrau/brunanburh	3646	19	1	0	3	190	7	1	22	25
@@ -142,7 +142,7 @@ cy/brwydrau/frontinus-and-the-silures	7701	26	1	0	3	359	8	1	36	47
 cy/brwydrau/gaza-and-jerusalem	5463	28	1	0	3	182	5	1	33	14
 cy/brwydrau/gelli-carnant	4452	19	1	0	3	174	6	1	26	17
 cy/brwydrau/gerald-of-windsors-raid	4327	23	1	0	3	190	8	1	25	21
-cy/brwydrau/gheluvelt	2630	18	0	0	3	102	5	1	21	7
+cy/brwydrau/gheluvelt	4823	22	0	0	3	159	6	1	33	11
 cy/brwydrau/glasbury	4035	22	1	0	3	155	7	1	24	15
 cy/brwydrau/glywysing-laid-waste	6837	30	0	0	3	290	8	1	41	31
 cy/brwydrau/gothfriths-raid-on-mon	3487	21	1	0	3	138	7	1	21	13
@@ -268,7 +268,7 @@ cy/brwydrau/suvla-bay-gallipoli	2591	17	1	0	3	88	5	1	20	5
 cy/brwydrau/tenby-taken-by-night	4731	24	1	0	3	224	10	1	20	31
 cy/brwydrau/the-alma	2731	18	0	0	3	97	6	1	21	6
 cy/brwydrau/the-arrow-at-henry-i	2821	20	0	0	3	118	6	1	26	7
-cy/brwydrau/the-attack-on-ynys-mon	3887	24	1	0	3	152	9	1	17	18
+cy/brwydrau/the-attack-on-ynys-mon	6038	27	1	0	3	249	12	1	35	26
 cy/brwydrau/the-banks-of-the-rhymni	3879	21	1	0	3	163	7	1	26	16
 cy/brwydrau/the-city-of-the-legion	3885	24	0	0	0	171	8	1	26	17
 cy/brwydrau/the-fall-of-cadwgan-ab-owain	3368	20	1	0	3	124	7	1	17	14
@@ -373,7 +373,7 @@ cy/digwyddiadau/a-world-record	6032	29	0	0	2	379	12	1	57	37
 cy/digwyddiadau/aberfan	9450	45	0	0	3	550	13	1	70	63
 cy/digwyddiadau/aberfans-money-returned	6480	34	0	0	2	380	14	1	44	48
 cy/digwyddiadau/agricola-completes-the-conquest	4107	27	0	0	3	132	11	1	18	14
-cy/digwyddiadau/an-act-for-the-bible-in-welsh	3789	29	0	0	3	159	14	1	23	17
+cy/digwyddiadau/an-act-for-the-bible-in-welsh	5809	28	0	0	3	323	16	1	48	36
 cy/digwyddiadau/an-english-prince-of-wales	7645	28	0	0	4	410	12	1	53	48
 cy/digwyddiadau/another-grand-slam	3723	26	0	0	2	227	12	1	27	27
 cy/digwyddiadau/armes-prydein	5791	28	0	0	3	280	10	1	46	25
@@ -382,7 +382,7 @@ cy/digwyddiadau/asser-writes-alfreds-life	3446	30	0	0	3	142	13	1	24	12
 cy/digwyddiadau/back-at-the-world-cup	6592	27	0	0	2	393	11	1	52	42
 cy/digwyddiadau/barclodiad-y-gawres	5495	28	0	0	4	246	11	1	43	22
 cy/digwyddiadau/barry-docks-open	5778	41	0	0	3	293	14	1	49	26
-cy/digwyddiadau/barti-ddu	3127	28	0	0	3	150	11	1	29	12
+cy/digwyddiadau/barti-ddu	4914	28	0	0	3	200	12	1	37	18
 cy/digwyddiadau/battle-of-bryn-glas	6109	32	0	0	3	309	12	1	41	37
 cy/digwyddiadau/battle-of-chester	6322	29	0	0	4	339	12	1	38	45
 cy/digwyddiadau/battle-of-mynydd-carn	7855	32	0	0	4	430	14	1	57	52
@@ -693,7 +693,7 @@ cy/digwyddiadau/the-great-revival	6783	29	0	0	4	375	14	1	51	42
 cy/digwyddiadau/the-guns-fall-silent	2954	24	0	0	4	114	11	1	20	10
 cy/digwyddiadau/the-henges-of-llandygai	5344	29	0	0	4	222	10	1	50	12
 cy/digwyddiadau/the-hillfort-tribes	7270	26	0	0	4	303	12	1	41	33
-cy/digwyddiadau/the-history-of-the-britons	3798	29	0	0	3	139	12	1	20	14
+cy/digwyddiadau/the-history-of-the-britons	5415	29	0	0	3	237	14	1	38	23
 cy/digwyddiadau/the-history-of-the-kings-of-britain	5311	32	0	0	3	183	14	1	31	15
 cy/digwyddiadau/the-ice-retreats	3361	22	0	0	4	123	9	1	19	12
 cy/digwyddiadau/the-king-who-became-prince	7036	40	0	0	3	296	12	1	43	29
@@ -2671,6 +2671,7 @@ cy/oesoedd/britons	7266	66	0	0	7	19	170	1	1	3
 cy/oesoedd/glyndwr	17527	113	0	0	9	565	122	1	46	79
 cy/oesoedd/industrial	14977	220	0	0	6	132	265	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
+cy/oesoedd/medieval	10958	118	0	0	10	9	326	1	1	1
 cy/oesoedd/medieval	10983	118	0	0	10	9	327	1	1	1
 cy/oesoedd/medieval	10960	118	0	0	10	9	326	1	1	1
 cy/oesoedd/medieval	10958	118	0	0	10	9	326	1	1	1
@@ -2982,7 +2983,7 @@ cy/pobl/elffin	7275	35	1	0	3	230	80	1	27	31
 cy/pobl/elfoddw	7418	32	0	0	3	341	33	1	38	44
 cy/pobl/elgar	5859	22	2	0	1	193	15	1	32	17
 cy/pobl/elidir-mwynfawr	7405	31	0	0	7	319	49	1	48	33
-cy/pobl/elidir-sais	4145	23	0	0	4	203	15	1	34	20
+cy/pobl/elidir-sais	5491	23	0	0	4	279	17	1	49	26
 cy/pobl/eliffer-gosgorddfawr	6720	32	0	0	4	249	48	1	30	30
 cy/pobl/elihu-yale	6094	33	1	0	4	276	17	1	31	36
 cy/pobl/elined	6077	23	1	0	1	194	9	1	38	14
@@ -3136,10 +3137,10 @@ cy/pobl/helena	6438	40	0	0	8	207	22	1	27	24
 cy/pobl/helig	7164	30	1	0	1	226	16	1	38	20
 cy/pobl/henry-jones	7323	23	0	0	3	395	16	1	77	29
 cy/pobl/henry-morgan	5538	25	0	0	4	155	29	1	31	10
-cy/pobl/henry-morton-stanley	3369	25	1	0	1	114	27	1	18	11
+cy/pobl/henry-morton-stanley	5013	27	1	0	1	162	29	1	32	12
 cy/pobl/henry-richard	3519	33	1	0	4	114	25	1	12	15
 cy/pobl/henry-somerset-worcester	6594	34	3	0	3	383	21	1	78	29
-cy/pobl/henry-v	3477	30	1	0	4	116	22	1	12	16
+cy/pobl/henry-v	6254	31	1	0	4	249	24	1	29	32
 cy/pobl/henry-vaughan	6590	43	1	0	4	263	20	1	40	27
 cy/pobl/henwg	5110	20	1	0	1	209	8	1	27	25
 cy/pobl/hopcyn-ap-tomos	7657	44	0	0	6	234	100	1	29	28
@@ -3215,7 +3216,7 @@ cy/pobl/jj-williams	7885	33	5	0	1	492	17	1	46	75
 cy/pobl/joe-calzaghe	8539	24	0	0	2	631	27	1	66	85
 cy/pobl/joe-cordina	4661	22	3	0	1	279	18	1	47	28
 cy/pobl/john-ap-john	6265	25	0	0	4	228	19	1	35	23
-cy/pobl/john-barnard-jenkins	4431	27	1	0	7	191	19	1	15	31
+cy/pobl/john-barnard-jenkins	6418	28	1	0	7	272	21	1	15	50
 cy/pobl/john-cale	6498	22	0	0	1	426	16	1	58	50
 cy/pobl/john-charles	6870	36	0	0	1	315	23	1	41	38
 cy/pobl/john-collis	4843	25	0	0	2	219	20	1	33	22
@@ -3262,7 +3263,7 @@ cy/pobl/keir-hardie	6434	26	0	0	4	286	20	1	38	34
 cy/pobl/kelly-jones	6476	21	0	0	1	375	16	1	28	61
 cy/pobl/ken-follett	6270	23	0	0	1	335	16	1	48	35
 cy/pobl/ken-jones-rugby	8401	28	1	0	7	452	19	1	26	83
-cy/pobl/kyffin-williams	2982	26	0	0	1	109	17	1	20	9
+cy/pobl/kyffin-williams	4490	24	0	0	1	171	19	1	35	12
 cy/pobl/lady-charlotte-guest	7131	48	0	0	5	153	87	1	21	17
 cy/pobl/lady-llanover	6633	33	0	0	4	309	30	1	43	34
 cy/pobl/lady-rhondda	3575	23	0	0	1	140	25	1	22	14
@@ -3329,6 +3330,13 @@ cy/pobl/madog-ap-maredudd	9176	45	0	0	5	245	125	1	24	33
 cy/pobl/madog-ap-uthr	5314	28	0	0	13	164	84	1	15	23
 cy/pobl/madog-benfras	4144	19	1	0	6	229	16	1	33	26
 cy/pobl/madrun	4362	15	1	0	1	231	11	1	26	30
+cy/pobl/maelgwn-ap-rhys	6344	34	0	0	5	227	64	1	24	32
+cy/pobl/maelgwn-gwynedd	9053	64	1	0	6	183	182	1	15	28
+cy/pobl/maelog	6571	33	0	0	1	270	13	1	39	28
+cy/pobl/maethlu	3358	16	1	0	1	156	14	1	14	22
+cy/pobl/malo	6846	28	0	0	3	249	32	1	24	33
+cy/pobl/manawydan	5878	40	0	0	5	141	76	1	20	15
+cy/pobl/manic-street-preachers	7113	29	0	0	7	457	15	1	58	56
 cy/pobl/maelgwn-ap-rhys	4997	32	0	0	5	150	62	1	15	21
 cy/pobl/maelgwn-gwynedd	9159	64	1	0	6	183	185	1	15	28
 cy/pobl/maelog	6836	33	0	0	1	279	16	1	40	29
@@ -3388,9 +3396,9 @@ cy/pobl/mordaf-hael	8737	31	0	0	7	330	52	1	38	41
 cy/pobl/mordeyrn	3115	17	2	0	1	108	6	1	19	9
 cy/pobl/morfydd-owen	6334	25	0	0	1	378	19	1	26	65
 cy/pobl/morgan-ab-owain	10307	26	0	0	8	505	19	1	55	67
-cy/pobl/morgan-ap-maredudd	6921	22	0	0	4	301	15	1	37	38
+cy/pobl/morgan-ap-maredudd	8366	22	0	0	4	382	17	1	53	45
 cy/pobl/morgan-hen	7483	33	0	0	4	272	55	1	36	32
-cy/pobl/morgan-john-rhys	2817	24	1	0	4	79	17	1	16	6
+cy/pobl/morgan-john-rhys	4841	26	1	0	4	131	19	1	18	15
 cy/pobl/morgan-llwyd	3333	30	0	0	4	99	23	1	14	11
 cy/pobl/morgan-mwynfawr	8202	41	0	0	4	223	97	1	26	27
 cy/pobl/mwrog	5365	24	6	0	1	205	18	1	35	18
@@ -3404,7 +3412,7 @@ cy/pobl/neil-jenkins	6487	28	8	0	1	517	18	1	57	70
 cy/pobl/neil-kinnock	3965	19	0	0	1	254	16	1	25	36
 cy/pobl/nennius	6878	52	0	0	13	75	107	1	15	5
 cy/pobl/nest	9167	43	0	0	6	318	72	1	30	45
-cy/pobl/neville-southall	3918	21	0	0	1	250	24	1	25	36
+cy/pobl/neville-southall	5771	23	0	0	1	368	25	1	34	57
 cy/pobl/nicole-cooke	6793	24	0	0	1	471	27	1	61	53
 cy/pobl/nidan	3074	19	1	0	1	97	10	1	17	9
 cy/pobl/noethon	2926	16	1	0	1	90	14	1	12	10
@@ -3420,7 +3428,7 @@ cy/pobl/owain-ap-cadwgan	12618	36	0	0	6	632	15	1	77	79
 cy/pobl/owain-ap-hywel	10237	31	0	0	7	379	54	1	38	51
 cy/pobl/owain-brogyntyn	9124	24	0	0	4	485	18	1	59	60
 cy/pobl/owain-cyfeiliog	8862	44	1	0	10	317	75	1	43	37
-cy/pobl/owain-ddantgwyn	6440	25	0	0	9	344	12	1	38	44
+cy/pobl/owain-ddantgwyn	8193	24	0	0	9	425	13	1	47	54
 cy/pobl/owain-foel	5886	32	0	0	2	216	48	1	32	23
 cy/pobl/owain-glyndwr	10906	73	0	0	6	281	101	1	25	40
 cy/pobl/owain-gwynedd	6190	58	1	0	10	12	106	1	2	1
@@ -3535,7 +3543,7 @@ cy/pobl/saints-of-dyffryn-clwyd	6588	28	1	0	1	256	11	1	31	31
 cy/pobl/saints-of-gower-and-glamorgan	8508	23	1	0	1	415	13	1	35	61
 cy/pobl/saints-of-llandeilo-fawr	6506	25	0	0	1	256	10	1	27	33
 cy/pobl/saints-of-north-pembrokeshire	7122	24	2	0	1	267	9	1	32	31
-cy/pobl/sam-warburton	4279	23	0	0	1	251	25	1	28	32
+cy/pobl/sam-warburton	6112	22	0	0	1	342	25	1	44	41
 cy/pobl/samson	5390	41	1	0	6	148	33	1	18	18
 cy/pobl/samuel-griffith	3255	20	1	0	1	163	16	1	27	15
 cy/pobl/samuel-roberts-sr	4457	24	0	0	3	227	15	1	52	12
@@ -3586,8 +3594,8 @@ cy/pobl/taliesin-ab-iolo	6383	25	0	0	4	269	18	1	46	22
 cy/pobl/tangwn	3111	16	2	0	1	97	10	1	17	8
 cy/pobl/tanni-grey-thompson	4215	23	0	0	1	224	37	1	26	29
 cy/pobl/tanwg	3555	16	0	0	1	118	13	1	20	11
-cy/pobl/taron-egerton	4956	22	0	0	1	290	26	1	26	40
-cy/pobl/tasker-watkins	3362	24	1	0	1	126	18	1	17	15
+cy/pobl/taron-egerton	7112	22	0	0	1	420	28	1	51	51
+cy/pobl/tasker-watkins	5263	26	1	0	1	201	20	1	32	21
 cy/pobl/tathan	3841	25	0	0	5	155	15	1	18	20
 cy/pobl/tegai	3176	17	1	0	1	118	13	1	17	12
 cy/pobl/tegau-eurfron	6174	32	0	0	2	154	85	1	16	20
@@ -3604,7 +3612,7 @@ cy/pobl/teyrnog	5249	29	1	0	1	160	13	1	35	10
 cy/pobl/teyrnon	4298	34	0	0	5	84	71	1	14	7
 cy/pobl/theophilus-evans	6432	41	1	0	6	210	26	1	27	25
 cy/pobl/theophilus-jones	6165	35	4	0	3	177	21	1	39	10
-cy/pobl/thomas-bushell	3146	25	0	0	3	158	21	1	23	17
+cy/pobl/thomas-bushell	4884	28	0	0	3	245	21	1	32	30
 cy/pobl/thomas-button	6255	39	0	0	4	222	30	1	39	20
 cy/pobl/thomas-charles	6884	33	0	0	4	288	34	1	33	37
 cy/pobl/thomas-coke	8648	34	0	0	4	362	15	1	61	31
@@ -3623,7 +3631,7 @@ cy/pobl/timothy-richard	4437	21	0	0	3	221	16	1	45	15
 cy/pobl/tom-ellis	6746	39	0	0	1	302	20	1	38	35
 cy/pobl/tom-jones	8247	32	0	0	1	540	28	1	57	73
 cy/pobl/tom-parry-jones	6200	32	0	0	1	289	27	1	50	26
-cy/pobl/tommy-cooper	3745	19	0	0	1	249	16	1	27	34
+cy/pobl/tommy-cooper	5690	21	0	0	1	369	18	1	53	42
 cy/pobl/tommy-farr	5867	29	2	0	3	523	17	1	72	64
 cy/pobl/tori-james	4034	24	0	0	1	250	26	1	22	36
 cy/pobl/trillo	6698	30	3	0	1	245	13	1	33	26
@@ -4509,6 +4517,7 @@ en/ages/britons	7743	66	0	0	7	19	170	1	1	3
 en/ages/glyndwr	18822	113	0	0	9	574	122	1	47	80
 en/ages/industrial	15210	220	0	0	6	132	265	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
+en/ages/medieval	11505	118	0	0	10	9	326	1	1	1
 en/ages/medieval	11535	118	0	0	10	9	327	1	1	1
 en/ages/medieval	11506	118	0	0	10	9	326	1	1	1
 en/ages/medieval	11505	118	0	0	10	9	326	1	1	1
@@ -4541,7 +4550,7 @@ en/battles/arfderydd	6393	29	1	0	3	245	10	1	40	24
 en/battles/argoed-llwyfain	3497	23	1	0	3	111	9	1	19	10
 en/battles/bannguolou	4562	18	1	0	3	175	6	1	22	20
 en/battles/blenheim	3001	17	0	0	3	126	5	1	23	10
-en/battles/bosworth	4199	25	1	0	3	164	12	1	25	16
+en/battles/bosworth	5920	31	1	0	3	215	14	1	39	18
 en/battles/boulogne	3159	19	1	0	3	116	5	1	23	8
 en/battles/bron-yr-erw	3917	21	1	0	3	137	7	1	21	14
 en/battles/brunanburh	3854	19	1	0	3	190	7	1	22	25
@@ -4622,7 +4631,7 @@ en/battles/frontinus-and-the-silures	7955	26	1	0	3	359	8	1	36	47
 en/battles/gaza-and-jerusalem	5884	28	1	0	3	182	5	1	33	14
 en/battles/gelli-carnant	4787	19	1	0	3	174	6	1	26	17
 en/battles/gerald-of-windsors-raid	4773	23	1	0	3	190	8	1	25	21
-en/battles/gheluvelt	2711	18	0	0	3	102	5	1	21	7
+en/battles/gheluvelt	5212	22	0	0	3	159	6	1	33	11
 en/battles/glasbury	4232	22	1	0	3	155	7	1	24	15
 en/battles/glywysing-laid-waste	7443	30	0	0	3	290	8	1	41	31
 en/battles/gothfriths-raid-on-mon	3740	21	1	0	3	138	7	1	21	13
@@ -4748,7 +4757,7 @@ en/battles/suvla-bay-gallipoli	2778	17	1	0	3	88	5	1	20	5
 en/battles/tenby-taken-by-night	5115	24	1	0	3	224	10	1	20	31
 en/battles/the-alma	2817	18	0	0	3	97	6	1	21	6
 en/battles/the-arrow-at-henry-i	2984	20	0	0	3	118	6	1	26	7
-en/battles/the-attack-on-ynys-mon	4063	24	1	0	3	152	9	1	17	18
+en/battles/the-attack-on-ynys-mon	6293	27	1	0	3	249	12	1	35	26
 en/battles/the-banks-of-the-rhymni	4343	21	1	0	3	163	7	1	26	16
 en/battles/the-city-of-the-legion	4418	24	0	0	0	171	8	1	26	17
 en/battles/the-fall-of-cadwgan-ab-owain	3599	20	1	0	3	124	7	1	17	14
@@ -4875,7 +4884,7 @@ en/events/a-world-record	6307	29	0	0	2	379	12	1	57	37
 en/events/aberfan	9636	45	0	0	3	550	13	1	70	63
 en/events/aberfans-money-returned	6815	34	0	0	2	380	14	1	44	48
 en/events/agricola-completes-the-conquest	4304	27	0	0	3	132	11	1	18	14
-en/events/an-act-for-the-bible-in-welsh	4050	29	0	0	3	159	14	1	23	17
+en/events/an-act-for-the-bible-in-welsh	6222	28	0	0	3	323	16	1	48	36
 en/events/an-english-prince-of-wales	8161	28	0	0	4	410	12	1	53	48
 en/events/another-grand-slam	3544	26	0	0	2	227	12	1	27	27
 en/events/armes-prydein	6306	28	0	0	3	280	10	1	46	25
@@ -4884,7 +4893,7 @@ en/events/asser-writes-alfreds-life	3798	30	0	0	3	142	13	1	24	12
 en/events/back-at-the-world-cup	6446	27	0	0	2	393	11	1	52	42
 en/events/barclodiad-y-gawres	5765	28	0	0	4	246	11	1	43	22
 en/events/barry-docks-open	5872	41	0	0	3	293	14	1	49	26
-en/events/barti-ddu	3250	28	0	0	3	150	11	1	29	12
+en/events/barti-ddu	5083	28	0	0	3	200	12	1	37	18
 en/events/battle-of-bryn-glas	6735	32	0	0	3	309	12	1	41	37
 en/events/battle-of-chester	6736	29	0	0	4	339	12	1	38	45
 en/events/battle-of-mynydd-carn	8521	32	0	0	4	430	14	1	57	52
@@ -5195,7 +5204,7 @@ en/events/the-great-revival	7233	29	0	0	4	375	14	1	51	42
 en/events/the-guns-fall-silent	3012	24	0	0	4	114	11	1	20	10
 en/events/the-henges-of-llandygai	5450	29	0	0	4	222	10	1	50	12
 en/events/the-hillfort-tribes	7419	26	0	0	4	303	12	1	41	33
-en/events/the-history-of-the-britons	4199	29	0	0	3	139	12	1	20	14
+en/events/the-history-of-the-britons	5993	29	0	0	3	237	14	1	38	23
 en/events/the-history-of-the-kings-of-britain	5792	32	0	0	3	183	14	1	31	15
 en/events/the-ice-retreats	3374	22	0	0	4	123	9	1	19	12
 en/events/the-king-who-became-prince	7717	40	0	0	3	296	12	1	43	29
@@ -6720,7 +6729,7 @@ en/people/elffin	7793	35	1	0	3	230	80	1	27	31
 en/people/elfoddw	8120	32	0	0	3	341	33	1	38	44
 en/people/elgar	6295	22	2	0	1	193	15	1	32	17
 en/people/elidir-mwynfawr	8032	31	0	0	7	319	49	1	48	33
-en/people/elidir-sais	4646	23	0	0	4	203	15	1	34	20
+en/people/elidir-sais	6151	23	0	0	4	279	17	1	49	26
 en/people/eliffer-gosgorddfawr	7330	32	0	0	4	249	48	1	30	30
 en/people/elihu-yale	6375	33	1	0	4	276	17	1	31	36
 en/people/elined	6390	23	1	0	1	194	9	1	38	14
@@ -6874,10 +6883,10 @@ en/people/helena	6875	40	0	0	8	207	22	1	27	24
 en/people/helig	7656	30	1	0	1	226	16	1	38	20
 en/people/henry-jones	7957	23	0	0	3	395	16	1	77	29
 en/people/henry-morgan	5833	25	0	0	4	155	29	1	31	10
-en/people/henry-morton-stanley	3481	25	1	0	1	114	27	1	18	11
+en/people/henry-morton-stanley	5241	27	1	0	1	162	29	1	32	12
 en/people/henry-richard	3762	33	1	0	4	114	25	1	12	15
 en/people/henry-somerset-worcester	7080	34	3	0	3	383	21	1	78	29
-en/people/henry-v	3664	30	1	0	4	116	22	1	12	16
+en/people/henry-v	6638	31	1	0	4	249	24	1	29	32
 en/people/henry-vaughan	6935	43	1	0	4	263	20	1	40	27
 en/people/henwg	5491	20	1	0	1	209	8	1	27	25
 en/people/hopcyn-ap-tomos	8171	44	0	0	6	234	100	1	29	28
@@ -6953,7 +6962,7 @@ en/people/jj-williams	7827	33	5	0	1	492	17	1	46	75
 en/people/joe-calzaghe	8557	24	0	0	2	631	27	1	66	85
 en/people/joe-cordina	4727	22	3	0	1	279	18	1	47	28
 en/people/john-ap-john	6499	25	0	0	4	228	19	1	35	23
-en/people/john-barnard-jenkins	4486	27	1	0	7	191	19	1	15	31
+en/people/john-barnard-jenkins	6531	28	1	0	7	272	21	1	15	50
 en/people/john-cale	6663	22	0	0	1	426	16	1	58	50
 en/people/john-charles	6875	36	0	0	1	315	23	1	41	38
 en/people/john-collis	5011	25	0	0	2	219	20	1	33	22
@@ -7000,7 +7009,7 @@ en/people/keir-hardie	6754	26	0	0	4	286	20	1	38	34
 en/people/kelly-jones	6504	21	0	0	1	375	16	1	28	61
 en/people/ken-follett	6440	23	0	0	1	335	16	1	48	35
 en/people/ken-jones-rugby	8537	28	1	0	7	452	19	1	26	83
-en/people/kyffin-williams	3326	26	0	0	1	109	17	1	20	9
+en/people/kyffin-williams	4955	24	0	0	1	171	19	1	35	12
 en/people/lady-charlotte-guest	7534	48	0	0	5	153	87	1	21	17
 en/people/lady-llanover	7136	33	0	0	4	309	30	1	43	34
 en/people/lady-rhondda	3751	23	0	0	1	140	25	1	22	14
@@ -7067,6 +7076,13 @@ en/people/madog-ap-maredudd	9962	45	0	0	5	245	125	1	24	33
 en/people/madog-ap-uthr	5749	28	0	0	13	164	84	1	15	23
 en/people/madog-benfras	4467	19	1	0	6	229	16	1	33	26
 en/people/madrun	4600	15	1	0	1	231	11	1	26	30
+en/people/maelgwn-ap-rhys	6911	34	0	0	5	227	64	1	24	32
+en/people/maelgwn-gwynedd	9757	64	1	0	6	183	182	1	15	28
+en/people/maelog	7033	33	0	0	1	270	13	1	39	28
+en/people/maethlu	3596	16	1	0	1	156	14	1	14	22
+en/people/malo	7263	28	0	0	3	249	32	1	24	33
+en/people/manawydan	6427	40	0	0	5	141	76	1	20	15
+en/people/manic-street-preachers	7096	29	0	0	7	457	15	1	58	56
 en/people/maelgwn-ap-rhys	5453	32	0	0	5	150	62	1	15	21
 en/people/maelgwn-gwynedd	9858	64	1	0	6	183	185	1	15	28
 en/people/maelog	7289	33	0	0	1	279	16	1	40	29
@@ -7126,9 +7142,9 @@ en/people/mordaf-hael	9672	31	0	0	7	330	52	1	38	41
 en/people/mordeyrn	3279	17	2	0	1	108	6	1	19	9
 en/people/morfydd-owen	6454	25	0	0	1	378	19	1	26	65
 en/people/morgan-ab-owain	10944	26	0	0	8	505	19	1	55	67
-en/people/morgan-ap-maredudd	7481	22	0	0	4	301	15	1	37	38
+en/people/morgan-ap-maredudd	8999	22	0	0	4	382	17	1	53	45
 en/people/morgan-hen	7973	33	0	0	4	272	55	1	36	32
-en/people/morgan-john-rhys	2967	24	1	0	4	79	17	1	16	6
+en/people/morgan-john-rhys	5070	26	1	0	4	131	19	1	18	15
 en/people/morgan-llwyd	3632	30	0	0	4	99	23	1	14	11
 en/people/morgan-mwynfawr	8716	41	0	0	4	223	97	1	26	27
 en/people/mwrog	5828	24	6	0	1	205	18	1	35	18
@@ -7142,7 +7158,7 @@ en/people/neil-jenkins	7048	28	8	0	1	517	18	1	57	70
 en/people/neil-kinnock	4049	19	0	0	1	254	16	1	25	36
 en/people/nennius	7512	52	0	0	13	75	107	1	15	5
 en/people/nest	9893	43	0	0	6	318	72	1	30	45
-en/people/neville-southall	3945	21	0	0	1	250	24	1	25	36
+en/people/neville-southall	5814	23	0	0	1	368	25	1	34	57
 en/people/nicole-cooke	6768	24	0	0	1	471	27	1	61	53
 en/people/nidan	3303	19	1	0	1	97	10	1	17	9
 en/people/noethon	3172	16	1	0	1	90	14	1	12	10
@@ -7158,7 +7174,7 @@ en/people/owain-ap-cadwgan	13608	36	0	0	6	632	15	1	77	79
 en/people/owain-ap-hywel	10922	31	0	0	7	379	54	1	38	51
 en/people/owain-brogyntyn	10016	24	0	0	4	485	18	1	59	60
 en/people/owain-cyfeiliog	9550	44	1	0	10	317	75	1	43	37
-en/people/owain-ddantgwyn	6929	25	0	0	9	344	12	1	38	44
+en/people/owain-ddantgwyn	8729	24	0	0	9	425	13	1	47	54
 en/people/owain-foel	6818	32	0	0	2	216	48	1	32	23
 en/people/owain-glyndwr	11673	73	0	0	6	281	101	1	25	40
 en/people/owain-gwynedd	6548	58	1	0	10	12	106	1	2	1
@@ -7273,7 +7289,7 @@ en/people/saints-of-dyffryn-clwyd	7031	28	1	0	1	256	11	1	31	31
 en/people/saints-of-gower-and-glamorgan	9440	23	1	0	1	415	13	1	35	61
 en/people/saints-of-llandeilo-fawr	6933	25	0	0	1	256	10	1	27	33
 en/people/saints-of-north-pembrokeshire	7575	24	2	0	1	267	9	1	32	31
-en/people/sam-warburton	4182	23	0	0	1	251	25	1	28	32
+en/people/sam-warburton	6078	22	0	0	1	342	25	1	44	41
 en/people/samson	5940	41	1	0	6	158	33	1	18	20
 en/people/samuel-griffith	3550	20	1	0	1	163	16	1	27	15
 en/people/samuel-roberts-sr	4869	24	0	0	3	227	15	1	52	12
@@ -7324,8 +7340,8 @@ en/people/taliesin-ab-iolo	7274	25	0	0	4	269	18	1	46	22
 en/people/tangwn	3379	16	2	0	1	97	10	1	17	8
 en/people/tanni-grey-thompson	4262	23	0	0	1	224	37	1	26	29
 en/people/tanwg	3809	16	0	0	1	118	13	1	20	11
-en/people/taron-egerton	5023	22	0	0	1	290	26	1	26	40
-en/people/tasker-watkins	3554	24	1	0	1	126	18	1	17	15
+en/people/taron-egerton	7176	22	0	0	1	420	28	1	51	51
+en/people/tasker-watkins	5541	26	1	0	1	201	20	1	32	21
 en/people/tathan	4100	25	0	0	5	155	15	1	18	20
 en/people/tegai	3329	17	1	0	1	118	13	1	17	12
 en/people/tegau-eurfron	6537	32	0	0	2	154	85	1	16	20
@@ -7342,7 +7358,7 @@ en/people/teyrnog	5591	29	1	0	1	160	13	1	35	10
 en/people/teyrnon	4584	34	0	0	5	84	71	1	14	7
 en/people/theophilus-evans	7091	41	1	0	6	210	26	1	27	25
 en/people/theophilus-jones	6982	35	4	0	3	177	21	1	39	10
-en/people/thomas-bushell	3315	25	0	0	3	158	21	1	23	17
+en/people/thomas-bushell	5151	28	0	0	3	245	21	1	32	30
 en/people/thomas-button	6733	39	0	0	4	222	30	1	39	20
 en/people/thomas-charles	7152	33	0	0	4	288	34	1	33	37
 en/people/thomas-coke	9038	34	0	0	4	362	15	1	61	31
@@ -7361,7 +7377,7 @@ en/people/timothy-richard	4690	21	0	0	3	221	16	1	45	15
 en/people/tom-ellis	7275	39	0	0	1	302	20	1	38	35
 en/people/tom-jones	8254	32	0	0	1	540	28	1	57	73
 en/people/tom-parry-jones	6514	32	0	0	1	289	27	1	50	26
-en/people/tommy-cooper	3740	19	0	0	1	249	16	1	27	34
+en/people/tommy-cooper	5705	21	0	0	1	369	18	1	53	42
 en/people/tommy-farr	5859	29	2	0	3	523	17	1	72	64
 en/people/tori-james	4159	24	0	0	1	250	26	1	22	36
 en/people/trillo	7071	30	3	0	1	245	13	1	33	26

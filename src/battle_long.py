@@ -79,6 +79,8 @@ for _k in ("minden1759", "waterloo1815"):
     LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_wv31b.FIGS)
 import woven_v32a as _wv32a  # noqa: E402  Owain Lawgoch on Guernsey pictures in the text (night run v32)
 LONG["guernsey"]["figs"] = dict(LONG["guernsey"].get("figs") or {}, **_wv32a.FIGS)
+import woven_v33b as _wv33b  # noqa: E402  Gheluvelt pictures in the text (night run v33)
+LONG["gheluvelt1914"]["figs"] = dict(LONG["gheluvelt1914"].get("figs") or {}, **_wv33b.FIGS)
 
 
 def check(by_id):
