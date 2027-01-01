@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", "Three More Castles: Tomen y Rhodwydd, Tomen yr Allt and Tump Terret", "Tri Chastell Arall: Tomen y Rhodwydd, Tomen yr Allt a Thwmpath Terret",
+     "Five-minute reads in English and Cymraeg: Tomen y Rhodwydd, the castle Owain Gwynedd raised in Iâl in 1149 at the head of the pass to the Vale of Clwyd; Tomen yr Allt by Llanfyllin, which Lloyd pointed to as the castle of Bodyddon taken by Llywelyn ap Gruffudd in May 1257; and Tump Terret, the castle mound in the heart of Trellech in the uplands of Gwent.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Tomen y Rhodwydd, y castell a gododd Owain Gwynedd yn Iâl yn 1149 ar ben y bwlch i Ddyffryn Clwyd; Tomen yr Allt ger Llanfyllin, a nododd Lloyd fel castell Bodyddon a gipiwyd gan Lywelyn ap Gruffudd ym Mai 1257; a Thwmpath Terret, tomen y castell yng nghanol Tryleg yn ucheldir Gwent.",
+     "place-tomen-y-rhodwydd.html"),
+    ("2027-01-01", "Three More Castles: Tomen y Cefnlloer, Tomen y Clawdd and Tomen y Faerdre", "Tri Chastell Arall: Tomen y Cefnlloer, Tomen y Clawdd a Thomen y Faerdre",
+     "Five-minute reads in English and Cymraeg: Tomen y Cefnlloer on Moel Frochas above Llanfyllin, in Mochnant, with the story of Llawr son of Llywarch Hen; Tomen y Clawdd at Llantwit Fardre, in Meisgyn, the upland lordship the heirs of Iestyn ap Gwrgant held into the thirteenth century; and Tomen y Faerdre by the Alun at Llanarmon-yn-Iâl, the mound of the lords of Iâl.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Tomen y Cefnlloer ar Foel Frochas uwchlaw Llanfyllin, ym Mochnant, gyda hanes Llawr fab Llywarch Hen; Tomen y Clawdd yn Llanilltud Faerdref, ym Meisgyn, yr arglwyddiaeth yn yr ucheldir a ddaliodd disgynyddion Iestyn ap Gwrgant i’r drydedd ganrif ar ddeg; a Thomen y Faerdre ger afon Alun yn Llanarmon-yn-Iâl, tomen arglwyddi Iâl.",
+     "place-tomen-y-faerdre.html"),
     ("2027-01-01", "New Long Read: Crickhowell in the Census, 1851–1901", "Erthygl Newydd: Crucywel yn y Cyfrifiad, 1851–1901",
      "Fifty years of a Breconshire market town through its census returns, with companion pages on Crickhowell Cricket Club’s first hundred years and the people of the Brecknock Union Workhouse.",
      "Hanner canrif o dref farchnad ym Mrycheiniog trwy ei chyfrifiadau, gydag erthyglau cydymaith am ganrif gyntaf Clwb Criced Crucywel a phobl Tloty Undeb Brycheiniog.",
@@ -6621,6 +6629,8 @@ GROUPS = {
     "2026-12-22|person-melangell.html": ['people/melangell', 'people/gwynllyw'],
     '2026-12-21|person-iorwerth-drwyndwn.html': ['people/iorwerth-drwyndwn', 'people/rhodri-ab-owain-gwynedd', 'people/morgan-ab-owain', 'places/tudor-merchants-house-tenby', 'places/llanerchaeron'],
     "2026-12-21|text-padarn.html": ['texts/demensuris', 'texts/march', 'texts/padarn', 'texts/oil', 'texts/eiri', 'texts/crane', 'texts/bardic', 'texts/auguries', 'texts/braint', 'texts/mostyn', 'texts/branhorn', 'texts/peirian', 'texts/elaeth', 'texts/coronog', 'texts/bidiau', 'texts/amlyn', 'texts/troelus'],
+    "2027-01-01|place-tomen-y-rhodwydd.html|Three More Castles: Tomen y Rhodwydd, Tomen yr Allt and Tump Terret": ['places/tomen-y-rhodwydd', 'places/tomen-yr-allt', 'places/tump-terret'],
+    "2027-01-01|place-tomen-y-faerdre.html|Three More Castles: Tomen y Cefnlloer, Tomen y Clawdd and Tomen y Faerdre": ['places/tomen-y-cefnlloer', 'places/tomen-y-clawdd', 'places/tomen-y-faerdre'],
     "2026-12-30|place-tomen-y-bala.html|Three More Castles: Tomen Cefn Glaniwrch, Tomen Llanio and Tomen y Bala": ['places/tomen-cefn-glaniwrch', 'places/tomen-llanio', 'places/tomen-y-bala'],
     "2026-12-28|place-ystrad-meurig-castle.html|Three More Castles: Ystrad Meurig, Trefilan and Tredustan": ['places/ystrad-meurig-castle', 'places/trefilan-castle', 'places/tredustan-motte'],
     "2026-12-25|place-tinboeth-castle.html|Three More Castles: St Illtyd’s Motte, Tinboeth and Upton": ['places/st-illtyds-motte', 'places/tinboeth-castle', 'places/upton-castle'],

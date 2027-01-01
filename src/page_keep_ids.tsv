@@ -1986,6 +1986,11 @@ cy/lleoedd/tombs-of-gower-cefn-bryn-penmaen-and-sweynes-howe	p08064685 p23cfbfe5
 cy/lleoedd/tomen-cefn-glaniwrch	p3d490072 s0bbe6da1 s0c80abff s153b37ec s3c5cd4e7 s3ef636c8 s56c57e40 s624f7dad s66c6d68f s6e61b9a9 s7b56fbc9 s83cc38ba s852644ad s9236d854 s9bee2a9d saacdd765 sb20c9451 sc6075df2 sca586338 scf037724 se2df6d79 se4bbd2c2
 cy/lleoedd/tomen-llanio	p52801ce6 s10e13fa1 s1c89480a s20e870f3 s2a31ed17 s5b0a1dd1 s5db7d935 s7e76e7ab s93e3108d s958f68f4 s9ed7d5b8 sa0ad25ce sa0c2e991 sc6a9e495 se852bfc0
 cy/lleoedd/tomen-y-bala	p612b17d9 s051ce498 s0df01fbf s2a944321 s43abca5b s4ff27cc7 s5a25d8f8 s5cae15db s694f8c02 s76011d89 s78a6bbe6 s8dfc3809 sa9af34df saedea6c9 sd24b4ae4 se24e0463 sea20b530 sf3483109
+cy/lleoedd/tomen-y-cefnlloer	p21ac6258 s32eec2b5 s3826d7b8 s624f7dad s6e61b9a9 s8a186cb7 s8b299bd9 s96189d3b s9f3690e7 saacdd765 sb20c9451 sc5bfe20e scf037724 sd2d6191b sd4768146 se1ad138a sf03064d9
+cy/lleoedd/tomen-y-clawdd	pa0656a3c s03ebd8ed s07f15195 s0a1dfa4f s0ba1166a s26dadad2 s3811f0fa s3c111c1b s4d3946ea s535da3e2 s54da498e s563e6754 s5810ef65 s5a358d48 s7ec167c4 s844fb23d s854f3310 s9bf3d76e sae993775 sb1d7452a sb6a42f81 se33938f6 sf4b97147 sf4d6e072 sf516ba7f sf53b03f5
+cy/lleoedd/tomen-y-faerdre	pd04414f1 s049bc75f s070b89e1 s17344e0c s232b5240 s355ddca9 s3d289e96 s64a0f9df s7b56fbc9 s9bee2a9d sc3a92cb2 sc6075df2 scc73cd3d sdd2b6a7c se184b735 se2df6d79
+cy/lleoedd/tomen-y-rhodwydd	p7aaeb700 s0355c4b9 s049bc75f s149423d0 s180d6361 s348899b1 s355ddca9 s3987f462 s3c4460a6 s463ef419 s921f88d8 sab835402 sabe8ad24 sba846e4c sc48bc435 sc6075df2 sd16ee80c se6ed1d0a sf7bad034 sff0fcaaa
+cy/lleoedd/tomen-yr-allt	pf81ee598 s11f681b1 s2f564ab0 s47bc4127 s51195a60 s8b299bd9 s8dd96315 s96189d3b sc5bfe20e sc91b7b21 sce447818 sd2d6191b sd4768146 se1ad138a se9e6fa25 sf03064d9
 cy/lleoedd/tomenymur	s058fe73c s299427bc s413d49b6 s5c051785 s6aa0a2b5 s6eecf350 s8513f717 s8749f9bd s875a8f48 s881c733a s9f68486c sa3cdc707 saa2aca4b saff585a8 sb0464c2b sbcf1fbb4 scebcb5d1 sd27ee461 sf17d4375
 cy/lleoedd/tonypandy	p551f4dd0 s079073dd s0a36658b s0bb05cf8 s1031be8a s1f302e23 s1fb6b308 s385c6c5b s394e4641 s46610ea1 s541e91a8 s5f192c48 s67c3755b s7a8cc7c6 s7dcd5f83 s8c51edc6 s954aa460 s9c076df8 s9df05de0 sc111d7cc sc15cc1f0 sd5bfc1b6 sd6b89db6 sd78848b7 sdcf5802b sdf3546d5
 cy/lleoedd/trawsfynydd	s1a65ce36 s2b4268c8 s52c72dde s56422992 s59229714 s696e7a4d s6eee3886 s82c1c6ef s8749f9bd s952e70c3 sb0464c2b sb6a24acb sbd0137aa sebea8e52 sf53c9eaf sf8a430c7
@@ -2003,6 +2008,7 @@ cy/lleoedd/trerceiri	p3a42c8f2 s01fa12f9 s0f042a1f s2b5f3431 s33733571 s38080396
 cy/lleoedd/tretower	p19b343c2 s11605570 s20ab4b8a s23c824de s29808a5d s2fbdf508 s368a26f7 s3749d56f s3ab3990d s3bcf19ac s47cca8ef s4b0dbf4a s6c596122 s855692b5 s9138c354 s92e6ab01 s94e9cab9 s9ba91133 sa38ec109 se1cad391 sf0c29013 sfb0f81a8 sff6f8782
 cy/lleoedd/trinity-college-carmarthen	s004f9fbe s01fde323 s0a5f096a s1926c3dc s3834a7e6 s56f2100c s701f7da2 s74b9bc72 s7fd0e10e se26a42fe sf59ee3b2 sf81f75b6
 cy/lleoedd/tudor-merchants-house-tenby	p441ecf9b p44ebc9e8 s042dc243 s04ca6883 s0910b4d5 s0fb6036e s322a0cab s3923d703 s7881ee3e s7f5b6a09 s9f13e864 sa903bb8e scf18b92e sea40d150 seaf701c1 sf89f8076
+cy/lleoedd/tump-terret	pfd92bb41 s026404fc s118cf5f2 s11c404ea s2ebda1bc s4dba9f35 s5e41c584 s77834795 s7d32d6cc s7e6db066 s90e2ddde s934990a6 s9ac7e509 sa9e715dd sc222c970 sd6a1ed47 sdca8922a se59e6c5a sf20fc2e3 sf47effd3
 cy/lleoedd/twlc-y-filiast-llangynog	pab4820e0 s06ff5e07 s1c871301 s2630b199 s45dc9535 s54c62488 s66fba50c s67c256fa s7f295715 s8f6bdb5e sa44104d5 sa7581d7d sb1b18826 sd6205133 sd7bc9f57 se7ac1e36 sfb566d0d
 cy/lleoedd/twmbarlwm	s324b2069 s69aee5ab s7a978dee s9d2f2477 sa2b6ce86 sa50916ce sb188b865 sc603a0ec scfb5b1b7 sd429d0ba sd77c6305 se04bd40b se659c0cb sf94b5568 sfcb9d85f
 cy/lleoedd/twthill-castle	p376b8b43 s17df2fc5 s226e1ce9 s3593ee27 s3fc6ac0c s5b0c7ad2 s6f587d27 s76c6c041 s7b171a20 s8061f941 s86372fd3 s88404ea6 s8b54df98 saa6cb6b5 sca5fd1dd seb8e87b6
@@ -6962,6 +6968,11 @@ en/places/tombs-of-gower-cefn-bryn-penmaen-and-sweynes-howe	p08064685 p23cfbfe5 
 en/places/tomen-cefn-glaniwrch	p3d490072 s0bbe6da1 s0c80abff s153b37ec s3c5cd4e7 s3ef636c8 s56c57e40 s624f7dad s66c6d68f s6e61b9a9 s7b56fbc9 s83cc38ba s852644ad s9236d854 s9bee2a9d saacdd765 sb20c9451 sc6075df2 sca586338 scf037724 se2df6d79 se4bbd2c2
 en/places/tomen-llanio	p52801ce6 s10e13fa1 s1c89480a s20e870f3 s2a31ed17 s5b0a1dd1 s5db7d935 s7e76e7ab s93e3108d s958f68f4 s9ed7d5b8 sa0ad25ce sa0c2e991 sc6a9e495 se852bfc0
 en/places/tomen-y-bala	p612b17d9 s051ce498 s0df01fbf s2a944321 s43abca5b s4ff27cc7 s5a25d8f8 s5cae15db s694f8c02 s76011d89 s78a6bbe6 s8dfc3809 sa9af34df saedea6c9 sd24b4ae4 se24e0463 sea20b530 sf3483109
+en/places/tomen-y-cefnlloer	p21ac6258 s32eec2b5 s3826d7b8 s624f7dad s6e61b9a9 s8a186cb7 s8b299bd9 s96189d3b s9f3690e7 saacdd765 sb20c9451 sc5bfe20e scf037724 sd2d6191b sd4768146 se1ad138a sf03064d9
+en/places/tomen-y-clawdd	pa0656a3c s03ebd8ed s07f15195 s0a1dfa4f s0ba1166a s26dadad2 s3811f0fa s3c111c1b s4d3946ea s535da3e2 s54da498e s563e6754 s5810ef65 s5a358d48 s7ec167c4 s844fb23d s854f3310 s9bf3d76e sae993775 sb1d7452a sb6a42f81 se33938f6 sf4b97147 sf4d6e072 sf516ba7f sf53b03f5
+en/places/tomen-y-faerdre	pd04414f1 s049bc75f s070b89e1 s17344e0c s232b5240 s355ddca9 s3d289e96 s64a0f9df s7b56fbc9 s9bee2a9d sc3a92cb2 sc6075df2 scc73cd3d sdd2b6a7c se184b735 se2df6d79
+en/places/tomen-y-rhodwydd	p7aaeb700 s0355c4b9 s049bc75f s149423d0 s180d6361 s348899b1 s355ddca9 s3987f462 s3c4460a6 s463ef419 s921f88d8 sab835402 sabe8ad24 sba846e4c sc48bc435 sc6075df2 sd16ee80c se6ed1d0a sf7bad034 sff0fcaaa
+en/places/tomen-yr-allt	pf81ee598 s11f681b1 s2f564ab0 s47bc4127 s51195a60 s8b299bd9 s8dd96315 s96189d3b sc5bfe20e sc91b7b21 sce447818 sd2d6191b sd4768146 se1ad138a se9e6fa25 sf03064d9
 en/places/tomenymur	s058fe73c s299427bc s413d49b6 s5c051785 s6aa0a2b5 s6eecf350 s8513f717 s8749f9bd s875a8f48 s881c733a s9f68486c sa3cdc707 saa2aca4b saff585a8 sb0464c2b sbcf1fbb4 scebcb5d1 sd27ee461 sf17d4375
 en/places/tonypandy	p551f4dd0 s079073dd s0a36658b s0bb05cf8 s1031be8a s1f302e23 s1fb6b308 s385c6c5b s394e4641 s46610ea1 s541e91a8 s5f192c48 s67c3755b s7a8cc7c6 s7dcd5f83 s8c51edc6 s954aa460 s9c076df8 s9df05de0 sc111d7cc sc15cc1f0 sd5bfc1b6 sd6b89db6 sd78848b7 sdcf5802b sdf3546d5
 en/places/trawsfynydd	s1a65ce36 s2b4268c8 s52c72dde s56422992 s59229714 s696e7a4d s6eee3886 s82c1c6ef s8749f9bd s952e70c3 sb0464c2b sb6a24acb sbd0137aa sebea8e52 sf53c9eaf sf8a430c7
@@ -6979,6 +6990,7 @@ en/places/trerceiri	p3a42c8f2 s01fa12f9 s0f042a1f s2b5f3431 s33733571 s38080396 
 en/places/tretower	p19b343c2 s11605570 s20ab4b8a s23c824de s29808a5d s2fbdf508 s368a26f7 s3749d56f s3ab3990d s3bcf19ac s47cca8ef s4b0dbf4a s6c596122 s855692b5 s9138c354 s92e6ab01 s94e9cab9 s9ba91133 sa38ec109 se1cad391 sf0c29013 sfb0f81a8 sff6f8782
 en/places/trinity-college-carmarthen	s004f9fbe s01fde323 s0a5f096a s1926c3dc s3834a7e6 s56f2100c s701f7da2 s74b9bc72 s7fd0e10e se26a42fe sf59ee3b2 sf81f75b6
 en/places/tudor-merchants-house-tenby	p441ecf9b p44ebc9e8 s042dc243 s04ca6883 s0910b4d5 s0fb6036e s322a0cab s3923d703 s7881ee3e s7f5b6a09 s9f13e864 sa903bb8e scf18b92e sea40d150 seaf701c1 sf89f8076
+en/places/tump-terret	pfd92bb41 s026404fc s118cf5f2 s11c404ea s2ebda1bc s4dba9f35 s5e41c584 s77834795 s7d32d6cc s7e6db066 s90e2ddde s934990a6 s9ac7e509 sa9e715dd sc222c970 sd6a1ed47 sdca8922a se59e6c5a sf20fc2e3 sf47effd3
 en/places/twlc-y-filiast-llangynog	pab4820e0 s06ff5e07 s1c871301 s2630b199 s45dc9535 s54c62488 s66fba50c s67c256fa s7f295715 s8f6bdb5e sa44104d5 sa7581d7d sb1b18826 sd6205133 sd7bc9f57 se7ac1e36 sfb566d0d
 en/places/twmbarlwm	s324b2069 s69aee5ab s7a978dee s9d2f2477 sa2b6ce86 sa50916ce sb188b865 sc603a0ec scfb5b1b7 sd429d0ba sd77c6305 se04bd40b se659c0cb sf94b5568 sfcb9d85f
 en/places/twthill-castle	p376b8b43 s17df2fc5 s226e1ce9 s3593ee27 s3fc6ac0c s5b0c7ad2 s6f587d27 s76c6c041 s7b171a20 s8061f941 s86372fd3 s88404ea6 s8b54df98 saa6cb6b5 sca5fd1dd seb8e87b6
