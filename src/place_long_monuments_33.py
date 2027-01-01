@@ -317,6 +317,8 @@ LONG["ffyst-samson-and-the-stones-of-pencaer"] = _page([
      "-> town-goodwick.html | Wdig"),
     ("-> story-great-stone-tombs-of-wales.html | The Great Stone Tombs of Wales",
      "-> story-great-stone-tombs-of-wales.html | Beddau Mawr Carreg Cymru"),
+    ("-> place-stones-of-llygad-y-cleddau-summerton-and-tre-seisyllt.html | Standing Stones of Llygad-y-Cleddau, Summerton and Tre-Seisyllt",
+     "-> place-stones-of-llygad-y-cleddau-summerton-and-tre-seisyllt.html | Meini Hirion Llygad-y-Cleddau, Summerton a Thre-Seisyllt"),
 ])
 
 PLACES = [

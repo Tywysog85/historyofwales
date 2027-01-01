@@ -249,6 +249,8 @@ LONG["hyddgen-stone-row-and-the-standing-stones-of-arwystli"] = _page([
      "-> town-machynlleth.html | Machynlleth"),
     ("-> story-stones.html | The Standing Stones of Wales",
      "-> story-stones.html | Meini Hirion Cymru"),
+    ("-> place-standing-stones-of-the-ponterwyd-uplands.html | Standing Stones and the Stone Row of the Ponterwyd Uplands",
+     "-> place-standing-stones-of-the-ponterwyd-uplands.html | Meini Hirion a Rhes Feini Bryniau Ponterwyd"),
 ])
 
 PLACES = [
