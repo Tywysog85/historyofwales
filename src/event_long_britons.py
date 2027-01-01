@@ -186,8 +186,8 @@ CITES = {
         short=("Wikipedia", "Wikipedia"),
         t="Tre’r Ceiri",
         by=("Wikipedia, drawing on John Davies, A History of Wales, and Owen and Morgan, Dictionary of the Place-Names of Wales", "Wikipedia, yn seiliedig ar John Davies, Hanes Cymru, ac Owen a Morgan, Dictionary of the Place-Names of Wales"),
-        note=("About 450 m up on Yr Eifl in Llŷn; the name means town of the giants; first built about 200 BC, with most finds from AD 150–400; walls up to 4 m high; up to 400 people may have lived there in Roman times; John Davies thought the huts were used by shepherds in summer; Thomas Pennant made it known in his Tours in Wales.",
-              "Tua 450 m i fyny ar yr Eifl yn Llŷn; ystyr yr enw yw tref y cewri; fe’i codwyd gyntaf tua 200 CC, a daw’r rhan fwyaf o’r darganfyddiadau o 150–400 OC; muriau hyd at 4 m o uchder; efallai i hyd at 400 o bobl fyw yno yn y cyfnod Rhufeinig; tybiai John Davies mai bugeiliaid a ddefnyddiai’r cytiau yn yr haf; Thomas Pennant a’i gwnaeth yn hysbys yn ei Deithiau yng Nghymru."),
+        note=("About 450 m up on Yr Eifl in Llŷn; the name means town of the giants; built in the later Iron Age, with most finds from AD 150–400; walls up to 4 m high; up to 400 people may have lived there in Roman times; John Davies thought the huts were used by shepherds in summer; Thomas Pennant made it known in his Tours in Wales.",
+              "Tua 450 m i fyny ar yr Eifl yn Llŷn; ystyr yr enw yw tref y cewri; fe’i codwyd yn Oes yr Haearn ddiweddar, a daw’r rhan fwyaf o’r darganfyddiadau o 150–400 OC; muriau hyd at 4 m o uchder; efallai i hyd at 400 o bobl fyw yno yn y cyfnod Rhufeinig; tybiai John Davies mai bugeiliaid a ddefnyddiai’r cytiau yn yr haf; Thomas Pennant a’i gwnaeth yn hysbys yn ei Deithiau yng Nghymru."),
         url="https://en.wikipedia.org/wiki/Tre%27r_Ceiri", lang="en"),
     # ---------- Caesar in Britain, Caswallon ----------
     "caesar-v": dict(
@@ -877,7 +877,7 @@ LONG["Tre’r Ceiri"] = dict(
     en=[
         "On the eastern summit of Yr Eifl, the mountain that rises over the north coast of Llŷn, some 450 metres above the sea, stands a town of stone. A great wall, still higher than a man in places, rings the hilltop, and inside it lie the ruins of about 150 huts. Its name, Tre’r Ceiri, is read today as the town of the giants, and it is one of the best-kept hillforts in all of Britain.[[cite:ceiri-bangor,g31-nmw-trerceiri,lp-trerceiri-coflein]]",
         "|| Where | The eastern top of Yr Eifl, Llŷn, about 450 metres up",
-        "|| Built | In the Iron Age, perhaps about 200 BC",
+        "|| Built | In the later Iron Age",
         "|| Lived in | Through the Roman centuries, to about AD 400",
         "|| Huts | About 150",
         "|| Walls | Up to 3.5 metres high, with a wall-walk",
@@ -897,7 +897,7 @@ LONG["Tre’r Ceiri"] = dict(
     cy=[
         "Ar gopa dwyreiniol yr Eifl, y mynydd sy’n codi dros arfordir gogleddol Llŷn, ryw 450 metr uwchben y môr, saif tref o gerrig. Mae mur mawr, sy’n dal yn uwch na dyn mewn mannau, yn amgylchynu pen y bryn, ac o’i fewn gorwedd adfeilion tua 150 o gytiau. Darllenir ei henw, Tre’r Ceiri, heddiw fel tref y cewri, ac mae’n un o fryngaerau gorau eu cyflwr ym Mhrydain gyfan.[[cite:ceiri-bangor,g31-nmw-trerceiri,lp-trerceiri-coflein]]",
         "|| Ble | Copa dwyreiniol yr Eifl, Llŷn, tua 450 metr i fyny",
-        "|| Ei chodi | Yn Oes yr Haearn, tua 200 CC efallai",
+        "|| Ei chodi | Yn Oes yr Haearn ddiweddar",
         "|| Byw ynddi | Drwy’r canrifoedd Rhufeinig, hyd tua 400 OC",
         "|| Cytiau | Tua 150",
         "|| Muriau | Hyd at 3.5 metr o uchder, â rhodfa ar eu pen",

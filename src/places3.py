@@ -1038,12 +1038,12 @@ LONG.update({
  # ---------- hillforts ----------
  "trerceiri": (
   ["## The town of the giants",
-   "Tre’r Ceiri, the town of the giants, stands 450 metres up on Yr Eifl above the Llŷn coast. It was first built around 200 BC, but most finds date from AD 150 to 400: the Britons of Llŷn went on living here all through the Roman years.",
+   "Tre’r Ceiri, the town of the giants, stands 450 metres up on Yr Eifl above the Llŷn coast. It was built in the later Iron Age, but most finds date from AD 150 to 400: the Britons of Llŷn went on living here all through the Roman years.",
    "Inside walls that still stand up to four metres high are the ruins of about 150 stone houses, which once had roofs of turf. In Roman times it may have been home to as many as 400 people.",
    "## Visiting",
    "A steep path climbs from the road between Llanaelhaearn and Llithfaen. Keep to the paths and don’t move any stones: the walls are fragile."],
   ["## Tref y cewri",
-   "Saif Tre’r Ceiri 450 metr i fyny ar Yr Eifl uwchben arfordir Llŷn. Fe’i codwyd gyntaf tua 200 CC, ond mae’r rhan fwyaf o’r darganfyddiadau’n dyddio o 150 i 400 OC: aeth Brythoniaid Llŷn ymlaen i fyw yma drwy holl flynyddoedd y Rhufeiniaid.",
+   "Saif Tre’r Ceiri 450 metr i fyny ar Yr Eifl uwchben arfordir Llŷn. Fe’i codwyd yn Oes yr Haearn ddiweddar, ond mae’r rhan fwyaf o’r darganfyddiadau’n dyddio o 150 i 400 OC: aeth Brythoniaid Llŷn ymlaen i fyw yma drwy holl flynyddoedd y Rhufeiniaid.",
    "O fewn muriau sy’n dal hyd at bedwar metr o uchder mae adfeilion tua 150 o dai cerrig, a fu unwaith â thoeau tywyrch. Yn oes y Rhufeiniaid efallai i gynifer â 400 o bobl fyw yma.",
    "## Ymweld",
    "Mae llwybr serth yn dringo o’r ffordd rhwng Llanaelhaearn a Llithfaen. Cadwch at y llwybrau a pheidiwch â symud cerrig: mae’r muriau’n fregus."]),
