@@ -782,7 +782,7 @@ PHOTOS = {
  "Q26722409": ("Garn_Fadryn.jpg", "Velela", "Public domain"),
  "Q525635": ("Monmouth_Castle_from_above.jpg", "Scribwik", "CC BY-SA 4.0"),
  "Q3400816": ("Montgomery_Castle,_Wales,_Panorama_I.jpg", "Gregg M. Erickson", "CC BY 3.0"),
- "Q1235495": ("Castell_Dolforwyn_-_Dolforwyn_Castle,_Powys,_Cymru_(Wales)_22.jpg", "Llywelyn2000", "CC BY-SA 4.0"),
+ "Q1235495": ("Castell_Dolforwyn_-_Dolforwyn_Castle,_Powys,_Cymru_(Wales)_05.jpg", "Llywelyn2000", "CC BY-SA 4.0"),
  "Q3402621": ("Castell_y_Penrhyn_Bangor_Gwynedd_12.JPG", "Llywelyn2000", "CC BY-SA 3.0"),
  "Q3398574": ("Gwydir_Castle,_viewed_from_the_Dutch_Garden.JPG", "Hogyn Lleol", "CC BY-SA 3.0"),
  "Q2969121": ("Castell_Degannwy_Deganwy_Castle_Sir_Ddinbych_Wales_68.JPG", "Llywelyn2000", "CC BY-SA 4.0"),
