@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **1 Jan, pictures too small:** if `tools/fetch_photos.py` falls back to a 330-wide copy (Commons 429), delete its key lines in `src/photo_files.json` and its two `.webp` files, wait a minute, and run a temp copy with `for w in ("", "500")` to get the original or 500 wide. Heneb (heneb.org.uk/archive/cpat/...) holds CPAT's old Hiraethog pages and opens from the cloud.
 - **1 Jan, Cadw ids when British Listed Buildings 403s:** the DataMapWales WFS finds them (`inspire-wg:Cadw_SAM` by `SAMNumber`, `inspire-wg:Cadw_ListedBuildings` by `Name`); then the Cadw report API. New abbey/priory files load only if named in `CATHEDRALS` in `src/place_long.py`.
 - **1 Jan, castles b37–b38:** assemble fragments by renaming each `PLACE =`/`PHOTO =` to `_PLACE_n`/`_PHOTO_n`, then `PLACES = [...]`, `PHOTOS = {**...}`; a later file may cite keys from an earlier bNN file (cites are global). When Cadw and Lloyd place one event at two mounds (Faerdre/Rhodwydd 1149), tell the site's story and state Cadw's record in one calm line, never as a debate. Samuel Lewis puts Monmouthshire places in his England dictionary.
 - **Two writers in one worktree** (1 Jan 2027): on a night with 5 book pages, give each writer its own file names and In Brief/FAQ suffix (`_bki01`, `_bki01b`) and tell each which files are the other's; one build covers both. Start each checker as soon as its writer reports.
