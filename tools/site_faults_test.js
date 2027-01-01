@@ -157,6 +157,7 @@ async function worker(b) {
   is('no version: the newest key', await score(undefined), [200, 9]); is('a version the leaderboard has not got yet', await score('zzz'), [409, 'version']); is('nor a made-up one', await score('constructor'), [409, 'version']);
   console.log('Forum moderation (28)');
   const f = env.FORUM.get('forum');
+  is('an empty forum counts nothing', await (await call('/forum/count')).json(), { wait: 0, ok: 0, gone: 0, newest: null });
   for (let i = 1; i <= 95; i++) { f.recent.clear(); f.add({ topic: 0, cat: 'ask', title: 'Topic ' + i, name: 'Sian', body: i === 3 ? 'My 100% sure <b>coracle</b> story' : 'Message ' + i, lang: 'en' }, 'c'); f.act(i, 'ok'); }
   const admin = (q) => call('/forum/admin?key=k' + q).then((r) => r.text()), idsOf = (h) => [...h.matchAll(/<article id="m(\d+)"/g)].map((m) => +m[1]);
   let h = await admin(''), seen = idsOf(h), next; const first = h;
@@ -167,6 +168,9 @@ async function worker(b) {
   is('a wrong key still sees nothing', (await call('/forum/admin?key=no')).status, 404);
   const act = (id, a) => call('/forum/admin', { key: 'k', id, act: a }).then((r) => r.json());
   is('taking one off', [await act(5, 'gone'), idsOf(await admin('&q=Topic 5')).includes(5)], [{ ok: true }, false]);
+  f.recent.clear(); const sent = await (await call('/forum/post', { cat: 'ask', title: 'A new one', name: 'Sian', body: 'Waiting to be read', lang: 'en' })).json();
+  const c = await (await call('/forum/count')).json();
+  is('a sent message is counted as waiting, numbers only', [sent, c.wait, c.ok, c.gone, c.newest > 0, Object.keys(c).length], [{ ok: true, waiting: true }, 1, 94, 1, true, 4]);
   is('a message that is not there is never called done', [await act(9999, 'gone'), await act('x', 'gone'), await act(6, 'zap')], [{ error: 'missing' }, { error: 'missing' }, { error: 'bad' }]);
   const p = await b.newPage(); await p.route('**/forum/admin*', (r) => r.request().method() === 'POST' ? r.abort() : r.fulfill({ contentType: 'text/html', body: first })); await p.goto('https://w.test/forum/admin?key=k');
   await p.click('#m95 .no'); await p.waitForSelector('.err');
