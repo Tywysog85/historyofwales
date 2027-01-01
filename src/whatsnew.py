@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", 'The Sunken Forest of Borth', 'Coedwig Foddedig y Borth',
+     'The Sunken Forest of Borth: the 5,500-year-old stumps of oak, pine, birch, willow and hazel on the shore between Borth and Ynyslas, the footprints and woven walkway that the storms of 2012 and 2014 laid bare, Cors Fochno behind, and the land of Gwyddno Garanhir that Welsh tradition places beneath Cardigan Bay.',
+     'Coedwig Foddedig y Borth: bonion derw, pinwydd, bedw, helyg a chyll 5,500 oed ar y traeth rhwng y Borth ac Ynys-las, yr olion traed a’r llwybr plethedig a ddinoethodd stormydd 2012 a 2014, Cors Fochno y tu ôl, a thir Gwyddno Garanhir y mae traddodiad Cymru’n ei osod dan Fae Ceredigion.',
+     "story-ynyslas-borth-sunken-forest.html"),
     ("2026-12-31", "Morris Kyffin: The Soldier Who Stood Up for Cymraeg", "Morris Kyffin: Y Milwr a Safodd dros y Gymraeg",
      "A new long read: the poet and muster officer from near Oswestry, pupil of Wiliam Llŷn and John Dee, whose Deffynniad Ffydd Eglwys Loegr of 1595 is a classic of Welsh prose. Its preface praised William Morgan’s Bible, answered a churchman who wanted no Welsh books printed and called for Psalms the whole church could sing. He died in Ireland on 2 January 1598.",
      "Erthygl newydd: y bardd a’r swyddog myster o gyffiniau Croesoswallt, disgybl i Wiliam Llŷn a John Dee, y mae ei Deffynniad Ffydd Eglwys Loegr (1595) yn un o glasuron rhyddiaith Gymraeg. Canmolodd ei ragymadrodd Feibl William Morgan, atebodd ŵr eglwysig na fynnai argraffu llyfrau Cymraeg a galwodd am Salmau y gallai’r holl eglwys eu canu. Bu farw yn Iwerddon ar 2 Ionawr 1598.",
