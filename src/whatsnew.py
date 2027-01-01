@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", 'The Sunken Forest of Borth', 'Coedwig Foddedig y Borth',
+     'The Sunken Forest of Borth: the 5,500-year-old stumps of oak, pine, birch, willow and hazel on the shore between Borth and Ynyslas, the footprints and woven walkway that the storms of 2012 and 2014 laid bare, Cors Fochno behind, and the land of Gwyddno Garanhir that Welsh tradition places beneath Cardigan Bay.',
+     'Coedwig Foddedig y Borth: bonion derw, pinwydd, bedw, helyg a chyll 5,500 oed ar y traeth rhwng y Borth ac Ynys-las, yr olion traed a’r llwybr plethedig a ddinoethodd stormydd 2012 a 2014, Cors Fochno y tu ôl, a thir Gwyddno Garanhir y mae traddodiad Cymru’n ei osod dan Fae Ceredigion.',
+     "story-ynyslas-borth-sunken-forest.html"),
     ("2027-01-01", "Welsh Medical Manuscripts: Before and After Myddfai", "Llawysgrifau Meddygol Cymraeg: Cyn Myddfai ac Wedyn",
      "A new long read in the Welsh Remedies section: the four medical manuscripts of about 1400, from the Red Book of Hergest to Hafod 16, the hands that copied the cures of Myddfai for four hundred years, the print of 1861, and where the books are kept.",
      "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: y pedair llawysgrif feddygol o tua 1400, o Lyfr Coch Hergest i Hafod 16, y dwylo a gopïodd feddyginiaethau Myddfai am bedwar can mlynedd, argraffiad 1861, a ble y cedwir y llyfrau.",
