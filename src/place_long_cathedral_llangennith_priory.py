@@ -373,7 +373,7 @@ LONG["llangennith-priory"] = dict(
         "Cwmwd Cymreig oedd Gŵyr, y tir rhwng afonydd Llwchwr a Thawe. Ym mlynyddoedd cyntaf y "
         "ddeuddegfed ganrif fe’i daliwyd gan Hywel ap Goronwy, ac wedi ei farw rhoddodd Harri I hi i’w gyfaill yr Iarll "
         "Henry o Warwick, a osododd ganol ei arglwyddiaeth wrth aber Tawe a sefydlu Abertawe felly. Dilynodd gwladfawyr "
-        "Seisnig, a chollodd hanner deheuol, penrhyn y cwmwd ei gymeriad Cymreig cyn hir, tra cadwodd y bryndir i’r gogledd "
+        "Seisnig, a chollodd hanner deheuol y cwmwd, sef y penrhyn, ei gymeriad Cymreig cyn hir, tra cadwodd y bryndir i’r gogledd "
         "ef; felly tyfodd y ffin rhwng Gŵyr Gymreig a Gŵyr Seisnig a barhaodd i’r oes fodern.[[cite:cb05-lloyd-gower]] Mae "
         "Monastic Wales yn dyddio arglwyddiaeth yr iarll ar Ŵyr o 1107.[[cite:lgp-mw-found]]",
         "Daeth yr arglwyddi newydd â’u mynaich eu hunain. Ar ddechrau’r ddeuddegfed ganrif, cofnoda Cadw, rhoddodd Henry de "
@@ -448,8 +448,7 @@ LONG["llangennith-priory"] = dict(
         "Y tu mewn i’r drws gogleddol gorwedd delw dreuliedig marchog mewn arfwisg, o’r bedwaredd ganrif ar ddeg ac wedi’i "
         "cherfio o garreg Dundry. Mae Cadw yn ei rhoi i deulu de la Mare, tirfeddianwyr yng Ngŵyr, ac mae’r pentref yn ei hadnabod "
         "fel y ‘Dolly Mare’.[[cite:lgp-cadw-church,g62-gowerma-llangennith]] Mae’r ffenestr ddwyreiniol, a wydrwyd yn 1945, "
-        "yn dangos y Crist atgyfodedig gyda Sant Cenydd a Dewi Sant o boptu iddo, y ddau sant a ddaw ynghyd yn y Fuchedd yn "
-        "westai a gwestai. Y porth mynwent, a roddwyd yn 1903, yw’r unig un yng Ngŵyr, a gwnaed ei gerfiadau o fywyd y sant gan "
+        "yn dangos y Crist atgyfodedig gyda Sant Cenydd a Dewi Sant o boptu iddo, y ddau sant a ddaw ynghyd yn y Fuchedd pan ddaw Dewi’n westai at Genydd. Y porth mynwent, a roddwyd yn 1903, yw’r unig un yng Ngŵyr, a gwnaed ei gerfiadau o fywyd y sant gan "
         "William Melling, a oedd yn byw yn y pentref.[[cite:g62-gowerma-llangennith]] Yn y fynwent gorwedd Phil Tanner, canwr "
         "gwerin Gŵyr, a fu farw yn 1950.[[cite:g62-gowerma-llangennith]]",
         "-> place-early-crosses-of-llangennith-llanmadoc-and-llangyfelach.html | Croesau cynnar Llangynydd, Llanmadog a Llangyfelach",

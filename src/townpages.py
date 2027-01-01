@@ -305,8 +305,9 @@ def mini_map(lat, lon, link, en, cy):
             f'<span>{bi(en, cy)} →</span></a>')
 
 
-def around(lat, lon, place=None, map_link=None):
-    """For a historic place or an event: the town pages nearest, castles and battles nearby, and a small map."""
+def around(lat, lon, place=None, map_link=None, skip=()):
+    """For a historic place or an event: the town pages nearest, castles and battles nearby, and a small map.
+    skip: ids of battles the page already lists under "Battles fought here"."""
     spot = {"lat": lat, "lon": lon}
     out = ""
     towns = near_towns(lat, lon)
@@ -317,7 +318,7 @@ def around(lat, lon, place=None, map_link=None):
         out += (f'<h3 class="sub-h">{bi("Castles nearby", "Cestyll gerllaw")}</h3><ul class="tn-list">' + "".join(
             f'<li><a href="castles.html#castle-{c["q"]}"><b>{bi(c["en"], c["cy"] or c["en"])}</b><small>{_km(d)}{_when(c)}</small></a></li>'
             for d, c in castles) + "</ul>")
-    bts = near_battles(spot, 12)[:4]
+    bts = [x for x in near_battles(spot, 12) if x[1]["id"] not in skip][:4]
     if bts:
         out += (f'<h3 class="sub-h">{bi("Battles fought nearby", "Brwydrau gerllaw")}</h3><ul class="tn-list">' + "".join(
             f'<li><a href="battles.html#b-{b["id"]}"><b>{bi(b["en"], b["cy"])}</b><small>{e(str(b["year"]) if b["year"] > 0 else str(-b["year"]) + " BC")} · {_km(d)}</small></a></li>'

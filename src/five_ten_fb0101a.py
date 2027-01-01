@@ -28,7 +28,7 @@ CITES["fb0101a-dwb-gomer"] = dict(
 CITES["fb0101a-gower"] = dict(
     short=("Gower Hidden History", "Gower Hidden History"),
     t="Religious revival helped inspire first Welsh language newspaper",
-    by=("Gower Hidden History, October 2016", "Gower Hidden History, Hydref 2016"),
+    by=("Gower Hidden History, 17 September 2016", "Gower Hidden History, 17 Medi 2016"),
     note=("The heavy tax on newspapers and the paucity of revenue from advertising led the paper to cease in August 1815; three years later it was re-launched as a fortnightly publication, and in 1820 it became monthly.",
           "Arweiniodd y dreth drom ar bapurau newydd a phrinder incwm o hysbysebion at ddiwedd y papur ym mis Awst 1815; dair blynedd yn ddiweddarach fe’i hail-lansiwyd yn bythefnosolyn, ac yn 1820 daeth yn fisolyn."),
     url="https://gowerhiddenhistory.blogspot.com/2016/10/religious-revival-helped-inspire-first.html", lang="en")

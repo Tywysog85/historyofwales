@@ -332,12 +332,12 @@ LONG["tomen-y-cefnlloer"] = _page([
      "Gwenwynwyn.[[cite:cf-mech-dwb-owain,cf-mech-lloyd-v2,cf-mech-brut]] So the mound on Moel Frochas stood at the "
      "meeting of Mochnant and Mechain, in the lands of the house of Gwenwynwyn.[[cite:cb37-lloyd-mochnant,cf-mech-lloyd-v2]]",
      "O dan y grib mae tref Llanfyllin. Cafodd ei phobl eu siarter ymgorffori gyntaf gan "
-     "Lywelyn ap Gruffudd ap Gwenwynwyn yn amser Edward I; caniatâi’r siarter i’r bwrdeisiaid ymlid lladron am "
-     "gynghrair o’r dref, ac fe’i cadarnhawyd gan Edward de Charlton, arglwydd Powys, yn chweched flwyddyn Harri V, ac "
+     "Lywelyn ap Gruffudd ap Gwenwynwyn yn amser Edward I; caniatâi’r siarter i’r bwrdeisiaid ymlid lladron hyd at "
+     "tua thair milltir o’r dref, ac fe’i cadarnhawyd gan Edward de Charlton, arglwydd Powys, yn chweched flwyddyn Harri V, ac "
      "eto gan arglwyddi diweddarach a chan y Frenhines Elisabeth.[[cite:cf-mech-lewis-llanfyllin]] Ym Mechain Is Coed daliodd "
      "etifeddion Owain Fychan i reoli, dros deyrnas lai, hyd ddiwedd y drydedd ganrif ar ddeg, tra oedd "
      "Mechain Uwch Coed, gyda Llanfyllin, yn dir Gruffudd ap Gwenwynwyn.[[cite:cf-mech-dwb-owain,cf-mech-lloyd-v2,cf-mech-brut]] "
-     "Felly safai’r domen ar Foel Frochas lle cwrdd Mochnant a Mechain, yn nhiroedd tŷ Gwenwynwyn."
+     "Felly safai’r domen ar Foel Frochas, lle’r oedd Mochnant a Mechain yn cwrdd, yn nhiroedd tŷ Gwenwynwyn."
      "[[cite:cb37-lloyd-mochnant,cf-mech-lloyd-v2]]"),
 
     ("## The Mound on Moel Frochas",

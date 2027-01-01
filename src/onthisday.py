@@ -1920,8 +1920,8 @@ OTD += [
 
 CITES.update({
     "otd-john-houghton": _w("John_T._Houghton", "John T. Houghton",
-        "Born in Dyserth, 30 December 1931; Director General of the Met Office 1983–1991 and founder of the Hadley Centre; co-chaired the scientific working group of the Intergovernmental Panel on Climate Change and was lead editor of its first three reports; the IPCC shared the 2007 Nobel Peace Prize.",
-        "Ganed yn Nyserth, 30 Rhagfyr 1931; Cyfarwyddwr Cyffredinol y Swyddfa Dywydd 1983–1991 a sylfaenydd Canolfan Hadley; cyd-gadeirydd gweithgor gwyddonol y Panel Rhynglywodraethol ar Newid Hinsawdd a phrif olygydd ei dri adroddiad cyntaf; rhannodd y Panel Wobr Heddwch Nobel 2007."),
+        "Born in Dyserth, 30 December 1931; Director General of the Met Office 1983–1991 and founder of the Hadley Centre; co-chaired the scientific working group of the Intergovernmental Panel on Climate Change and was lead editor of its first three scientific reports; the IPCC shared the 2007 Nobel Peace Prize.",
+        "Ganed yn Nyserth, 30 Rhagfyr 1931; Cyfarwyddwr Cyffredinol y Swyddfa Dywydd 1983–1991 a sylfaenydd Canolfan Hadley; cyd-gadeirydd gweithgor gwyddonol y Panel Rhynglywodraethol ar Newid Hinsawdd a phrif olygydd ei dri adroddiad gwyddonol cyntaf; rhannodd y Panel Wobr Heddwch Nobel 2007."),
 })
 
 OTD += [

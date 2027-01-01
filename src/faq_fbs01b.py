@@ -21,9 +21,9 @@ FAQ = {
          "A foddodd rhywun yn llifogydd Tywyn?",
          "Naddo. Daethpwyd â phawb allan o’r dŵr yn fyw, gan ddynion tân, yr heddlu, criwiau ambiwlans, gweithwyr y cyngor, hofrennydd y Llu Awyr a chymdogion. Bu farw rhai hen a gwael yn yr wythnosau wedyn, o’r sioc."),
         ("What guards Towyn and Kinmel Bay from the sea now?",
-         "A mended and stronger wall with a great bank of rock in front of it. At Kinmel Bay a new defence was begun in September 2024, with a higher wall and 38,500 tonnes of rock from the quarries of north Wales.",
+         "A mended and stronger wall with a great bank of rock in front of it. At Kinmel Bay a new defence, begun in September 2024 and finished in 2026, has a higher wall and nearly 66,500 tonnes of rock in front of it.",
          "Beth sy’n gwarchod Tywyn a Bae Cinmel rhag y môr yn awr?",
-         "Wal a drwsiwyd ac a gryfhawyd, a chlawdd mawr o graig o’i blaen. Ym Mae Cinmel dechreuwyd amddiffynfa newydd ym mis Medi 2024, gyda wal uwch a 38,500 tunnell o graig o chwareli gogledd Cymru."),
+         "Wal a drwsiwyd ac a gryfhawyd, a chlawdd mawr o graig o’i blaen. Ym Mae Cinmel mae amddiffynfa newydd, a ddechreuwyd ym mis Medi 2024 ac a orffennwyd yn 2026, gyda wal uwch a bron i 66,500 tunnell o graig o’i blaen."),
     ],
     "story-joseph-jenkins-welsh-swagman.html": [
         ("Who was the Welsh Swagman?",

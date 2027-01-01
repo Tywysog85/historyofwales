@@ -13,7 +13,7 @@ FAQ = {
         ("How many medieval Welsh medical manuscripts are there?",
          "Four medical manuscripts survive from the end of the 14th century or the start of the 15th: the Red Book of Hergest, British Library Additional MS 14912, Cardiff 3.242 (Hafod 16) and Bodleian Rawlinson B 467. None is a copy of another; each made its own collection from the same older sources, and their recipes fall into ten collections.",
          "Faint o lawysgrifau meddygol Cymraeg canoloesol sydd?",
-         "Mae pedair llawysgrif feddygol wedi goroesi o ddiwedd y 14eg ganrif neu ddechrau’r 15fed: Llyfr Coch Hergest, Additional MS 14912 yn y Llyfrgell Brydeinig, Caerdydd 3.242 (Hafod 16) a Rawlinson B 467 yn Llyfrgell Bodley. Nid yw’r un yn gopi o un arall; gwnaeth pob un ei gasgliad ei hun o’r un ffynonellau hŷn, ac mae eu meddyginiaethau’n disgyn yn ddeg casgliad."),
+         "Mae pedair llawysgrif feddygol wedi goroesi o ddiwedd y 14eg ganrif neu ddechrau’r 15fed: Llyfr Coch Hergest, Additional MS 14912 yn y Llyfrgell Brydeinig, Caerdydd 3.242 (Hafod 16) a Rawlinson B 467 yn Llyfrgell Bodley. Nid yw’r un yn gopi o un arall; gwnaeth pob un ei gasgliad ei hun o’r un ffynonellau hŷn, ac mae eu meddyginiaethau’n ffurfio deg casgliad."),
         ("Who was Hywel Feddyg?",
          "The later book printed in 1861 ends with the words of ‘Howel the Physician, the son of Rhys, the son of Llywelyn, the son of Philip the Physician’, who says he descended from Einion son of Rhiwallon and lived ‘in Cilgwryd, in Gower’. William Bona copied the book in 1743, and Iolo Morganwg copied William Bona’s book in 1801; both are now at the National Library of Wales as NLW 13111.",
          "Pwy oedd Hywel Feddyg?",

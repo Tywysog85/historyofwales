@@ -187,6 +187,13 @@ _mw("frw-mw-newport", "Monastic Wales: Newport friary", "Monastic Wales: brodord
     "fysiau ar y safle heddiw.",
     "site/56")
 
+CITES["frw-cadw-denbigh"] = src(
+    "Cadw, Denbigh Friary Church", "Cadw, Eglwys y Brodyr, Dinbych", "Denbigh Friary Church, visitor page",
+    "Cadw", "Cadw",
+    "The church is currently closed while Cadw works to reopen it (read 1 January 2027).",
+    "Mae’r eglwys ar gau ar hyn o bryd tra bo Cadw’n gweithio i’w hailagor (darllenwyd 1 Ionawr 2027).",
+    url="https://cadw.gov.wales/visit/places-to-visit/denbigh-friary-church")
+
 CITES["frw-lloyd"] = src(
     "Lloyd, History of Wales, vol. II", "Lloyd, History of Wales, cyf. II",
     "A History of Wales from the Earliest Times to the Edwardian Conquest, vol. II, pp. 686, 689–690, 745–747 and 763",
@@ -289,8 +296,7 @@ LONG["friaries-of-wales"] = dict(
         "Newport.[[cite:frw-mw-cardiff-black,frw-mw-cardiff-grey,frw-mw-carmarthen,frw-mw-haverfordwest,frw-mw-denbigh,frw-mw-newport]]",
         "Wales had ten friaries in all. The Franciscans, the Grey Friars or Friars Minor, had houses at Llanfaes, Cardiff "
         "and Carmarthen. The Dominicans, the Black Friars or Friars Preachers, had five houses, at Bangor, Rhuddlan, "
-        "Haverfordwest, Cardiff and Brecon, and in 1291 Queen Eleanor of Castile gave a hundred shillings to each of "
-        "them. The Carmelites, the White Friars, had one house, at Denbigh, and the Austin Friars one, at Newport. Over forty "
+        "Haverfordwest, Cardiff and Brecon, and a record of 1291, the year after her death, credits Queen Eleanor of Castile with a gift of a hundred shillings to each of them. The Carmelites, the White Friars, had one house, at Denbigh, and the Austin Friars one, at Newport. Over forty "
         "wills that survive from Wales leave gifts to the friars, from lords and bishops to the townspeople, and "
         "cattle were among the gifts most often given.[[cite:frw-mw-bangor,frw-mw-denbigh,frw-mw-newport,frw-mw-cardiff-grey]]",
         "## Llanfaes: Llywelyn’s Gift for Siwan",
@@ -395,8 +401,7 @@ LONG["friaries-of-wales"] = dict(
         "century, and its blocked east window still stands.[[cite:frw-mw-denbigh]] "
         "In the sixteenth century the bishops of St Asaph made their home in the Bishop’s Chamber on the east side of the "
         "friars’ cloister, and the range to the south, where the friars had their hall and dormitory, lives on as Abbey "
-        "Cottage. Speed’s plan of Denbigh in 1610 marks the place as ‘The Abbey’. The ruins are in the care of Cadw and "
-        "open to all.[[cite:frw-mw-denbigh]]",
+        "Cottage. Speed’s plan of Denbigh in 1610 marks the place as ‘The Abbey’. The ruins are in the care of Cadw. The church is closed for now, so check Cadw’s visitor page before travelling.[[cite:frw-mw-denbigh,frw-cadw-denbigh]]",
         "-> town-denbigh.html | Denbigh, the town",
         "## The Closing of 1538",
         "The friaries were closed in the same years as the abbeys and priories of Wales. Denbigh went first, in 1537, when only four friars "
@@ -475,8 +480,7 @@ LONG["friaries-of-wales"] = dict(
         "Dinbych ac wrth yr afon yng Nghasnewydd.[[cite:frw-mw-cardiff-black,frw-mw-cardiff-grey,frw-mw-carmarthen,frw-mw-haverfordwest,frw-mw-denbigh,frw-mw-newport]]",
         "Roedd deg brodordy yng Nghymru i gyd. Roedd gan y Ffransisgiaid, y Brodyr Llwydion neu’r Brodyr Lleiaf, dai yn "
         "Llan-faes, Caerdydd a Chaerfyrddin. Roedd gan y Dominiciaid, y Brodyr Duon neu’r Brodyr Pregethwyr, bum tŷ, ym "
-        "Mangor, Rhuddlan, Hwlffordd, Caerdydd ac Aberhonddu, ac yn 1291 rhoddodd y Frenhines Eleanor o Castile gan swllt "
-        "i bob un ohonynt. Roedd gan y Carmeliaid, y Brodyr Gwynion, un tŷ, yn Ninbych, a Brodyr Awstin un, yng "
+        "Mangor, Rhuddlan, Hwlffordd, Caerdydd ac Aberhonddu, ac mae cofnod o 1291, y flwyddyn ar ôl ei marw, yn nodi rhodd o gan swllt gan y Frenhines Eleanor o Castile i bob un ohonynt. Roedd gan y Carmeliaid, y Brodyr Gwynion, un tŷ, yn Ninbych, a Brodyr Awstin un, yng "
         "Nghasnewydd. Mae dros ddeugain o ewyllysiau sydd wedi goroesi o Gymru yn gadael rhoddion i’r brodyr, gan "
         "arglwyddi, esgobion a phobl y trefi, a gwartheg ymysg y rhoddion amlaf.[[cite:frw-mw-bangor,frw-mw-denbigh,frw-mw-newport,frw-mw-cardiff-grey]]",
         "## Llan-faes: Rhodd Llywelyn i Siwan",
@@ -577,7 +581,7 @@ LONG["friaries-of-wales"] = dict(
         "ac mae ei ffenestr ddwyreiniol gaeedig yn sefyll o hyd.[[cite:frw-mw-denbigh]] "
         "Yn yr unfed ganrif ar bymtheg gwnaeth esgobion Llanelwy eu cartref yn Siambr yr Esgob ar ochr ddwyreiniol clas y "
         "brodyr, ac mae’r rhes i’r de, lle roedd neuadd a hundy’r brodyr, yn fyw o hyd fel Abbey Cottage. Mae cynllun Speed "
-        "o Ddinbych yn 1610 yn nodi’r lle fel ‘The Abbey’. Mae’r adfeilion yng ngofal Cadw ac yn agored i bawb.[[cite:frw-mw-denbigh]]",
+        "o Ddinbych yn 1610 yn nodi’r lle fel ‘The Abbey’. Mae’r adfeilion yng ngofal Cadw. Mae’r eglwys ar gau am y tro, felly edrychwch ar dudalen ymwelwyr Cadw cyn teithio.[[cite:frw-mw-denbigh,frw-cadw-denbigh]]",
         "-> town-denbigh.html | Dinbych, y dref",
         "## Y Cau yn 1538",
         "Caewyd y brodordai yn yr un blynyddoedd ag abatai a phriordai Cymru. Aeth Dinbych yn gyntaf, yn 1537, pan nad oedd ond pedwar "

@@ -1422,6 +1422,8 @@ _ILL = re.compile(r'<svg class="ill"[^>]*>.*?</svg>', re.S)
 CAPTION = {
     "story-first-post-bus-llanidloes.html": ("The Old Market Hall in Llanidloes, the town where Britain’s Post Bus service began on 20 February 1967",
                                              "Yr Hen Neuadd Farchnad yn Llanidloes, y dref lle dechreuodd gwasanaeth Bws Post Prydain ar 20 Chwefror 1967"),
+    "story-fireman-sam-tan-wales.html": ("The Old Bridge at Pontypridd, the town that gave the first half of its name to Pontypandy",
+                                         "Yr Hen Bont ym Mhontypridd, y dref a roddodd hanner cyntaf enw Pontypandy"),
 }
 
 
