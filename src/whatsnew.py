@@ -11,6 +11,18 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", "Seren Gomer: from Swansea to Carmarthen", "Seren Gomer: o Abertawe i Gaerfyrddin",
+     "The Seren Gomer page is now a ten-minute read: how its readers followed Napoleon’s Hundred Days in Cymraeg in 1815, why the first weekly stopped that August, its return as a fortnightly in 1818, and how D. D. Evans, the Evans printers and Samuel Evans (Gomerydd) carried it on at Carmarthen.",
+     "Mae tudalen Seren Gomer bellach yn ddeg munud o ddarllen: sut y dilynodd ei darllenwyr Gan Diwrnod Napoleon yn Gymraeg yn 1815, pam y daeth yr wythnosolyn cyntaf i ben y mis Awst hwnnw, ei dychwelyd yn bythefnosolyn yn 1818, a sut y cariodd D. D. Evans, argraffwyr teulu Evans a Samuel Evans (Gomerydd) hi yn ei blaen yng Nghaerfyrddin.",
+     "event-seren-gomer.html"),
+    ("2027-01-01", "Saint Gwynhoedl and the church of Llangwnnadl", "Sant Gwynhoedl ac eglwys Llangwnnadl",
+     "Saint Gwynhoedl’s page is now a ten-minute read: the drowned land of his father Seithenin as Cymru Fu and the Black Book of Carmarthen tell it, his Grade I church at Llangwnnadl with its aisles of 1520 and about 1530 and the inscription of his grave, the pilgrims’ road to Bardsey, and St Gwynhoedl’s bell.",
+     "Mae tudalen Sant Gwynhoedl bellach yn ddeg munud o ddarllen: tir boddedig ei dad Seithenin fel y mae Cymru Fu a Llyfr Du Caerfyrddin yn ei adrodd, ei eglwys Gradd I yn Llangwnnadl gyda’i heiliau o 1520 a thua 1530 ac arysgrif ei fedd, ffordd y pererinion i Enlli, a chloch Sant Gwynhoedl.",
+     "person-gwynhoedl.html"),
+    ("2027-01-01", "Sir William James Thomas: Ynyshir Coal for Welsh Doctors", "Syr William James Thomas: Glo Ynys-hir i Feddygon Cymru",
+     "A new long read for 3 January: the coalowner of the Standard Colliery at Ynyshir in the Rhondda Fach, sunk from 1875 by his grandfather, a farmer’s son who went underground at six. He cared for his men, sent 4,000 to 5,000 miners and their families to Barry for the day when he sold the pit in 1914, and gave £100,000 for the Welsh National School of Medicine’s tower on Newport Road, Cardiff. He died on 3 January 1945.",
+     "Erthygl newydd ar gyfer 3 Ionawr: perchennog Glofa’r Standard yn Ynys-hir yn y Rhondda Fach, a suddwyd o 1875 gan ei dad-cu, mab ffarm a aeth dan ddaear yn chwech oed. Gofalodd am ei ddynion, anfonodd 4,000 i 5,000 o lowyr a’u teuluoedd i’r Barri am y dydd pan werthodd y pwll yn 1914, a rhoddodd £100,000 am dŵr Ysgol Feddygol Genedlaethol Cymru ar Heol Casnewydd, Caerdydd. Bu farw ar 3 Ionawr 1945.",
+     "story-sir-william-james-thomas.html"),
     ("2027-01-01", "Three reservoirs: Llyn y Fan Fach, Alwen and Llyn Aled Isaf", "Tair cronfa: Llyn y Fan Fach, Alwen a Llyn Aled Isaf",
      "Three new ten-minute pages in English and Cymraeg: Llyn y Fan Fach, the lake of the Lady and the Physicians of Myddfai, dammed for Llanelli from 1914 and built largely by conscientious objectors; the Alwen Reservoir on Mynydd Hiraethog, begun in 1911 for Birkenhead with twelve concrete arches; and Llyn Aled Isaf above Llansannan, the valley of Tudur Aled, dammed in 1938.",
      "Tair tudalen deg munud newydd yn Saesneg a Chymraeg: Llyn y Fan Fach, llyn yr Arglwyddes a Meddygon Myddfai, a gronnwyd i Lanelli o 1914 ac a godwyd yn bennaf gan wrthwynebwyr cydwybodol; Cronfa Alwen ar Fynydd Hiraethog, a ddechreuwyd yn 1911 i Benbedw gyda deuddeg bwa concrit; a Llyn Aled Isaf uwchben Llansannan, dyffryn Tudur Aled, a gronnwyd yn 1938.",

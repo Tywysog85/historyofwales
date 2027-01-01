@@ -401,7 +401,7 @@ TOWNS = {
  "Caerphilly": [
   T("Caerphilly", "Caerffili", "Ffili’s fort", "caer Ffili",
     "Its castle, begun by Gilbert de Clare in 1268 against Llywelyn ap Gruffudd, is the largest in Wales.",
-    "Ei gastell, a ddechreuwyd gan Gilbert de Clare yn 1268 yn erbyn Llywelyn ap Gruffudd, yw’r mwyaf yng Nghymru.", ["place-caerffili.html", "story-nine-mile-point-stay-down.html"]),
+    "Ei gastell, a ddechreuwyd gan Gilbert de Clare yn 1268 yn erbyn Llywelyn ap Gruffudd, yw’r mwyaf yng Nghymru.", ["place-caerffili.html", "story-nine-mile-point-stay-down.html", "story-sir-william-james-thomas.html"]),
   T("Senghenydd", "Senghennydd", "named after the old commote of Senghennydd", "ar ôl hen gwmwd Senghennydd",
     "On 14 October 1913, 439 men and boys died in the Universal colliery, the worst mining disaster in British history.",
     "Ar 14 Hydref 1913 bu farw 439 o ddynion a bechgyn yng nglofa’r Universal, y drychineb lofaol waethaf yn hanes Prydain.", ["place-senghennydd.html"], (51.6110, -3.2810)),
