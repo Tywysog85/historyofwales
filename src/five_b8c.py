@@ -204,7 +204,7 @@ ADD["town:town-st-dogmaels"] = dict(
         "In 1849 the abbey ruins still showed part of the choir and transept, and the refectory had been turned into a barn. Under the chancel lay John Bradshaw, to whom the abbey had been granted at the Dissolution, beneath a stone dated 1588.[[cite:f8c-lewis-stdogmaels]]",
         "The inscribed stone of Sagranus had once served as a footbridge over the little stream that runs through the village, before it was moved to a wall near the church.[[cite:f8c-lewis-stdogmaels]]",
         "The village had chapels of the Baptists and the Independents, and a Sunday school that was said to be the oldest in Wales. New houses were going up at Bridge-End, the part of Cardigan that stood within the parish. Lewis praised the view down the Teifi to the sea, with the town of Cardigan and its ancient bridge, as exceedingly interesting, and noted a strong iron spring in the parish.[[cite:f8c-lewis-stdogmaels]]",
-        "From the church of Dogfael, which may go back to the sixth century, to the fishermen and the Sunday school, the people of Llandudoch have lived by the Teifi and its estuary for well over a thousand years.[[cite:d1s-coflein-stdog]]",
+        "From the church of Dogfael, whose carved stones go back to the sixth century, to the fishermen and the Sunday school, the people of Llandudoch have lived by the Teifi and its estuary for well over a thousand years.[[cite:d1s-coflein-stdog]]",
     ],
     cy=[
         "## Pysgotwyr y Teifi",
@@ -221,7 +221,7 @@ ADD["town:town-st-dogmaels"] = dict(
         "Yn 1849 roedd adfeilion yr abaty yn dal i ddangos rhan o’r côr a’r transept, ac roedd y ffreutur wedi’i throi’n ysgubor. Dan y gangell gorweddai John Bradshaw, y rhoddwyd yr abaty iddo adeg y Diddymu, dan garreg ddyddiedig 1588.[[cite:f8c-lewis-stdogmaels]]",
         "Bu carreg arysgrifedig Sagranus unwaith yn bont droed dros y nant fach sy’n rhedeg drwy’r pentref, cyn ei symud i fur ger yr eglwys.[[cite:f8c-lewis-stdogmaels]]",
         "Roedd gan y pentref gapeli’r Bedyddwyr a’r Annibynwyr, ac ysgol Sul y dywedid mai hi oedd yr hynaf yng Nghymru. Roedd tai newydd yn codi ym Mhen-y-bont, y rhan o Aberteifi a safai o fewn y plwyf. Canmolodd Lewis yr olygfa i lawr y Teifi at y môr, gyda thref Aberteifi a’i hen bont, fel un ddiddorol dros ben, a nododd ffynnon haearn gref yn y plwyf.[[cite:f8c-lewis-stdogmaels]]",
-        "O eglwys Dogfael, a all fynd yn ôl i’r chweched ganrif, hyd at y pysgotwyr a’r ysgol Sul, mae pobl Llandudoch wedi byw wrth y Teifi a’i haber am ymhell dros fil o flynyddoedd.[[cite:d1s-coflein-stdog]]",
+        "O eglwys Dogfael, y mae ei meini cerfiedig yn mynd yn ôl i’r chweched ganrif, hyd at y pysgotwyr a’r ysgol Sul, mae pobl Llandudoch wedi byw wrth y Teifi a’i haber am ymhell dros fil o flynyddoedd.[[cite:d1s-coflein-stdog]]",
     ],
 )
 

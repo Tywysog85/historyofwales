@@ -1,0 +1,42 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, run v33f (1 January 2027): the battle pages The attack on Ynys Môn and Bosworth,
+in English and Cymraeg. Every answer agrees with the page's text in src/woven_v33f.py."""
+
+FAQ = {
+    "battle-the-attack-on-ynys-mon.html": [
+        ("Why did the Romans attack Ynys Môn in AD 60?",
+         "Tacitus says that Môn had a large population of its own and was a haven for refugees, a place from which the rebels drew reinforcements. It was also a home of the Druids, and its fertile land made it a granary. Suetonius Paulinus judged that a blow struck there would have an effect far beyond the island itself.",
+         "Pam yr ymosododd y Rhufeiniaid ar Ynys Môn yn 60 OC?",
+         "Dywed Tacitus fod gan Fôn boblogaeth fawr ei hun a’i bod yn hafan i ffoaduriaid, yn lle y câi’r gwrthryfelwyr atgyfnerthion ohono. Roedd hefyd yn gartref i’r Derwyddon, ac roedd ei thir ffrwythlon yn ei gwneud yn ysgubor. Barnodd Suetonius Paulinus y byddai ergyd yno’n cael effaith ymhell y tu hwnt i’r ynys ei hun."),
+        ("How did the Roman army cross the Menai Strait?",
+         "Paulinus had boats built with flat bottoms to carry his foot soldiers across. His cavalry followed by the fords, and where the water was deep the riders swam beside their horses. Menai Heritage puts the crossing near Beaumaris; older antiquaries pointed to Llanidan.",
+         "Sut y croesodd y fyddin Rufeinig y Fenai?",
+         "Cododd Paulinus gychod â gwaelod gwastad i gludo’i wŷr traed drosodd. Dilynodd ei wŷr meirch drwy’r rhydau, a lle’r oedd y dŵr yn ddwfn nofiodd y marchogion wrth ochr eu ceffylau. Mae Treftadaeth Menai yn gosod y croesi ger Biwmares; cyfeiriodd hynafiaethwyr hŷn at Lanidan."),
+        ("Why did Paulinus leave Môn so soon?",
+         "While he was still on the island, news came that Buddug, queen of the Iceni, had led the Britons of the east against the Roman towns. Paulinus had to march away at once, and Rome did not return to Môn until Agricola crossed in AD 77 or 78.",
+         "Pam y gadawodd Paulinus Fôn mor fuan?",
+         "Tra oedd yn dal ar yr ynys, daeth newydd fod Buddug, brenhines yr Iceni, wedi arwain Brythoniaid y dwyrain yn erbyn y trefi Rhufeinig. Bu’n rhaid i Paulinus ymdeithio ymaith ar unwaith, ac ni ddychwelodd Rhufain i Fôn nes i Agricola groesi yn 77 neu 78 OC."),
+        ("What is Llyn Cerrig Bach?",
+         "A lake on Ynys Môn where, during the Second World War, over a hundred and fifty objects of bronze and iron were found, among them swords, spearheads, a bronze trumpet and gang chains. Amgueddfa Cymru explains them as offerings placed at a sacred lake between about 300 BC and AD 100.",
+         "Beth yw Llyn Cerrig Bach?",
+         "Llyn ar Ynys Môn lle cafwyd, yn ystod yr Ail Ryfel Byd, dros gant a hanner o wrthrychau efydd a haearn, yn eu plith gleddyfau, pennau gwaywffyn, utgorn efydd a chadwyni caethion. Mae Amgueddfa Cymru yn eu hesbonio fel offrymau a osodwyd mewn llyn sanctaidd rhwng tua 300 CC a 100 OC."),
+    ],
+    "battle-bosworth.html": [
+        ("Where did Harri Tudur land in 1485?",
+         "He landed at Mill Bay, Dale, on the northern shore of the mouth of Milford Haven, on 7 August 1485, a little before sunset, with a few ships and about two thousand men, his uncle Jasper beside him.",
+         "Ble y glaniodd Harri Tudur yn 1485?",
+         "Glaniodd yn Mill Bay, Dale, ar lan ogleddol ceg Aberdaugleddau, ar 7 Awst 1485, ychydig cyn machlud, gydag ychydig longau a thua dwy fil o wŷr, a’i ewythr Siaspar wrth ei ochr."),
+        ("Which way did Harri march through Wales?",
+         "From Dale he marched to Haverfordwest and Cardigan, then north through the heart of the country to Newtown and Welshpool in the Severn valley, and on to Shrewsbury, Stafford and Lichfield. Men of Cardiganshire, Merioneth and north Wales joined him on the way.",
+         "Pa ffordd yr ymdeithiodd Harri drwy Gymru?",
+         "O Dale ymdeithiodd i Hwlffordd ac Aberteifi, yna tua’r gogledd drwy galon y wlad i’r Drenewydd a’r Trallwng yn nyffryn Hafren, ac ymlaen i Amwythig, Stafford a Lichfield. Ymunodd gwŷr Ceredigion, Meirionnydd a gogledd Cymru ag ef ar y ffordd."),
+        ("What part did Rhys ap Thomas play at Bosworth?",
+         "Rhys ap Thomas joined Harri near Newtown or Welshpool about 12 or 13 August with a great band of soldiers, having crossed mid Wales under his black raven. He was knighted on the battlefield, and Guto’r Glyn sang that King Harri won the field through the strength of Sir Rhys.",
+         "Pa ran a chwaraeodd Rhys ap Thomas yn Bosworth?",
+         "Ymunodd Rhys ap Thomas â Harri ger y Drenewydd neu’r Trallwng tua 12 neu 13 Awst gyda mintai fawr o filwyr, wedi croesi canolbarth Cymru dan ei gigfran ddu. Urddwyd ef yn farchog ar faes y gad, a chanodd Guto’r Glyn i’r Brenin Harri ennill y maes drwy nerth Syr Rhys."),
+        ("What happened to the red dragon after the battle?",
+         "Henry set the red dragon on white and green and offered it at St Paul’s after the victory. He had marched through Wales under it, knowing that his descent from Cadwaladr and the kings of old would win him support.",
+         "Beth a ddigwyddodd i’r ddraig goch wedi’r frwydr?",
+         "Gosododd Harri y ddraig goch ar wyn a gwyrdd a’i chyflwyno yn eglwys Sant Paul wedi’r fuddugoliaeth. Roedd wedi ymdeithio drwy Gymru dani, gan wybod y byddai ei dras o Gadwaladr a’r hen frenhinoedd yn ennill cefnogaeth iddo."),
+    ],
+}

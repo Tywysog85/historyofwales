@@ -744,3 +744,20 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Higgons Well (Uzmaston, Boulston and Slebech; Holy Well; SAM PE430; 51.79700,-4.95741) [A]
 - [x] Holy Well (Cwm Gwaun; Holy Well; SAM PE229; 51.98595,-4.93262) [A]
 - [x] Well, south of Rhos-y-Cribed (St. David's and the Cathedral Close; Holy Well; SAM PE571; 51.87095,-5.28521) [A]
+
+## Coflein unscheduled list (from 1 Jan 2027)
+Built from Coflein searches (coflein/search-rows.tsv, details.tsv, candidates.tsv via tools/coflein_list.py). One line per site; a district page counts as one page.
+
+- [x] Carncwn Well, Newport (Pembrokeshire; Holy Well; NPRN 32466; 52.00973,-4.82229) -> place-holy-wells-of-carncwn-llanfyrnach-new-moat-and-st-caradog.html [night 55]
+- [x] Ffynnon Fyrnach, Llanfyrnach (Pembrokeshire; Holy Well; NPRN 32476; 51.93293,-4.58324) -> place-holy-wells-of-carncwn-llanfyrnach-new-moat-and-st-caradog.html [night 55]
+- [x] Ffynnon Gain, New Moat (Pembrokeshire; Holy Well; NPRN 32477; 51.87705,-4.80453) -> place-holy-wells-of-carncwn-llanfyrnach-new-moat-and-st-caradog.html [night 55]
+- [x] St Caradoc's Well;St Caradog's Well (Pembrokeshire; Holy Well; NPRN 32492; 51.78915,-4.98489) -> place-holy-wells-of-carncwn-llanfyrnach-new-moat-and-st-caradog.html [night 55]
+- [x] The Longstone, Amroth (Pembrokeshire; Standing Stone; NPRN 304235; 51.75324,-4.68788) -> place-amroth-longstone-parc-y-garreg-and-the-love-stone.html [night 55]
+- [x] Parc-y-Garreg Standing Stone, Ludchurch (Pembrokeshire; Standing Stone; NPRN 304249; 51.77123,-4.67967) -> place-amroth-longstone-parc-y-garreg-and-the-love-stone.html [night 55]
+- [x] Standing Stone, Parc Beacon, Llanddewi Velfrey (Pembrokeshire; Standing Stone; NPRN 402819; 51.8154,-4.69114) -> place-amroth-longstone-parc-y-garreg-and-the-love-stone.html [night 55]
+- [x] The Love Stone, Loveston (Pembrokeshire; Standing Stone; NPRN 276026; 51.63249,-4.96645) -> place-amroth-longstone-parc-y-garreg-and-the-love-stone.html [night 55]
+- [x] Crn Llwyd Stone, Mynydd Carn Ingli (Pembrokeshire; Standing Stone; NPRN 304315; 52.00516,-4.82536) -> place-stones-of-carn-ingli-and-the-preseli-foothills.html [night 55]
+- [x] Cerrig-y-Derwyddion (Pembrokeshire; Standing Stone; NPRN 304049; 52.00815,-4.71742) -> place-stones-of-carn-ingli-and-the-preseli-foothills.html [night 55]
+- [x] Clym Saith Maen (Pembrokeshire; Standing Stone; NPRN 304068; 51.94127,-4.7432) -> place-stones-of-carn-ingli-and-the-preseli-foothills.html [night 55]
+- [x] Park Cerrig Standing Stone (Pembrokeshire; Standing Stone; NPRN 401478; 51.92385,-4.74563) -> place-stones-of-carn-ingli-and-the-preseli-foothills.html [night 55]
+- [x] Tafarn-y-Bwlch Common Standing Stone (Pembrokeshire; Standing Stone; NPRN 413139; 51.96407,-4.79467) -> place-stones-of-carn-ingli-and-the-preseli-foothills.html [night 55]

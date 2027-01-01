@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch v33g (1 January 2027): Barti Ddu (event page) and Manawydan, in English and Cymraeg."""
+
+FAQ = {
+    "event-barti-ddu.html": [
+        ("Where was Barti Ddu born?",
+         "He was born John Roberts in 1682 at Casnewydd Bach, a little village near Fishguard in Pembrokeshire, into a poor farming family, and he went to sea young.",
+         "Ble y ganed Barti Ddu?",
+         "Fe’i ganed yn John Roberts yn 1682 yng Nghasnewydd Bach, pentref bach ger Abergwaun yn Sir Benfro, i deulu ffermio tlawd, ac aeth i’r môr yn ifanc."),
+        ("How did he become a captain?",
+         "He was second mate of the Princess when the Welsh captain Howel Davis took her at Anamaboe. When Davis was killed, the crew chose Roberts, a man of courage and skilled in navigation, though he had been among them only six weeks.",
+         "Sut y daeth yn gapten?",
+         "Roedd yn ail fêt ar y Princess pan gipiodd y capten Cymreig Howel Davis hi yn Anamaboe. Pan laddwyd Davis, dewisodd y criw Roberts, gŵr dewr a medrus mewn mordwyo, er nad oedd wedi bod yn eu plith ond chwe wythnos."),
+        ("What were the articles of his ships?",
+         "Every man had a vote in affairs of moment and an equal right to fresh food and strong drink; no gambling at cards or dice for money; lights out at eight o’clock; arms kept clean; quarrels settled on shore; and the musicians rested on the Sabbath.",
+         "Beth oedd erthyglau ei longau?",
+         "Roedd gan bob dyn bleidlais mewn materion pwysig a hawl gyfartal i fwyd ffres a diod gref; dim gamblo â chardiau na dis am arian; diffodd y goleuadau am wyth o’r gloch; cadw’r arfau’n lân; setlo cwerylon ar y lan; a châi’r cerddorion orffwys ar y Saboth."),
+        ("How did Barti Ddu die?",
+         "He was killed by a grape-shot on 10 February 1722, fighting the Swallow off Cape Lopez in West Africa, dressed in crimson damask with a diamond cross. His crew put him over the side with his arms and ornaments, as he had asked.",
+         "Sut y bu farw Barti Ddu?",
+         "Fe’i lladdwyd gan ergyd grawnwin ar 10 Chwefror 1722, yn ymladd y Swallow oddi ar Cape Lopez yng Ngorllewin Affrica, wedi’i wisgo mewn damasg rhuddgoch gyda chroes ddiemwnt. Rhoes ei griw ef dros ochr y llong gyda’i arfau a’i addurniadau, fel y gofynasai."),
+    ],
+    "person-manawydan.html": [
+        ("Who was Manawydan in the Mabinogi?",
+         "Manawydan son of Llŷr was the brother of Bendigeidfran and Branwen and the hero of the Third Branch, which bears his name. He married Rhiannon, widow of Pwyll, and was the friend of her son Pryderi, lord of Dyfed.",
+         "Pwy oedd Manawydan yn y Mabinogi?",
+         "Manawydan fab Llŷr oedd brawd Bendigeidfran a Branwen ac arwr y Drydedd Gainc, sy’n dwyn ei enw. Priododd Rhiannon, gweddw Pwyll, ac roedd yn gyfaill i’w mab Pryderi, arglwydd Dyfed."),
+        ("What happened to Manawydan after the war in Ireland?",
+         "He was one of the seven who came home. They carried Bendigeidfran’s head to Harlech, where they feasted seven years, then to Gwales in Penfro for fourscore years, and at last to the White Mount in London. On the way he learned that Caswallon son of Beli had taken the crown.",
+         "Beth a ddigwyddodd i Manawydan wedi’r rhyfel yn Iwerddon?",
+         "Roedd yn un o’r saith a ddaeth adref. Cludasant ben Bendigeidfran i Harlech, lle buont yn gwledda saith mlynedd, yna i Wales ym Mhenfro am bedwar ugain mlynedd, ac o’r diwedd i’r Gwynfryn yn Llundain. Ar y ffordd clywodd fod Caswallon fab Beli wedi cymryd y goron."),
+        ("How did Manawydan win back Dyfed?",
+         "After a mist at Gorsedd Arberth emptied the land, his wheat was stripped by mice. He caught one and set up a gallows to hang it, and refused every offer until the bishop confessed he was Llwyd son of Cil Coed. Manawydan’s price was the freedom of Rhiannon and Pryderi, the lifting of the spell from the seven cantrefs and a promise of no revenge.",
+         "Sut yr enillodd Manawydan Ddyfed yn ôl?",
+         "Wedi i niwl ar Orsedd Arberth wagio’r wlad, difawyd ei wenith gan lygod. Daliodd un a chodi crocbren i’w chrogi, a gwrthododd bob cynnig nes i’r esgob gyfaddef mai Llwyd fab Cil Coed ydoedd. Pris Manawydan oedd rhyddid Rhiannon a Phryderi, codi’r hud oddi ar y saith cantref ac addewid na cheid dial."),
+        ("Where else does Manawydan appear?",
+         "In the Black Book of Carmarthen poem Pa gur yw y porthaur he is ‘Manawidan ab Llŷr, profound in counsel’, and the Book of Taliesin names him in Kerd Veib am Llyr. The Triads call him one of the Three Humble Princes and one of the Three Golden Shoemakers.",
+         "Ble arall yr ymddengys Manawydan?",
+         "Yng ngherdd Llyfr Du Caerfyrddin, Pa gur yw y porthaur, mae’n ddwys ei gyngor, ac mae Llyfr Taliesin yn ei enwi yn Kerd Veib am Llyr. Geilw’r Trioedd ef yn un o Dri Lleddf Unben ac yn un o Dri Eurgrydd Ynys Prydain."),
+    ],
+}

@@ -353,6 +353,8 @@ LONG["bedd-morris-and-the-stones-of-cwm-gwaun"] = _page([
      "-> town-fishguard.html | Abergwaun"),
     ("-> story-great-stone-tombs-of-wales.html | The Great Stone Tombs of Wales",
      "-> story-great-stone-tombs-of-wales.html | Beddrodau Mawr Carreg Cymru"),
+    ("-> place-stones-of-carn-ingli-and-the-preseli-foothills.html | Standing Stones of Carn Ingli and the Preseli Foothills",
+     "-> place-stones-of-carn-ingli-and-the-preseli-foothills.html | Meini Hirion Carn Ingli a Godre’r Preseli"),
 ])
 
 PLACES = [

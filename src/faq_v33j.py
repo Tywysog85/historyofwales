@@ -1,0 +1,52 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch v33j (1 January 2027): Taron Egerton, Sam Warburton and Tommy Cooper, in English
+and Cymraeg."""
+
+FAQ = {
+    "person-taron-egerton.html": [
+        ("Where in Wales did Taron Egerton grow up?",
+         "His mother brought him to Wales when he was two. He lived in Llanfairpwllgwyngyll on Anglesey until he was twelve, going to primary school on the island, and then moved to Aberystwyth, which he still calls home.",
+         "Ble yng Nghymru y magwyd Taron Egerton?",
+         "Daeth ei fam ag ef i Gymru pan oedd yn ddwy. Bu’n byw yn Llanfairpwllgwyngyll ym Môn nes ei fod yn ddeuddeg, gan fynd i’r ysgol gynradd ar yr ynys, ac yna symudodd i Aberystwyth, a eilw’n gartref o hyd."),
+        ("Did Taron Egerton really sing in Rocketman?",
+         "Yes. To play Elton John he sang every song in the film himself, and the soundtrack was nominated for a Grammy. He won the Golden Globe for Best Actor in a musical or comedy for the part, and he has said his love of singing came from his upbringing in Wales.",
+         "A ganodd Taron Egerton go iawn yn Rocketman?",
+         "Do. I chwarae Elton John canodd bob cân yn y ffilm ei hun, ac enwebwyd y trac sain am Grammy. Enillodd y Golden Globe am yr Actor Gorau mewn sioe gerdd neu gomedi am y rhan, ac mae wedi dweud mai o’i fagwraeth yng Nghymru y daeth ei gariad at ganu."),
+        ("What prize did Taron Egerton win as a student?",
+         "In 2011, in his second year at the Royal Academy of Dramatic Art, he won the Stephen Sondheim Society’s Student Performer of the Year, singing “Giants in the Sky”, and took the £1,000 prize at the Queen’s Theatre in Shaftesbury Avenue.",
+         "Pa wobr a enillodd Taron Egerton yn fyfyriwr?",
+         "Yn 2011, yn ei ail flwyddyn yn yr Academi Frenhinol Celf Ddramatig, enillodd wobr Perfformiwr Myfyriwr y Flwyddyn Cymdeithas Stephen Sondheim, yn canu “Giants in the Sky”, a derbyniodd y wobr o £1,000 yn Theatr y Queen’s yn Shaftesbury Avenue."),
+    ],
+    "person-sam-warburton.html": [
+        ("How many times did Sam Warburton captain Wales?",
+         "He captained Wales 49 times, a record, more than any man before him. He won 74 caps for Wales and five for the British and Irish Lions.",
+         "Sawl gwaith y bu Sam Warburton yn gapten Cymru?",
+         "Bu’n gapten Cymru 49 o weithiau, y record, yn amlach na neb o’i flaen. Enillodd 74 o gapiau dros Gymru a phump dros Lewod Prydain ac Iwerddon."),
+        ("Which school did Sam Warburton go to?",
+         "He went to Llanishen Fach Primary School and then Whitchurch High School in north Cardiff, where he was in the same year as Gareth Bale, and he played junior rugby for Rhiwbina.",
+         "I ba ysgol yr aeth Sam Warburton?",
+         "Aeth i Ysgol Gynradd Llanisien Fach ac yna i Ysgol Uwchradd yr Eglwys Newydd yng ngogledd Caerdydd, lle’r oedd yn yr un flwyddyn â Gareth Bale, a chwaraeodd rygbi iau i Riwbeina."),
+        ("Which Lions tours did Sam Warburton captain?",
+         "He captained the Lions in Australia in 2013, when they won their first Test series in sixteen years, and in New Zealand in 2017, when the series was drawn. He was only the second man chosen to lead two Lions tours.",
+         "Ar ba deithiau’r Llewod y bu Sam Warburton yn gapten?",
+         "Bu’n gapten y Llewod yn Awstralia yn 2013, pan enillasant eu cyfres brawf gyntaf ers un mlynedd ar bymtheg, ac yn Seland Newydd yn 2017, pan ddaeth y gyfres yn gyfartal. Ef oedd yr ail ddyn yn unig i’w ddewis i arwain dwy o deithiau’r Llewod."),
+        ("When did Sam Warburton retire?",
+         "He retired on 18 July 2018, at the age of 29, after neck and knee surgery had kept him out for the whole of the 2017–18 season.",
+         "Pryd yr ymddeolodd Sam Warburton?",
+         "Ymddeolodd ar 18 Gorffennaf 2018, yn 29 oed, wedi i lawdriniaethau ar ei wddf a’i ben-glin ei gadw allan drwy dymor cyfan 2017–18."),
+    ],
+    "person-tommy-cooper.html": [
+        ("Was Tommy Cooper Welsh?",
+         "Yes. He was born on 19 March 1921 at 19 Llwyn Onn Street, Caerphilly, the son of a Welsh miner, and his daughter Vicky remembered that he looked upon himself as a Welshman from the top of his black curly hair to the bottom of his size 13 boots.",
+         "Oedd Tommy Cooper yn Gymro?",
+         "Oedd. Fe’i ganed ar 19 Mawrth 1921 yn 19 Stryd Llwyn Onn, Caerffili, yn fab i löwr o Gymro, a chofiai ei ferch Vicky ei fod yn ei ystyried ei hun yn Gymro o gorun ei wallt du cyrliog i waelod ei esgidiau maint 13."),
+        ("Why did Tommy Cooper wear a fez?",
+         "While entertaining troops in Cairo in the Second World War he mislaid the pith helmet his costume needed and took a fez from a waiter’s head. It got huge laughs, and he wore a fez ever after.",
+         "Pam y gwisgai Tommy Cooper fez?",
+         "Wrth ddiddanu milwyr yng Nghairo yn yr Ail Ryfel Byd collodd yr helmed haul yr oedd ei wisg ei hangen a chymryd fez oddi ar ben gweinydd. Cafodd chwerthin mawr, a gwisgodd fez byth wedyn."),
+        ("Where is the Tommy Cooper statue?",
+         "It stands on The Twyn in the centre of Caerphilly, opposite the castle: a nine-foot bronze by James Done on a four-foot plinth, unveiled in 2008 by Sir Anthony Hopkins after the Tommy Cooper Society raised the £45,000 it cost.",
+         "Ble mae cerflun Tommy Cooper?",
+         "Saif ar y Twyn yng nghanol Caerffili, gyferbyn â’r castell: efydd naw troedfedd gan James Done ar blinth pedair troedfedd, a ddadorchuddiwyd yn 2008 gan Syr Anthony Hopkins wedi i Gymdeithas Tommy Cooper godi’r £45,000 a gostiodd."),
+    ],
+}

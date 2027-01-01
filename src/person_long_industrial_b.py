@@ -555,6 +555,7 @@ LONG["henry-richard"] = dict(
         "## Three things",
         "Henry Richard died on 20 August 1888 at Treborth, near Bangor, and was buried at Abney Park in London, where a tomb was raised to him by public subscription. In 1893 his bronze statue by Albert Toft was raised on the square at Tregaron, holding papers headed ‘Peace’. On it are his own words, that his hope for the end of war lay in the conviction of the people rather than the policies of cabinets.[[cite:pi-hrich-dwb,g47-cadw-hrichard,g47-mwsn-hrichard]]",
         "> I have always been mindful of three things: not to forget the language of my country; and the people and cause of my country; and to neglect no opportunity of defending the character and promoting the interests of my country. | Henry Richard, on his statue at Tregaron",
+    "-> story-joseph-jenkins-welsh-swagman.html | Joseph Jenkins, the Welsh Swagman",
     ],
     cy=[
         "Rhoddodd Henry Richard o Dregaron, Apostol Heddwch, bron i ddeugain mlynedd i’r achos o setlo cwerylon y cenhedloedd drwy gyflafareddu yn lle rhyfel, a theithiodd drwy Ewrop gyfan er ei fwyn. Fel aelod seneddol Merthyr Tudful lleisiodd anghenion Cymru mor gryf nes iddo gael ei alw’n Aelod dros Gymru.[[cite:pi-hrich-dwb,g47-mwsn-hrichard,g47-cadw-hrichard]]",
@@ -582,6 +583,7 @@ LONG["henry-richard"] = dict(
         "## Tri pheth",
         "Bu farw Henry Richard ar 20 Awst 1888 yn Nhreborth, ger Bangor, a’i gladdu yn Abney Park yn Llundain, lle codwyd beddrod iddo drwy danysgrifiad cyhoeddus. Yn 1893 codwyd ei gerflun efydd gan Albert Toft ar sgwâr Tregaron, yn dal papurau â’r pennawd ‘Peace’. Arno mae ei eiriau ei hun, mai yn argyhoeddiad y bobl yn hytrach na pholisïau cabinetau yr oedd ei obaith am ddiwedd rhyfel.[[cite:pi-hrich-dwb,g47-cadw-hrichard,g47-mwsn-hrichard]]",
         "> Bûm bob amser yn cofio tri pheth: peidio ag anghofio iaith fy ngwlad; a phobl ac achos fy ngwlad; a pheidio ag esgeuluso unrhyw gyfle i amddiffyn cymeriad a hybu buddiannau fy ngwlad. | Henry Richard, ar ei gerflun yn Nhregaron",
+    "-> story-joseph-jenkins-welsh-swagman.html | Joseph Jenkins, y Swagman o Gymro",
     ],
     refs=[JOHN_DAVIES, ENCYC, GWYN_WILLIAMS],
 )

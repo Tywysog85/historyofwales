@@ -158,3 +158,6 @@ cy/lleoedd/carantacus-stone-llandissilio.html /cy/pobl/caratacus
 en/people/gruffudd-llwyd-poet.html /en/people/gruffudd-llwyd
 en/people/owain-glyndwr.html /en/people/gruffudd-llwyd-poet
 en/people/llywelyn-goch-ap-meurig-hen.html /en/people/gruffudd-llwyd-poet
+en/long-reads/talgarth-british-school.html /en/towns/talgarth
+en/long-reads/joseph-jenkins-welsh-swagman.html /en/people/lewis-jones-patagonia
+cy/erthyglau/joseph-jenkins-y-swagman-o-gymru.html /cy/pobl/lewis-jones-patagonia

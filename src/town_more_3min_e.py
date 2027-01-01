@@ -1209,7 +1209,7 @@ ADD["town-st-dogmaels"] = dict(en=[
     "## Muriau pedair canrif",
     "Mae’r adfeilion yn dangos sut y tyfodd yr eglwys. Dechreuodd yn gynnar yn y 1100au gydag eiliau a phen dwyreiniol crwn, fe’i hailgodwyd yn y 1200au gyda phen dwyreiniol hwy dros grypt bach, a chafodd ei phen gorllewinol yn gynnar yn y 1300au. Yn gynnar yn y 1500au rhoddwyd claddgell wyntyll i’r transept gogleddol. Gerllaw mae adeilad ar wahân o ddiwedd y 1200au, y clafdy efallai, yn dal i gadw tair wal a rhan o’i do carreg.[[cite:t3e-cadw-stdogmaels-detail]]",
     "## Troed ar y môr",
-    "Yn eglwys Sant Thomas mae darllenfa bres yn dal ffigur angel y Datguddiad, a osododd ei droed dde ar y môr a’i droed chwith ar y tir, arwydd o gysylltiad hir pobl Llandudoch â’r môr a’r aber.[[cite:t3e-cadw-stdogmaels-detail]]",
+    "Yn eglwys Sant Tomos mae darllenfa bres yn dal ffigur angel y Datguddiad, a osododd ei droed dde ar y môr a’i droed chwith ar y tir, arwydd o gysylltiad hir pobl Llandudoch â’r môr a’r aber.[[cite:t3e-cadw-stdogmaels-detail]]",
 ])
 
 # ---------------------------------------------------------------- Carew

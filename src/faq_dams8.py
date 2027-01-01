@@ -1,0 +1,40 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets for the dams and reservoirs written on 1 January 2027."""
+FAQ = {
+  "place-llyn-y-fan-fach-reservoir.html": [
+   ("Why was Llyn y Fan Fach made into a reservoir?", "Llanelli Rural District Council needed clean water for its colliery villages, which had no piped supply at all. Llyn y Fan Fach was judged the best site, and an Act of 1912 gave the council the power to use it.",
+    "Pam y troes Llyn y Fan Fach yn gronfa?", "Roedd ar Gyngor Dosbarth Gwledig Llanelli angen dŵr glân i’w bentrefi glofaol, nad oedd ganddynt ddŵr pibell o gwbl. Barnwyd mai Llyn y Fan Fach oedd y safle gorau, a rhoes Deddf 1912 yr hawl i’r cyngor ei ddefnyddio."),
+   ("Who built the dam?", "Work began in 1914 with 175 Irish navvies. From September 1916 about two hundred conscientious objectors, sent under a Home Office scheme, carried the work on, with professional masons doing the skilled work.",
+    "Pwy a gododd yr argae?", "Dechreuodd y gwaith yn 1914 gyda 175 o nafis Gwyddelig. O Fedi 1916 aeth tua dau gant o wrthwynebwyr cydwybodol, a anfonwyd dan gynllun y Swyddfa Gartref, â’r gwaith yn ei flaen, a seiri maen proffesiynol yn gwneud y gwaith crefftus."),
+   ("How big is the dam?", "It is a curved concrete wall about 65 metres long that raised the lake by ten feet, so it held about 200 million gallons. The keystone of its outlet arch is dated 1920.",
+    "Pa mor fawr yw’r argae?", "Mur concrit crwm tua 65 metr o hyd ydyw a gododd y llyn ddeg troedfedd, fel y daliai tua 200 miliwn galwyn. Mae’r dyddiad 1920 ar faen clo bwa’r allfa."),
+   ("Is it still used?", "It supplied the Llanelli district until 1967. Dŵr Cymru now keeps it as a reserve supply, and it releases a flow down the Sawdde. Its tower and spillway were repaired in 2022–2023.",
+    "A yw’n dal i gael ei defnyddio?", "Bu’n cyflenwi ardal Llanelli hyd 1967. Mae Dŵr Cymru’n ei chadw’n awr yn gyflenwad wrth gefn, ac mae’n gollwng llif i lawr y Sawdde. Trwsiwyd ei thŵr a’i gorlifan yn 2022–2023."),
+   ("Can I walk to the lake?", "Yes. A narrow road runs from Llanddeusant to a free car park. From there a track climbs nearly 800 feet to the dam, about four miles there and back, and the ridge walk over Fan Brycheiniog makes a round of about nine miles.",
+    "A allaf gerdded at y llyn?", "Gallwch. Mae ffordd gul yn rhedeg o Landdeusant at faes parcio am ddim. Oddi yno mae trac yn dringo bron 800 troedfedd at yr argae, tua phedair milltir yno ac yn ôl, ac mae taith y grib dros Fan Brycheiniog yn gylch o ryw naw milltir."),
+  ],
+  "place-alwen-reservoir.html": [
+   ("Why was the Alwen Reservoir built?", "It was built as the only water supply of the Corporation of Birkenhead, across the Dee on the Wirral. The engineer George Deacon reported on an Alwen supply in 1904, and Parliament passed the Birkenhead Corporation Water Act in 1907.",
+    "Pam y codwyd Cronfa Alwen?", "Fe’i codwyd yn unig gyflenwad dŵr Corfforaeth Penbedw, dros Ddyfrdwy yng Nghilgwri. Adroddodd y peiriannydd George Deacon ar gyflenwad o Alwen yn 1904, a phasiodd y Senedd Ddeddf Dŵr Corfforaeth Penbedw yn 1907."),
+   ("When was the Alwen dam built, and by whom?", "The first stone was laid on 3 October 1911, the reservoir was complete by 1916, and the works below went on until 1921. The engineers were Sir Alexander Binnie, Son and Deacon and the contractors were Sir Robert McAlpine and Son.",
+    "Pryd y codwyd argae Alwen, a chan bwy?", "Gosodwyd y garreg gyntaf ar 3 Hydref 1911, roedd y gronfa’n gyflawn erbyn 1916, ac aeth y gwaith islaw ymlaen tan 1921. Sir Alexander Binnie, Son and Deacon oedd y peirianwyr a Sir Robert McAlpine and Son y contractwyr."),
+   ("Where did the workers live?", "In March 1911 the contractors had thirty-five men: seventeen lived in the contractors’ huts and the rest lodged in neighbouring farms. Barracks were built later, and a terrace of six brick workers’ houses still stands below the dam.",
+    "Ble roedd y gweithwyr yn byw?", "Ym Mawrth 1911 roedd gan y contractwyr bymtheg ar hugain o ddynion: roedd dau ar bymtheg yng nghytiau’r contractwyr a’r gweddill yn lletya mewn ffermydd cyfagos. Codwyd barics yn ddiweddarach, ac mae rhes o chwe thŷ brics i’r gweithwyr yn dal i sefyll islaw’r argae."),
+   ("What was under the reservoir before it was built?", "The low fields of the farms of Tŷ-isaf, Creigiau’r-bleddiau and Hafod-y-llan-uchaf, enclosed moorland, footbridges and sheepfolds, and a small natural lake called Llyn Dau-ychain. A possible stone circle and a Bronze Age spearhead were found during the work.",
+    "Beth oedd dan y gronfa cyn ei chodi?", "Caeau isel ffermydd Tŷ-isaf, Creigiau’r-bleddiau a Hafod-y-llan-uchaf, rhostir wedi’i gau, pontydd troed a chorlannau, a llyn naturiol bach o’r enw Llyn Dau-ychain. Cafwyd cylch cerrig posibl a blaen gwaywffon o Oes yr Efydd yn ystod y gwaith."),
+   ("What does the Alwen Reservoir do today?", "It is a regulating reservoir for north-east Wales, and Dŵr Cymru’s Alwen treatment works supply drinking water to some 70,000 properties in Clwyd West and the country around.",
+    "Beth mae Cronfa Alwen yn ei wneud heddiw?", "Mae’n gronfa reoleiddio i ogledd-ddwyrain Cymru, ac mae gwaith trin Alwen Dŵr Cymru yn cyflenwi dŵr yfed i ryw 70,000 o eiddo yng Ngorllewin Clwyd a’r wlad o gwmpas."),
+  ],
+  "place-aled-isaf-reservoir.html": [
+   ("When was Llyn Aled Isaf built?", "The Aled Isaf dam was completed in 1938. The dam at Llyn Aled, the natural lake a short way up the valley, was finished in 1934.",
+    "Pryd y codwyd Llyn Aled Isaf?", "Gorffennwyd argae Aled Isaf yn 1938. Gorffennwyd yr argae yn Llyn Aled, y llyn naturiol ychydig i fyny’r dyffryn, yn 1934."),
+   ("Who was the reservoir built for?", "Llyn Aled and Aled Isaf were planned as one scheme to supply water to Rhyl and Prestatyn on the coast. Rhyl Urban District Council won an Act of Parliament in 1932 to construct new waterworks.",
+    "I bwy y codwyd y gronfa?", "Cynlluniwyd Llyn Aled ac Aled Isaf yn un cynllun i gyflenwi dŵr i’r Rhyl a Phrestatyn ar yr arfordir. Cafodd Cyngor Dosbarth Trefol y Rhyl Ddeddf Seneddol yn 1932 i godi gweithfeydd dŵr newydd."),
+   ("Did the water ever reach Rhyl by pipe?", "No. For lack of money the aqueduct to the coast was never built, and the two reservoirs have been used instead to control the flow of the Afon Aled.",
+    "A gyrhaeddodd y dŵr y Rhyl drwy bibell erioed?", "Naddo. O ddiffyg arian ni chodwyd y draphont ddŵr i’r arfordir, a defnyddiwyd y ddwy gronfa yn hytrach i reoli llif afon Aled."),
+   ("What does Aled Isaf do today?", "Dŵr Cymru Welsh Water uses it to regulate the river Aled, so that the water taken from the river further down for drinking never leaves it too low. In the drought of 1976 the water authority sought powers to pump water from Llyn Aled into Aled Isaf to keep the river running.",
+    "Beth mae Aled Isaf yn ei wneud heddiw?", "Mae Dŵr Cymru yn ei defnyddio i reoleiddio afon Aled, fel na fydd y dŵr yfed a dynnir o’r afon ymhellach i lawr byth yn ei gadael yn rhy isel. Yn sychder 1976 ceisiodd yr awdurdod dŵr hawl i bwmpio dŵr o Lyn Aled i Aled Isaf i gadw’r afon i redeg."),
+   ("Which famous people came from the Aled valley?", "The parish of Llansannan was the home of Tudur Aled, William Salesbury, Henry Rees, Gwilym Hiraethog and Iorwerth Glan Aled, all honoured by Goscombe John’s statue of 1899 in the village.",
+    "Pwy o enwogion a ddaeth o ddyffryn Aled?", "Plwyf Llansannan oedd cartref Tudur Aled, William Salesbury, Henry Rees, Gwilym Hiraethog ac Iorwerth Glan Aled, a anrhydeddir i gyd gan gerflun Goscombe John o 1899 yn y pentref."),
+  ],
+}
