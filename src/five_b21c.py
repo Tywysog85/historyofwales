@@ -280,7 +280,7 @@ ADD["person:mynyddog-mwynfawr"] = dict(
         "That Mynyddog is remembered at all is thanks to Aneirin. The poem says that Aneirin saw the battle, that he "
         "was taken captive, and that he was freed by Ceneu ap Llywarch. In another of his poems, Gorchan Cynfelyn, he "
         "says that they ransomed him with pure gold and steel and silver.[[cite:f21c-wcd-myn]]",
-        "The Book of Aneirin, now kept in Cardiff, was written about 1250, and its older parts were probably copied "
+        "The Book of Aneirin, now kept in the National Library at Aberystwyth, was written about 1250, and its older parts were probably copied "
         "from a lost manuscript in Old Cymraeg of about the ninth century. A triad gives the poet his title: Aneirin "
         "Gwawdrydd, mechdeyrn beirdd, Aneirin of the flowing verse, prince of bards.[[cite:f21c-wcd-myn]]",
         "Through his verse the feast at Din Eidyn has never ended. Fourteen hundred years later, the name of Mynyddog "
@@ -315,7 +315,7 @@ ADD["person:mynyddog-mwynfawr"] = dict(
         "Diolch i Aneirin y cofir Mynyddog o gwbl. Dywed y gerdd i Aneirin weld y frwydr, iddo gael ei ddal yn garcharor, "
         "ac iddo gael ei ryddhau gan Ceneu ap Llywarch. Mewn cerdd arall o’i eiddo, Gorchan Cynfelyn, dywed iddynt ei "
         "brynu’n rhydd ag aur pur a dur ac arian.[[cite:f21c-wcd-myn]]",
-        "Ysgrifennwyd Llyfr Aneirin, a gedwir heddiw yng Nghaerdydd, tua 1250, a chopïwyd ei rannau hŷn, mae’n debyg, o "
+        "Ysgrifennwyd Llyfr Aneirin, a gedwir heddiw yn y Llyfrgell Genedlaethol yn Aberystwyth, tua 1250, a chopïwyd ei rannau hŷn, mae’n debyg, o "
         "lawysgrif goll mewn Hen Gymraeg o tua’r nawfed ganrif. Mae triawd yn rhoi ei deitl i’r bardd: Aneirin "
         "Gwawdrydd, mechdeyrn beirdd.[[cite:f21c-wcd-myn]]",
         "Drwy ei gerddi ni ddaeth y wledd yn Din Eidyn byth i ben. Bedwar can mlynedd ar ddeg yn ddiweddarach, mae enw "

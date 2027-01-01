@@ -189,7 +189,7 @@ ADD["person:clydno-eidyn"] = dict(
         "## The Siege of Etin",
         "The old Welsh name of Edinburgh comes down in many spellings: Eitin in the Harleian genealogies, Minit Eidin in the Black Book of Carmarthen, Eidin, Eidyn and Dineidin in the Book of Aneirin, and Dinas Eidyn in Bonedd y Saint; the English forms Edenburge, of 1126, and Edeneburg, of 1142, came from Din Eidyn.[[cite:r3a-wcd-eidyn]] The Annals of Ulster record the siege of Etin under AD 638, probably the end of the British kingdom of Gododdin as the men of Bernicia took it over.[[cite:f21c-wcd-myn]]",
         "## The Book That Kept Them",
-        "Eidyn fell, but the Book of Aneirin kept its men. The manuscript, now in Cardiff, dates from about 1250, and its older parts were probably copied from a lost manuscript in Old Welsh of about the ninth century. A triad calls its poet ‘Aneirin Gwawdrydd mechdeyrn beirdd’, Aneirin of flowing verse, prince of poets.[[cite:f21c-wcd-myn]] Through his song, Clydno of Eidyn and his son of ‘enduring fame’ are remembered in Wales fourteen hundred years on.[[cite:g64-wcd-cynon,g64-wcd-clydno]]",
+        "Eidyn fell, but the Book of Aneirin kept its men. The manuscript, now kept in the National Library at Aberystwyth, dates from about 1250, and its older parts were probably copied from a lost manuscript in Old Welsh of about the ninth century. A triad calls its poet ‘Aneirin Gwawdrydd mechdeyrn beirdd’, Aneirin of flowing verse, prince of poets.[[cite:f21c-wcd-myn]] Through his song, Clydno of Eidyn and his son of ‘enduring fame’ are remembered in Wales fourteen hundred years on.[[cite:g64-wcd-cynon,g64-wcd-clydno]]",
     ],
     cy=[
         "## Cynon fab Clydno",
@@ -202,7 +202,7 @@ ADD["person:clydno-eidyn"] = dict(
         "## Gwarchae Etin",
         "Daw hen enw Cymraeg Caeredin i lawr mewn llawer sillafiad: Eitin yn yr achau Harleiaidd, Minit Eidin yn Llyfr Du Caerfyrddin, Eidin, Eidyn a Dineidin yn Llyfr Aneirin, a Dinas Eidyn ym Monedd y Saint; daeth y ffurfiau Saesneg Edenburge, o 1126, ac Edeneburg, o 1142, o Din Eidyn.[[cite:r3a-wcd-eidyn]] Mae Annalau Ulster yn cofnodi gwarchae Etin dan 638 OC, yn ôl pob tebyg diwedd teyrnas Frythonig y Gododdin wrth i wŷr Bernicia ei meddiannu.[[cite:f21c-wcd-myn]]",
         "## Y llyfr a’u cadwodd",
-        "Syrthiodd Eidyn, ond cadwodd Llyfr Aneirin ei gwŷr. Mae’r llawysgrif, sydd yng Nghaerdydd heddiw, yn dyddio o tua 1250, ac yn ôl pob tebyg copïwyd ei rhannau hŷn o lawysgrif goll mewn Hen Gymraeg o tua’r nawfed ganrif. Mae triawd yn galw ei bardd yn ‘Aneirin Gwawdrydd mechdeyrn beirdd’.[[cite:f21c-wcd-myn]] Drwy ei gân, cofir Clydno o Eidyn a’i fab o glod parhaus yng Nghymru bedwar can mlynedd ar ddeg yn ddiweddarach.[[cite:g64-wcd-cynon,g64-wcd-clydno]]",
+        "Syrthiodd Eidyn, ond cadwodd Llyfr Aneirin ei gwŷr. Mae’r llawysgrif, a gedwir heddiw yn y Llyfrgell Genedlaethol yn Aberystwyth, yn dyddio o tua 1250, ac yn ôl pob tebyg copïwyd ei rhannau hŷn o lawysgrif goll mewn Hen Gymraeg o tua’r nawfed ganrif. Mae triawd yn galw ei bardd yn ‘Aneirin Gwawdrydd mechdeyrn beirdd’.[[cite:f21c-wcd-myn]] Drwy ei gân, cofir Clydno o Eidyn a’i fab o glod parhaus yng Nghymru bedwar can mlynedd ar ddeg yn ddiweddarach.[[cite:g64-wcd-cynon,g64-wcd-clydno]]",
     ],
 )
 
