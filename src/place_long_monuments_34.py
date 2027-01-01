@@ -424,6 +424,8 @@ LONG["dyffryn-circle-and-the-stones-of-puncheston"] = _page([
      "-> person-brynach.html | Brynach Sant"),
     ("-> town-mynachlog-ddu.html | Mynachlog-ddu",
      "-> town-mynachlog-ddu.html | Mynachlog-ddu"),
+    ("-> place-stones-of-llygad-y-cleddau-summerton-and-tre-seisyllt.html | Standing Stones of Llygad-y-Cleddau, Summerton and Tre-Seisyllt",
+     "-> place-stones-of-llygad-y-cleddau-summerton-and-tre-seisyllt.html | Meini Hirion Llygad-y-Cleddau, Summerton a Thre-Seisyllt"),
 ])
 
 

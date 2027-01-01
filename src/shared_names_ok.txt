@@ -161,3 +161,9 @@ en/people/llywelyn-goch-ap-meurig-hen.html /en/people/gruffudd-llwyd-poet
 en/long-reads/talgarth-british-school.html /en/towns/talgarth
 en/long-reads/joseph-jenkins-welsh-swagman.html /en/people/lewis-jones-patagonia
 cy/erthyglau/joseph-jenkins-y-swagman-o-gymru.html /cy/pobl/lewis-jones-patagonia
+en/long-reads/llandow-air-disaster-1950.html /en/people/lewis-jones-rugby x2
+cy/erthyglau/trychineb-awyr-llandw-1950.html /cy/pobl/lewis-jones-rugby x2
+cy/lleoedd/twmpath-motte.html /cy/lleoedd/castell-coch
+cy/lleoedd/twyn-castell.html /cy/lleoedd/castell-coch
+en/places/twmpath-motte.html /en/places/castell-coch
+en/places/twyn-castell.html /en/places/castell-coch

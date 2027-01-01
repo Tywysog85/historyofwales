@@ -575,6 +575,8 @@ LONG["harold-stone-and-the-stones-of-rhos"] = _page([
      "-> person-gwalchmai.html | Gwalchmai, Câr Arthur"),
     ("-> town-haverfordwest.html | The Town of Haverfordwest",
      "-> town-haverfordwest.html | Tref Hwlffordd"),
+    ("-> place-stones-of-ramsey-skomer-pen-cnwc-and-rosepool.html | Standing Stones of Ramsey, Skomer, Pen Cnwc and Rosepool",
+     "-> place-stones-of-ramsey-skomer-pen-cnwc-and-rosepool.html | Meini Hirion Ynys Dewi, Ynys Sgomer, Pen Cnwc a Rosepool"),
 ])
 
 

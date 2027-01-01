@@ -337,6 +337,8 @@ LONG["standing-stones-and-crosses-of-dewisland"] = _page([
      "-> place-coetan-arthur-st-davids-head.html | Coetan Arthur, Penmaen Dewi"),
     ("-> place-standing-stones-of-maenclochog.html | The Standing Stones of Maenclochog",
      "-> place-standing-stones-of-maenclochog.html | Meini Hirion Maenclochog"),
+    ("-> place-stones-of-ramsey-skomer-pen-cnwc-and-rosepool.html | Standing Stones of Ramsey, Skomer, Pen Cnwc and Rosepool",
+     "-> place-stones-of-ramsey-skomer-pen-cnwc-and-rosepool.html | Meini Hirion Ynys Dewi, Ynys Sgomer, Pen Cnwc a Rosepool"),
 ])
 
 PLACES = [

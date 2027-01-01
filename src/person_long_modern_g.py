@@ -718,6 +718,7 @@ LONG["roy-jenkins"] = dict(
         "In his last years he wrote his memoirs, A Life at the Centre, and great biographies of Gladstone in 1995 and Churchill in 2001, and he had nearly finished a life of Franklin Roosevelt when he died.[[cite:pm-rjen-dwb]]",
         "## Remembered",
         "Roy Jenkins died at his home in East Hendred, Oxfordshire, on 5 January 2003, aged eighty-two, and was buried in the village churchyard.[[cite:pm-rjen-dwb,g55-guardian-rjen]]",
+    "-> story-timothy-evans-merthyr-vale.html | Timothy Evans, the innocent man from Merthyr",
     ],
     cy=[
         "Daeth Roy Jenkins, mab i arweinydd y glowyr o Abersychan ger Pont-y-pŵl, yn Ysgrifennydd Cartref, yn Ganghellor y Trysorlys ac yn unig Lywydd Prydeinig y Comisiwn Ewropeaidd. Daeth â diwygiadau mawr i gyfreithiau’r wlad, sefydlodd blaid wleidyddol newydd, ac ysgrifennodd gofiannau enwog i Gladstone a Churchill.[[cite:pm-rjen-dwb,g55-guardian-rjen]]",
@@ -749,6 +750,7 @@ LONG["roy-jenkins"] = dict(
         "Yn ei flynyddoedd olaf ysgrifennodd ei atgofion, A Life at the Centre, a chofiannau mawr i Gladstone yn 1995 a Churchill yn 2001, ac roedd bron â gorffen cofiant i Franklin Roosevelt pan fu farw.[[cite:pm-rjen-dwb]]",
         "## Ei gofio",
         "Bu farw Roy Jenkins yn ei gartref yn East Hendred, Swydd Rydychen, ar 5 Ionawr 2003, yn wyth deg dau oed, a’i gladdu ym mynwent eglwys y pentref.[[cite:pm-rjen-dwb,g55-guardian-rjen]]",
+    "-> story-timothy-evans-merthyr-vale.html | Timothy Evans, y dyn dieuog o Ferthyr",
     ],
     refs=[ENCYC],
 )

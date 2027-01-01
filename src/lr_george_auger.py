@@ -208,7 +208,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="george-auger-cardiff-giant", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("town-cardiff.html", "Cardiff", "Caerdydd"), ("town-maesteg.html", "Maesteg", "Maesteg"), ("town-newport.html", "Newport", "Casnewydd")],
+  links=[("story-harold-lloyd-welsh-descent.html", "Harold Lloyd and his Welsh forefathers", "Harold Lloyd a’i gyndadau o Gymru"),
+         ("town-cardiff.html", "Cardiff", "Caerdydd"), ("town-maesteg.html", "Maesteg", "Maesteg"), ("town-newport.html", "Newport", "Casnewydd")],
   en=TITLE, cy=TITLE_CY,
   sumEn="George Auger was born beside Cardiff station in 1881 and became a star of the American circus, then an actor who wrote his own play. In November 1908 he brought it home to Cardiff, led the Wallabies out at Newport, and stopped his car for an injured cyclist near Maesteg.",
   sumCy="Ganed George Auger wrth ymyl gorsaf Caerdydd yn 1881 a daeth yn un o sêr syrcas America, ac yna’n actor a ysgrifennodd ei ddrama ei hun. Ym mis Tachwedd 1908 daeth â hi adref i Gaerdydd, arweiniodd y Wallabies i’r cae yng Nghasnewydd, a stopiodd ei gar i feiciwr a anafwyd ger Maesteg.",
