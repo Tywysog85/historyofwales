@@ -204,7 +204,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="rachel-thomas-actress", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("person-paul-robeson.html", "Paul Robeson", "Paul Robeson"), ("event-under-milk-wood.html", "Under Milk Wood", "Under Milk Wood")],
+  links=[("story-doris-hare-bargoed.html", "Doris Hare of Bargoed", "Doris Hare o Fargod"),
+         ("person-paul-robeson.html", "Paul Robeson", "Paul Robeson"), ("event-under-milk-wood.html", "Under Milk Wood", "Under Milk Wood")],
   en=TITLE, cy=TITLE_CY,
   sumEn="In 1933 a young woman from Alltwen read from the Bible in a chapel service on the radio, and people wanted to know whose voice it was. Rachel Thomas went on to film with Paul Robeson, to be the Welsh Mam of the screen, and to be Bella in Pobol y Cwm.",
   sumCy="Yn 1933 darllenodd gwraig ifanc o’r Alltwen o’r Beibl mewn oedfa ar y radio, ac roedd pobl am wybod llais pwy ydoedd. Aeth Rachel Thomas ymlaen i ffilmio gyda Paul Robeson, i fod yn Fam Gymreig y sgrin, ac i fod yn Bella yn Pobol y Cwm.",
