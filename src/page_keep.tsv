@@ -587,7 +587,7 @@ cy/digwyddiadau/sarn-helen	4298	25	0	0	5	189	13	1	20	23
 cy/digwyddiadau/schools-for-every-county	7062	26	0	0	3	272	11	1	34	31
 cy/digwyddiadau/senedd-cymru	7191	35	0	0	2	485	13	1	54	64
 cy/digwyddiadau/senghenydd	6647	27	0	0	3	421	13	1	61	46
-cy/digwyddiadau/seren-gomer	3576	28	0	0	4	179	12	1	32	15
+cy/digwyddiadau/seren-gomer	6195	39	0	0	4	323	12	1	50	33
 cy/digwyddiadau/silex-scintillans	5175	44	1	0	3	198	14	1	43	12
 cy/digwyddiadau/sion-dafydd-rhyss-grammar	2770	29	0	0	3	132	13	1	29	8
 cy/digwyddiadau/statute-of-rhuddlan	6869	35	0	0	4	370	12	1	59	36
@@ -1272,6 +1272,7 @@ cy/erthyglau/storm-ia-1940	4576	23	0	0	0	351	7	1	70	26
 cy/erthyglau/sutton-hoo-brenin-brythonig	7402	27	0	0	0	269	5	1	33	31
 cy/erthyglau/swynoglys-aur-caernarfon	5256	24	0	0	0	174	9	1	40	9
 cy/erthyglau/syr-robert-mansel	5901	25	0	0	0	267	9	1	75	7
+cy/erthyglau/syr-william-james-thomas	5609	28	0	0	0	267	7	1	30	36
 cy/erthyglau/tafarnau-epynt	6342	25	1	0	0	360	6	1	62	33
 cy/erthyglau/tai-dadeni-morgannwg-a-gwent	6880	25	0	0	0	202	8	1	29	23
 cy/erthyglau/tai-ffram-bren-powys	6246	24	0	0	0	180	8	1	28	17
@@ -2664,6 +2665,10 @@ cy/oesoedd/medieval	10983	118	0	0	10	9	327	1	1	1
 cy/oesoedd/medieval	10960	118	0	0	10	9	326	1	1	1
 cy/oesoedd/medieval	10958	118	0	0	10	9	326	1	1	1
 cy/oesoedd/medieval	10792	118	0	0	10	9	316	1	1	1
+cy/oesoedd/medieval	10868	118	0	0	10	9	320	1	1	1
+cy/oesoedd/medieval	10882	118	0	0	10	9	322	1	1	1
+cy/oesoedd/modern	15341	260	0	0	7	9	300	1	1	1
+cy/oesoedd/modern	15278	260	0	0	7	9	297	1	1	1
 cy/oesoedd/modern	15341	260	0	0	7	9	300	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
@@ -3104,7 +3109,7 @@ cy/pobl/gwynen	5041	25	0	0	1	223	9	1	32	24
 cy/pobl/gwyneth-jones	6035	27	2	0	7	415	18	1	58	50
 cy/pobl/gwyneth-lewis	7640	25	0	0	1	722	20	1	65	109
 cy/pobl/gwynfor-evans	8500	50	4	0	1	441	42	1	54	56
-cy/pobl/gwynhoedl	3783	17	0	0	1	170	14	1	19	22
+cy/pobl/gwynhoedl	6717	27	0	0	1	270	14	1	32	34
 cy/pobl/gwynin	3743	15	1	0	1	159	14	1	18	20
 cy/pobl/gwynio	3152	15	0	0	1	167	13	1	20	20
 cy/pobl/gwynllyw	8891	39	0	0	5	353	91	1	32	54
@@ -3234,7 +3239,7 @@ cy/pobl/johnny-owen	5850	25	0	0	3	441	18	1	63	48
 cy/pobl/jonathan-davies	6615	30	3	0	1	516	19	1	56	73
 cy/pobl/jonathan-roose	7155	36	0	0	2	343	21	1	58	33
 cy/pobl/jonathan-thomas-rugby	6370	26	3	0	5	540	17	1	80	61
-cy/pobl/joseph-harris-gomer	4553	25	0	0	3	256	17	1	53	18
+cy/pobl/joseph-harris-gomer	4743	25	0	0	3	266	17	1	53	20
 cy/pobl/joseph-parry	3884	26	0	0	1	218	23	1	21	31
 cy/pobl/jpr-williams	7248	35	0	0	1	363	25	1	43	48
 cy/pobl/julia-gillard	4952	20	0	0	1	256	16	1	25	36
@@ -4498,6 +4503,10 @@ en/ages/medieval	11535	118	0	0	10	9	327	1	1	1
 en/ages/medieval	11506	118	0	0	10	9	326	1	1	1
 en/ages/medieval	11505	118	0	0	10	9	326	1	1	1
 en/ages/medieval	11324	118	0	0	10	9	316	1	1	1
+en/ages/medieval	11408	118	0	0	10	9	320	1	1	1
+en/ages/medieval	11421	118	0	0	10	9	322	1	1	1
+en/ages/modern	15249	260	0	0	7	9	300	1	1	1
+en/ages/modern	15183	260	0	0	7	9	297	1	1	1
 en/ages/modern	15249	260	0	0	7	9	300	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
@@ -5070,7 +5079,7 @@ en/events/sarn-helen	4455	25	0	0	5	189	13	1	20	23
 en/events/schools-for-every-county	7441	26	0	0	3	272	11	1	34	31
 en/events/senedd-cymru	7265	35	0	0	2	485	13	1	54	64
 en/events/senghenydd	6789	27	0	0	3	421	13	1	61	46
-en/events/seren-gomer	3623	28	0	0	4	179	12	1	32	15
+en/events/seren-gomer	6325	39	0	0	4	323	12	1	50	33
 en/events/silex-scintillans	5521	44	1	0	3	198	14	1	43	12
 en/events/sion-dafydd-rhyss-grammar	2921	29	0	0	3	132	13	1	29	8
 en/events/statute-of-rhuddlan	7217	35	0	0	4	370	12	1	59	36
@@ -6267,6 +6276,7 @@ en/long-reads/shoni-and-dai	7098	27	3	0	0	298	5	1	43	31
 en/long-reads/silver-and-lead	7668	23	0	0	0	366	12	1	36	47
 en/long-reads/sion-llewelyn	5869	25	0	0	0	305	6	1	59	25
 en/long-reads/sir-robert-mansell	6808	25	0	0	0	267	9	1	75	7
+en/long-reads/sir-william-james-thomas	6045	28	0	0	0	271	7	1	30	37
 en/long-reads/skenfrith-cope	6441	26	0	0	0	195	10	1	51	7
 en/long-reads/slate-roofing-the-world	18108	30	0	0	0	1049	17	1	99	143
 en/long-reads/slebech-commandery	7872	24	0	0	0	297	10	1	73	13
@@ -6827,7 +6837,7 @@ en/people/gwynen	5722	25	0	0	1	223	9	1	32	24
 en/people/gwyneth-jones	6150	27	2	0	7	415	18	1	58	50
 en/people/gwyneth-lewis	7941	25	0	0	1	722	20	1	65	109
 en/people/gwynfor-evans	8852	50	4	0	1	441	42	1	54	56
-en/people/gwynhoedl	4005	17	0	0	1	170	14	1	19	22
+en/people/gwynhoedl	7167	27	0	0	1	270	14	1	32	34
 en/people/gwynin	3928	15	1	0	1	159	14	1	18	20
 en/people/gwynio	3409	15	0	0	1	167	13	1	20	20
 en/people/gwynllyw	9539	39	0	0	5	353	91	1	32	54
@@ -6957,7 +6967,7 @@ en/people/johnny-owen	5913	25	0	0	3	441	18	1	63	48
 en/people/jonathan-davies	6868	30	3	0	1	516	19	1	56	73
 en/people/jonathan-roose	7332	36	0	0	2	343	21	1	58	33
 en/people/jonathan-thomas-rugby	6209	26	3	0	5	540	17	1	80	61
-en/people/joseph-harris-gomer	4894	25	0	0	3	256	17	1	53	18
+en/people/joseph-harris-gomer	5089	25	0	0	3	266	17	1	53	20
 en/people/joseph-parry	4200	26	0	0	1	218	23	1	21	31
 en/people/jpr-williams	7228	35	0	0	1	363	25	1	43	48
 en/people/julia-gillard	5124	20	0	0	1	256	16	1	25	36

@@ -1,0 +1,25 @@
+"""FAQ for the 3 January own page (src/lr_sir_william_james_thomas.py)."""
+FAQ = {
+    "story-sir-william-james-thomas.html": [
+        ("Who was Sir William James Thomas?",
+         "Sir William James Thomas (1867–1945) was a coalowner and philanthropist, born at Caerphilly and orphaned young. He owned the Standard Colliery at Ynyshir in the Rhondda Fach, which his grandfather had sunk, and gave much of his fortune to medicine in Wales. He was knighted in 1914 and made a baronet in 1919.",
+         "Pwy oedd Syr William James Thomas?",
+         "Perchennog glo a dyngarwr oedd Syr William James Thomas (1867–1945), a aned yng Nghaerffili ac a gollodd ei rieni’n ifanc. Ef oedd perchennog Glofa’r Standard yn Ynys-hir yn y Rhondda Fach, a suddwyd gan ei dad-cu, a rhoddodd lawer o’i ffortiwn i feddygaeth yng Nghymru. Fe’i gwnaed yn farchog yn 1914 ac yn farwnig yn 1919."),
+        ("When did he die?",
+         "He died on 3 January 1945, while his eldest son was a prisoner of war in the Far East. He was buried in Cardiff Cemetery at Cathays, in Section P.",
+         "Pryd y bu farw?",
+         "Bu farw ar 3 Ionawr 1945, pan oedd ei fab hynaf yn garcharor rhyfel yn y dwyrain pell. Fe’i claddwyd ym mynwent gyhoeddus Caerdydd yn Cathays, yn Adran P."),
+        ("What was the Standard Colliery?",
+         "The Standard Colliery at Ynyshir was sunk by his grandfather James Thomas, the No. 1 pit from 1875 and No. 2 the next year, and it struck the Four-Feet seam in 1877 and 1878. Its steam coal was prized by the Admiralty and sold abroad, above all in France. By 1913 it employed 1,502 men, and it was sold to United National Collieries in August 1914.",
+         "Beth oedd Glofa’r Standard?",
+         "Suddwyd Glofa’r Standard yn Ynys-hir gan ei dad-cu James Thomas, pwll rhif 1 o 1875 a rhif 2 y flwyddyn wedyn, a thrawodd yr wythïen Pedair Troedfedd yn 1877 a 1878. Roedd bri ar ei glo ager gan y Morlys a gwerthai dramor, yn enwedig yn Ffrainc. Erbyn 1913 cyflogai 1,502 o ddynion, ac fe’i gwerthwyd i’r United National Collieries yn Awst 1914."),
+        ("What did he give to Welsh medicine?",
+         "He gave £100,000 to the Welsh National School of Medicine, which paid for the Institute of Physiology on Newport Road, Cardiff, begun in 1915 and opened in 1921. He also gave over £20,000 to endow beds at the Cardiff Royal Infirmary, £5,000 to the fight against tuberculosis, £2,500 to the Welsh National Hospital for the wounded of the First World War, and thousands to hospitals at Newport, Porth and Cardiff.",
+         "Beth a roddodd i feddygaeth Cymru?",
+         "Rhoddodd £100,000 i Ysgol Feddygol Genedlaethol Cymru, a dalodd am y Sefydliad Ffisioleg ar Heol Casnewydd, Caerdydd, a ddechreuwyd yn 1915 ac a agorwyd yn 1921. Rhoddodd hefyd dros £20,000 at waddoli gwelyau yn Ysbyty Frenhinol Caerdydd, £5,000 at y frwydr yn erbyn y darfodedigaeth, £2,500 i Ysbyty Genedlaethol Cymru i glwyfedigion y Rhyfel Byd Cyntaf, a miloedd i ysbytai yng Nghasnewydd, y Porth a Chaerdydd."),
+        ("How did he say goodbye to Ynyshir?",
+         "When he sold the Standard in August 1914, he arranged special trains to take between 4,000 and 5,000 miners and their families to Barry for the day. He stayed a member of Saron, the Welsh Congregational church at Ynyshir, for the rest of his life, even after he moved to Cardiff.",
+         "Sut y ffarweliodd ag Ynys-hir?",
+         "Pan werthodd y Standard yn Awst 1914, trefnodd drenau arbennig i gludo rhwng 4,000 a 5,000 o lowyr a’u teuluoedd i’r Barri am y dydd. Bu’n aelod yn Saron, eglwys Annibynnol Gymraeg Ynys-hir, hyd ddiwedd ei oes, hyd yn oed ar ôl symud i Gaerdydd."),
+    ],
+}

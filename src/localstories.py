@@ -30,7 +30,7 @@ COUNTIES = [("powys", "Powys", "Powys"), ("anglesey", "Anglesey", "Ynys Môn"), 
 STORIES = [
     ("horace-lyne-newport", "newport"), ("gop-cairn-trelawnyd", "flintshire"), ("lower-duffryn-colliery-explosion-1858", "rhondda"), ("welsh-mormons-1849", "merthyr"),
     ("john-houghton-dyserth", "denbighshire"), ("resurgam-submarine-rhyl", "denbighshire"), ("kenneth-williams-welsh-roots", "torfaen"), ("enid-charles-denbigh", "denbighshire"), ("joan-curran-swansea", "swansea"),
-    ("cecil-griffiths-neath", "neath-port-talbot"), ("first-post-bus-llanidloes", "powys"), ("pentre-colliery-explosion-1871", "rhondda"), ("richard-tecwyn-williams", "blaenau-gwent"),
+    ("cecil-griffiths-neath", "neath-port-talbot"), ("first-post-bus-llanidloes", "powys"), ("pentre-colliery-explosion-1871", "rhondda"), ("richard-tecwyn-williams", "blaenau-gwent"), ("sir-william-james-thomas", "rhondda"),
     ("andy-powell-rugby", "powys"), ("leslie-hardman-belsen", "neath-port-talbot"), ("morfa-colliery-explosion-1870", "neath-port-talbot"), ("sea-empress-oil-spill-1996", "pembrokeshire"), ("operation-julie", "ceredigion"),
     ("megan-watts-hughes", "merthyr"), ("john-graham-chambers", "carmarthenshire"), ("elizabeth-mortimer-usk", "monmouthshire"), ("benbow-phillips-brazil", "ceredigion"),
     ("gipsy-daniels-boxer", "carmarthenshire"), ("joe-erskine-boxer", "cardiff"), ("rachel-thomas-actress", "neath-port-talbot"), ("chaz-davies-racer", "powys"),
