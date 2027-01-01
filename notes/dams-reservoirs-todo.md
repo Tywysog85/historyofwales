@@ -40,11 +40,11 @@ Every new page: a 10-minute read (2,200+ English words) in English and Cymraeg, 
 - [x] Lluest-wen and the Rhondda reservoirs (and the worry after Aberfan)
 - [x] Llanishen and Lisvane, Cardiff (1880s; the local campaign to save them)
 - [x] Eglwys Nunydd (1963, for the Port Talbot steelworks)
-- [ ] Llyn y Fan Fach as a reservoir (for Llanelli; link to the legend page)
+- [x] Llyn y Fan Fach as a reservoir (for Llanelli; link to the legend page)
 
 ### Tier 3: the north and Anglesey
-- [ ] Llyn Alwen (1916, for Birkenhead)
-- [ ] Llyn Aled Isaf (1930s)
+- [x] Alwen Reservoir (begun 1911, finished 1916, for Birkenhead)
+- [x] Llyn Aled Isaf (1938)
 - [ ] Llyn Cowlyd (1920s; the deepest lake in Eryri, feeds Dolgarrog)
 - [ ] Llyn Tegid (Bala Lake) sluices and the Dee regulation scheme
 - [ ] Llyn Cefni (1951, Anglesey)

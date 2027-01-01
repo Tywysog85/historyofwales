@@ -251,7 +251,7 @@ PAGE = {
     "kings-rheged.html": "g:trea-book-taliesin",
     "kings-gododdin.html": "g:trea-book-aneirin",
     "kings-ystrad-clud.html": "c:Castle from pier, Dumbarton, Scotland-LCCN2001705975.jpg",
-    "kings-elfed.html": "g:land-tryfan",
+    "kings-elfed.html": "g:trea-book-taliesin",
     "kings-efrog.html": "g:anci-tomen-y-mur",
     "saints.html": "g:holy-st-govans",
     "saints-dyfed.html": "g:place-stdavids",
@@ -2037,6 +2037,10 @@ EXTRA["Upper Cwmtwrch - geograph.org.uk - 3205400.jpg"] = ("David Lewis", "CC BY
 PAGE["person-clive-rowlands.html"] = "c:Upper Cwmtwrch - geograph.org.uk - 3205400.jpg@50% 50%"
 EXTRA["Blaina Rugby Club - geograph.org.uk - 497761.jpg"] = ("Andy Dolman", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The rugby field at Blaina, where David Watkins, born in the town on 5 March 1942, played for Blaina before Newport, Wales, the Lions and Salford", "Maes rygbi Blaenau (Blaina), lle chwaraeodd David Watkins, a aned yn y dref ar 5 Mawrth 1942, i Flaenau cyn Casnewydd, Cymru, y Llewod a Salford")
 PAGE["person-david-watkins-rugby.html"] = "c:Blaina Rugby Club - geograph.org.uk - 497761.jpg@50% 50%"
+EXTRA["Aberaeron Harbour - geograph.org.uk - 4575238.jpg"] = ("Stephen McKay", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The harbour at Aberaeron in Ceredigion, where Sioned Harries, from nearby Pennant, went to school and began the rugby that took her to 78 caps and four World Cups for Wales", "Yr harbwr yn Aberaeron, Ceredigion, lle’r aeth Sioned Harries, o Bennant gerllaw, i’r ysgol a dechrau’r rygbi a’i harweiniodd at 78 o gapiau a phedwar Cwpan y Byd i Gymru")
+PAGE["person-sioned-harries.html"] = "c:Aberaeron Harbour - geograph.org.uk - 4575238.jpg@50% 50%"
+EXTRA["The Old Bridge, Pontypridd.jpg"] = ("Varitek", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/", "The Old Bridge at Pontypridd, the town where Martyn Williams was born in 1975 and learned the rugby at Sardis Road that took him to 100 caps for Wales and three Lions tours", "Yr Hen Bont ym Mhontypridd, y dref lle ganed Martyn Williams yn 1975 ac y dysgodd y rygbi ar Heol Sardis a’i harweiniodd at 100 o gapiau i Gymru a thair taith gyda’r Llewod")
+PAGE["person-martyn-williams-rugby.html"] = "c:The Old Bridge, Pontypridd.jpg@50% 50%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

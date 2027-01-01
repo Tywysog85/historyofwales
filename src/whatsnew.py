@@ -11,6 +11,24 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", "New Page: Sioned Harries", "Tudalen Newydd: Sioned Harries", "The number eight from Pennant, near Aberaeron, who won 78 caps and scored 28 tries for Wales, played in four World Cups, captained her country and signed off with a try and a drop goal at Parc y Scarlets.", "Yr wythwr o Bennant, ger Aberaeron, a enillodd 78 o gapiau a sgorio 28 o geisiau i Gymru, a chwaraeodd mewn pedwar Cwpan y Byd, a fu’n gapten ei gwlad ac a ffarweliodd gyda chais a gôl adlam ym Mharc y Scarlets.", "person-sioned-harries.html"),
+    ("2027-01-01", "New Page: Martyn Williams", "Tudalen Newydd: Martyn Williams", "The Pontypridd openside who won 100 caps for Wales, scored two tries in Paris on the way to the 2005 Grand Slam, was voted Player of the Championship, scored the try that sealed the 2008 Grand Slam, toured three times with the Lions and became Wales team manager.", "Y blaenasgellwr o Bontypridd a enillodd 100 o gapiau i Gymru, a sgoriodd ddau gais ym Mharis ar y ffordd i Gamp Lawn 2005, a ddewiswyd yn Chwaraewr y Bencampwriaeth, a sgoriodd y cais a seliodd Gamp Lawn 2008, a aeth ar daith dair gwaith gyda’r Llewod ac a ddaeth yn rheolwr tîm Cymru.", "person-martyn-williams-rugby.html"),
+    ("2027-01-01", "Three reservoirs: Llyn y Fan Fach, Alwen and Llyn Aled Isaf", "Tair cronfa: Llyn y Fan Fach, Alwen a Llyn Aled Isaf",
+     "Three new ten-minute pages in English and Cymraeg: Llyn y Fan Fach, the lake of the Lady and the Physicians of Myddfai, dammed for Llanelli from 1914 and built largely by conscientious objectors; the Alwen Reservoir on Mynydd Hiraethog, begun in 1911 for Birkenhead with twelve concrete arches; and Llyn Aled Isaf above Llansannan, the valley of Tudur Aled, dammed in 1938.",
+     "Tair tudalen deg munud newydd yn Saesneg a Chymraeg: Llyn y Fan Fach, llyn yr Arglwyddes a Meddygon Myddfai, a gronnwyd i Lanelli o 1914 ac a godwyd yn bennaf gan wrthwynebwyr cydwybodol; Cronfa Alwen ar Fynydd Hiraethog, a ddechreuwyd yn 1911 i Benbedw gyda deuddeg bwa concrit; a Llyn Aled Isaf uwchben Llansannan, dyffryn Tudur Aled, a gronnwyd yn 1938.",
+     "place-llyn-y-fan-fach-reservoir.html"),
+    ("2027-01-01", "New Long Read: The Wales Act 2017", "Erthygl Newydd: Deddf Cymru 2017",
+     "The Act that made the Assembly and the Welsh Government a permanent part of the UK’s constitution, wrote in the body of Welsh law and moved Wales to reserved powers from 1 April 2018.",
+     "Y Ddeddf a wnaeth y Cynulliad a Llywodraeth Cymru’n rhan barhaol o gyfansoddiad y DU, a gydnabu gorff o gyfraith Gymreig ac a symudodd Gymru at fodel cadw pwerau o 1 Ebrill 2018.",
+     "story-wales-act-2017.html"),
+    ("2027-01-01", "The Curriculum for Wales: the Page Has Grown", "Cwricwlwm i Gymru: Mae’r Dudalen wedi Tyfu",
+     "The page on the Curriculum for Wales has grown: from Successful Futures in 2015 and the Pioneer Schools to the Curriculum and Assessment (Wales) Act 2021 and the history of Wales taught in every school.",
+     "Mae’r dudalen ar Gwricwlwm i Gymru wedi tyfu: o Ddyfodol Llwyddiannus yn 2015 a’r Ysgolion Arloesi hyd Ddeddf Cwricwlwm ac Asesu (Cymru) 2021 a hanes Cymru’n cael ei ddysgu ym mhob ysgol.",
+     "event-the-curriculum-for-wales.html"),
+    ("2027-01-01", "Welsh in the Courts, 1942: the Page Has Grown", "Y Gymraeg yn y Llysoedd, 1942: Mae’r Dudalen wedi Tyfu",
+     "The page on the Welsh Courts Act 1942 has grown: the language clause of 1535, the national petition of 1938 to 1941, the Act’s passage in October 1942 and the road to equal validity in 1967.",
+     "Mae’r dudalen ar Ddeddf Llysoedd Cymru 1942 wedi tyfu: cymal iaith 1535, deiseb genedlaethol 1938 i 1941, taith y Ddeddf ym mis Hydref 1942 a’r ffordd at ddilysrwydd cyfartal yn 1967.",
+     "event-welsh-in-the-courts.html"),
     ("2027-01-01", "Haverfordwest Priory", "Priordy Hwlffordd",
      "A new page on Haverfordwest Priory: Robert fitz Richard's house of Augustinian canons by the Cleddau, the armies of Wales at Haverford, and the only medieval monastic garden left in Britain.",
      "Tudalen newydd am Briordy Hwlffordd: tŷ canoniaid Awstinaidd Robert fab Richard ar lan y Cleddau, byddinoedd Cymru yn Hwlffordd, a’r unig ardd fynachaidd ganoloesol sydd ar ôl ym Mhrydain.",
@@ -6590,6 +6608,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2027-01-01|place-llyn-y-fan-fach-reservoir.html": ['places/llyn-y-fan-fach-reservoir', 'places/alwen-reservoir', 'places/aled-isaf-reservoir'],
     "story-crickhowell-census-1851-1901.html": ['long-reads/crickhowell-census-1851-1901', 'long-reads/crickhowell-cricket-club', 'long-reads/brecknock-union-workhouse'],
     "story-talgarth-british-school.html": ['long-reads/talgarth-british-school', 'long-reads/black-mountains-homes-1840-1983'],
     '2026-12-30|person-gruffudd-gryg.html': ['people/dafydd-ddu-hiraddug', 'people/gruffudd-gryg', 'people/llywelyn-goch-ap-meurig-hen', 'people/gruffudd-llwyd-poet', 'places/dyffryn-gardens', 'places/chirk-aqueduct'],

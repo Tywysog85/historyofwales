@@ -1713,7 +1713,7 @@
 "cites": {
 "g3a-dwb-benfras": "63ac598cabd92a67",
 "g3a-dwb-bleddyn": "e7d2f105eafbdb6e",
-"g3a-dwb-dafydd": "f148f44d54e0e582",
+"g3a-dwb-dafydd": "707f92d1fd291d44",
 "g3a-dwb-gruffudd": "f0890113ab1899e2",
 "g3a-lloyd-dafydd": "7e7ca25bdd52a443",
 "gg-anwyl": "a9fd96a838df03d8",
@@ -1924,7 +1924,7 @@
 "!! gg-benfras-marwnad-tri"
 ],
 "cites": {
-"g3a-dwb-dafydd": "f148f44d54e0e582",
+"g3a-dwb-dafydd": "707f92d1fd291d44",
 "gg-anwyl": "a9fd96a838df03d8",
 "gg-lloyd2": "1f5fec91be41fde1",
 "gg-myv": "872873369d0a2fba",
@@ -14424,7 +14424,7 @@
 "g2a-cadw-twtil": "75ed80e49f456b95",
 "g2a-dwb-hywel": "d4c558f419c2e956",
 "g2a-dwb-owain": "e98ffb91a33b0605",
-"g2a-hunter": "0f6787b2450bb2ee",
+"g2a-hunter": "b0de655e433e47cb",
 "gg-anwyl": "a9fd96a838df03d8",
 "gg-dwb-hywel": "711128087e8ddcaa",
 "gg-lloyd2": "1f5fec91be41fde1",
@@ -14435,11 +14435,28 @@
 },
 "quotes": {
 "cy": [
+"A wave of white foam sweeps hard by its hamlets",
+"Hywel ab Ywein ae cant",
+"Hywel’s was a romantic and restless career",
 "Pan vei lawen vrein pan vrysyei waed",
+"The sons of Cadifor, a noble band of brothers, / In the hollow above Pentraeth, / Were full of daring and of high purpose",
+"a post of danger which was well fitted to put his valour to the proof",
+"and his life is reflected in his verse, in which he pours a wealth of poetic fancy at the feet of his twin goddesses — Nature and Woman",
 "gaer wenn geir emyl menei",
-"pan rudlan pan rudlys losgei"
+"now lord of the whole province",
+"pan rudlan pan rudlys losgei",
+"was himself taken captive by its delicate beauty"
 ],
-"en": []
+"en": [
+"A wave of white foam sweeps hard by its hamlets",
+"Hywel ab Ywein ae cant",
+"Hywel’s was a romantic and restless career",
+"The sons of Cadifor, a noble band of brothers, / In the hollow above Pentraeth, / Were full of daring and of high purpose",
+"a post of danger which was well fitted to put his valour to the proof",
+"and his life is reflected in his verse, in which he pours a wealth of poetic fancy at the feet of his twin goddesses — Nature and Woman",
+"now lord of the whole province",
+"was himself taken captive by its delicate beauty"
+]
 },
 "refs": [
 "70c09200636ddf09",
@@ -22679,7 +22696,7 @@
 ],
 "cites": {
 "g3a-dwb-benfras": "63ac598cabd92a67",
-"g3a-dwb-dafydd": "f148f44d54e0e582",
+"g3a-dwb-dafydd": "707f92d1fd291d44",
 "g3a-dwb-moch": "00945fc1035296ed",
 "g3a-dwb-rhysgryg": "6a0f082b862996e6",
 "g3a-lloyd-llywelyn": "df5a7fb1546616ab",
@@ -25221,8 +25238,9 @@
 ],
 "cites": {
 "g2a-dwb-elis": "74a18153b8f1d4fb",
-"g2a-hunter": "0f6787b2450bb2ee",
-"g2a-nation-elis": "ea30d7519d0e7112"
+"g2a-hunter": "b0de655e433e47cb",
+"g2a-nation-elis": "ea30d7519d0e7112",
+"ms-evans-mostyn158": "70d0dbf4a8d7f6b1"
 },
 "figs": {
 "ms-six-ages": "75b16941f1c80d37"
@@ -27227,7 +27245,7 @@
 ],
 "cites": {
 "g2a-dwb-taliesin": "06702008dcc6568f",
-"g2a-hunter": "0f6787b2450bb2ee",
+"g2a-hunter": "b0de655e433e47cb",
 "g2a-mj-taliesin": "93556f8b556a5156",
 "g2a-nlw-taliesin": "129aa596e54536cc",
 "g2a-skene": "04bfc819803343cb",
@@ -27243,13 +27261,17 @@
 "cy": [
 "Ef torres ar dar teir gweith ygkat",
 "Gwlat pers a mers",
+"Hael alexander ae kymerth yna",
 "Milcant riallu a uu varw rac sychet",
+"O gadeu afor pan atrodet",
 "yn hual eurin gwae"
 ],
 "en": [
 "A hundred thousand of the army died from thirst",
+"Hael alexander ae kymerth yna",
 "He broke upon Darius three times in battle",
 "I wonder that there is not proclaimed an acknowledgment of heaven to the earth, of the coming of a giant Ruler, Alexander the Great.",
+"O gadeu afor pan atrodet",
 "he went under the sea, under the sea he went, to seek for science",
 "in the golden fetters of woe",
 "most generous, with most beautiful queens",
@@ -27746,18 +27768,34 @@
 "g2a-dwb-powel": "0e5d4f733ab50901",
 "g2a-dwb-prys": "c4dc60b4f0447037",
 "g2a-dwb-sdrhys": "01fa2517372615b8",
-"g2a-hunter": "0f6787b2450bb2ee",
+"g2a-hunter": "b0de655e433e47cb",
 "wt-ystorie": "7dfc074fcf07a4c4"
 },
 "figs": {},
 "quotes": {
 "cy": [
+"A gwedi darfod i Frutus ab Sylis dirio ir Ynys hon",
+"At yr hynaws Ddarllenydd",
+"Crefyddwr cryf o Fawddwy, Ceidwad ar eu holl wlad hwy",
+"Explicit liber historie gentis britonum",
+"Explicit liber qui vocatur Brutus",
+"Wrth weled beunydd (y Cymry glan) gwyr ein Gwlad ni yn ymhel ac ymofyn am ysdoriaau y Groegwyr, Rhufeinwyr, a helyntion pellenigion",
+"after Ifan Llwyd ap Dafydd o Nantmynach",
 "megis ac y mae’r awdur Galfriedws yn dangos",
+"y Tabl or Cronicl hwn",
 "yn yr ail radd ar hugain"
 ],
 "en": [
+"A gwedi darfod i Frutus ab Sylis dirio ir Ynys hon",
+"At yr hynaws Ddarllenydd",
+"Crefyddwr cryf o Fawddwy, Ceidwad ar eu holl wlad hwy",
+"Explicit liber historie gentis britonum",
+"Explicit liber qui vocatur Brutus",
+"Wrth weled beunydd (y Cymry glan) gwyr ein Gwlad ni yn ymhel ac ymofyn am ysdoriaau y Groegwyr, Rhufeinwyr, a helyntion pellenigion",
+"after Ifan Llwyd ap Dafydd o Nantmynach",
 "as the author Geoffrey shows",
-"in the twenty second degree"
+"in the twenty second degree",
+"y Tabl or Cronicl hwn"
 ]
 },
 "refs": [
