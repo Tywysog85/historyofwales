@@ -11,6 +11,22 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", "Haverfordwest Priory", "Priordy Hwlffordd",
+     "A new page on Haverfordwest Priory: Robert fitz Richard's house of Augustinian canons by the Cleddau, the armies of Wales at Haverford, and the only medieval monastic garden left in Britain.",
+     "Tudalen newydd am Briordy Hwlffordd: tŷ canoniaid Awstinaidd Robert fab Richard ar lan y Cleddau, byddinoedd Cymru yn Hwlffordd, a’r unig ardd fynachaidd ganoloesol sydd ar ôl ym Mhrydain.",
+     "place-haverfordwest-priory.html"),
+    ("2027-01-01", "Llangennith Priory", "Priordy Llangynydd",
+     "A new page on Llangennith: St Cenydd's clas in Gower, the burning of AD 986, the priory of St Taurin of Évreux, All Souls College, and the largest church in Gower.",
+     "Tudalen newydd am Langynydd: clas Sant Cenydd yng Ngŵyr, llosgi 986 OC, priordy Saint-Taurin o Évreux, Coleg All Souls, a’r eglwys fwyaf yng Ngŵyr.",
+     "place-llangennith-priory.html"),
+    ("2027-01-01", "Carmarthen Priory", "Priordy Caerfyrddin",
+     "A new page on Carmarthen Priory: the old church of St Teulyddog, Bishop Bernard's canons, the Black Book of Carmarthen, Owain Glyndŵr in 1403 and Sir John Price.",
+     "Tudalen newydd am Briordy Caerfyrddin: hen eglwys Sant Teulyddog, canoniaid yr Esgob Bernard, Llyfr Du Caerfyrddin, Owain Glyndŵr yn 1403 a Syr John Price.",
+     "place-carmarthen-priory.html"),
+    ("2027-01-01", "The Friaries of Wales", "Brodordai Cymru",
+     "A new page on the friars of medieval Wales: Llanfaes and Siwan, the black friars of Bangor and Rhuddlan who served the princes, the friar poets, and the houses from Denbigh to Cardiff.",
+     "Tudalen newydd am frodyr Cymru’r Oesoedd Canol: Llan-faes a Siwan, brodyr duon Bangor a Rhuddlan a wasanaethodd y tywysogion, y beirdd o frodyr, a’r tai o Ddinbych i Gaerdydd.",
+     "place-friaries-of-wales.html"),
     ("2026-12-31", "Morris Kyffin: The Soldier Who Stood Up for Cymraeg", "Morris Kyffin: Y Milwr a Safodd dros y Gymraeg",
      "A new long read: the poet and muster officer from near Oswestry, pupil of Wiliam Llŷn and John Dee, whose Deffynniad Ffydd Eglwys Loegr of 1595 is a classic of Welsh prose. Its preface praised William Morgan’s Bible, answered a churchman who wanted no Welsh books printed and called for Psalms the whole church could sing. He died in Ireland on 2 January 1598.",
      "Erthygl newydd: y bardd a’r swyddog myster o gyffiniau Croesoswallt, disgybl i Wiliam Llŷn a John Dee, y mae ei Deffynniad Ffydd Eglwys Loegr (1595) yn un o glasuron rhyddiaith Gymraeg. Canmolodd ei ragymadrodd Feibl William Morgan, atebodd ŵr eglwysig na fynnai argraffu llyfrau Cymraeg a galwodd am Salmau y gallai’r holl eglwys eu canu. Bu farw yn Iwerddon ar 2 Ionawr 1598.",
