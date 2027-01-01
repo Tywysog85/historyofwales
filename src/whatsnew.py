@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", "Three reservoirs: Llyn y Fan Fach, Alwen and Llyn Aled Isaf", "Tair cronfa: Llyn y Fan Fach, Alwen a Llyn Aled Isaf",
+     "Three new ten-minute pages in English and Cymraeg: Llyn y Fan Fach, the lake of the Lady and the Physicians of Myddfai, dammed for Llanelli from 1914 and built largely by conscientious objectors; the Alwen Reservoir on Mynydd Hiraethog, begun in 1911 for Birkenhead with twelve concrete arches; and Llyn Aled Isaf above Llansannan, the valley of Tudur Aled, dammed in 1938.",
+     "Tair tudalen deg munud newydd yn Saesneg a Chymraeg: Llyn y Fan Fach, llyn yr Arglwyddes a Meddygon Myddfai, a gronnwyd i Lanelli o 1914 ac a godwyd yn bennaf gan wrthwynebwyr cydwybodol; Cronfa Alwen ar Fynydd Hiraethog, a ddechreuwyd yn 1911 i Benbedw gyda deuddeg bwa concrit; a Llyn Aled Isaf uwchben Llansannan, dyffryn Tudur Aled, a gronnwyd yn 1938.",
+     "place-llyn-y-fan-fach-reservoir.html"),
     ("2026-12-31", "Morris Kyffin: The Soldier Who Stood Up for Cymraeg", "Morris Kyffin: Y Milwr a Safodd dros y Gymraeg",
      "A new long read: the poet and muster officer from near Oswestry, pupil of Wiliam Llŷn and John Dee, whose Deffynniad Ffydd Eglwys Loegr of 1595 is a classic of Welsh prose. Its preface praised William Morgan’s Bible, answered a churchman who wanted no Welsh books printed and called for Psalms the whole church could sing. He died in Ireland on 2 January 1598.",
      "Erthygl newydd: y bardd a’r swyddog myster o gyffiniau Croesoswallt, disgybl i Wiliam Llŷn a John Dee, y mae ei Deffynniad Ffydd Eglwys Loegr (1595) yn un o glasuron rhyddiaith Gymraeg. Canmolodd ei ragymadrodd Feibl William Morgan, atebodd ŵr eglwysig na fynnai argraffu llyfrau Cymraeg a galwodd am Salmau y gallai’r holl eglwys eu canu. Bu farw yn Iwerddon ar 2 Ionawr 1598.",
@@ -6542,6 +6546,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2027-01-01|place-llyn-y-fan-fach-reservoir.html": ['places/llyn-y-fan-fach-reservoir', 'places/alwen-reservoir', 'places/aled-isaf-reservoir'],
     '2026-12-30|person-gruffudd-gryg.html': ['people/dafydd-ddu-hiraddug', 'people/gruffudd-gryg', 'people/llywelyn-goch-ap-meurig-hen', 'people/gruffudd-llwyd-poet', 'places/dyffryn-gardens', 'places/chirk-aqueduct'],
     "2026-12-30|place-llanishen-lisvane.html": ['places/llanishen-lisvane', 'places/eglwys-nunydd'],
     "story-buffalo-bill-builth-wells.html": ['long-reads/buffalo-bill-builth-wells', 'long-reads/rowland-gwynne-first-whig', 'long-reads/brynmawr-rubber-factory'],
