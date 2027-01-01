@@ -2,6 +2,10 @@
 
 FAQ = {
     "story-when-did-wales-become-a-country.html": [
+        ("When was Wales founded?",
+         "Between the seventh century and the tenth, by the Cymry themselves. The people had one name, Cymry, by the seventh century; Offa’s Dyke marked the border in the eighth; Rhodri Mawr brought Gwynedd, Powys and Seisyllwg under his rule in the ninth; and Hywel Dda gave all Wales one law about 945. Gruffudd ap Llywelyn then ruled the whole of Wales from 1055 to 1063.",
+         "Pryd y sefydlwyd Cymru?",
+         "Rhwng y seithfed ganrif a’r ddegfed, gan y Cymry eu hunain. Roedd gan y bobl un enw, Cymry, erbyn y seithfed ganrif; nododd Clawdd Offa’r ffin yn yr wythfed; daeth Rhodri Mawr â Gwynedd, Powys a Seisyllwg dan ei reolaeth yn y nawfed; a rhoddodd Hywel Dda un gyfraith i Gymru gyfan tua 945. Yna bu Gruffudd ap Llywelyn yn rheoli Cymru gyfan o 1055 hyd 1063."),
         ("How long has Wales been a country?",
          "For well over a thousand years, built step by step by the Cymry themselves. They had one name, Cymry, by the seventh century, more than 1,300 years ago; a border in Offa’s Dyke in the eighth; one law for the whole land under Hywel Dda about 945, more than a thousand years ago; and one king of all Wales, Gruffudd ap Llywelyn, from 1055.",
          "Ers faint mae Cymru’n wlad?",

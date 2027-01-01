@@ -112,6 +112,9 @@ for _t, _ids in _wv32b.FIGS_BY_PAGE.items():
 import woven_v33g as _wv33g  # noqa: E402  Barti Ddu: Strumble Head picture in the text (night run v33)
 for _t, _ids in _wv33g.FIGS_BY_PAGE.items():
     LONG[_t]["figs"] = dict(LONG[_t].get("figs") or {}, **{k: _wv33g.FIGS[k] for k in _ids})
+import woven_d01f as _wd01f  # noqa: E402  Camlann, Caesar on the Druids: pictures in the text (daytime batch d01, 1 Jan)
+for _t, _ids in _wd01f.FIGS_BY_PAGE.items():
+    LONG[_t]["figs"] = dict(LONG[_t].get("figs") or {}, **{k: _wd01f.FIGS[k] for k in _ids})
 
 
 def check(events):

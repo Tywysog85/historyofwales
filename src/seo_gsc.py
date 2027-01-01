@@ -6558,6 +6558,14 @@ DC33A = {"person-elidir-sais.html": "Mab Gwalchmai ac ŵyr Meilyr, galarodd am R
 assert all(len(v) <= 65 for v in list(T33A.values()) + list(TC33A.values()))
 T.update(T33A); TC.update(TC33A); D.update(D33A); DC.update(DC33A)
 
+# Daytime batch d01, 1 Jan 2027: sharp title for a visited page grown to ten minutes
+T01D = {"person-rowan-williams.html": "Rowan Williams: Swansea’s Welsh Archbishop of Canterbury"}
+TC01D = {"person-rowan-williams.html": "Rowan Williams: Archesgob Caergaint o Abertawe"}
+D01D = {"person-rowan-williams.html": "Rowan Williams, the Welsh-speaking Swansea boy born in 1950 who became Archbishop of Wales, the 104th Archbishop of Canterbury and a poet."}
+DC01D = {"person-rowan-williams.html": "Rowan Williams, bachgen Cymraeg o Abertawe a aned yn 1950 ac a ddaeth yn Archesgob Cymru, yn 104ydd Archesgob Caergaint ac yn fardd."}
+assert all(len(v) <= 65 for v in list(T01D.values()) + list(TC01D.values()))
+T.update(T01D); TC.update(TC01D); D.update(D01D); DC.update(DC01D)
+
 # Mared ferch Gruffudd, sister of Llywelyn ap Gruffudd (new page, 28 December 2026; src/people2md.py)
 TMD = {"person-mared-ferch-gruffudd.html": "Mared, Sister of Llywelyn the Last and Lady of Bromfield"}
 TCMD = {"person-mared-ferch-gruffudd.html": "Mared ferch Gruffudd: chwaer Llywelyn ein Llyw Olaf"}
