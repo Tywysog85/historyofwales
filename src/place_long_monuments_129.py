@@ -274,6 +274,8 @@ LONG["holy-wells-of-gwent-angoeron-cybi-and-the-virtuous-well"] = _page([
      "-> place-churchyard-crosses-of-dingestow-llangovan-and-trellech.html | Croesau Mynwent Llanddingad, Llangofen a Thryleg"),
     ("-> place-ffynnon-gybi-holy-well-llangybi.html | Ffynnon Gybi, the Holy Well of Llangybi",
      "-> place-ffynnon-gybi-holy-well-llangybi.html | Ffynnon Gybi, Llangybi"),
+    ("-> place-holy-wells-of-carncwn-llanfyrnach-new-moat-and-st-caradog.html | Holy Wells of Carncwn, Llanfyrnach, New Moat and St Caradog",
+     "-> place-holy-wells-of-carncwn-llanfyrnach-new-moat-and-st-caradog.html | Ffynhonnau Sanctaidd Carncwn, Llanfyrnach, y Mot a Charadog"),
 
     ("## Three Wells of Gwent",
      "## Tair Ffynnon Gwent"),

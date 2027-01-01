@@ -324,6 +324,8 @@ LONG["penally-cross-knightston-and-llan"] = _page([
      "-> place-devils-quoits-of-stackpole.html | Coetanau’r Diafol, Ystagbwll"),
     ("-> place-harold-stone-and-the-stones-of-rhos.html | The Harold Stone and the Stones of Rhos",
      "-> place-harold-stone-and-the-stones-of-rhos.html | Maen Harold a Meini Rhos"),
+    ("-> place-amroth-longstone-parc-y-garreg-and-the-love-stone.html | The Amroth Longstone, Parc-y-Garreg and the Love Stone",
+     "-> place-amroth-longstone-parc-y-garreg-and-the-love-stone.html | Longstone Amroth, Parc-y-Garreg a’r Love Stone"),
 ])
 
 PLACES = [

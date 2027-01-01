@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", "Holy Wells of Carncwn and the Stones of Amroth and Carn Ingli", "Ffynhonnau Carncwn a Meini Amroth a Charn Ingli",
+     "More Monuments of Wales, now from Coflein’s own list: four holy wells of Pembrokeshire, from Carncwn Well in its cleft of rock at the foot of Carn Ingli to Ffynnon Fyrnach, Ffynnon Gain at New Moat and St Caradog’s Well by Haverfordwest; the Longstone at Amroth, Parc-y-Garreg on the Ludchurch ridge, Parc Beacon and the Love Stone at Loveston; and five standing stones under Carn Ingli and the Preseli, among them Cerrig y Derwyddon, the Druids’ stones, and the stone of Clun Saith Maen, the seven stones.",
+     "Rhagor o Henebion Cymru, bellach o restr Coflein ei hun: pedair ffynnon sanctaidd yn Sir Benfro, o Ffynnon Carncwn yn ei hollt yn y graig wrth droed Carn Ingli i Ffynnon Fyrnach, Ffynnon Gain yn y Mot a Ffynnon Caradog ger Hwlffordd; Longstone Amroth, Parc-y-Garreg ar grib Eglwys Lwyd, Parc Beacon a’r Love Stone yn Loveston; a phum maen hir islaw Carn Ingli a’r Preseli, yn eu plith Cerrig y Derwyddon a maen Clun Saith Maen.",
+     "place-stones-of-carn-ingli-and-the-preseli-foothills.html"),
     ("2027-01-01", "The Battle of Denbigh, 1294", "Brwydr Dinbych, 1294",
      "A new page on the Battle of Denbigh: on 11 November 1294 the Earl of Lincoln’s own Welsh tenants beat him in open battle near his half-built castle, with the widow Lleucu, the ale brewed in William Howel’s house and the people of the Vale of Clwyd from the court rolls.",
      "Tudalen newydd am Frwydr Dinbych: ar 11 Tachwedd 1294 trechodd tenantiaid Cymreig Iarll Lincoln eu harglwydd mewn brwydr agored ger ei gastell hanner-adeiledig, gyda Lleucu’r weddw, y cwrw a fragwyd yn nhŷ William Howel a phobl Dyffryn Clwyd o’r rholiau llys.",
