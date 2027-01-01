@@ -2217,3 +2217,19 @@ EXTRA.update({
 })
 PAGE["place-usk-priory.html"] = "c:Usk Priory Church, from the Castle.jpg"
 PAGE["place-monmouth-priory.html"] = "c:Geoffrey of Monmouth, Historia regum Britanniae, dedication.jpg@50% 30%"
+
+# Abbeys night 8 (1 Jan 2027): Haverfordwest, Llangennith, Carmarthen priories and the friaries
+EXTRA.update({
+    "Haverford West castle, (with the Priory) Pembrokeshire Octr 1 1824.jpeg": ("William Woolnoth, after Henry Gastineau (National Library of Wales)", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+        "Haverfordwest from the Cleddau in 1824: the ruined priory on the left, the town climbing the hill and the castle keep above the river", "Hwlffordd o’r Cleddau yn 1824: y priordy adfeiliedig ar y chwith, y dref yn dringo’r bryn a gorthwr y castell uwchben yr afon"),
+    "St Cenydd's Church, Llangennith - geograph.org.uk - 7407463.jpg": ("Eirian Evans", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "St Cenydd's church at Llangennith, the largest church in Gower", "Eglwys Sant Cenydd yn Llangynydd, yr eglwys fwyaf yng Ngŵyr"),
+    "Black Book of Carmarthen (f.29.v).jpg": ("Unknown medieval scribe", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+        "A page of the Black Book of Carmarthen, written at the priory of St John in the thirteenth century", "Tudalen o Lyfr Du Caerfyrddin, a ysgrifennwyd ym mhriordy Sant Ioan yn y drydedd ganrif ar ddeg"),
+    "The Sarcophagus of Siwan - geograph.org.uk - 915206.jpg": ("Eric Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "The stone coffin of Siwan, brought from the friary at Llanfaes, now in the porch of Beaumaris church", "Arch garreg Siwan, a ddaeth o frodordy Llan-faes, sydd heddiw yng nghyntedd eglwys Biwmares"),
+})
+PAGE["place-haverfordwest-priory.html"] = "c:Haverford West castle, (with the Priory) Pembrokeshire Octr 1 1824.jpeg"
+PAGE["place-llangennith-priory.html"] = "c:St Cenydd's Church, Llangennith - geograph.org.uk - 7407463.jpg"
+PAGE["place-carmarthen-priory.html"] = "c:Black Book of Carmarthen (f.29.v).jpg"
+PAGE["place-friaries-of-wales.html"] = "c:The Sarcophagus of Siwan - geograph.org.uk - 915206.jpg"

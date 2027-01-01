@@ -11,6 +11,22 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", "Haverfordwest Priory", "Priordy Hwlffordd",
+     "A new page on Haverfordwest Priory: Robert fitz Richard's house of Augustinian canons by the Cleddau, the armies of Wales at Haverford, and the only medieval monastic garden left in Britain.",
+     "Tudalen newydd am Briordy Hwlffordd: tŷ canoniaid Awstinaidd Robert fab Richard ar lan y Cleddau, byddinoedd Cymru yn Hwlffordd, a’r unig ardd fynachaidd ganoloesol sydd ar ôl ym Mhrydain.",
+     "place-haverfordwest-priory.html"),
+    ("2027-01-01", "Llangennith Priory", "Priordy Llangynydd",
+     "A new page on Llangennith: St Cenydd's clas in Gower, the burning of AD 986, the priory of St Taurin of Évreux, All Souls College, and the largest church in Gower.",
+     "Tudalen newydd am Langynydd: clas Sant Cenydd yng Ngŵyr, llosgi 986 OC, priordy Saint-Taurin o Évreux, Coleg All Souls, a’r eglwys fwyaf yng Ngŵyr.",
+     "place-llangennith-priory.html"),
+    ("2027-01-01", "Carmarthen Priory", "Priordy Caerfyrddin",
+     "A new page on Carmarthen Priory: the old church of St Teulyddog, Bishop Bernard's canons, the Black Book of Carmarthen, Owain Glyndŵr in 1403 and Sir John Price.",
+     "Tudalen newydd am Briordy Caerfyrddin: hen eglwys Sant Teulyddog, canoniaid yr Esgob Bernard, Llyfr Du Caerfyrddin, Owain Glyndŵr yn 1403 a Syr John Price.",
+     "place-carmarthen-priory.html"),
+    ("2027-01-01", "The Friaries of Wales", "Brodordai Cymru",
+     "A new page on the friars of medieval Wales: Llanfaes and Siwan, the black friars of Bangor and Rhuddlan who served the princes, the friar poets, and the houses from Denbigh to Cardiff.",
+     "Tudalen newydd am frodyr Cymru’r Oesoedd Canol: Llan-faes a Siwan, brodyr duon Bangor a Rhuddlan a wasanaethodd y tywysogion, y beirdd o frodyr, a’r tai o Ddinbych i Gaerdydd.",
+     "place-friaries-of-wales.html"),
     ("2027-01-01", "Three More Castles: Tomen y Rhodwydd, Tomen yr Allt and Tump Terret", "Tri Chastell Arall: Tomen y Rhodwydd, Tomen yr Allt a Thwmpath Terret",
      "Five-minute reads in English and Cymraeg: Tomen y Rhodwydd, the castle Owain Gwynedd raised in Iâl in 1149 at the head of the pass to the Vale of Clwyd; Tomen yr Allt by Llanfyllin, which Lloyd pointed to as the castle of Bodyddon taken by Llywelyn ap Gruffudd in May 1257; and Tump Terret, the castle mound in the heart of Trellech in the uplands of Gwent.",
      "Darlleniadau pum munud yn Saesneg a Chymraeg: Tomen y Rhodwydd, y castell a gododd Owain Gwynedd yn Iâl yn 1149 ar ben y bwlch i Ddyffryn Clwyd; Tomen yr Allt ger Llanfyllin, a nododd Lloyd fel castell Bodyddon a gipiwyd gan Lywelyn ap Gruffudd ym Mai 1257; a Thwmpath Terret, tomen y castell yng nghanol Tryleg yn ucheldir Gwent.",
