@@ -576,7 +576,7 @@ LONG["carmarthen-priory"] = dict(
         "casglwyr cyntaf o lawysgrifau Cymraeg.[[cite:cmp-dwb-price]] Adeg cau’r tai rhoddodd trysorydd eglwys Tyddewi "
         "iddo lawysgrif a fu’n eiddo i’r priordy yng Nghaerfyrddin, y Llyfr Du, a dyfynnodd Prys bennill olaf ei cherdd "
         "gyntaf yn ei Historiae Britannicae Defensio, ei amddiffyniad o hanes Brutus ac Arthur.[[cite:pt1222r-sk-bbnotes,cmp-dwb-price]] "
-        "Yr un Prys a roddodd i Gymru ei llyfr printiedig cyntaf, Yn y Lhyvyr hwnn, yn 1546.[[cite:cmp-dwb-price]]",
+        "Yr un Prys a roddodd i Gymru ei llyfr printiedig cyntaf yn Gymraeg, Yn y Lhyvyr hwnn, yn 1546.[[cite:cmp-dwb-price]]",
         "O ddwylo Prys aeth y llyfr i Robert Vaughan o’r Hengwrt, casglwr mawr Meirionnydd, a wnaeth gopi cyflawn ohono "
         "yn ei law ei hun; mae wedi’i restru yn yr Hengwrt yng nghatalog William Maurice yn 1658, a chafodd Edward Lhuyd "
         "olwg frysiog arno yn 1696. Gyda llyfrau’r Hengwrt aeth at W. W. E. Wynne o Beniarth. Prynodd Syr John Williams ef yn 1904, "
