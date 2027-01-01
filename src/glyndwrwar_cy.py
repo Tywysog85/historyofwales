@@ -89,7 +89,7 @@ WAR = [
     "## Owain heddiw",
     "Chwe chanrif yn ddiweddarach mae gan Gymru y pethau y gofynnodd amdanynt. Cafodd Prifysgol Cymru ei siarter yn 1893, a gadawodd yr Eglwys yng Nghymru dalaith Caergaint ar 31 Mawrth 1920 i ddod yn dalaith ei hun, â’i harchesgob ei hun.[[cite:g33-uw-history,g35-watkin-disestablishment]] Mae senedd Gymreig yn eistedd eto ym Mae Caerdydd. Bob 16 Medi mae ei faner yn chwifio ledled y wlad ar Ddydd Owain Glyndŵr.",
     "Cofiodd y Saeson ef hefyd. Bron i ddwy ganrif wedi ei ryfel rhoddodd Shakespeare ef ar y llwyfan yn rhan gyntaf Henry IV fel tywysog Cymreig dysgedig a balch, a hyfforddwyd yn llysoedd Lloegr, a allai ddweud amdano’i hun nad oedd ‘yn rhestr dynion cyffredin’ ac iddo deirgwaith anfon Harri Bolingbroke adref yn waglaw ac wedi’i guro gan y tywydd. Barnodd Bradley, yn ysgrifennu yn 1901, fod yr ymffrost yn wir: deirgwaith y daeth byddinoedd mawr y brenin i Gymru, a deirgwaith yr anfonodd y mynyddoedd a’r tywydd ac Owain hwy adref.[[cite:gw-brad-1402storm]]",
-    "Yng nghof y werin, yng ngeiriau’r Bywgraffiadur, ef yw ffigwr amlycaf hanes Cymru cyn y Diwygiad Methodistaidd.[[cite:gl-owain-dwb]] Rwy’n meddwl amdano fel y tywysog na phlygai: y gŵr a roddodd ei llais yn ôl i wlad a orchfygwyd, ac na fu farw erioed, fel y dywedai’r beirdd.",
+    "Yng nghof y werin, yng ngeiriau’r Bywgraffiadur, ef yw ffigwr amlycaf hanes Cymru cyn y Diwygiad Methodistaidd.[[cite:gl-owain-dwb]] Fe’i cofir fel y tywysog na phlygai: y gŵr a roddodd ei llais yn ôl i wlad a orchfygwyd, ac na fu farw erioed, fel y dywedai’r beirdd.",
 ]
 
 PENNAL = [
