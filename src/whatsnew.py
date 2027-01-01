@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-01", "The Battle of Denbigh, 1294", "Brwydr Dinbych, 1294",
+     "A new page on the Battle of Denbigh: on 11 November 1294 the Earl of Lincoln’s own Welsh tenants beat him in open battle near his half-built castle, with the widow Lleucu, the ale brewed in William Howel’s house and the people of the Vale of Clwyd from the court rolls.",
+     "Tudalen newydd am Frwydr Dinbych: ar 11 Tachwedd 1294 trechodd tenantiaid Cymreig Iarll Lincoln eu harglwydd mewn brwydr agored ger ei gastell hanner-adeiledig, gyda Lleucu’r weddw, y cwrw a fragwyd yn nhŷ William Howel a phobl Dyffryn Clwyd o’r rholiau llys.",
+     "battle-denbigh-1294.html"),
     ("2027-01-01", "Haverfordwest Priory", "Priordy Hwlffordd",
      "A new page on Haverfordwest Priory: Robert fitz Richard's house of Augustinian canons by the Cleddau, the armies of Wales at Haverford, and the only medieval monastic garden left in Britain.",
      "Tudalen newydd am Briordy Hwlffordd: tŷ canoniaid Awstinaidd Robert fab Richard ar lan y Cleddau, byddinoedd Cymru yn Hwlffordd, a’r unig ardd fynachaidd ganoloesol sydd ar ôl ym Mhrydain.",

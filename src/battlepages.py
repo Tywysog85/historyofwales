@@ -21,7 +21,7 @@ import battle_long as BL
 g = {}  # build.py's helpers, filled by setup()
 
 # A battle's page name comes from its English name. A battle renamed later keeps its old page name here.
-KEEP_SLUG = {"cefndigoll": "cefn-digoll", "maesgarmon": "maes-garmon"}  # shorter addresses than the full names give
+KEEP_SLUG = {"cefndigoll": "cefn-digoll", "maesgarmon": "maes-garmon", "denbigh1294": "denbigh-1294"}  # shorter addresses than the full names give
 
 
 def _slugify(s):
@@ -595,6 +595,8 @@ import battles_arthur_a as _AA  # noqa: E402
 SEO.update(_AA.SEO)  # search titles without the sorting year "500"
 import battles_arthur_b as _AB  # noqa: E402
 SEO.update(_AB.SEO)
+import battle_long_denbigh1294 as _D94  # noqa: E402
+SEO.update(_D94.SEO)
 
 # A battle fought at a spot with no place page of its own (audit, 16 Dec 2026: the Mold riot was at the railway station,
 # not at Bryn yr Ellyllon, where the gold cape was found): the spot is named unlinked, with a link to its town page.
