@@ -109,6 +109,7 @@ LONG["town-mumbles"] = dict(rich=True, en=[
     "## Lighthouse and pier",
     "The lighthouse on the outer of the two islands off the head was finished and lit in 1794. The pier opened in 1898 at the end of the railway, and the lifeboat has gone out from Mumbles since 1866.[[cite:g08-trinity-mumbles,g08-coflein-mumblespier,g08-rnli-swansea1875]]",
     "-> story-john-sparkes-comedian.html | John Sparkes, from Siadwel to Peppa Pig",
+    "-> story-mothering-sunday-wales.html | Mothering Sunday in Wales",
 ], cy=[
     "Tyfodd y Mwmbwls ar Fae Abertawe islaw Castell Ystum Llwynarth. Ym mis Mawrth 1807, cludodd cerbyd a dynnwyd gan geffyl ar ei rheilffordd y teithwyr cyntaf yn y byd i dalu am daith ar reilffordd.[[cite:g08-coflein-oystermouth,g08-coflein-mumblesrly,tfw-mumbles]]",
     "|| Rheilffordd deithwyr gyntaf | 1807[[cite:g08-coflein-mumblesrly,tfw-mumbles,guinness-mumbles]]",
@@ -125,6 +126,7 @@ LONG["town-mumbles"] = dict(rich=True, en=[
     "## Goleudy a phier",
     "Gorffennwyd a goleuwyd y goleudy ar yr allanol o’r ddwy ynys ger y pentir yn 1794. Agorodd y pier yn 1898 ar ben y rheilffordd, ac mae’r bad achub wedi mynd allan o’r Mwmbwls ers 1866.[[cite:g08-trinity-mumbles,g08-coflein-mumblespier,g08-rnli-swansea1875]]",
     "-> story-john-sparkes-comedian.html | John Sparkes, o Siadwel i Peppa Pig",
+    "-> story-mothering-sunday-wales.html | Sul y Mamau yng Nghymru",
 ])
 
 LONG["town-rhossili"] = dict(rich=True, en=[
@@ -435,6 +437,7 @@ LONG["town-neath"] = dict(rich=True, en=[
     "The young Alfred Russel Wallace came to Neath with his brother in 1841 as a surveyor, and lectured at the Mechanics’ Institute. On 12 March 1881 the Welsh Rugby Union held its first meeting in the Castle Hotel, and the National Eisteddfod came to the town in 1918, 1934 and 1994.[[cite:pi-arw-dwb,g08-castlehotel-wru,g08-eisteddfod-locations]]",
     "-> story-leslie-hardman-belsen.html | Leslie Hardman of Glynneath, the first Jewish chaplain at Belsen",
     "-> story-cecil-griffiths-neath.html | Cecil Griffiths of Neath, Olympic champion in 1920",
+    "-> story-allan-bateman-maesteg.html | Allan Bateman of Maesteg",
 ], cy=[
     "Bu Castell-nedd, ar afon Nedd, yn gaer Rufeinig, yn dref gastell ac yn gartref i’r abaty a alwyd unwaith y tecaf yng Nghymru gyfan. Sefydlwyd Undeb Rygbi Cymru yma yn 1881.[[cite:g08-bbc-nidum,g08-cadw-neathabbey,g08-castlehotel-wru]]",
     "|| Caer Rufeinig | Nidum, y ganrif 1af[[cite:g08-bbc-nidum]]",
@@ -452,6 +455,7 @@ LONG["town-neath"] = dict(rich=True, en=[
     "Daeth yr Alfred Russel Wallace ifanc i Gastell-nedd gyda’i frawd yn 1841 yn dirfesurydd, a darlithiodd yn Sefydliad y Mecanyddion. Ar 12 Mawrth 1881 cynhaliodd Undeb Rygbi Cymru ei gyfarfod cyntaf yng Ngwesty’r Castell, a daeth yr Eisteddfod Genedlaethol i’r dref yn 1918, 1934 a 1994.[[cite:pi-arw-dwb,g08-castlehotel-wru,g08-eisteddfod-locations]]",
     "-> story-leslie-hardman-belsen.html | Leslie Hardman o Lyn-nedd, y caplan Iddewig cyntaf yn Belsen",
     "-> story-cecil-griffiths-neath.html | Cecil Griffiths o Gastell-nedd, pencampwr Olympaidd 1920",
+    "-> story-allan-bateman-maesteg.html | Allan Bateman o Faesteg",
 ])
 
 LONG["town-port-talbot"] = dict(rich=True, en=[
@@ -776,6 +780,7 @@ LONG["town-maesteg"] = dict(rich=True, en=[
     "## Two hundred years",
     "In 2026 Maesteg celebrates two hundred years as a town, and Maesteg 200, a group of its people and businesses, is marking the bicentenary with events and an exhibition on the town’s heritage.[[cite:g08-maesteg200]]",
     "-> story-george-auger-cardiff-giant.html | George Auger, the Cardiff Giant, at Maesteg",
+    "-> story-allan-bateman-maesteg.html | Allan Bateman of Maesteg",
 ], cy=[
     "Mae Maesteg, y maes teg, yn dyddio ei geni i 24 Mawrth 1826, pan arwyddodd Cwmni Haearn a Glo newydd Maesteg brydles Maesteg Uchaf. Canwyd yr anthem genedlaethol, Hen Wlad Fy Nhadau, yma yn festri Capel Tabor yn 1856, wythnos wedi ei llunio.[[cite:g08-maesteg200,g08-bbc-anthem]]",
     "|| Tref ers | 1826[[cite:g08-maesteg200]]",
@@ -792,6 +797,7 @@ LONG["town-maesteg"] = dict(rich=True, en=[
     "## Dau gan mlynedd",
     "Yn 2026 mae Maesteg yn dathlu dau gan mlynedd yn dref, ac mae Maesteg 200, grŵp o’i phobl a’i busnesau, yn nodi’r daucanmlwyddiant â digwyddiadau ac arddangosfa ar dreftadaeth y dref.[[cite:g08-maesteg200]]",
     "-> story-george-auger-cardiff-giant.html | George Auger, Cawr Caerdydd, ym Maesteg",
+    "-> story-allan-bateman-maesteg.html | Allan Bateman o Faesteg",
 ])
 
 LONG["town-ogmore-by-sea"] = dict(rich=True, en=[
@@ -1842,6 +1848,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "-> story-mary-quant-welsh-parents.html | Mary Quant, daughter of Kidwelly and Merthyr",
     "-> story-megan-watts-hughes.html | Megan Watts Hughes, who drew with her voice",
     "-> story-welsh-mormons-1849.html | The Welsh Mormons who sailed for America in 1849",
+    "-> story-timothy-evans-merthyr-vale.html | Timothy Evans, the innocent man from Merthyr",
 ], cy=[
     "Mae Merthyr Tudful yn cymryd ei henw oddi wrth Tudful, merch y Brenin Brychan. Gwnaeth ei phedwar gwaith haearn mawr hi’n dref fwyaf Cymru rhwng 1800 a 1860, a daeth Dowlais yn waith haearn mwyaf y byd.[[cite:g09-morgan-placenames,g09-mw-rhydycar,cadw-dowlais]]",
     "|| Gwaith Haearn Dowlais | 1759[[cite:mr-ggat]]",
@@ -1865,6 +1872,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "-> story-mary-quant-welsh-parents.html | Mary Quant, merch Cydweli a Merthyr",
     "-> story-megan-watts-hughes.html | Megan Watts Hughes, a dynnai luniau â’i llais",
     "-> story-welsh-mormons-1849.html | Mormoniaid Cymru a hwyliodd i America yn 1849",
+    "-> story-timothy-evans-merthyr-vale.html | Timothy Evans, y dyn dieuog o Ferthyr",
 ])
 
 LONG["town-aberfan"] = dict(rich=True, en=[
@@ -1880,6 +1888,7 @@ LONG["town-aberfan"] = dict(rich=True, en=[
     "The people of Aberfan were told that the remaining tips were safe and would only be landscaped, but they fought on until the Secretary of State for Wales, George Thomas, gave way, and the tips were cleared in 1969.[[cite:g09-bbc-aberfan,aberfan-cadw]]",
     "## Remembering",
     "The Garden of Remembrance, made in 1969, stands where Pantglas School stood, with low stone walls tracing the plan of the school. In the hillside cemetery two long rows of linked white arches mark the graves of 106 of the 144 who died.[[cite:aberfan-cadw]]",
+    "-> story-timothy-evans-merthyr-vale.html | Timothy Evans, the innocent man from Merthyr",
 ], cy=[
     "Pentref glofaol bychan ger Merthyr Tudful yw Aberfan. Ar 21 Hydref 1966 llithrodd gwastraff glo i lawr y mynydd ar ysgol iau Pantglas a’r tai wrth ei hymyl, a chollwyd 144 o bobl, yn eu plith 109 o blant a phump o athrawon yn yr ysgol. Cofir am y pentref am ei ddewrder a’i frwydr hir am gyfiawnder.[[cite:g09-hansard-aberfan,aberfan-bar]]",
     "|| Dechrau Glofa Merthyr Vale | 1869[[cite:g09-bbc-aberfan]]",
@@ -1893,6 +1902,7 @@ LONG["town-aberfan"] = dict(rich=True, en=[
     "Dywedwyd wrth bobl Aberfan fod y tomennydd a oedd ar ôl yn ddiogel ac mai eu tirlunio’n unig a wneid, ond daliasant ati nes i Ysgrifennydd Gwladol Cymru, George Thomas, ildio, a chliriwyd y tomennydd yn 1969.[[cite:g09-bbc-aberfan,aberfan-cadw]]",
     "## Cofio",
     "Saif yr Ardd Goffa, a wnaed yn 1969, lle safai Ysgol Pantglas, gyda muriau cerrig isel yn dangos cynllun yr ysgol. Ym mynwent y llethr mae dwy res hir o fwâu gwyn cysylltiedig yn nodi beddau 106 o’r 144 a fu farw.[[cite:aberfan-cadw]]",
+    "-> story-timothy-evans-merthyr-vale.html | Timothy Evans, y dyn dieuog o Ferthyr",
 ])
 
 LONG["town-dowlais"] = dict(rich=True, en=[
@@ -2350,6 +2360,7 @@ LONG["town-pontypool"] = dict(rich=True, en=[
     "-> story-william-jones-monmouth-almshouses.html | William Jones and the Monmouth almshouses",
     "-> story-llanerch-colliery-explosion-1890.html | The Llanerch Colliery explosion, 1890",
     "-> story-kenny-morgans-munich.html | Kenny Morgans of Swansea and Munich",
+    "-> story-harold-lloyd-welsh-descent.html | Harold Lloyd and his Welsh forefathers",
 ], cy=[
     "Bu Pont-y-pŵl yn fro haearn ers oes y Rhufeiniaid. Cymerodd Richard Hanbury waith haearn bychan yma yn 1578, a chododd yr Hanburys ffortiwn y dref ar haearn a thunplat, gan gadw’r gwaith hyd 1860.[[cite:g09-coflein-pontypool]]",
     "|| Gwaith haearn Hanbury | 1578[[cite:g09-coflein-pontypool]]",
@@ -2396,6 +2407,7 @@ LONG["town-pontypool"] = dict(rich=True, en=[
     "-> story-william-jones-monmouth-almshouses.html | William Jones ac elusendai Trefynwy",
     "-> story-llanerch-colliery-explosion-1890.html | Tanchwa Glofa Llanerch, 1890",
     "-> story-kenny-morgans-munich.html | Kenny Morgans o Abertawe a Munich",
+    "-> story-harold-lloyd-welsh-descent.html | Harold Lloyd a’i gyndadau o Gymru",
 ])
 
 
@@ -2574,6 +2586,7 @@ LONG["town-chepstow"] = dict(rich=True, en=[
     "Chepstow stands where Wales begins. Travellers from England have crossed the Wye under its castle for centuries, and the town has seen the kings of Gwent, the Marshals and the Herberts, Jasper and Harri Tudur, Kemeys and Cromwell, Turner and Brunel. It has kept its walls, its gate and its great castle on the cliff, and it greets everyone who comes into Wales by this road with one of the first Norman stone castles in Wales, standing proud above the river.",
     "-> story-william-the-conqueror-and-wales.html | William the Conqueror and Wales",
     "-> story-jack-anthony-grand-national-jockey.html | Jack Anthony, three times winner of the Grand National",
+    "-> story-mothering-sunday-wales.html | Mothering Sunday in Wales",
 ], cy=[
     "Saif Cas-gwent, castell Gwent, ar dro yn afon Gwy, sy’n llifo mewn hanner cylch o gwmpas y dref a’i chastell. Striguil oedd enw ei harglwyddiaeth Normanaidd.[[cite:g09-ggat-wye003]]",
     "|| Dechrau’r castell | 1067[[cite:g09-cadw-chepstow]]",
@@ -2622,6 +2635,7 @@ LONG["town-chepstow"] = dict(rich=True, en=[
     "Saif Cas-gwent lle mae Cymru’n dechrau. Mae teithwyr o Loegr wedi croesi’r Gwy dan ei chastell ers canrifoedd, ac mae’r dref wedi gweld brenhinoedd Gwent, y Marshaliaid a’r Herbertiaid, Siasbar a Harri Tudur, Kemeys a Cromwell, Turner a Brunel. Mae wedi cadw ei muriau, ei phorth a’i chastell mawr ar y clogwyn, ac mae’n cyfarch pawb sy’n dod i Gymru ar hyd y ffordd hon ag un o’r cestyll carreg Normanaidd cyntaf yng Nghymru, yn sefyll yn falch uwchben yr afon.",
     "-> story-william-the-conqueror-and-wales.html | Gwilym Goncwerwr a Chymru",
     "-> story-jack-anthony-grand-national-jockey.html | Jack Anthony, enillydd y Grand National deirgwaith",
+    "-> story-mothering-sunday-wales.html | Sul y Mamau yng Nghymru",
 ])
 
 LONG["town-caerleon"] = dict(rich=True, en=[

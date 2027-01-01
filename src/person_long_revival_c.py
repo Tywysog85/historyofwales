@@ -109,6 +109,7 @@ LONG["morgan-john-rhys"] = dict(
         "The name lives on: by an Act of 26 March 1804 Pennsylvania created Cambria County, named after the old name for Wales. In 1799 he had moved to the town of Somerset, where he held several important offices, and he died there on 7 September 1804, leaving Ann and five children.[[cite:g61-cambria-county,pv-mjr-dwb]]",
         "## His family and his name",
         "Besides the magazines and newspapers he edited, his twenty Welsh and ten English pamphlets show, in the words of the Dictionary of Welsh Biography, a consuming love of liberty and of the weak and oppressed.[[cite:pv-mjr-dwb]]",
+    "-> story-harold-lloyd-welsh-descent.html | Harold Lloyd and his Welsh forefathers",
     ],
     cy=[
         "Gweinidog gyda’r Bedyddwyr o gymoedd Morgannwg oedd Morgan John Rhys, gyda chariad ysol at ryddid ac at y gwan a’r gorthrymedig. Pregethai yn erbyn caethwasiaeth, galwai am ddiwygio’r Senedd, cychwynnodd ei gylchgrawn Cymraeg ei hun, ef oedd y cyntaf i alw am gyfundrefn o ysgolion Sul yng Nghymru, ac yna croesodd yr Iwerydd i sefydlu mamwlad Gymreig newydd, Cambria, ym mynyddoedd Pennsylvania.[[cite:pv-mjr-dwb]]",
@@ -133,6 +134,7 @@ LONG["morgan-john-rhys"] = dict(
         "Mae’r enw’n fyw o hyd: drwy Ddeddf 26 Mawrth 1804 creodd Pennsylvania Sir Cambria, a enwyd ar ôl yr hen enw ar Gymru. Yn 1799 roedd wedi symud i dref Somerset, lle bu mewn sawl swydd bwysig, a bu farw yno ar 7 Medi 1804, gan adael Ann a phump o blant.[[cite:g61-cambria-county,pv-mjr-dwb]]",
         "## Ei deulu a’i enw",
         "Heblaw’r cylchgronau a’r papurau newydd a olygodd, mae ei ugain pamffled Cymraeg a’i ddeg pamffled Saesneg yn dangos, yng ngeiriau’r Bywgraffiadur, gariad ysol at ryddid ac at y gwan a’r gorthrymedig.[[cite:pv-mjr-dwb]]",
+    "-> story-harold-lloyd-welsh-descent.html | Harold Lloyd a’i gyndadau o Gymru",
     ],
     refs=[JOHN_DAVIES, ENCYC, GWYN_WILLIAMS],
 )

@@ -225,7 +225,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="gladstones-library-hawarden", era="industrial", art="book", mins=13, figs=FIGS, people=["henry-richard"], places=["hawarden-old-castle"],
-  links=[("town-hawarden.html", "Hawarden", "Penarlâg"),
+  links=[("story-flintshire-bridge-dee.html", "The Flintshire Bridge and the sands of Dee", "Pont Sir y Fflint a thywod Dyfrdwy"),
+         ("town-hawarden.html", "Hawarden", "Penarlâg"),
          ("person-henry-richard.html", "Henry Richard", "Henry Richard"),
          ("event-the-university-of-wales.html", "The University of Wales", "Prifysgol Cymru"),
          ("person-deiniol.html", "Saint Deiniol", "Deiniol Sant")],
