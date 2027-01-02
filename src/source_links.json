@@ -315,7 +315,8 @@
   "britannica": "https://www.britannica.com/topic/De-excidio-et-conquestu-Britanniae"
  },
  "event:glyndwrs-rising": {
-  "cy": "Owain Glyn Dŵr"
+  "cy": "Owain Glyn Dŵr",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "event:grand-slam": {
   "cy": "Pencampwriaeth y Chwe Gwlad 2005"
@@ -554,7 +555,8 @@
   "britannica": "https://www.britannica.com/biography/Owain-Gwynedd"
  },
  "event:owain-is-never-taken": {
-  "cy": "Owain Glyn Dŵr"
+  "cy": "Owain Glyn Dŵr",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "event:owain-lawgoch-sails": {
   "cy": "Owain Lawgoch"
@@ -564,7 +566,8 @@
   "britannica": "https://www.britannica.com/biography/Owen-Tudor"
  },
  "event:owain-writes-to-scotland-and-ireland": {
-  "cy": "Owain Glyn Dŵr"
+  "cy": "Owain Glyn Dŵr",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "event:padarn-at-llanbadarn-fawr": {
   "cy": "Padarn"
@@ -1021,7 +1024,7 @@
   "cy": "Brwydr Abergwaun"
  },
  "event:the-laws-in-wales-acts": {
-  "cy": "Deddfau'r Cyfreithiau yng Nghymru 1535 a 1542"
+  "cy": "Deddfau'r Cyfreithiau yng Nghymru 1536 a 1542"
  },
  "event:the-laws-of-hywel-dda": {
   "cy": "Cyfraith Cymru"
@@ -1336,7 +1339,8 @@
   "cy": "Elfodd"
  },
  "event:wales-and-france-make-a-treaty": {
-  "cy": "Owain Glyn Dŵr"
+  "cy": "Owain Glyn Dŵr",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "event:wales-at-the-world-cup": {
   "cy": "Cwpan y Byd Pêl-droed 1958"
@@ -1402,6 +1406,9 @@
  },
  "event:yes-to-devolution": {
   "cy": "Refferendwm datganoli i Gymru, 1997"
+ },
+ "person:adam-jones-rugby": {
+  "cy": "Adam Jones"
  },
  "person:adam-of-usk": {
   "cy": "Adda o Frynbuga",
@@ -1478,6 +1485,9 @@
  "person:arthur": {
   "cy": "Athrwys ap Meurig"
  },
+ "person:arthur-linton": {
+  "odnb": "https://www.oxforddnb.com/view/article/93673"
+ },
  "person:asser": {
   "cy": "Asser",
   "dwb": "https://biography.wales/article/s-ASSE-JOH-0909",
@@ -1534,6 +1544,9 @@
  "person:bill-frost": {
   "cy": "William (Bill) Frost"
  },
+ "person:billy-boston": {
+  "cy": "Billy Boston"
+ },
  "person:billy-hughes": {
   "cy": "William Morris Hughes",
   "odnb": "https://www.oxforddnb.com/view/article/34046",
@@ -1553,6 +1566,10 @@
   "cy": "Bleddyn ap Cynfyn",
   "dwb": "https://biography.wales/article/s-BLED-APC-1025",
   "odnb": "https://www.oxforddnb.com/view/article/48537"
+ },
+ "person:bleddyn-williams": {
+  "cy": "Bleddyn Williams",
+  "odnb": "https://www.oxforddnb.com/view/article/102376"
  },
  "person:blodeuwedd": {
   "cy": "Blodeuwedd",
@@ -1665,6 +1682,11 @@
   "dwb": "https://biography.wales/article/s-PRIC-THO-1787",
   "odnb": "https://www.oxforddnb.com/view/article/22768"
  },
+ "person:carwyn-james": {
+  "cy": "Carwyn James",
+  "dwb": "https://biography.wales/article/s11-JAME-REE-1929",
+  "odnb": "https://www.oxforddnb.com/view/article/73037"
+ },
  "person:carwyn-jones": {
   "cy": "Carwyn Jones",
   "britannica": "https://www.britannica.com/biography/Carwyn-Jones"
@@ -1733,6 +1755,9 @@
   "odnb": "https://www.oxforddnb.com/view/article/101749",
   "britannica": "https://www.britannica.com/biography/Clive-Granger"
  },
+ "person:clive-rowlands": {
+  "cy": "Clive Rowlands"
+ },
  "person:clive-sullivan": {
   "cy": "Clive Sullivan",
   "dwb": "https://biography.wales/article/s12-SULL-CLI-1943",
@@ -1748,10 +1773,13 @@
  "person:coel-hen": {
   "cy": "Coel Hen"
  },
+ "person:colin-charvis": {
+  "cy": "Colin Charvis"
+ },
  "person:colin-jackson": {
   "cy": "Colin Jackson",
   "olympedia": "https://www.olympedia.org/athletes/69187",
-  "athletics": "https://www.worldathletics.org/en/athletes/colin-jackson-14189705"
+  "athletics": "https://worldathletics.org/athletes/-/1264"
  },
  "person:colin-jones": {
   "cy": "Colin Jones",
@@ -1857,6 +1885,9 @@
   "cy": "Dai Rees",
   "dwb": "https://biography.wales/article/s8-REES-JAM-1913",
   "odnb": "https://www.oxforddnb.com/view/article/51548"
+ },
+ "person:dan-biggar": {
+  "cy": "Dan Biggar"
  },
  "person:daniel-james-gwyrosydd": {
   "cy": "Daniel James (Gwyrosydd)",
@@ -2100,6 +2131,9 @@
  "person:gareth-bale": {
   "cy": "Gareth Bale"
  },
+ "person:gareth-thomas-rugby": {
+  "cy": "Gareth Thomas"
+ },
  "person:gavin-rees": {
   "cy": "Gavin Rees"
  },
@@ -2120,6 +2154,9 @@
   "britannica": "https://www.britannica.com/biography/George-Herbert",
   "histparl": "http://www.historyofparliamentonline.org/volume/1604-1629/member/herbert-george-1593-1633"
  },
+ "person:george-north": {
+  "cy": "George North"
+ },
  "person:geraint-evans": {
   "cy": "Geraint Evans (canwr opera)",
   "dwb": "https://biography.wales/article/s14-EVAN-LLE-1922",
@@ -2133,11 +2170,17 @@
   "cy": "Geraint Thomas",
   "olympedia": "https://www.olympedia.org/athletes/113194"
  },
+ "person:gerald-davies": {
+  "cy": "Gerald Davies"
+ },
  "person:gerallt-gymro": {
   "cy": "Gerallt Gymro",
   "dwb": "https://biography.wales/article/s-GIRA-CAM-1146",
   "odnb": "https://www.oxforddnb.com/view/article/10769",
   "britannica": "https://www.britannica.com/biography/Giraldus-Cambrensis"
+ },
+ "person:gethin-jenkins": {
+  "cy": "Gethin Jenkins"
  },
  "person:gildas": {
   "cy": "Gildas",
@@ -2164,6 +2207,9 @@
   "cy": "Grace Williams",
   "dwb": "https://biography.wales/article/s10-WILL-MAR-1906",
   "odnb": "https://www.oxforddnb.com/view/article/55453"
+ },
+ "person:graham-price": {
+  "cy": "Graham Price"
  },
  "person:griffith-jones": {
   "cy": "Griffith Jones, Llanddowror",
@@ -2203,6 +2249,9 @@
   "dwb": "https://biography.wales/article/s12-ROBE-GRU-1522",
   "odnb": "https://www.oxforddnb.com/view/article/23752",
   "britannica": "https://www.britannica.com/biography/Gruffydd-Robert"
+ },
+ "person:gus-risman": {
+  "odnb": "https://www.oxforddnb.com/view/article/55385"
  },
  "person:guto-r-glyn": {
   "cy": "Guto'r Glyn",
@@ -2316,6 +2365,10 @@
   "odnb": "https://www.oxforddnb.com/view/article/75800",
   "britannica": "https://www.britannica.com/biography/Harry-Donald-Secombe"
  },
+ "person:haydn-tanner": {
+  "cy": "Haydn Tanner",
+  "odnb": "https://www.oxforddnb.com/view/article/102286"
+ },
  "person:hedd-wyn": {
   "cy": "Hedd Wyn",
   "dwb": "https://biography.wales/article/s-EVAN-HUM-1887",
@@ -2413,6 +2466,9 @@
   "dwb": "https://biography.wales/article/s-IEST-APG-1045",
   "odnb": "https://www.oxforddnb.com/view/article/14357"
  },
+ "person:ieuan-evans": {
+  "cy": "Ieuan Evans"
+ },
  "person:ieuan-fardd": {
   "cy": "Evan Evans (Ieuan Fardd)",
   "dwb": "https://biography.wales/article/s-EVAN-EVA-1731",
@@ -2489,9 +2545,16 @@
  "person:james-dean-bradfield": {
   "cy": "James Dean Bradfield"
  },
+ "person:jamie-roberts": {
+  "cy": "Jamie Roberts"
+ },
  "person:jan-morris": {
   "cy": "Jan Morris",
   "dwb": "https://biography.wales/article/s15-MORR-JAN-1926"
+ },
+ "person:jasmine-joyce": {
+  "cy": "Jasmine Joyce",
+  "olympedia": "https://www.olympedia.org/athletes/130266"
  },
  "person:jasper-tudor": {
   "cy": "Siasbar Tudur",
@@ -2501,6 +2564,9 @@
  },
  "person:jemima-nicholas": {
   "cy": "Jemima Niclas"
+ },
+ "person:jess-fishlock": {
+  "cy": "Jess Fishlock"
  },
  "person:jim-driscoll": {
   "cy": "Jim Driscoll",
@@ -2517,6 +2583,9 @@
   "dwb": "https://biography.wales/article/s2-WILD-JAM-1892",
   "odnb": "https://www.oxforddnb.com/view/article/36896",
   "britannica": "https://www.britannica.com/biography/Jimmy-Wilde"
+ },
+ "person:jj-williams": {
+  "cy": "J. J. Williams"
  },
  "person:joe-calzaghe": {
   "cy": "Joe Calzaghe",
@@ -2543,6 +2612,9 @@
   "cy": "John Davies, Mallwyd",
   "dwb": "https://biography.wales/article/s-DAVI-JOH-1567",
   "odnb": "https://www.oxforddnb.com/view/article/7246"
+ },
+ "person:john-dawes": {
+  "cy": "John Dawes"
  },
  "person:john-dee": {
   "cy": "John Dee",
@@ -2613,6 +2685,9 @@
  "person:jonathan-roose": {
   "cy": "Mynydd Parys"
  },
+ "person:jonathan-thomas-rugby": {
+  "cy": "Jonathan Thomas"
+ },
  "person:joseph-parry": {
   "cy": "Joseph Parry",
   "dwb": "https://biography.wales/article/s-PARR-JOS-1841",
@@ -2649,6 +2724,9 @@
  "person:ken-follett": {
   "cy": "Ken Follett"
  },
+ "person:ken-jones-rugby": {
+  "cy": "Ken Jones"
+ },
  "person:kyffin-williams": {
   "cy": "Kyffin Williams",
   "dwb": "https://biography.wales/article/s10-WILL-KYF-1918",
@@ -2682,10 +2760,16 @@
  "person:lee-selby": {
   "cy": "Lee Selby"
  },
+ "person:leigh-halfpenny": {
+  "cy": "Leigh Halfpenny"
+ },
  "person:lewis-jones-patagonia": {
   "cy": "Lewis Jones, Patagonia",
   "dwb": "https://biography.wales/article/s-JONE-LEW-1836",
   "odnb": "https://www.oxforddnb.com/view/article/89948"
+ },
+ "person:lewis-jones-rugby": {
+  "cy": "Lewis Jones"
  },
  "person:lewis-valentine": {
   "cy": "Lewis Valentine",
@@ -2756,7 +2840,7 @@
  "person:lynn-davies": {
   "cy": "Lynn Davies",
   "olympedia": "https://www.olympedia.org/athletes/69002",
-  "athletics": "https://www.worldathletics.org/en/athletes/lynn-davies-14345497"
+  "athletics": "https://worldathletics.org/athletes/-/5656"
  },
  "person:mabon": {
   "cy": "Mabon fab Modron"
@@ -2839,6 +2923,9 @@
   "dwb": "https://biography.wales/article/s12-LLOY-MAR-1899",
   "odnb": "https://www.oxforddnb.com/view/article/46322"
  },
+ "person:martyn-williams-rugby": {
+  "cy": "Martyn Williams"
+ },
  "person:mary-dillwyn": {
   "cy": "Mary Dillwyn"
  },
@@ -2854,6 +2941,10 @@
  },
  "person:matholwch": {
   "cy": "Matholwch"
+ },
+ "person:maurice-turnbull": {
+  "cy": "Maurice Turnbull",
+  "dwb": "https://biography.wales/article/s10-TURN-LAW-1906"
  },
  "person:max-boyce": {
   "cy": "Max Boyce"
@@ -2945,8 +3036,14 @@
   "odnb": "https://www.oxforddnb.com/view/article/51402",
   "britannica": "https://www.britannica.com/biography/Mynyddawg-Mwynfawr"
  },
+ "person:myrddin": {
+  "britannica": "https://www.britannica.com/biography/Myrddin-Wyllt"
+ },
  "person:nathan-cleverly": {
   "cy": "Nathan Cleverly"
+ },
+ "person:neil-jenkins": {
+  "cy": "Neil Jenkins"
  },
  "person:neil-kinnock": {
   "cy": "Neil Kinnock",
@@ -2974,6 +3071,9 @@
   "cy": "Non",
   "dwb": "https://biography.wales/article/s-NONN-000-0450",
   "odnb": "https://www.oxforddnb.com/view/article/20244"
+ },
+ "person:non-evans": {
+  "cy": "Non Evans"
  },
  "person:olwen": {
   "cy": "Culhwch ac Olwen",
@@ -3003,7 +3103,8 @@
  "person:owain-glyndwr": {
   "cy": "Owain Glyn Dŵr",
   "dwb": "https://biography.wales/article/s-OWAI-GLY-1354",
-  "odnb": "https://www.oxforddnb.com/view/article/10816"
+  "odnb": "https://www.oxforddnb.com/view/article/10816",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "person:owain-gwynedd": {
   "cy": "Owain Gwynedd",
@@ -3066,6 +3167,10 @@
  },
  "person:phil-campbell": {
   "cy": "Phil Campbell"
+ },
+ "person:phil-woosnam": {
+  "cy": "Phil Woosnam",
+  "britannica": "https://www.britannica.com/biography/Phil-Woosnam"
  },
  "person:philip-jones-griffiths": {
   "cy": "Philip Jones Griffiths",
@@ -3257,6 +3362,9 @@
  "person:rob-brydon": {
   "cy": "Rob Brydon"
  },
+ "person:rob-howley": {
+  "cy": "Rob Howley"
+ },
  "person:robert-jones-surgeon": {
   "cy": "Robert Jones (llawfeddyg)",
   "dwb": "https://biography.wales/article/s-JONE-ROB-1857",
@@ -3297,6 +3405,10 @@
  "person:ryan-davies": {
   "cy": "Ryan Davies",
   "odnb": "https://www.oxforddnb.com/view/article/101155"
+ },
+ "person:ryan-giggs": {
+  "cy": "Ryan Giggs",
+  "olympedia": "https://www.olympedia.org/athletes/127053"
  },
  "person:sam-warburton": {
   "cy": "Sam Warburton"
@@ -3350,6 +3462,10 @@
   "dwb": "https://biography.wales/article/s12-JOAN-TYW-1237",
   "odnb": "https://www.oxforddnb.com/view/article/14819"
  },
+ "person:sophie-ingle": {
+  "cy": "Sophie Ingle",
+  "olympedia": "https://www.olympedia.org/athletes/143014"
+ },
  "person:stanley-baker": {
   "cy": "Stanley Baker",
   "dwb": "https://biography.wales/article/s12-BAKE-STA-1928",
@@ -3357,6 +3473,11 @@
  },
  "person:steve-jones": {
   "cy": "Steve Jones (biolegydd)"
+ },
+ "person:steve-jones-runner": {
+  "cy": "Steve Jones (athletwr)",
+  "olympedia": "https://www.olympedia.org/athletes/69207",
+  "athletics": "https://worldathletics.org/athletes/-/14344060"
  },
  "person:sulien": {
   "cy": "Sulien",
@@ -3503,6 +3624,9 @@
  },
  "person:tori-james": {
   "cy": "Tori James"
+ },
+ "person:trevor-foster": {
+  "odnb": "https://www.oxforddnb.com/view/article/95777"
  },
  "person:tudno": {
   "cy": "Tudno"
@@ -3799,8 +3923,8 @@
  },
  "place:cymer": {
   "cy": "Abaty Cymer",
-  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4738",
-  "coflein": "https://coflein.gov.uk/en/site/95420"
+  "coflein": "https://coflein.gov.uk/en/site/95420",
+  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4738"
  },
  "place:dale": {
   "cy": "Harri VII, brenin Lloegr",
@@ -3854,8 +3978,11 @@
  },
  "place:dolwyddelan": {
   "cy": "Castell Dolwyddelan",
-  "coflein": "https://coflein.gov.uk/en/site/95299",
-  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=18253"
+  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=18253",
+  "coflein": "https://coflein.gov.uk/en/site/95299"
+ },
+ "place:drumau": {
+  "cy": "Mynydd Drumau"
  },
  "place:dryslwyn": {
   "cy": "Castell y Dryslwyn",
@@ -4071,8 +4198,8 @@
  },
  "place:penrhyn": {
   "cy": "Castell Penrhyn",
-  "coflein": "https://coflein.gov.uk/en/site/16687",
-  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3659"
+  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3659",
+  "coflein": "https://coflein.gov.uk/en/site/16687"
  },
  "place:penrhyn-quarry": {
   "cy": "Chwarel y Penrhyn",
@@ -4114,8 +4241,8 @@
  },
  "place:rhuddlan": {
   "cy": "Castell Rhuddlan",
-  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14977",
-  "coflein": "https://coflein.gov.uk/en/site/92914"
+  "coflein": "https://coflein.gov.uk/en/site/92914",
+  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14977"
  },
  "place:segontium": {
   "cy": "Segontium"
