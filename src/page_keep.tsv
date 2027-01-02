@@ -1201,6 +1201,7 @@ cy/erthyglau/miles-o-gaerloyw	4892	22	0	0	0	332	8	1	61	29
 cy/erthyglau/moel-famau-twr-y-jiwbili	6414	27	0	0	0	444	6	1	78	40
 cy/erthyglau/mormoniaid-cymru-1849	6200	27	0	0	0	556	9	1	55	79
 cy/erthyglau/morris-kyffin	6090	27	1	0	0	286	6	1	57	21
+cy/erthyglau/mwnt-capel-y-morwyr	6904	27	0	0	0	347	6	1	51	36
 cy/erthyglau/mwynglawdd	7901	28	0	0	0	521	5	1	76	56
 cy/erthyglau/mynwent-llancatal	4369	21	0	0	0	169	9	1	41	9
 cy/erthyglau/mynydd-berwyn-1974	4274	20	0	0	0	247	6	1	51	17
@@ -1536,7 +1537,7 @@ cy/lleoedd/cardiff-castle	11475	45	0	0	10	667	15	1	79	82
 cy/lleoedd/cardiff-metropolitan-university	6542	29	2	0	6	406	8	1	43	57
 cy/lleoedd/cardiff-rc-cathedral	4743	35	0	0	6	211	9	1	49	11
 cy/lleoedd/cardiff-university	6833	30	0	0	6	434	9	1	33	72
-cy/lleoedd/cardigan	12313	49	2	0	10	737	21	1	76	97
+cy/lleoedd/cardigan	12446	50	2	0	10	737	22	1	76	97
 cy/lleoedd/carew-castle	6904	34	0	0	10	360	10	1	61	34
 cy/lleoedd/carewcross	7731	32	1	0	7	467	16	1	57	58
 cy/lleoedd/carmarthen-academy	6634	32	0	0	4	347	9	1	33	51
@@ -1681,7 +1682,7 @@ cy/lleoedd/eigiau	4443	36	0	0	7	236	10	1	44	18
 cy/lleoedd/elan	7695	35	0	0	6	392	17	1	41	54
 cy/lleoedd/electric-mountain	6198	35	0	0	7	474	8	1	64	55
 cy/lleoedd/eliseg	7918	36	1	0	7	392	15	1	38	57
-cy/lleoedd/enlli	9311	48	0	0	7	443	21	1	61	48
+cy/lleoedd/enlli	9397	49	0	0	7	443	22	1	61	48
 cy/lleoedd/epynt	7929	44	0	0	7	365	21	1	50	40
 cy/lleoedd/erddig	6630	28	0	0	4	417	10	1	34	67
 cy/lleoedd/erddig-castle	6581	27	0	0	10	351	12	1	60	33
@@ -2795,7 +2796,7 @@ cy/pobl/caradog-freichfras	7876	34	0	0	5	229	85	1	22	31
 cy/pobl/caradog-griffith-rhys-jones	6038	23	0	0	1	345	16	1	51	36
 cy/pobl/caradog-llancarfan	6710	34	0	0	5	238	37	1	32	26
 cy/pobl/caradog-prichard	7398	26	0	0	1	383	18	1	50	44
-cy/pobl/carannog	6995	32	0	0	4	251	86	1	25	38
+cy/pobl/carannog	7140	33	0	0	4	251	87	1	25	38
 cy/pobl/caratacus	8781	56	1	0	5	287	99	1	42	31
 cy/pobl/carbery-pryse	5595	25	0	0	3	266	18	1	46	24
 cy/pobl/carnhuanawc	7267	38	0	0	4	184	79	1	35	14
@@ -3429,7 +3430,7 @@ cy/pobl/owain-cyfeiliog	8862	44	1	0	10	317	75	1	43	37
 cy/pobl/owain-ddantgwyn	8193	24	0	0	9	425	13	1	47	54
 cy/pobl/owain-foel	5886	32	0	0	2	216	48	1	32	23
 cy/pobl/owain-glyndwr	10906	73	0	0	6	281	101	1	25	40
-cy/pobl/owain-gwynedd	6190	58	1	0	10	12	106	1	2	1
+cy/pobl/owain-gwynedd	6290	59	1	0	10	12	107	1	2	1
 cy/pobl/owain-lawgoch	7015	43	1	0	9	209	68	1	34	21
 cy/pobl/owain-myfyr	6015	32	1	0	3	229	23	1	23	31
 cy/pobl/owain-tudur	7486	29	1	0	4	329	30	1	35	44
@@ -3686,7 +3687,7 @@ cy/pobl/william-salesbury	6151	38	2	0	4	270	37	1	31	35
 cy/pobl/william-wroth	4148	29	1	0	4	155	21	1	19	18
 cy/pobl/wynford-vaughan-thomas	8602	33	0	0	4	406	16	1	78	30
 cy/pobl/ynyr-gwent	6174	33	3	0	1	232	16	1	37	23
-cy/pobl/yr-arglwydd-rhys	9791	59	0	0	5	232	109	1	23	32
+cy/pobl/yr-arglwydd-rhys	9894	60	0	0	5	232	110	1	23	32
 cy/pobl/ysbaddaden	7872	46	0	0	4	198	70	1	28	20
 cy/pobl/ystyffan	6902	34	0	0	1	364	14	1	46	41
 cy/pobl/zephaniah-williams	5335	34	3	0	6	244	23	1	45	21
@@ -6188,6 +6189,7 @@ en/long-reads/morgan-norman-era	5592	27	0	0	0	185	14	1	40	11
 en/long-reads/morgan-saxon-wars	5161	27	0	0	0	191	10	1	42	11
 en/long-reads/morris-kyffin	6679	27	1	0	0	284	6	1	57	21
 en/long-reads/mothering-sunday-wales	4700	22	1	0	0	265	9	1	39	27
+en/long-reads/mwnt-sailors-chapel	7008	27	0	0	0	347	6	1	51	36
 en/long-reads/nansi-richards	6019	26	0	0	0	319	9	1	63	25
 en/long-reads/nant-gwrtheyrn-village	7857	29	0	0	0	541	6	1	86	55
 en/long-reads/nantlais	5151	26	0	0	0	282	6	1	63	12
@@ -6532,7 +6534,7 @@ en/people/caradog-freichfras	8473	34	0	0	5	229	85	1	22	31
 en/people/caradog-griffith-rhys-jones	6455	23	0	0	1	345	16	1	51	36
 en/people/caradog-llancarfan	7255	34	0	0	5	238	37	1	32	26
 en/people/caradog-prichard	7831	26	0	0	1	383	18	1	50	44
-en/people/carannog	7461	32	0	0	4	251	86	1	25	38
+en/people/carannog	7633	33	0	0	4	251	87	1	25	38
 en/people/caratacus	9427	56	1	0	5	287	99	1	42	31
 en/people/carbery-pryse	6385	25	0	0	3	266	18	1	46	24
 en/people/carnhuanawc	7917	38	0	0	4	184	79	1	35	14
@@ -7166,7 +7168,7 @@ en/people/owain-cyfeiliog	9550	44	1	0	10	317	75	1	43	37
 en/people/owain-ddantgwyn	8729	24	0	0	9	425	13	1	47	54
 en/people/owain-foel	6818	32	0	0	2	216	48	1	32	23
 en/people/owain-glyndwr	11673	73	0	0	6	281	101	1	25	40
-en/people/owain-gwynedd	6548	58	1	0	10	12	106	1	2	1
+en/people/owain-gwynedd	6662	59	1	0	10	12	107	1	2	1
 en/people/owain-lawgoch	7522	43	1	0	9	209	68	1	34	21
 en/people/owain-myfyr	6439	32	1	0	3	229	23	1	23	31
 en/people/owain-tudur	7996	29	1	0	4	329	30	1	35	44
@@ -7423,7 +7425,7 @@ en/people/william-salesbury	6578	38	2	0	4	270	37	1	31	35
 en/people/william-wroth	4520	29	1	0	4	155	21	1	19	18
 en/people/wynford-vaughan-thomas	9251	33	0	0	4	406	16	1	78	30
 en/people/ynyr-gwent	6709	33	3	0	1	232	16	1	37	23
-en/people/yr-arglwydd-rhys	10585	59	0	0	5	232	109	1	23	32
+en/people/yr-arglwydd-rhys	10702	60	0	0	5	232	110	1	23	32
 en/people/ysbaddaden	8670	46	0	0	4	198	70	1	28	20
 en/people/ystyffan	7496	34	0	0	1	364	14	1	46	41
 en/people/zephaniah-williams	5733	34	3	0	6	244	23	1	45	21
@@ -7570,7 +7572,7 @@ en/places/cardiff-castle	12097	45	0	0	10	667	15	1	79	82
 en/places/cardiff-metropolitan-university	6742	29	2	0	6	406	8	1	43	57
 en/places/cardiff-rc-cathedral	5035	35	0	0	6	211	9	1	49	11
 en/places/cardiff-university	7031	30	0	0	6	434	9	1	33	72
-en/places/cardigan	13285	49	2	0	10	737	21	1	76	97
+en/places/cardigan	13426	50	2	0	10	737	22	1	76	97
 en/places/carew-castle	7231	34	0	0	10	360	10	1	61	34
 en/places/carewcross	8527	32	1	0	7	467	16	1	57	58
 en/places/carmarthen-academy	7017	32	0	0	4	347	9	1	33	51
@@ -7715,7 +7717,7 @@ en/places/eigiau	4528	36	0	0	7	236	10	1	44	18
 en/places/elan	7766	35	0	0	6	392	17	1	41	54
 en/places/electric-mountain	6255	35	0	0	7	474	8	1	64	55
 en/places/eliseg	8524	36	1	0	7	392	15	1	38	57
-en/places/enlli	9653	48	0	0	7	443	21	1	61	48
+en/places/enlli	9755	49	0	0	7	443	22	1	61	48
 en/places/epynt	8276	44	0	0	7	365	21	1	50	40
 en/places/erddig	6819	28	0	0	4	417	10	1	34	67
 en/places/erddig-castle	7009	27	0	0	10	351	12	1	60	33
