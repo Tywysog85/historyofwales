@@ -167,3 +167,5 @@ cy/lleoedd/twmpath-motte.html /cy/lleoedd/castell-coch
 cy/lleoedd/twyn-castell.html /cy/lleoedd/castell-coch
 en/places/twmpath-motte.html /en/places/castell-coch
 en/places/twyn-castell.html /en/places/castell-coch
+cy/pobl/trevor-foster.html /cy/pobl/lewis-jones-rugby
+en/people/trevor-foster.html /en/people/lewis-jones-rugby
