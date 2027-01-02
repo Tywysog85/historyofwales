@@ -1477,14 +1477,22 @@ T34 = {"place-harlech.html": "Harlech Castle History: Owain Glyndŵr’s Court a
        "town-newbridge.html": "Newbridge (Trecelyn): History and Name of the Celynen Town",
        "town-abersychan.html": "Abersychan: History and Name of the British Ironworks Town",
        "town-nantyglo.html": "Nantyglo (Nant-y-glo): History and Name of the Iron Village",
-       "town-blaina.html": "Blaina (Blaenau): History and Name of the Upper Ebbw Fach Town"}
+       "town-blaina.html": "Blaina (Blaenau): History and Name of the Upper Ebbw Fach Town",
+       "town-ystrad-mynach.html": "Ystrad Mynach: History and Name of the Penallta Town",
+       "town-pontllanfraith.html": "Pontllanfraith: History and Name of the Gelligroes Mill Town",
+       "town-talbot-green.html": "Talbot Green (Tonysguboriau): History and Name of the Village",
+       "town-pontycymer.html": "Pontycymer: History and Name of the Garw Valley Village"}
 T.update(T34)
 D.update({"town-risca.html": "Risca in the Ebbw valley: Twmbarlwm, the church on a Roman site, the canal of 1797, the Chartists of 1839, the Black Vein explosion of 1860 and Welsh chapels.",
           "town-abertillery.html": "Abertillery, where the Tyleri meets the Ebbw Fach: the name, Edmund Jones and Blaenau Gwent chapel, tinplate in 1846, Cwmtillery coal and the war memorial.",
           "town-newbridge.html": "Newbridge (Trecelyn) in the Ebbw valley: the new bridge and the holly, Beulah chapel, Hall’s tramroad, the Chartists of 1839, the Celynen pits and the Memo.",
           "town-abersychan.html": "Abersychan on the Afon Lwyd: the dry stream that named it, Forge Row, the British Ironworks of 1827, Noddfa chapel, Llanerch 1890 and Roy Jenkins.",
           "town-nantyglo.html": "Nantyglo, the coal brook: the Bailey ironworks, the Round Towers, Hermon and Salem chapels, Zephaniah Williams and the Chartists of 1839, and Coalbrook Vale.",
-          "town-blaina.html": "Blaina, the uplands: Ty Gronw, St Peter’s, the Blaina and Cwm Celyn ironworks, Salem and Nefydd, Berea and Mostyn Thomas, and the Griffin pits."})
+          "town-blaina.html": "Blaina, the uplands: Ty Gronw, St Peter’s, the Blaina and Cwm Celyn ironworks, Salem and Nefydd, Berea and Mostyn Thomas, and the Griffin pits.",
+          "town-ystrad-mynach.html": "Ystrad Mynach, the monk’s vale: Llanbradach Fawr, the old mill and forge, Holy Trinity, the Rhymney Railway, Hengoed Viaduct, Penallta Colliery and Lauren Price.",
+          "town-pontllanfraith.html": "Pontllanfraith on the Sirhowy: Penllwyn manor, New Bethel and Siloh, Aneurin Fardd and Islwyn, Gelligroes Mill and the Titanic, Hall’s tramroad and Margaret Price.",
+          "town-talbot-green.html": "Talbot Green below Llantrisant: the Talbot Arms of 1859 and the barns of Tonysguboriau, Mwyndy iron ore, the Ely Valley Railway and Cornish miners.",
+          "town-pontycymer.html": "Pontycymer in the Garw valley: the bridge at the confluence, the Ffaldau pit, Tabernacl chapel, the Workmen’s Institute and the Medical Aid Society."})
 
 # 14 Dec (Ifan 12 Dec: "all the searched pages get good titles"): visited/searched pages 9–12 Dec with plain titles
 T35 = {"event-aberfans-money-returned.html": "Aberfan’s Money Returned, 1997: The £150,000 Paid Back",
@@ -6154,6 +6162,10 @@ TCSWR = {"battle-aber-tywi.html": "Aber Tywi, 1044: Gruffudd ap Llywelyn yn enni
         "town-abersychan.html": "Hanes Abersychan: Gwaith Haearn y British, Noddfa a Llanerch",
         "town-nantyglo.html": "Hanes Nant-y-glo: haearn y Baileys, y Tyrau Crwn a’r Siartwyr",
         "town-blaina.html": "Hanes Blaenau: Tŷ Gronw, gwaith haearn Cwm Celyn, Salem a Nefydd",
+        "town-ystrad-mynach.html": "Hanes Ystrad Mynach: Llanbradach, y Drindod Sanctaidd a Phenallta",
+        "town-pontllanfraith.html": "Hanes Pontllan-fraith: Penllwyn, Siloh a Melin Gelli-groes",
+        "town-talbot-green.html": "Hanes Tonysguboriau: y Talbot Arms a mwyn haearn Mwyndy",
+        "town-pontycymer.html": "Hanes Pontycymer: pwll y Ffaldau a Sefydliad y Gweithwyr",
         "town-abercynon.html": "Hanes Abercynon: taith reilffordd ager gyntaf y byd",
         "town-aberdulais.html": "Hanes Aberdulais: y rhaeadr a yrrodd waith copr a thunplat",
         "town-aberdyfi.html": "Hanes Aberdyfi: senedd Llywelyn Fawr yn 1216",
@@ -6614,6 +6626,14 @@ T.update(TDSI); TC.update(TCDSI); D.update(DDSI); DC.update(DCDSI)
 # The Battle of Denbigh, 1294 (src/battle_long_denbigh1294.py, 1 January 2027): the Cymraeg title and description
 TC.update({"battle-denbigh-1294.html": "Brwydr Dinbych, 1294: y tenantiaid a drechodd iarll"})
 DC.update({"battle-denbigh-1294.html": "Ar 11 Tachwedd 1294 cyfarfu Cymry Dinbych â’u harglwydd, Iarll Lincoln, ger ei gastell a’i yrru ar ffo. Hanes y frwydr a’i phobl."})
+# The villagers of Penrhosllugwy (src/lr_penrhosllugwy.py, 2 January 2027)
+TPEN = {"story-penrhosllugwy-villagers.html": "Penrhosllugwy: The Anglesey Villagers Who Beat the King"}
+TCPEN = {"story-penrhosllugwy-villagers.html": "Penrhosllugwy: pentrefwyr Môn a drechodd y brenin"}
+DPEN = {"story-penrhosllugwy-villagers.html": "Charged twice by Edward I’s surveyors in 1294, the bondmen of an Anglesey village petitioned Parliament, named the error and won in 1325. Who they were."}
+DCPEN = {"story-penrhosllugwy-villagers.html": "Cododd syrfewyr Edward I ddwywaith ar daeogion Penrhosllugwy, Môn, yn 1294. Deisebasant y Senedd, dangos y gwall ac ennill yn 1325. Dyma eu hanes."}
+assert all(len(v) <= 65 for v in list(TPEN.values()) + list(TCPEN.values()))
+assert all(len(v) <= 160 for v in list(DPEN.values()) + list(DCPEN.values()))
+T.update(TPEN); TC.update(TCPEN); D.update(DPEN); DC.update(DCPEN)
 # Glynneath and Pencoed, new town pages (every-town phase 2, batch t1229b, 29 December 2026; src/town_glynneath.py, src/town_pencoed.py)
 TT1229B = {"town-glynneath.html": "Glynneath (Glyn-nedd): History and Name, Aberpergwm and the Canal",
            "town-pencoed.html": "Pencoed (Pen-coed): History and Name, Salem and Tregroes"}
@@ -6670,3 +6690,15 @@ DCSHMW = {"person-sioned-harries.html": "Sioned Harries o Bennant, ger Aberaeron
 assert all(len(v) <= 65 for v in list(TSHMW.values()) + list(TCSHMW.values()))
 assert all(len(v) <= 160 for v in list(DSHMW.values()) + list(DCSHMW.values()))
 T.update(TSHMW); TC.update(TCSHMW); D.update(DSHMW); DC.update(DCSHMW)
+# Mike Phillips and Trevor Foster, new sport pages (2 January 2027)
+TMPTF = {"person-mike-phillips-rugby.html": "Mike Phillips: Wales Scrum-Half, Two Grand Slams and the Lions",
+         "person-trevor-foster.html": "Trevor Foster of Newport: Bradford’s Gentle Giant, Wales Captain"}
+TCMPTF = {"person-mike-phillips-rugby.html": "Mike Phillips: Mewnwr Cymru, Dwy Gamp Lawn a’r Llewod",
+          "person-trevor-foster.html": "Trevor Foster o Gasnewydd: Cawr Addfwyn Bradford a Chapten Cymru"}
+DMPTF = {"person-mike-phillips-rugby.html": "Mike Phillips of Carmarthenshire: 94 Wales caps, Grand Slams in 2008 and 2012, the only try of the 2011 World Cup semi-final, and five Lions Tests.",
+         "person-trevor-foster.html": "Newport-born forward who won the Challenge Cup with Bradford Northern, captained Wales, won the Ashes in 1948 and saved the Bradford club in 1964."}
+DCMPTF = {"person-mike-phillips-rugby.html": "Mike Phillips o Sir Gaerfyrddin: 94 cap i Gymru, Campau Llawn 2008 a 2012, unig gais rownd gynderfynol Cwpan y Byd 2011 a phum gêm brawf i’r Llewod.",
+          "person-trevor-foster.html": "Blaenwr o Gasnewydd a enillodd y Cwpan Her gyda Bradford Northern, a fu’n gapten ar Gymru, a enillodd y Lludw yn 1948 ac a achubodd glwb Bradford yn 1964."}
+assert all(len(v) <= 65 for v in list(TMPTF.values()) + list(TCMPTF.values()))
+assert all(len(v) <= 160 for v in list(DMPTF.values()) + list(DCMPTF.values()))
+T.update(TMPTF); TC.update(TCMPTF); D.update(DMPTF); DC.update(DCMPTF)

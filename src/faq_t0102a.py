@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Questions and answers for Ystrad Mynach and Pontllanfraith, in English and Cymraeg (batch t0102a, 2 Jan 2027)."""
+
+FAQ = {
+    "town-ystrad-mynach.html": [
+        ("What does the name Ystrad Mynach mean?",
+         "Ystrad is a flat valley floor along a river, from the Latin strata, a paved way, and mynach is the Cymraeg word for a monk, so the name reads ‘the monk’s vale’. T. Morgan, in 1912, also gave the form Ystrad Maenarch, after Maenarch, Earl of Hereford, named in the Iolo Manuscripts as the builder of Llanfabon church.",
+         "Beth yw ystyr yr enw Ystrad Mynach?",
+         "Ystrad yw llawr gwastad cwm ar hyd afon, o’r Lladin strata, ffordd balmantog, a mynach yw’r gair am monk, felly ystyr yr enw yw ‘ystrad y mynach’. Rhoddodd T. Morgan, yn 1912, hefyd y ffurf Ystrad Maenarch, ar ôl Maenarch, Iarll Henffordd, a enwir yn Llawysgrifau Iolo fel yr un a gododd eglwys Llanfabon."),
+        ("What was Penallta Colliery?",
+         "Penallta was the super-pit of the Powell Dyffryn Steam Coal Company, sunk between 1905 and 1909 on the hillside between Ystrad Mynach and Gelligaer. Its shafts, 783 and 750 yards deep, were then the deepest in south Wales; it employed more than 3,200 men at its height and in 1935 held the European record for coal wound in a week. The last shift left on 1 November 1991.",
+         "Beth oedd Glofa Penallta?",
+         "Penallta oedd uwch-bwll Cwmni Glo Ager Powell Dyffryn, a suddwyd rhwng 1905 a 1909 ar y llethr rhwng Ystrad Mynach a Gelli-gaer. Ei siafftiau, 783 a 750 llath o ddyfnder, oedd y dyfnaf yn ne Cymru ar y pryd; cyflogai fwy na 3,200 o ddynion ar ei hanterth ac yn 1935 daliai record Ewrop am y glo a godwyd mewn wythnos. Gadawodd y shifft olaf ar 1 Tachwedd 1991."),
+        ("When was the Hengoed Viaduct built?",
+         "The Hengoed Viaduct, between Hengoed and Maesycwmmer just north of Ystrad Mynach, was drawn in 1857 by the engineer Charles Liddell and built by Rennie and Logan for £20,000 for the Taff Vale Extension of the Newport, Abergavenny and Hereford Railway. It has sixteen arches of Pennant sandstone and was designed to stand 130 feet high; the line closed in 1964.",
+         "Pryd y codwyd Traphont Hengoed?",
+         "Lluniwyd Traphont Hengoed, rhwng Hengoed a Maesycwmer ychydig i’r gogledd o Ystrad Mynach, yn 1857 gan y peiriannydd Charles Liddell a’i chodi gan Rennie a Logan am £20,000 i Estyniad Dyffryn Taf Rheilffordd Casnewydd, y Fenni a Henffordd. Mae ganddi un bwa ar bymtheg o dywodfaen Pennant, ac fe’i cynlluniwyd i sefyll 130 troedfedd o uchder; caeodd y lein yn 1964."),
+        ("Who built Holy Trinity church, Ystrad Mynach?",
+         "Holy Trinity was built between 1855 and 1857 to the design of John Norton for the Rev. George Thomas of the Thomas family of Llanbradach, who also built the family mansion of Ystrad Fawr in 1852–7. A brass in the chancel remembers him as the founder; he died in 1860.",
+         "Pwy a gododd eglwys y Drindod Sanctaidd, Ystrad Mynach?",
+         "Codwyd y Drindod Sanctaidd rhwng 1855 a 1857 i gynllun John Norton ar gyfer y Parch. George Thomas o deulu Thomas Llanbradach, a gododd hefyd blasty’r teulu, Ystrad Fawr, yn 1852–7. Mae pres yn y gangell yn ei gofio fel y sylfaenydd; bu farw yn 1860."),
+    ],
+    "town-pontllanfraith.html": [
+        ("What does the name Pontllanfraith mean?",
+         "Pont is the Cymraeg for a bridge, the bridge over the Sirhowy. T. Morgan, in 1887, read the rest as llan, a church, and fraith, which he took either as a form of ffridd, a plantation, or as Ffraid, Saint Brigid, giving the English name Brideschurch. In Cymraeg the town is written Pontllan-fraith.",
+         "Beth yw ystyr yr enw Pontllan-fraith?",
+         "Pont yw’r bont dros Sirhywi. Darllenodd T. Morgan, yn 1887, y gweddill fel llan, eglwys, a fraith, a gymerai naill ai’n ffurf ar ffridd, planhigfa, neu’n Ffraid, y santes Brigid, gan roi’r enw Saesneg Brideschurch. Yn Gymraeg ysgrifennir enw’r dref yn Pontllan-fraith."),
+        ("What happened at Gelligroes Mill in 1912?",
+         "Gelli-groes Mill, on the Sirhowy, dates from the early seventeenth century. The Moore family bought it in 1874 and later put in generators to charge batteries, and in 1912 Artie Moore, a radio enthusiast born in the mill house, picked up the distress call of the Titanic. Cadw lists the mill at grade II* for its surviving machinery.",
+         "Beth a ddigwyddodd ym Melin Gelli-groes yn 1912?",
+         "Mae Melin Gelli-groes, ar Sirhywi, yn dyddio o ddechrau’r ail ganrif ar bymtheg. Prynodd teulu Moore hi yn 1874 a gosod generaduron i wefru batris yn ddiweddarach, ac yn 1912 clywodd Artie Moore, a oedd yn frwd dros radio ac a aned yn nhŷ’r felin, alwad argyfwng y Titanic. Mae Cadw’n rhestru’r felin yn radd II* am y peiriannau sydd wedi goroesi."),
+        ("What is Penllwyn in Pontllanfraith?",
+         "Penllwyn is a sixteenth-century manor house built by Thomas Morgan of Machen, who fought with Henry Tudor at Bosworth in 1485, for his youngest son Edmund. It was the seat of the Morgans of Penllwyn Sarph, passed to the Llanover estate in 1757, and is now the Penllwyn Arms, listed by Cadw at grade II*.",
+         "Beth yw Penllwyn ym Mhontllan-fraith?",
+         "Maenordy o’r unfed ganrif ar bymtheg yw Penllwyn, a godwyd gan Thomas Morgan o Fachen, a ymladdodd gyda Harri Tudur ym Mosworth yn 1485, i’w fab ieuengaf Edmund. Bu’n gartref i Forganiaid Penllwyn Sarff, aeth i ystad Llanofer yn 1757, a’r Penllwyn Arms yw bellach, wedi’i restru gan Cadw yn radd II*."),
+        ("How is the poet Islwyn linked with Pontllanfraith?",
+         "Islwyn, William Thomas, was born in 1832 at Tŷ’r Agent near Ynysddu, down the Sirhowy from the town. He was taught poetry by Aneurin Fardd, the miller and eisteddfod man of Gelli-groes, and at a monthly meeting at Gelli-groes on 16 August 1854 he was given leave to begin preaching. Siloh chapel at Gelli-groes keeps a plaque to Aneurin Fardd.",
+         "Sut mae’r bardd Islwyn yn gysylltiedig â Phontllan-fraith?",
+         "Ganed Islwyn, William Thomas, yn 1832 yn Nhŷ’r Agent ger Ynys-ddu, i lawr Cwm Sirhywi o’r dref. Dysgwyd barddoniaeth iddo gan Aneurin Fardd, melinydd ac eisteddfodwr Gelli-groes, ac mewn cyfarfod misol yng Ngelli-groes ar 16 Awst 1854 cafodd ganiatâd i ddechrau pregethu. Mae capel Siloh yng Ngelli-groes yn cadw plac i Aneurin Fardd."),
+    ],
+}

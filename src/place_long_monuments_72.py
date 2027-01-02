@@ -266,6 +266,8 @@ LONG["standing-stones-of-st-clears-laugharne-and-llangynog"] = _page([
      "-> person-dylan-thomas.html | Dylan Thomas"),
     ("-> story-stones.html | The Standing Stones of Wales",
      "-> story-stones.html | Meini Hirion Cymru"),
+    ("-> place-stones-of-pentre-ynys-bancycapel-and-vaynor-henge.html | Standing Stones of Pentre Ynys, Bancycapel and the Vaynor Henge",
+     "-> place-stones-of-pentre-ynys-bancycapel-and-vaynor-henge.html | Meini Hirion Pentre Ynys a Banc-y-capel a Hengor Vaynor"),
 ])
 
 PLACES = [

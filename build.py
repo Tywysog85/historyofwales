@@ -8406,6 +8406,8 @@ def main():
     write(os.path.join(out, "whatsnew.json"), json.dumps(WN.NEWS, ensure_ascii=False))
     write_search(out, search_index())   # written again once the reading times are known (after RT.fix below)
     write(os.path.join(out, "robots.txt"), SEO.robots(BASE_URL))
+    os.makedirs(os.path.join(out, ".well-known"), exist_ok=True)   # where to report a security problem (src/seo.py, security_txt())
+    write(os.path.join(out, ".well-known", "security.txt"), SEO.security_txt(BASE_URL, AB.CORRECTIONS_EMAIL))
     import llms as LLMS   # /llms.txt and /llms-full.txt for AI tools (src/llms.py, Ifan 7 Dec 2026)
     for _n, _t in LLMS.make(pages, BASE_URL).items():   # and the same two in Cymraeg under /cy/
         write(os.path.join(out, _n), _t)
