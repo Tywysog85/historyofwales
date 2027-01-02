@@ -745,3 +745,8 @@ Line numbers are fixed: the archive does not change except for entries added at 
 
 - Castles b37–b39, saint churches and windows from Cadw and the NLW, checking the forum, English lengths to feet, priority-first claims, person pictures by phrase and hook, Coflein lists, Vale of Clwyd people 1282–1334, pictures too small, Cadw ids via DataMapWales, two writers in one worktree, Laws of Hywel and medicine sources, flow, information-board pictures: lines 4099–4115
 - SKILLS.md short forms of 31 Dec and the 30 Dec pictures line: lines 4119–4122
+
+**New skills as of 2 January 2027, evening (word for word)**
+
+- Keep-info and shared cite addresses, Live site check time limit, moving woven pages to a new batch, picking pages from visited-gaps, Wikidata fetch and the Acts date, pages from site-search words and the Welsh Land Commission, Anglesey records, committing before merging main, security.txt and DMARC, battles with no page, 1 Jan audit captions and # links: lines 4126–4136 (SKILLS.md had one line repeated 119 times by a night run's sed; removed)
+- SKILLS.md short forms of 1 Jan (build, pictures, sources): lines 4140–4142
