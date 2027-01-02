@@ -1,0 +1,15 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for Ystrad Mynach and Pontllanfraith (new ten-minute town pages, every-town phase 2, batch t0102a, 2 Jan 2027)."""
+
+BRIEF = {
+    "town-ystrad-mynach.html": dict(
+        en="Ystrad Mynach is a town of the Rhymney valley between Hengoed and Llanbradach, in the old parish of Gelligaer. Its name is ystrad, a flat valley floor, and mynach, a monk: the monk’s vale. The Thomas family of Llanbradach Fawr held the land; their mill appears on Bowen’s map of 1729, and they built Holy Trinity church in 1855–7. The Rhymney Railway opened in 1858, and the Hengoed Viaduct was drawn in 1857. Penallta Colliery, sunk between 1905 and 1909, held the European record for coal wound in a week in 1935 and closed on 1 November 1991. The boxer Lauren Price grew up here.",
+        cy="Tref yng Nghwm Rhymni rhwng Hengoed a Llanbradach yw Ystrad Mynach, yn hen blwyf Gelli-gaer. Ystyr ei henw yw ystrad, llawr gwastad cwm, a mynach: ystrad y mynach. Teulu Thomas Llanbradach Fawr oedd piau’r tir; mae eu melin ar fap Bowen yn 1729, a chodasant eglwys y Drindod Sanctaidd yn 1855–7. Agorodd Rheilffordd Rhymni yn 1858, a lluniwyd Traphont Hengoed yn 1857. Daliai Glofa Penallta, a suddwyd rhwng 1905 a 1909, record Ewrop am y glo a godwyd mewn wythnos yn 1935, a chaeodd ar 1 Tachwedd 1991. Yma y magwyd y focswraig Lauren Price.",
+        about=dict(jobTitle=None, events=[("Holy Trinity church built", "1855", "Ystrad Mynach"), ("Rhymney Railway opened", "1858", "Ystrad Mynach"), ("Penallta Colliery closed", "1991-11-01", "Ystrad Mynach")],
+                   alternateName=["Ystrad"], homeLocation=None)),
+    "town-pontllanfraith.html": dict(
+        en="Pontllanfraith, Pontllan-fraith in Cymraeg, is a town of the Sirhowy valley below Blackwood, in the old parish of Mynyddislwyn. T. Morgan read its name in 1887 as pont, bridge, with llan, church, and fraith. Penllwyn, the sixteenth-century manor of the Morgans, was built by Thomas Morgan of Machen, who fought at Bosworth in 1485. New Bethel chapel was built in 1765 and its daughter Siloh, at Gelli-groes, founded in 1811; there Aneurin Fardd held eisteddfodau and Islwyn was given leave to preach in 1854. At Gelli-groes Mill Artie Moore picked up the Titanic’s distress call in 1912.",
+        cy="Tref yng Nghwm Sirhywi islaw’r Coed-duon yw Pontllan-fraith, yn hen blwyf Mynyddislwyn. Darllenodd T. Morgan yr enw yn 1887 fel pont, gyda llan, eglwys, a fraith. Codwyd Penllwyn, maenordy’r Morganiaid o’r unfed ganrif ar bymtheg, gan Thomas Morgan o Fachen, a ymladdodd ym Mosworth yn 1485. Codwyd capel Bethel Newydd yn 1765 a sefydlwyd ei ferch Siloh, yng Ngelli-groes, yn 1811; yno cynhaliodd Aneurin Fardd eisteddfodau a chafodd Islwyn ganiatâd i bregethu yn 1854. Ym Melin Gelli-groes clywodd Artie Moore alwad argyfwng y Titanic yn 1912.",
+        about=dict(jobTitle=None, events=[("New Bethel chapel built", "1765", "Pontllanfraith"), ("Hall’s tramroad built", "1814", "Pontllanfraith"), ("Titanic’s distress call heard at Gelli-groes Mill", "1912", "Pontllanfraith")],
+                   alternateName=["Pontllan-fraith", "Pont-llanfraith"], homeLocation=None)),
+}

@@ -45,6 +45,7 @@ LONG["edward-lhuyd"] = dict(
         "## Remembered",
         "Lhuyd was made a Fellow of the Royal Society in 1708, but he died at Oxford on 30 June 1709, only forty-nine, and was buried in the Welsh aisle of St Michael’s church. Cymdeithas Edward Llwyd, the naturalists’ society of Wales, bears his name, and in 2006 the society set up a black marble tablet to his memory in the Welsh chapel of St Michael’s, where he lies.[[cite:pv-lhuyd-dwb,g61-ashmolean-lhwyd,g12-cel]]",
         "> Meini nadd y mynyddoedd, a gwaliau / Ac olion dinasoedd / A dail, dy fyfyrdod oedd / A hanesion hen oesoedd. | John Morgan, englyn in memory of Edward Lhuyd",
+    "-> story-nicholas-owen-antiquary-anglesey.html | Nicholas Owen of Llandyfrydog",
     ],
     cy=[
         "Roedd Edward Lhuyd, neu Llwyd, yn un o’r ysgolheigion mwyaf a gododd Cymru erioed: botanegydd, daearegydd, hynafiaethydd a thad astudiaeth gymharol ieithoedd Prydain, Iwerddon a Llydaw. Yn geidwad Amgueddfa Ashmole yn Rhydychen, teithiodd bob sir yng Nghymru yn casglu planhigion, ffosiliau, arysgrifau a hen lawysgrifau, a dangosodd i’r byd fod y Gymraeg, y Gernyweg a’r Llydaweg yn chwiorydd, ac yn gyfnitherod i’r Wyddeleg ac i Aeleg yr Alban.[[cite:pv-lhuyd-dwb,rv-lhuyd-dwb]]",
@@ -65,6 +66,7 @@ LONG["edward-lhuyd"] = dict(
         "## Ei goffáu",
         "Fe’i gwnaed yn Gymrawd o’r Gymdeithas Frenhinol yn 1708, ond bu farw yn Rhydychen ar 30 Mehefin 1709, yn ddim ond 49 oed, a’i gladdu yn eil y Cymry yn eglwys San Mihangel. Mae Cymdeithas Edward Llwyd, cymdeithas naturiaethwyr Cymru, yn dwyn ei enw, ac yn 2006 gosododd y gymdeithas lechen o farmor du er cof amdano yng nghapel y Cymry yn eglwys San Mihangel, lle mae’n gorwedd.[[cite:pv-lhuyd-dwb,g61-ashmolean-lhwyd,g12-cel]]",
         "> Meini nadd y mynyddoedd, a gwaliau / Ac olion dinasoedd / A dail, dy fyfyrdod oedd / A hanesion hen oesoedd. | John Morgan, englyn er cof am Edward Lhuyd",
+    "-> story-nicholas-owen-antiquary-anglesey.html | Nicholas Owen o Landyfrydog",
     ],
     refs=[JOHN_DAVIES, ENCYC, GLANMOR],
 )

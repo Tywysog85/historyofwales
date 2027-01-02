@@ -372,6 +372,7 @@ LONG["gwynedd-commote-courts"] = dict(
         "The prince’s court of Twrcelyn stood among all of this: an old farming land, with good soil and the sea close by. The "
         "renders of the commote, its corn and cattle, came here, and from here the prince’s officers ruled the north-east "
         "corner of the island.",
+        "-> story-penrhosllugwy-villagers.html | The Villagers of Penrhosllugwy Who Took On the King",
         "-> place-dinlligwy.html | Din Lligwy, the old stone village nearby",
         "-> place-lligwy-burial-chamber.html | The Lligwy burial chamber",
         "-> place-llan-faes.html | Llan-faes, the court of Tindaethwy",
@@ -569,6 +570,7 @@ LONG["gwynedd-commote-courts"] = dict(
         "Safai llys y tywysog yn Nhwrcelyn yng nghanol hyn i gyd: hen wlad amaeth, â phridd da a’r môr gerllaw. Deuai "
         "taliadau’r cwmwd, ei ŷd a’i wartheg, yma, ac oddi yma y rheolai swyddogion y tywysog gornel ogledd-ddwyreiniol yr "
         "ynys.",
+        "-> story-penrhosllugwy-villagers.html | Pentrefwyr Penrhosllugwy a Heriodd y Brenin",
         "-> place-dinlligwy.html | Din Lligwy, yr hen bentref carreg gerllaw",
         "-> place-lligwy-burial-chamber.html | Siambr gladdu Lligwy",
         "-> place-llan-faes.html | Llan-faes, llys Tindaethwy",

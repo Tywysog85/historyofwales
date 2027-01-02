@@ -509,6 +509,7 @@ LONG["town-port-talbot"] = dict(rich=True, en=[
     "It was a fitting picture of the town. The portreeve who hid the charter in a block of oak, the burgesses who shared their ninety-nine acres, the dockers, the furnacemen and the crowds who followed Dic Penderyn home: Port Talbot has always been a place where people stand together, and for three days in 2011 the whole town became the stage.",
     "-> story-morfa-colliery-explosion-1870.html | The Morfa Colliery explosions, Port Talbot",
     "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams and his Welsh roots",
+    "-> story-steel-strike-1980-wales.html | The steel strike of 1980",
 ], cy=[
     "Tyfodd Port Talbot o gwmpas Aberafan wrth aber yr Afan. Mae’n cymryd ei henw oddi wrth Gwmni Port Talbot 1836, yr agorodd ei ddoc yn 1837 gyda Christopher Rice Mansel Talbot o Fargam yn brif noddwr. Yma y magwyd Richard Burton, a ganed Anthony Hopkins ym Margam gerllaw.[[cite:g08-tna-ptco,g08-coflein-ptsteel,pm-rbur-dwb,g08-bbc-hopkins]]",
     "|| Cwmni Port Talbot | 1836[[cite:g08-tna-ptco]]",
@@ -560,6 +561,7 @@ LONG["town-port-talbot"] = dict(rich=True, en=[
     "Roedd yn ddarlun addas o’r dref. Y porthfaer a guddiodd y siarter mewn boncyff derw, y bwrdeisiaid a rannodd eu naw deg naw erw, y docwyr, y ffwrneiswyr a’r tyrfaoedd a ddilynodd Dic Penderyn adref: bu Port Talbot erioed yn lle mae pobl yn sefyll gyda’i gilydd, ac am dri diwrnod yn 2011 daeth y dref gyfan yn llwyfan.",
     "-> story-morfa-colliery-explosion-1870.html | Tanchwaoedd Glofa Morfa, Port Talbot",
     "-> story-kenneth-williams-welsh-roots.html | Kenneth Williams a’i wreiddiau Cymreig",
+    "-> story-steel-strike-1980-wales.html | Streic ddur 1980",
 ])
 
 LONG["town-pontardawe"] = dict(rich=True, en=[
@@ -1123,6 +1125,7 @@ LONG["town-cardiff"] = dict(rich=True, en=[
     "-> story-eleanor-vachell-botanist.html | Eleanor Vachell, the Cardiff botanist",
     "-> story-cardiff-last-trolleybus-1970.html | Cardiff’s last trolleybus, 1970",
     "-> story-joe-erskine-boxer.html | Joe Erskine, heavyweight champion from Tiger Bay",
+    "-> story-cardiff-blitz-1941.html | The Cardiff Blitz: the night of 2 January 1941",
 ], cy=[
     "Tyfodd Caerdydd, y gaer ar y Taf, o gaer Rufeinig a chastell Normanaidd yn un o borthladdoedd prysuraf y byd, ac ers 1955 hi yw prifddinas Cymru. Yma mae’r Senedd, yr Amgueddfa Genedlaethol a’r stadiwm cenedlaethol.[[cite:g08-coflein-cdfroman,g08-coflein-cdfcastle,g08-bbc-qadock,g08-hansard-capital,g08-senedd-siambr,g08-museum-1922,g08-bbc-stadiumpitch]]",
     "|| Dinas | 1905[[cite:g08-visitcardiff]]",
@@ -1148,6 +1151,7 @@ LONG["town-cardiff"] = dict(rich=True, en=[
     "-> story-eleanor-vachell-botanist.html | Eleanor Vachell, y botanegydd o Gaerdydd",
     "-> story-cardiff-last-trolleybus-1970.html | Bws troli olaf Caerdydd, 1970",
     "-> story-joe-erskine-boxer.html | Joe Erskine, pencampwr pwysau trwm o Tiger Bay",
+    "-> story-cardiff-blitz-1941.html | Blitz Caerdydd: noson 2 Ionawr 1941",
 ])
 
 LONG["town-llandaff"] = dict(rich=True, en=[
@@ -2237,6 +2241,7 @@ LONG["town-ebbw-vale"] = dict(rich=True, en=[
     "In 1992 Ebbw Vale held the last of the National Garden Festivals on the site of its old steelworks, where slag heaps had made way for flowers and trees, and in seven months more than two million people came to see it. Festival Park stands there now.[[cite:g09-bbc-gardenfest,g09-coflein-festival]]",
     "## The Works",
     "On the old steelworks site now stands Ysbyty Aneurin Bevan, the hospital named after the town’s own Member of Parliament who founded the health service.[[cite:g09-bbc-ebbwhospital]]",
+    "-> story-steel-strike-1980-wales.html | The steel strike of 1980",
 ], cy=[
     "Dechreuodd Glynebwy gynhyrchu haearn yn 1790, pan godwyd ei ffwrnais chwyth gyntaf. Erbyn canol y bedwaredd ganrif ar bymtheg roedd ei gwmni’n un o gynhyrchwyr haearn mwyaf de Cymru ac o bwys rhyngwladol.[[cite:g09-mw-ebbwvale]]",
     "|| Y ffwrnais chwyth gyntaf | 1790[[cite:g09-mw-ebbwvale]]",
@@ -2250,6 +2255,7 @@ LONG["town-ebbw-vale"] = dict(rich=True, en=[
     "Yn 1992 cynhaliodd Glynebwy yr olaf o’r Gwyliau Gerddi Cenedlaethol ar safle ei hen waith dur, lle’r oedd y tomennydd slag wedi ildio i flodau a choed, ac mewn saith mis daeth dros ddwy filiwn o bobl i’w gweld. Saif Parc yr Ŵyl yno heddiw.[[cite:g09-bbc-gardenfest,g09-coflein-festival]]",
     "## Y Gwaith",
     "Ar hen safle’r gwaith dur saif Ysbyty Aneurin Bevan bellach, a enwyd ar ôl Aelod Seneddol y dref ei hun a sefydlodd y gwasanaeth iechyd.[[cite:g09-bbc-ebbwhospital]]",
+    "-> story-steel-strike-1980-wales.html | Streic ddur 1980",
 ])
 
 LONG["town-brynmawr"] = dict(rich=True, en=[
@@ -2850,6 +2856,8 @@ LONG["town-newport"] = dict(rich=True, en=[
     "## People of Newport",
     "John Frost, leader of the Chartists of Gwent, was born in Newport, where his father kept the Royal Oak Inn. The poet W. H. Davies was born at Pillgwenlly in 1871 and wrote The Autobiography of a Super-Tramp.[[cite:pi-frost-dwb,pm-whd-dwb]]",
     "-> story-horace-lyne-newport.html | Horace Lyne of Newport, President for 41 years",
+    "-> story-linton-vc-hms-turbulent.html | Commander Linton VC and HMS Turbulent",
+    "-> story-johnny-morris-newport-animal-magic.html | Johnny Morris of Newport",
 ], cy=[
     "Mae Casnewydd, y castell newydd ar Wysg, yn ymddangos fel Novo Burgo, y fwrdeistref newydd, mewn siarter o 1132, a daeth ei chastell yn ganolfan i’r arglwyddiaeth a grëwyd o gantref Gwynllŵg. Rhoddodd Hugh, Iarll Stafford, ei siarter gyntaf i’r dref yn 1385, ac yn 2002 fe’i gwnaed yn ddinas.[[cite:g09-trett-newport,g09-bbc-stasaph]]",
     "|| Siarter gyntaf | 1385[[cite:g09-trett-newport]]",
@@ -2864,6 +2872,8 @@ LONG["town-newport"] = dict(rich=True, en=[
     "## Pobl Casnewydd",
     "Ganed John Frost, arweinydd Siartwyr Gwent, yng Nghasnewydd, lle cadwai ei dad dafarn y Royal Oak. Ganed y bardd W. H. Davies ym Mhillgwenlli yn 1871 ac ysgrifennodd The Autobiography of a Super-Tramp.[[cite:pi-frost-dwb,pm-whd-dwb]]",
     "-> story-horace-lyne-newport.html | Horace Lyne o Gasnewydd, Llywydd am 41 mlynedd",
+    "-> story-linton-vc-hms-turbulent.html | Y Comander Linton VC a HMS Turbulent",
+    "-> story-johnny-morris-newport-animal-magic.html | Johnny Morris o Gasnewydd",
 ])
 
 LONG["town-llanfaches"] = dict(rich=True, en=[

@@ -1,0 +1,25 @@
+"""FAQ for the Johnny Morris page (src/lr_johnny_morris.py)."""
+FAQ = {
+    "story-johnny-morris-newport-animal-magic.html": [
+        ("Was Johnny Morris of Animal Magic Welsh?",
+         "Yes. He was born in Newport, Monmouthshire, on 20 June 1916, and went to Eveswell Boys’ School and Hatherleigh School there. His parents had come from Gloucestershire. He wrote that he owed a lot to the fact that he was born in Wales.",
+         "Ai Cymro oedd Johnny Morris, Animal Magic?",
+         "Ie. Ganed ef yng Nghasnewydd, Sir Fynwy, ar 20 Mehefin 1916, ac aeth i Ysgol Bechgyn Eveswell ac Ysgol Hatherleigh yno. O Swydd Gaerloyw y daethai ei rieni. Ysgrifennodd fod arno ddyled fawr i’r ffaith mai yng Nghymru y ganed ef."),
+        ("Was Johnny Morris a real zoo keeper?",
+         "No. He was a storyteller who played the part of a keeper. The staff of Bristol Zoo let him in with their animals, and he put in all the voices afterwards, when the film had been made.",
+         "Ai ceidwad sw go iawn oedd Johnny Morris?",
+         "Nage. Storïwr oedd ef, yn chwarae rhan ceidwad. Gadawai staff Sw Bryste ef i mewn at eu hanifeiliaid, a rhoddai yntau’r lleisiau i gyd i mewn wedyn, ar ôl gwneud y ffilm."),
+        ("When was Animal Magic on television?",
+         "The first programme went out from Bristol on 13 April 1962, and the BBC brought it to an end in 1983. There were more than four hundred editions.",
+         "Pryd yr oedd Animal Magic ar y teledu?",
+         "Aeth y rhaglen gyntaf allan o Fryste ar 13 Ebrill 1962, a daeth y BBC â hi i ben yn 1983. Bu mwy na phedwar cant o rifynnau."),
+        ("Who discovered Johnny Morris?",
+         "Desmond Hawkins, who lived in the same village, Aldbourne in Wiltshire. He had heard him telling stories in the pubs there. When he became a BBC producer in Bristol he sent a telegram that said, ‘You are my secret weapon.’",
+         "Pwy ddarganfu Johnny Morris?",
+         "Desmond Hawkins, a oedd yn byw yn yr un pentref, Aldbourne yn Wiltshire. Roedd wedi’i glywed yn adrodd straeon yn y tafarnau yno. Pan ddaeth yn gynhyrchydd gyda’r BBC ym Mryste anfonodd delegram ato: ‘You are my secret weapon.’"),
+        ("Where is Johnny Morris buried?",
+         "In the garden of his home near Hungerford, beside his wife Eileen. He died on 6 May 1999, aged eighty-two, and his old keeper’s cap was buried with him.",
+         "Ble mae bedd Johnny Morris?",
+         "Yng ngardd ei gartref ger Hungerford, wrth ymyl ei wraig Eileen. Bu farw ar 6 Mai 1999, yn wyth deg dau oed, a chladdwyd ei hen gap ceidwad gydag ef."),
+    ],
+}
