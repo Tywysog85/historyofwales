@@ -24,6 +24,10 @@
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=(self), payment=(), usb=()
 
+# Where to report a security problem (made by src/seo.py, security_txt(); the standard asks for plain text in UTF-8).
+/.well-known/security.txt
+  Content-Type: text/plain; charset=utf-8
+
 # The home page in Markdown for AI agents (Cloudflare URL Rewrite Rule sends Accept: text/markdown requests for / here; SKILLS.md).
 /index.md
   Content-Type: text/markdown; charset=utf-8

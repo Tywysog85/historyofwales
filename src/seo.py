@@ -661,6 +661,19 @@ AI_BOTS = ("GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Searc
 CONTENT_SIGNAL = "search=yes, ai-input=yes, ai-train=yes"   # ai-train: Ifan chose yes, 8 Dec 2026
 
 
+def security_txt(base, email, today=None):
+    """/.well-known/security.txt (RFC 9116): where to report a security problem. The standard asks for an end date less
+    than a year away, so each build sets it to the 1st of the month eleven months on and it never runs out."""
+    import datetime
+    d = today or datetime.date.today()
+    m = d.month - 1 + 11
+    ends = datetime.date(d.year + m // 12, m % 12 + 1, 1)
+    return (f"# Found a security problem on this site? Please email the address below.\n"
+            f"# Wedi dod o hyd i broblem ddiogelwch ar y wefan hon? Anfonwch e-bost i'r cyfeiriad isod.\n"
+            f"Contact: mailto:{email}\nExpires: {ends.isoformat()}T00:00:00Z\nPreferred-Languages: en, cy\n"
+            f"Canonical: {base}.well-known/security.txt\n")
+
+
 def robots(base):
     ai = "".join(f"User-agent: {b}\n" for b in AI_BOTS)
     sig = "# Content Signals: search = may show in search results; ai-input = may be quoted in AI answers; ai-train = AI models may learn from it.\n"
