@@ -317,6 +317,8 @@ LONG["stones-of-llansteffan-and-llangain"] = _page([
      "-> town-carmarthen.html | Caerfyrddin"),
     ("-> story-great-stone-tombs-of-wales.html | The Great Stone Tombs of Wales",
      "-> story-great-stone-tombs-of-wales.html | Beddau Mawr Carreg Cymru"),
+    ("-> place-stones-of-pentre-ynys-bancycapel-and-vaynor-henge.html | Standing Stones of Pentre Ynys, Bancycapel and the Vaynor Henge",
+     "-> place-stones-of-pentre-ynys-bancycapel-and-vaynor-henge.html | Meini Hirion Pentre Ynys a Banc-y-capel a Hengor Vaynor"),
 ])
 
 
