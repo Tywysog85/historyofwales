@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-02", "The Villagers of Penrhosllugwy Who Took On the King", "Pentrefwyr Penrhosllugwy a Heriodd y Brenin",
+     "A new long read on the bondmen of an Anglesey village who were charged twice over by the king’s surveyors in 1294, refused to pay, petitioned a prince and a king, and won in 1325. Their words and many of their names survive.",
+     "Erthygl hir newydd am daeogion pentref ym Môn y cododd syrfewyr y brenin arnynt ddwywaith drosodd yn 1294. Gwrthodasant dalu, deisebu tywysog a brenin, ac ennill yn 1325. Mae eu geiriau a llawer o’u henwau ar gael o hyd.",
+     "story-penrhosllugwy-villagers.html"),
     ("2027-01-02", "New Page: Mike Phillips", "Tudalen Newydd: Mike Phillips", "Mike Phillips, the scrum-half from Carmarthenshire who scored the only try of the 2011 World Cup semi-final and won 94 caps, two Grand Slams and a Lions series.", "Mike Phillips, y mewnwr o Sir Gaerfyrddin a sgoriodd unig gais rownd gynderfynol Cwpan y Byd 2011 ac a enillodd 94 cap, dwy Gamp Lawn a chyfres gyda’r Llewod.", "person-mike-phillips-rugby.html"),
     ("2027-01-02", "New Page: Trevor Foster", "Tudalen Newydd: Trevor Foster", "The Newport forward who won the Challenge Cup twice with Bradford Northern, captained Wales, won the Ashes in 1948 and led the rebirth of the Bradford club in 1964.", "Y blaenwr o Gasnewydd a enillodd y Cwpan Her ddwywaith gyda Bradford Northern, a fu’n gapten ar Gymru, a enillodd y Lludw yn 1948 ac a arweiniodd aileni clwb Bradford yn 1964.", "person-trevor-foster.html"),
     ("2027-01-02", "Ystrad Mynach, the Monk’s Vale of the Rhymney", "Ystrad Mynach, Ystrad y Mynach yng Nghwm Rhymni",

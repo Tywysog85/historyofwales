@@ -1237,6 +1237,7 @@ cy/erthyglau/pentref-coll-cosmeston	7169	26	0	0	0	440	6	1	68	46
 cy/erthyglau/peter-roberts-a-chronicl-y-brenhinoedd	5083	27	0	0	0	210	6	1	40	16
 cy/erthyglau/pla-hwlffordd	6567	29	0	0	0	247	8	1	60	12
 cy/erthyglau/plastai	4924	22	0	0	0	289	11	1	53	25
+cy/erthyglau/pobl-penrhosllugwy	5484	21	0	0	0	226	6	1	30	25
 cy/erthyglau/pont-sir-y-fflint	5291	20	0	0	0	496	7	1	60	63
 cy/erthyglau/priordy-aberhonddu-a-mynachlogydd-brycheiniog	6934	25	0	0	0	265	8	1	34	28
 cy/erthyglau/priordy-monkton-penfro	7886	25	0	0	0	362	9	1	64	33
@@ -1655,7 +1656,7 @@ cy/lleoedd/dinaspowys-fort	7248	35	0	0	7	340	10	1	64	28
 cy/lleoedd/dindryfan	6914	33	0	0	5	384	9	1	53	44
 cy/lleoedd/dinefwr	13785	50	1	0	10	623	27	1	52	92
 cy/lleoedd/dinerth-castle	7236	30	0	0	10	462	14	1	80	42
-cy/lleoedd/dinlligwy	5855	36	0	0	5	292	10	1	42	30
+cy/lleoedd/dinlligwy	5938	37	0	0	5	292	11	1	42	30
 cy/lleoedd/dinorben	5169	34	0	0	5	233	9	1	53	13
 cy/lleoedd/dinorwig	8568	41	0	0	6	469	26	1	45	65
 cy/lleoedd/dixton-motte	6324	30	0	0	10	352	12	1	60	33
@@ -1729,7 +1730,7 @@ cy/lleoedd/gwern-y-cleppa-long-barrow	6846	29	0	0	6	264	10	1	44	24
 cy/lleoedd/gwernvale-garn-coch-and-bailey-bach	6909	37	0	0	6	340	12	1	40	44
 cy/lleoedd/gwrych-castle	5301	27	0	0	6	279	9	1	46	27
 cy/lleoedd/gwydir-castle	6946	31	0	0	4	391	10	1	64	39
-cy/lleoedd/gwynedd-commote-courts	7619	32	0	0	10	357	9	1	45	39
+cy/lleoedd/gwynedd-commote-courts	7706	34	0	0	10	357	10	1	45	39
 cy/lleoedd/hafod	6602	32	0	0	6	387	15	1	50	47
 cy/lleoedd/halkyn-castle	6338	29	0	0	6	310	13	1	55	28
 cy/lleoedd/hanmer-churchyard-cross	8402	30	0	0	10	343	12	1	30	54
@@ -3312,7 +3313,7 @@ cy/pobl/llygadrudd-emys	7375	37	0	0	8	240	74	1	27	31
 cy/pobl/llyr-merini	3578	17	3	0	1	204	7	1	17	31
 cy/pobl/llywarch-hen	5661	35	0	0	4	158	62	1	17	21
 cy/pobl/llywel	3618	18	1	0	1	163	15	1	19	20
-cy/pobl/llywelyn-ap-gruffudd	17273	71	3	0	8	640	153	1	70	81
+cy/pobl/llywelyn-ap-gruffudd	17359	72	3	0	8	640	154	1	70	81
 cy/pobl/llywelyn-ap-gruffudd-fychan	10262	31	0	0	5	523	21	1	62	66
 cy/pobl/llywelyn-ap-seisyll	6995	34	0	0	3	242	57	1	30	28
 cy/pobl/llywelyn-bren	9551	40	1	0	6	468	32	1	59	58
@@ -3334,7 +3335,7 @@ cy/pobl/macsen-wledig	6866	55	0	0	8	194	92	1	16	28
 cy/pobl/madog	6837	37	0	0	17	242	36	1	27	32
 cy/pobl/madog-ab-gildas	3865	16	1	0	1	146	11	1	19	18
 cy/pobl/madog-ap-gruffudd-maelor	8184	34	3	0	6	385	56	1	39	56
-cy/pobl/madog-ap-llywelyn	9061	44	0	0	7	425	70	1	63	46
+cy/pobl/madog-ap-llywelyn	9152	45	0	0	7	425	71	1	63	46
 cy/pobl/madog-ap-maredudd	9176	45	0	0	5	245	125	1	24	33
 cy/pobl/madog-ap-uthr	5314	28	0	0	13	164	84	1	15	23
 cy/pobl/madog-benfras	4144	19	1	0	6	229	16	1	33	26
@@ -6235,6 +6236,7 @@ en/long-reads/penderyn-rectors	7562	30	0	0	0	208	7	1	29	23
 en/long-reads/peniarth-28-and-the-four-ancient-books	8629	29	0	0	0	385	6	1	53	41
 en/long-reads/penillion-and-cerdd-dant	7609	26	0	0	0	320	9	1	47	35
 en/long-reads/pennal-letter	6625	30	0	0	0	335	9	1	45	37
+en/long-reads/penrhosllugwy-villagers	6055	21	0	0	0	226	6	1	30	25
 en/long-reads/penrhyn-dispute	10168	33	4	0	0	602	13	1	73	75
 en/long-reads/penrhys	7359	26	0	0	0	288	9	1	68	14
 en/long-reads/pentre-colliery-explosion-1871	5007	24	0	0	0	340	9	1	75	21
@@ -7056,7 +7058,7 @@ en/people/llygadrudd-emys	8140	37	0	0	8	240	74	1	27	31
 en/people/llyr-merini	3881	17	3	0	1	204	7	1	17	31
 en/people/llywarch-hen	6214	35	0	0	4	158	62	1	17	21
 en/people/llywel	3805	18	1	0	1	163	15	1	19	20
-en/people/llywelyn-ap-gruffudd	18733	71	3	0	8	640	153	1	70	81
+en/people/llywelyn-ap-gruffudd	18831	72	3	0	8	640	154	1	70	81
 en/people/llywelyn-ap-gruffudd-fychan	10734	31	0	0	5	523	21	1	62	66
 en/people/llywelyn-ap-seisyll	7834	34	0	0	3	242	57	1	30	28
 en/people/llywelyn-bren	10159	40	1	0	6	468	32	1	59	58
@@ -7078,7 +7080,7 @@ en/people/macsen-wledig	7253	55	0	0	8	194	92	1	16	28
 en/people/madog	7042	37	0	0	17	242	36	1	27	32
 en/people/madog-ab-gildas	4109	16	1	0	1	146	11	1	19	18
 en/people/madog-ap-gruffudd-maelor	8876	34	3	0	6	385	56	1	39	56
-en/people/madog-ap-llywelyn	9821	44	0	0	7	425	70	1	63	46
+en/people/madog-ap-llywelyn	9926	45	0	0	7	425	71	1	63	46
 en/people/madog-ap-maredudd	9962	45	0	0	5	245	125	1	24	33
 en/people/madog-ap-uthr	5749	28	0	0	13	164	84	1	15	23
 en/people/madog-benfras	4467	19	1	0	6	229	16	1	33	26
@@ -7701,7 +7703,7 @@ en/places/dinaspowys-fort	7499	35	0	0	7	340	10	1	64	28
 en/places/dindryfan	7423	33	0	0	5	384	9	1	53	44
 en/places/dinefwr	14531	50	1	0	10	623	27	1	52	92
 en/places/dinerth-castle	7781	30	0	0	10	462	14	1	80	42
-en/places/dinlligwy	6087	36	0	0	5	292	10	1	42	30
+en/places/dinlligwy	6203	37	0	0	5	292	11	1	42	30
 en/places/dinorben	5447	34	0	0	5	233	9	1	53	13
 en/places/dinorwig	8911	41	0	0	6	469	26	1	45	65
 en/places/dixton-motte	6571	30	0	0	10	352	12	1	60	33
@@ -7775,7 +7777,7 @@ en/places/gwern-y-cleppa-long-barrow	6981	29	0	0	6	264	10	1	44	24
 en/places/gwernvale-garn-coch-and-bailey-bach	6827	37	0	0	6	340	12	1	40	44
 en/places/gwrych-castle	5458	27	0	0	6	279	9	1	46	27
 en/places/gwydir-castle	7637	31	0	0	4	391	10	1	64	39
-en/places/gwynedd-commote-courts	8192	32	0	0	10	357	9	1	45	39
+en/places/gwynedd-commote-courts	8288	34	0	0	10	357	10	1	45	39
 en/places/hafod	6779	32	0	0	6	387	15	1	50	47
 en/places/halkyn-castle	6596	29	0	0	6	310	13	1	55	28
 en/places/hanmer-churchyard-cross	8603	30	0	0	10	343	12	1	30	54
