@@ -252,6 +252,10 @@ LONG["standing-stones-of-myddfai-dyffryn-cennen-and-caeo"] = _page([
      "-> person-cynwyl.html | Sant Cynwyl"),
     ("-> story-stones.html | The Standing Stones of Wales",
      "-> story-stones.html | Meini hirion Cymru"),
+    ("-> place-stones-of-abermarlais-cilgwyn-and-garn-fawr.html | Standing Stones of Abermarlais, Cilgwyn and Garn Fawr",
+     "-> place-stones-of-abermarlais-cilgwyn-and-garn-fawr.html | Meini Hirion Abermarlais, Cilgwyn a Garn Fawr"),
+    ("-> place-stones-of-pen-y-coed-banc-wernwgan-and-st-dyfans-well.html | Standing Stones of Pen-y-Coed, Banc Wernwgan and St Dyfan’s Well",
+     "-> place-stones-of-pen-y-coed-banc-wernwgan-and-st-dyfans-well.html | Meini Hirion Pen-y-coed, Banc Wernwgan a Ffynnon Sant Dyfan"),
 ])
 
 PLACES = [

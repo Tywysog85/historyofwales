@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-02", "Maen Cilan, St Paul’s Marble and the Stones of the Black Mountain", "Maen Cilan, Carreg Sant Pawl a Meini’r Mynydd Du",
+     "More Monuments of Wales from Coflein’s list, all in Carmarthenshire: Maen Cilan at the gate of Abermarlais, St Paul’s Marble at Cilgwyn, Garreg Garn Fawr and the quartz boulder of Pencerrigdiddos; the leaning stone of Pen-y-Coed, the fallen stone of Banc Wernwgan, the Ynys Wen stone in Llanddeusant and St Dyfan’s Well at Llandyfan, on the western edge of the Black Mountain; and the Pentre Ynys and Bancycapel stones around Carmarthen, with the Neolithic henge at Vaynor Farm near Llanddowror.",
+     "Rhagor o Henebion Cymru o restr Coflein, i gyd yn Sir Gaerfyrddin: Maen Cilan wrth borth Abermarlais, Carreg Sant Pawl yng Nghilgwyn, Garreg Garn Fawr a maen cwarts Pencerrigdiddos; maen gogwyddol Pen-y-coed, maen syrthiedig Banc Wernwgan, maen Ynys Wen yn Llanddeusant a Ffynnon Llandyfan, ar ymyl orllewinol y Mynydd Du; a meini Pentre Ynys a Banc-y-capel o gwmpas Caerfyrddin, gyda’r hengor Neolithig ar Fferm Vaynor ger Llanddowror.",
+     "place-stones-of-abermarlais-cilgwyn-and-garn-fawr.html"),
     ("2027-01-02", 'Mwnt: the Sailors’ Chapel', 'Mwnt: Capel y Morwyr',
      'Mwnt: the Sailors’ Chapel – the thirteenth-century church of the Holy Cross above the cove at Mwnt, where the bodies of saints rested on the way to Bardsey and the parish kept Sul Coch, the Red Sunday of the Flemings’ defeat on the beach.',
      'Mwnt: Capel y Morwyr – Eglwys y Grog o’r drydedd ganrif ar ddeg uwchben y gilfach ym Mwnt, lle gorffwysai cyrff saint ar y ffordd i Enlli ac y cadwai’r plwyf Sul Coch, dydd trechu’r Fflemingiaid ar y traeth.',
