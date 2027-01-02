@@ -219,7 +219,7 @@ STORY = dict(id="grindell-matthews-tor-clawdd", era="modern", art="book", mins=1
 
 WIRE = {"grindell-matthews-tor-clawdd": dict(cy_slug="grindell-matthews-tor-clawdd",
     picture="c:“Dr Death Ray”‘s bungalow laboratory at Tor Clawdd - geograph.org.uk - 6045917.jpg",
-    related=[], subjects=["modern"], dwb=[],
+    related=["crwys"], subjects=["modern"], dwb=[],
     refs=[
       (_O, "The Times", "Mr H. Grindell-Matthews: Electrical Research", "obituary, 12 September 1941, printed on the Winterbourne village site",
        "The Cardiff aeroplane and the Press message from Newport.", "Awyren Caerdydd a’r neges i’r wasg o Gasnewydd.", _TIM),

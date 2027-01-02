@@ -1,0 +1,25 @@
+"""FAQ for the 4 January own page (src/lr_crwys.py)."""
+FAQ = {
+    "story-crwys.html": [
+        ("Who was Crwys?",
+         "Crwys was the bardic name of William Williams (1875–1968), poet, preacher and archdruid, born at Craig-cefn-parc near Clydach, the son of a shoemaker. He won the crown of the National Eisteddfod three times and was Archdruid of the Gorsedd from 1938 to 1947.",
+         "Pwy oedd Crwys?",
+         "Crwys oedd enw barddol William Williams (1875–1968), bardd, pregethwr ac archdderwydd, a aned yng Nghraig-cefn-parc ger Clydach, yn fab i grydd. Enillodd goron yr Eisteddfod Genedlaethol deirgwaith a bu’n Archdderwydd yr Orsedd o 1938 hyd 1947."),
+        ("When and where was he born?",
+         "He was born on 4 January 1875 at 9 Fagwr Road, Craig-cefn-parc, near Clydach in the Swansea valley. His father was a shoemaker, and for some years the son learned the craft before he decided to become a minister.",
+         "Pryd a ble y ganed ef?",
+         "Fe’i ganed ar 4 Ionawr 1875 yn 9 Heol y Fagwr, Craig-cefn-parc, ger Clydach yng Nghwm Tawe. Crydd oedd ei dad, ac am rai blynyddoedd dysgodd y mab y grefft cyn penderfynu mynd yn weinidog."),
+        ("Which crowns did Crwys win?",
+         "He won the National Eisteddfod crown at Colwyn Bay in 1910 for ‘Ednyfed Fychan’, at Carmarthen in 1911 for ‘Gwerin Cymru’, his best-known work, and at Corwen in 1919 for ‘Morgan Llwyd o Wynedd’.",
+         "Pa goronau a enillodd Crwys?",
+         "Enillodd goron yr Eisteddfod Genedlaethol ym Mae Colwyn yn 1910 am ‘Ednyfed Fychan’, yng Nghaerfyrddin yn 1911 am ‘Gwerin Cymru’, ei waith enwocaf, ac yng Nghorwen yn 1919 am ‘Morgan Llwyd o Wynedd’."),
+        ("What is ‘Melin Trefin’?",
+         "‘Melin Trefin’ is one of Crwys’s best-known lyrics, on the old mill at Trefin in north Pembrokeshire. The ruin of the small stone corn mill still stands by the sea at Aberfelin and is a scheduled monument, with a pair of millstones still stacked inside.",
+         "Beth yw ‘Melin Trefin’?",
+         "‘Melin Trefin’ yw un o delynegion enwocaf Crwys, am yr hen felin yn Nhre-fin yng ngogledd Sir Benfro. Mae adfail y felin ŷd fach o gerrig yn dal i sefyll ger y môr yn Aberfelin ac mae’n heneb gofrestredig, gyda phâr o feini melin yn dal wedi’u pentyrru y tu mewn."),
+        ("When was he Archdruid?",
+         "He was elected Archdruid in 1938 and held the office until 1947, through the years of the Second World War, when the Eisteddfod met by radio from Mountain Ash in 1940 and at Old Colwyn in 1941. His last year ended with the National Eisteddfod at Colwyn Bay in August 1947, where he had won his first crown in 1910.",
+         "Pryd y bu’n Archdderwydd?",
+         "Fe’i hetholwyd yn Archdderwydd yn 1938 a daliodd y swydd hyd 1947, drwy flynyddoedd yr Ail Ryfel Byd, pan gyfarfu’r Eisteddfod ar y radio o Aberpennar yn 1940 ac yn Hen Golwyn yn 1941. Daeth ei flwyddyn olaf i ben gydag Eisteddfod Genedlaethol Bae Colwyn ym mis Awst 1947, lle’r enillodd ei goron gyntaf yn 1910."),
+    ],
+}

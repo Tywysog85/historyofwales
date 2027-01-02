@@ -312,7 +312,7 @@ TOWNS = {
  "Swansea": [
   T("Swansea", "Abertawe", "Welsh: mouth of the river Tawe; English from Norse, Sveinn’s island", "aber afon Tawe; daw Swansea o’r Llychlyneg, ynys Sveinn",
     "Copperopolis, which smelted most of the world’s copper in the 1800s. Birthplace of Dylan Thomas, who called it an ugly, lovely town.",
-    "Copperopolis, a doddai’r rhan fwyaf o gopr y byd yn yr 1800au. Man geni Dylan Thomas, a’i galwodd yn dref hyll, hyfryd.", ["person-dylan-thomas.html", "story-copper-kingdom.html", "story-copperopolis.html", "place-waterfront-museum.html", "a-z.html#az-copperopolis"]),
+    "Copperopolis, a doddai’r rhan fwyaf o gopr y byd yn yr 1800au. Man geni Dylan Thomas, a’i galwodd yn dref hyll, hyfryd.", ["person-dylan-thomas.html", "story-crwys.html", "story-copper-kingdom.html", "story-copperopolis.html", "place-waterfront-museum.html", "a-z.html#az-copperopolis"]),
   T("Mumbles", "Mwmbwls", "probably from French mamelles, breasts, for the two islets", "o’r Ffrangeg mamelles yn ôl pob tebyg, am y ddwy ynys fach",
     "The world’s first fare-paying passenger railway ran from Swansea to Mumbles from 1807.",
     "Rhedodd rheilffordd deithwyr gyntaf y byd i godi tâl am docyn o Abertawe i’r Mwmbwls o 1807.", ["firsts.html"]),

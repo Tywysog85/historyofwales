@@ -720,7 +720,7 @@ cy/digwyddiadau/the-methodists-break-away	7293	28	0	0	4	336	12	1	45	38
 cy/digwyddiadau/the-microphone	4039	30	0	0	2	212	15	1	29	24
 cy/digwyddiadau/the-millennium-stadium	5795	27	0	0	2	340	11	1	63	27
 cy/digwyddiadau/the-mills-of-the-west	3439	29	0	0	5	176	11	1	25	19
-cy/digwyddiadau/the-miners-buy-tower	3443	27	0	0	2	207	11	1	24	26
+cy/digwyddiadau/the-miners-buy-tower	6564	39	0	0	2	330	11	1	43	38
 cy/digwyddiadau/the-miners-strike	5842	37	0	0	4	261	12	1	43	24
 cy/digwyddiadau/the-mines-royal-act-frees-the-mines-of-wales	6742	28	0	0	3	350	12	1	43	44
 cy/digwyddiadau/the-mirror-of-the-first-ages	5297	34	0	0	4	229	12	1	44	18
@@ -967,6 +967,7 @@ cy/erthyglau/croes-naid	5135	26	0	0	0	238	5	1	37	24
 cy/erthyglau/croniclydd-cwm-hir	5773	24	0	0	0	135	8	1	21	12
 cy/erthyglau/crucywel-yn-y-cyfrifiad-1851-1901	6586	25	0	0	0	159	7	1	22	17
 cy/erthyglau/crug-merddyn-gwyn	6147	28	0	0	0	282	8	1	64	15
+cy/erthyglau/crwys	5151	29	0	0	0	226	8	1	31	27
 cy/erthyglau/curo-ffiniau-tretwr-a-chrucywel	6286	24	0	0	0	185	6	1	35	15
 cy/erthyglau/cwmorthin-pentref-coll-y-chwarel	7990	27	0	0	0	518	6	1	81	53
 cy/erthyglau/cwrt-bryn-y-beirdd	6815	26	0	0	0	300	10	1	68	16
@@ -3251,7 +3252,7 @@ cy/pobl/john-price	8753	50	0	0	5	340	27	1	48	35
 cy/pobl/john-rhys	3346	31	0	0	1	70	25	1	16	4
 cy/pobl/john-thomas-pencerdd-gwalia	5655	23	0	0	3	268	16	1	48	21
 cy/pobl/john-trefor	5550	22	0	0	4	279	14	1	46	27
-cy/pobl/john-viriamu-jones	4953	22	0	0	3	312	16	1	63	21
+cy/pobl/john-viriamu-jones	8148	34	0	0	3	446	16	1	89	32
 cy/pobl/john-williams-ab-ithel	6410	35	2	0	3	332	19	1	60	29
 cy/pobl/john-williams-archbishop	6848	30	0	0	4	364	22	1	43	49
 cy/pobl/john-wynn-gwydir	6085	33	5	0	4	258	20	1	53	19
@@ -4322,7 +4323,7 @@ cy/trefi/harlech	7594	44	0	0	4	287	23	1	38	31
 cy/trefi/haverfordwest	7218	30	0	0	4	287	16	1	48	27
 cy/trefi/hawarden	6369	28	0	0	4	271	17	1	43	28
 cy/trefi/hay-on-wye	5492	36	0	0	4	187	13	1	35	15
-cy/trefi/hirwaun	7208	42	0	0	4	353	18	1	48	39
+cy/trefi/hirwaun	7287	42	0	0	4	362	18	1	48	41
 cy/trefi/holt	5983	35	0	0	4	251	13	1	43	22
 cy/trefi/holyhead	6983	32	0	0	4	360	20	1	50	38
 cy/trefi/holywell	6063	30	0	0	4	343	18	1	47	40
@@ -5225,7 +5226,7 @@ en/events/the-methodists-break-away	7865	28	0	0	4	336	12	1	45	38
 en/events/the-microphone	4253	30	0	0	2	212	15	1	29	24
 en/events/the-millennium-stadium	5797	27	0	0	2	340	11	1	63	27
 en/events/the-mills-of-the-west	3598	29	0	0	5	176	11	1	25	19
-en/events/the-miners-buy-tower	3465	27	0	0	2	207	11	1	24	26
+en/events/the-miners-buy-tower	6867	39	0	0	2	330	11	1	43	38
 en/events/the-miners-strike	5783	37	0	0	4	261	12	1	43	24
 en/events/the-mines-royal-act-frees-the-mines-of-wales	7164	28	0	0	3	350	12	1	43	44
 en/events/the-mirror-of-the-first-ages	5616	34	0	0	4	229	12	1	44	18
@@ -5972,6 +5973,7 @@ en/long-reads/crickhowell-cricket-club	7997	29	0	0	0	200	6	1	30	20
 en/long-reads/croes-naid	5615	26	0	0	0	238	5	1	37	24
 en/long-reads/cromwell-welsh-roots	6178	26	0	0	0	203	12	1	37	17
 en/long-reads/crwth-and-pibgorn	7275	25	0	0	0	269	11	1	47	25
+en/long-reads/crwys	5502	29	0	0	0	226	8	1	31	27
 en/long-reads/crymych-fort	7039	27	0	0	0	328	14	1	35	44
 en/long-reads/cwmbrwyn-roman-farmstead	6770	26	0	0	0	225	9	1	55	10
 en/long-reads/cwmorthin-lost-quarry-village	8088	27	0	0	0	518	6	1	81	53
@@ -6989,7 +6991,7 @@ en/people/john-price	9505	50	0	0	5	340	27	1	48	35
 en/people/john-rhys	3644	31	0	0	1	70	25	1	16	4
 en/people/john-thomas-pencerdd-gwalia	6459	23	0	0	3	268	16	1	48	21
 en/people/john-trefor	5947	22	0	0	4	279	14	1	46	27
-en/people/john-viriamu-jones	5245	22	0	0	3	312	16	1	63	21
+en/people/john-viriamu-jones	9211	34	0	0	3	446	16	1	89	32
 en/people/john-williams-ab-ithel	7090	35	2	0	3	332	19	1	60	29
 en/people/john-williams-archbishop	7493	30	0	0	4	364	22	1	43	49
 en/people/john-wynn-gwydir	6736	33	5	0	4	258	20	1	53	19
@@ -8805,7 +8807,7 @@ en/towns/harlech	7916	44	0	0	4	287	23	1	38	31
 en/towns/haverfordwest	7527	30	0	0	4	287	16	1	48	27
 en/towns/hawarden	6891	28	0	0	4	271	17	1	43	28
 en/towns/hay-on-wye	5649	36	0	0	4	187	13	1	35	15
-en/towns/hirwaun	7415	42	0	0	4	353	18	1	48	39
+en/towns/hirwaun	7499	42	0	0	4	362	18	1	48	41
 en/towns/holt	6144	35	0	0	4	251	13	1	43	22
 en/towns/holyhead	7614	32	0	0	4	360	20	1	50	38
 en/towns/holywell	6501	30	0	0	4	343	18	1	47	40
