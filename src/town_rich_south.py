@@ -2089,6 +2089,7 @@ LONG["town-bargoed"] = dict(rich=True, en=[
     "The composer Alun Hoddinott was born in Bargoed, and Morgan Phillips, who was brought up here and left school at twelve to work at a colliery, rose to be general secretary of the Labour Party.[[cite:pm-ahod-dwb,g09-dwb-phillips]]",
     "-> story-glyndwr-michael-man-who-never-was.html | Glyndwr Michael, The Man Who Never Was",
     "-> story-doris-hare-bargoed.html | Doris Hare of Bargoed",
+    "-> story-gilfach-colliery-bargoed.html | The Gilfach Pit and Gilfach Level",
 ], cy=[
     "Mae Bargod yn cymryd ei enw o afon Bargod, enw a olygai ffin neu gyffin i ddechrau; yn llawn Pont-aber-Bargod ydyw, y bont lle mae’r Bargod yn llifo i afon Rhymni. Dechreuwyd suddo am lo yma yn 1897, ac erbyn 1910 y lofa oedd y fwyaf yng nghwm Rhymni.[[cite:g09-morgan-placenames,g09-coflein-bargoed]]",
     "|| Cwblhau siafftiau’r lofa | 1903[[cite:g09-coflein-bargoed]]",
@@ -2104,6 +2105,7 @@ LONG["town-bargoed"] = dict(rich=True, en=[
     "Ganed y cyfansoddwr Alun Hoddinott ym Margod, a chododd Morgan Phillips, a fagwyd yma ac a adawodd yr ysgol yn ddeuddeg oed i weithio mewn glofa, i fod yn ysgrifennydd cyffredinol y Blaid Lafur.[[cite:pm-ahod-dwb,g09-dwb-phillips]]",
     "-> story-glyndwr-michael-man-who-never-was.html | Glyndwr Michael, Y Dyn Na Fu Erioed",
     "-> story-doris-hare-bargoed.html | Doris Hare o Fargod",
+    "-> story-gilfach-colliery-bargoed.html | Pwll a Lefel y Gilfach",
 ])
 
 LONG["town-blackwood"] = dict(rich=True, en=[

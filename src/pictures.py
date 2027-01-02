@@ -2090,6 +2090,12 @@ PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
 import defenders as _DFP  # noqa: E402  the more defenders of the old records (src/defenders.py WIRE)
 PAGE.update({"story-%s.html" % _k: _w["picture"] for _k, _w in _DFP.WIRE.items()})
+EXTRA.update({  # night run v34 (2 Jan 2027): top pictures of two new long reads
+    "Portrait of Thomas Edward Ellis (4674372).jpg": ("Forshaw & Coles, Oxford; National Library of Wales", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+        "Tom Ellis, member for Merioneth, who won the Welsh Land Commission in 1893", "Tom Ellis, aelod dros Feirionnydd, a enillodd Gomisiwn Tir Cymru yn 1893"),
+    "Rusty old colliery dram in Seven Sisters - geograph.org.uk - 6431740.jpg": ("Jaggery", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "An old colliery dram kept at Seven Sisters, like the drams the children of the Gilfach Level drew in 1842", "Hen dram glofa a gedwir yn Nyffryn Cellwen, fel y dramiau a dynnai plant Lefel y Gilfach yn 1842"),
+})
 import kings_before_rome as _KBRP  # noqa: E402  the kings of the Britons before Rome (src/kings_before_rome.py WIRE)
 PAGE.update({"story-%s.html" % _k: _w["picture"] for _k, _w in _KBRP.WIRE.items()})
 

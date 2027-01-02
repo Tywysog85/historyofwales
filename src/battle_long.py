@@ -81,6 +81,8 @@ import woven_v32a as _wv32a  # noqa: E402  Owain Lawgoch on Guernsey pictures in
 LONG["guernsey"]["figs"] = dict(LONG["guernsey"].get("figs") or {}, **_wv32a.FIGS)
 import woven_v33b as _wv33b  # noqa: E402  Gheluvelt pictures in the text (night run v33)
 LONG["gheluvelt1914"]["figs"] = dict(LONG["gheluvelt1914"].get("figs") or {}, **_wv33b.FIGS)
+import woven_v34b as _wv34b  # noqa: E402  Reichswald: Tasker Watkins statue in the text (night run v34)
+LONG["reichswald1945"]["figs"] = dict(LONG["reichswald1945"].get("figs") or {}, **_wv34b.FIGS)
 # The page-top picture: the first fig would otherwise be Conwy (a text picture), so name Gheluvelt's own (1 Jan 2027)
 LONG["gheluvelt1914"]["figs"]["gheluvelt-top"] = ("German Machine guns and minenwerfers captured at Gheluvelt in front of a German , Bestanddeelnr 158-1090.jpg",
     "Nationaal Archief", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",

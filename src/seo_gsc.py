@@ -6582,6 +6582,26 @@ DC01D = {"person-rowan-williams.html": "Rowan Williams, bachgen Cymraeg o Aberta
 assert all(len(v) <= 65 for v in list(T01D.values()) + list(TC01D.values()))
 T.update(T01D); TC.update(TC01D); D.update(D01D); DC.update(DC01D)
 
+# Night run v34, 2 Jan 2027: sharp titles for searched and visited pages grown to ten minutes
+T34A = {"person-ivor-novello.html": "Ivor Novello: Cardiff Songwriter, Film Star, King of Drury Lane",
+        "person-neil-kinnock.html": "Neil Kinnock: Tredegar, Bedwellty and the Leadership of Labour",
+        "person-merfyn-frych.html": "Merfyn Frych: King of Gwynedd from the Isle of Man, AD 825–844",
+        "event-offerings-at-llyn-cerrig-bach.html": "Llyn Cerrig Bach: Iron Age Hoard Found at RAF Valley, Anglesey"}
+TC34A = {"person-ivor-novello.html": "Ivor Novello: cyfansoddwr o Gaerdydd, seren ffilm, Drury Lane",
+         "person-neil-kinnock.html": "Neil Kinnock: Tredegar, Bedwellte ac arwain y Blaid Lafur",
+         "person-merfyn-frych.html": "Merfyn Frych: brenin Gwynedd o Ynys Manaw, 825–844 OC",
+         "event-offerings-at-llyn-cerrig-bach.html": "Llyn Cerrig Bach: celc Oes yr Haearn ym maes awyr y Fali, Môn"}
+D34A = {"person-ivor-novello.html": "Ivor Novello of Cardiff (1893–1951): Keep the Home Fires Burning, Hitchcock’s The Lodger, Glamorous Night and his statue in Cardiff Bay.",
+        "person-neil-kinnock.html": "Neil Kinnock, born in Tredegar in 1942: Bedwellty and Islwyn MP 1970–95, Labour leader 1983–92, European Commission Vice-President 1999–2004.",
+        "person-merfyn-frych.html": "Merfyn Frych, king of Gwynedd AD 825–844: the man from Manaw who took Aberffraw, the Historia Brittonum, and the father of Rhodri Mawr.",
+        "event-offerings-at-llyn-cerrig-bach.html": "Swords, chariot fittings and gang chains laid in an Anglesey lake from 300 BC to AD 100, found in 1942 at RAF Valley, with new finds in 2024."}
+DC34A = {"person-ivor-novello.html": "Ivor Novello o Gaerdydd (1893–1951): Keep the Home Fires Burning, The Lodger, Glamorous Night a’i gerflun ym Mae Caerdydd.",
+         "person-neil-kinnock.html": "Neil Kinnock, a aned yn Nhredegar yn 1942: AS Bedwellte ac Islwyn 1970–95, arweinydd Llafur 1983–92, Is-lywydd y Comisiwn Ewropeaidd 1999–2004.",
+         "person-merfyn-frych.html": "Merfyn Frych, brenin Gwynedd 825–844 OC: y gŵr o Fanaw a gymerodd Aberffraw, yr Historia Brittonum, a thad Rhodri Mawr.",
+         "event-offerings-at-llyn-cerrig-bach.html": "Cleddyfau, offer cerbydau a chadwyni caethion a roddwyd mewn llyn ym Môn o 300 CC hyd 100 OC, a gafwyd yn RAF y Fali yn 1942, a rhagor yn 2024."}
+assert all(len(v) <= 65 for v in list(T34A.values()) + list(TC34A.values()))
+T.update(T34A); TC.update(TC34A); D.update(D34A); DC.update(DC34A)
+
 # Mared ferch Gruffudd, sister of Llywelyn ap Gruffudd (new page, 28 December 2026; src/people2md.py)
 TMD = {"person-mared-ferch-gruffudd.html": "Mared, Sister of Llywelyn the Last and Lady of Bromfield"}
 TCMD = {"person-mared-ferch-gruffudd.html": "Mared ferch Gruffudd: chwaer Llywelyn ein Llyw Olaf"}

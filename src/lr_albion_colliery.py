@@ -235,7 +235,7 @@ CITES = {
 WIRE = {
  "albion-colliery-cilfynydd-1894": dict(cy_slug="tanchwa-glofa-albion-cilfynydd-1894",
    picture="c:Albion Colliery, Cilfynydd, Wales circa 1894 - Glofa'r Albion, Cilfynydd, Cymru.jpg",
-   related=["coal", "chapels", "aberfan"], subjects=["industry", "modern"], dwb=[],
+   related=["coal", "chapels", "aberfan", "gilfach-colliery-bargoed"], subjects=["industry", "modern"], dwb=[],
    refs=[
    (_W, "Rhondda Cynon Taf Libraries", "Heritage Trail: Cilfynydd", "Rhondda Cynon Taf Libraries, 2018",
     "The village’s own story: the colliery, the disaster, the school, the chapels and the singers.",

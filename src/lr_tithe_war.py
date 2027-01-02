@@ -302,7 +302,7 @@ STORY = dict(id="tithe-war", era="industrial", art="book", mins=13, figs={},
 
 WIRE = {
     "tithe-war": dict(cy_slug="rhyfel-y-degwm", picture="c:Portrait_of_Thomas_Gee_(4672372).jpg",
-        related=["chapels", "rebecca-riots"],
+        related=["chapels", "rebecca-riots", "welsh-land-commission"],
         subjects=["faith", "modern"], dwb=[],
         refs=[(_B, "D. Lleufer Thomas", "Welsh Land Commission: a Digest of its Report", "Whittaker, London, 1896",
                "Bridge’s report quoted, the League’s figures for 1888, and the farmers who lost their farms.",
