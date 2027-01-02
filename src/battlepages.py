@@ -32,6 +32,8 @@ def _slugify(s):
 def _make_slugs():
     out, seen = {}, set()
     for b in sorted(BT.BATTLES, key=lambda b: (b["year"], b["id"])):
+        if b["id"] in BT.SHORT:   # told in full on its card on the list: no page of its own
+            continue
         s = KEEP_SLUG.get(b["id"]) or _slugify(b["en"]) or b["id"]
         if s in seen:
             s = f'{s}-{b["year"]}'
@@ -58,7 +60,8 @@ def _when(b):
 
 
 ROWS = sorted(BT.BATTLES, key=lambda b: (_when(b), b["id"]))
-POS = {b["id"]: i for i, b in enumerate(ROWS)}
+PAGED = [b for b in ROWS if b["id"] not in BT.SHORT]   # the battles with a page of their own
+POS = {b["id"]: i for i, b in enumerate(PAGED)}
 
 # The timeline event whose own page tells the same battle (src/data.py titles).
 EVENT = {
@@ -81,6 +84,8 @@ EVENT = {
 
 
 def href(bid):
+    if bid in BT.SHORT:
+        return f"battles.html#b-{bid}"
     return f"battle-{SLUG[bid]}.html"
 
 
@@ -359,7 +364,7 @@ def stand_in(b):
 
 def register_pictures():
     """Called by build.py before the pages are made: each battle page's picture, and each written-up battle's reading list."""
-    for b in BT.BATTLES:
+    for b in PAGED:
         h = href(b["id"])
         r = picture_ref(b)
         if os.environ.get("BATTLE_PICS"):
@@ -462,7 +467,7 @@ def battle_page(b, have):
     age = age_of(b)
     era = ERA[age]
     i = POS[b["id"]]
-    prev_b, next_b = (ROWS[i - 1] if i > 0 else None), (ROWS[i + 1] if i + 1 < len(ROWS) else None)
+    prev_b, next_b = (PAGED[i - 1] if i > 0 else None), (PAGED[i + 1] if i + 1 < len(PAGED) else None)
     place, ev, people = place_of(b), _event(b), people_of(b)
     long = BL.LONG.get(b["id"])
     h = href(b["id"])
@@ -522,7 +527,7 @@ def battle_page(b, have):
     if chips:
         chips = _LINK.sub(lambda m: href(m.group(1)) if m.group(1) in SLUG else m.group(0), chips)
         main += section(chips, "Read more on this site", "Darllen mwy ar y wefan hon")
-    near = ROWS[max(0, i - 2):i] + ROWS[i + 1:i + 3]
+    near = PAGED[max(0, i - 2):i] + PAGED[i + 1:i + 3]
     main += section(_link_list([(href(x["id"]), x["en"], x["cy"], x["dEn"], x["dCy"], None) for x in near]), "Battles before and after", "Brwydrau cyn ac wedyn")
     pager = ((f'<a class="btn" href="{href(prev_b["id"])}">← <span class="m-dates">{bi(prev_b["dEn"], prev_b["dCy"])}</span> {bi(prev_b["en"], prev_b["cy"])}</a>' if prev_b else f'<a class="btn" href="battles.html">← {bi_("All the battles", "Yr holl frwydrau")}</a>')
              + (f'<a class="btn solid" href="{href(next_b["id"])}"><span class="m-dates">{bi(next_b["dEn"], next_b["dCy"])}</span> {bi(next_b["en"], next_b["cy"])} →</a>' if next_b else f'<a class="btn solid" href="battles.html">{bi_("All the battles", "Yr holl frwydrau")} →</a>'))
@@ -559,8 +564,8 @@ def battle_page(b, have):
 
 
 def pages(have):
-    have = set(have) | {href(b["id"]) for b in BT.BATTLES}
-    return {href(b["id"]): battle_page(b, have) for b in BT.BATTLES}
+    have = set(have) | {href(b["id"]) for b in PAGED}
+    return {href(b["id"]): battle_page(b, have) for b in PAGED}
 
 
 _LINK = re.compile(r'battles\.html#b-([a-z0-9-]+)(?=["\'])')
@@ -622,7 +627,7 @@ def for_place(pl):
         if b["id"] not in NOT_SITE and f'place-{pl["id"]}.html' in b["see"]:
             if b["geo"] and _dist(b, pl) < NEAR:
                 out.append(b)
-        elif b["geo"] and b["id"] not in BATTLE_SITE:
+        elif b["geo"] and b["id"] not in BATTLE_SITE and b["id"] not in BT.SHORT:
             lat, lon = b["geo"]
             if ((pl["lat"] - lat) ** 2 + ((pl["lon"] - lon) * 0.61) ** 2) ** .5 < 0.027:
                 out.append(b)

@@ -1083,8 +1083,8 @@ R("brynonnen869", "Bryn Onnen", "Gwaith Bryn Onnen", 869, f"869 {AN}", f"869 {AN
   "Mae Annales Cambriae yn cofnodi ‘brwydr Bryn Onnen’. Ni wyddys dim mwy amdani.", "unknown", "o")
 R("bannguolou873", "Bannguolou", "Gwaith Bannguolou", 873, f"873 {AN}", f"873 {ANC}", None, "kings",
   "Britons, against an enemy the annal does not name", "Brythoniaid, yn erbyn gelyn nad yw’r cofnod yn ei enwi",
-  "The Welsh Annals record ‘the battle of Bannguolou’. Its place and its enemy are unknown.",
-  "Mae Annales Cambriae yn cofnodi ‘brwydr Bannguolou’. Nid yw ei lle na’i gelyn yn hysbys.", "unknown", "o")
+  "The Welsh Annals record ‘the battle of Bannguolou’. Its place is unknown, and the annal does not name the enemy.",
+  "Mae Annales Cambriae yn cofnodi ‘brwydr Bannguolou’. Nid yw ei lle’n hysbys, ac nid yw’r cofnod yn enwi’r gelyn.", "unknown", "o")
 R("anarawd894", "Anarawd in Ceredigion and Ystrad Tywi", "Anarawd yng Ngheredigion ac Ystrad Tywi", 894, f"894 {AN} · region only", f"894 {ANC} · ardal yn unig", None, "kings",
   "Anarawd ap Rhodri, with English allies, against the rulers of the south", "Anarawd ap Rhodri, gyda chynghreiriaid Seisnig, yn erbyn rheolwyr y de",
   "The Welsh Annals record that Anarawd came with the English and laid waste Ceredigion and Ystrad Tywi.",
@@ -1409,6 +1409,45 @@ R("trefdraeth1257", "Newport castle broken", "Torri castell Trefdraeth", 1257, "
   "In the year Llywelyn ap Gruffudd won Cemaes, Maredudd ap Rhys and Rhys Fychan broke Newport castle together, burned Rhos to the walls of Haverford and took a castle in Glamorgan.",
   "Ym mlwyddyn goresgyn Cemaes gan Lywelyn ap Gruffudd, torrodd Maredudd ap Rhys a Rhys Fychan gastell Trefdraeth gyda’i gilydd, llosgi Rhos hyd furiau Hwlffordd a chipio castell ym Morgannwg.",
   "normans", "w", ["person-llywelyn-ap-gruffudd.html"])
+
+# Batch 4 (Ifan, 2 January 2027): the seven chronicle fights left out in November, told in full on their own card because the
+# chronicles give them only a line or two. SHORT: no page of their own; the card's name opens the first link in `see`.
+R("menegyd873", "Menegyd", "Gwaith Menegyd", 873, "873 (Brut y Tywysogion) · on Anglesey", "873 (Brut y Tywysogion) · ym Môn", None, "kings",
+  "Rhodri Mawr against the Danes", "Rhodri Mawr yn erbyn y Daniaid",
+  "In the same year as Bannguolou, Brut y Tywysogion records a second fight, ‘the action of Menegyd in Mona’, which is Anglesey. The chronicle does not name the enemy, but William Wynne’s History of Wales of 1697 says that Rhodri Mawr met a Danish army and gave it two battles that year, one at each place. Where Menegyd stood on the island is not known.",
+  "Yn yr un flwyddyn â Bannguolou mae Brut y Tywysogion yn cofnodi ail frwydr, ‘gweith Meneovd ym Mon’. Nid yw’r cronicl yn enwi’r gelyn, ond dywed History of Wales William Wynne (1697) i Rodri Mawr gyfarfod â byddin o Ddaniaid a rhoi dwy frwydr iddi y flwyddyn honno, un ym mhob lle. Ni wyddys ble ar yr ynys yr oedd Menegyd.",
+  "vikings", "o", ["battle-bannguolou.html", "person-rhodri-mawr.html"])
+R("baldwin890", "The Black Northmen at Castell Baldwin", "Y Llychlynwyr Duon yng Nghastell Baldwin", 890, "890 (Brut y Tywysogion) · place not certain", "890 (Brut y Tywysogion) · lle ansicr", None, "kings",
+  "The Cymry against the Black Northmen, the Danes", "Y Cymry yn erbyn y Llychlynwyr Duon, sef y Daniaid",
+  "Brut y Tywysogion says that in AD 890 ‘the black Normans came a second time to Castle Baldwin’. These were the Black Northmen, the Danes, long before the Normans of 1066. Castell Baldwin is the Welsh chronicles’ name for Montgomery, but the first castle there was not built until about 1070, and Baldwin, the lord it is named after, came later still, so where the Northmen came in AD 890 is not certain.",
+  "Dywed Brut y Tywysogion am 890 OC: ‘y deuth y Normanyeit duon eil weith y gastell Baldwin’, hynny yw, daethant yno am yr ail waith. Y Llychlynwyr Duon, sef y Daniaid, oedd y rhain, ymhell cyn Normaniaid 1066. Castell Baldwin yw enw’r croniclau Cymraeg ar Drefaldwyn, ond ni chodwyd y castell cyntaf yno tan tua 1070, ac yn ddiweddarach fyth y daeth Baldwin, yr arglwydd yr enwyd y lle ar ei ôl, felly nid yw’n sicr i ble y daeth y Llychlynwyr yn 890 OC.",
+  "vikings", "o", ["battle-the-northmen-in-brycheiniog.html", "place-hen-domen.html"])
+R("dublin914", "The men of Dublin on Anglesey", "Gwŷr Dulyn ym Môn", 914, "914 (as the Brut gives it) · region only", "914 (fel y rhydd y Brut) · ardal yn unig", None, "kings",
+  "Anglesey against the Northmen of Dublin", "Môn yn erbyn Llychlynwyr Dulyn",
+  "‘Ireland and Mona were devastated by the people of Dublin,’ says Brut y Tywysogion, in the years when Anarawd’s son Idwal Foel was the new king of Gwynedd. The same entry records the death of Queen Æthelflæd of Mercia, which is known to have been in AD 918, so the raid on Anglesey most likely belongs to that year.",
+  "‘Ac y diffeithwyt Iwerdon a Mon y gan bobyl Dulyn,’ medd Brut y Tywysogion, yn y blynyddoedd pan oedd Idwal Foel, mab Anarawd, yn frenin newydd ar Wynedd. Mae’r un cofnod yn nodi marw’r Frenhines Æthelflæd o Fersia, a fu, fel y gwyddys, yn 918 OC, felly mae’r cyrch ar Fôn yn perthyn i’r flwyddyn honno yn ôl pob tebyg.",
+  "vikings", "l", ["person-idwal-foel.html"])
+R("ystradmeurig1193", "Ystrad Meurig taken on Christmas Eve", "Cipio Ystrad Meurig ar Noswyl Nadolig", 1193, "24 December 1193", "24 Rhagfyr 1193", (52.29047, -3.90370), "medieval",
+  "The war band of Maelgwn ap Rhys against the castle’s garrison", "Gosgordd Maelgwn ap Rhys yn erbyn gwarchodlu’r castell",
+  "On Christmas Eve 1193 the war band of Maelgwn, son of the Lord Rhys, brought siege engines to break down the castle of Ystrad Meurig in Ceredigion, and won it. The next year, says Brut y Tywysogion, Maelgwn gave the castle to his brothers.",
+  "Noswyl Nadolig 1193 daeth gosgordd Maelgwn, mab yr Arglwydd Rhys, â pheiriannau gwarchae i dorri castell Ystrad Meurig yng Ngheredigion, a’i ennill. Y flwyddyn wedyn, medd Brut y Tywysogion, rhoddodd Maelgwn y castell i’w frodyr.",
+  "welsh", "o", ["place-ystrad-meurig-castle.html", "person-maelgwn-ap-rhys.html"])
+R("bala1202", "Llywelyn takes Bala", "Llywelyn yn cipio’r Bala", 1202, "August 1202", "Awst 1202", (52.91153, -3.59551), "medieval",
+  "Llywelyn ab Iorwerth against Elise ap Madog, lord of Penllyn", "Llywelyn ab Iorwerth yn erbyn Elise ap Madog, arglwydd Penllyn",
+  "Llywelyn ab Iorwerth called the princes to march with him against Gwenwynwyn of Powys, and his uncle Elise ap Madog of Penllyn would not. When the clergy had made peace between him and Gwenwynwyn, Llywelyn took Penllyn and its castle at Bala, left Elise the castle of Crogen and seven small townships, and ‘returned back happily’. The castle mound, Tomen y Bala, still stands in the town.",
+  "Galwodd Llywelyn ab Iorwerth y tywysogion i ymgyrchu gydag ef yn erbyn Gwenwynwyn o Bowys, ond gwrthododd ei ewythr Elise ap Madog o Benllyn. Wedi i’r clerigwyr wneud heddwch rhyngddo a Gwenwynwyn, cymerodd Llywelyn Benllyn a’i gastell yn y Bala, gadael castell Crogen a saith tref fechan i Elise, a dychwelyd ‘yn hyfryt’. Mae tomen y castell, Tomen y Bala, yn dal i sefyll yn y dref.",
+  "welsh", "o", ["place-tomen-y-bala.html", "person-llywelyn-fawr.html"])
+R("llanegwad1203", "Llanegwad castle taken", "Cipio castell Llanegwad", 1203, "1203", "1203", (51.87121, -4.15637), "medieval",
+  "Rhys Ieuanc ap Gruffudd against a garrison the chronicle does not name", "Rhys Ieuanc ap Gruffudd yn erbyn gwarchodlu nad yw’r cronicl yn ei enwi",
+  "Brut y Tywysogion says that young Rhys, son of Gruffudd and grandson of the Lord Rhys, won the castle of Llanegwad in the Tywi valley. Its mound, Pen y Cnap, still stands just west of the village church. Seven years later Rhys and his brother Owain won the night battle of Cilcennin.",
+  "Dywed Brut y Tywysogion i Rys Ieuanc, mab Gruffudd ac ŵyr yr Arglwydd Rhys, oresgyn castell Llanegwad yn nyffryn Tywi. Mae ei domen, Pen y Cnap, yn dal i sefyll ychydig i’r gorllewin o eglwys y pentref. Saith mlynedd yn ddiweddarach enillodd Rhys a’i frawd Owain y frwydr nos yng Nghilcennin.",
+  "unknown", "o", ["battle-cilcennin-the-night-attack.html", "person-yr-arglwydd-rhys.html"])
+R("llangadog1208", "Llangadog castle burned", "Llosgi castell Llangadog", 1208, "1208 (as the Brut gives it)", "1208 (fel y rhydd y Brut)", (51.93145, -3.87881), "medieval",
+  "Rhys Ieuanc and Owain ap Gruffudd against the garrison of their uncle Rhys Gryg", "Rhys Ieuanc ac Owain ap Gruffudd yn erbyn gwarchodlu eu hewythr Rhys Gryg",
+  "The year after Rhys Gryg took the castle of Llangadog, his nephews Rhys and Owain attacked it and burned it, killing some of the garrison and taking others prisoner. J. E. Lloyd showed that the Brut runs a year behind here, so the true year was 1209. The mound, Castell Meurig, stands above the Sawdde south-east of the town.",
+  "Y flwyddyn wedi i Rys Gryg gymryd castell Llangadog, ymosododd ei neiaint Rhys ac Owain arno a’i losgi, gan ladd rhai o’r gwarchodlu a charcharu eraill. Dangosodd J. E. Lloyd fod y Brut flwyddyn ar ei hôl hi yma, felly 1209 oedd y wir flwyddyn. Saif y domen, Castell Meurig, uwchben afon Sawdde i’r de-ddwyrain o’r dref.",
+  "welsh", "o", ["place-castell-meurig.html", "person-rhys-gryg.html"])
+SHORT = ("menegyd873", "baldwin890", "dublin914", "ystradmeurig1193", "bala1202", "llanegwad1203", "llangadog1208")
 
 # Who each battle was against, for the filter on battles.html. A battle can be against more than one.
 AGAINST = {
