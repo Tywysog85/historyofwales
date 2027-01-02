@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Question-and-answer sets, batch sf21a (22 December 2026): Daniel James (Gwyrosydd), Aberffraw, Llys Rhosyr and
-the Fed, in English and Cymraeg."""
+"""Question-and-answer sets, batch sf21a (22 December 2026): Daniel James (Gwyrosydd), Llys Rhosyr and
+the Fed, in English and Cymraeg (Aberffraw moved to src/faq_n02d.py, 2 January 2027)."""
 
 FAQ = {
     "person-daniel-james-gwyrosydd.html": [
@@ -20,20 +20,6 @@ FAQ = {
          "He died at Morriston on 11 March 1920 and was buried at Mynydd-bach, the chapel of his childhood above Treboeth. The old chapel is now the Calon Lân Centre, and in 2022 Swansea Council placed a blue plaque on it near his grave.",
          "Ble mae Daniel James wedi’i gladdu?",
          "Bu farw yn Nhreforys ar 11 Mawrth 1920 ac fe’i claddwyd ym Mynydd-bach, capel ei blentyndod uwchben Treboeth. Canolfan Calon Lân yw’r hen gapel heddiw, ac yn 2022 gosododd Cyngor Abertawe blac glas arno ger ei fedd."),
-    ],
-    "place-aberffraw.html": [
-        ("Why was Aberffraw so important?",
-         "It was the principal seat of Gwynedd, the court of the line of Rhodri Mawr, and to hold it gave a dignity no other title could give. The laws of Gwynedd say that gold was paid as sarhad to no one but the king of Aberffraw, and from 1230 Llywelyn ab Iorwerth styled himself prince of Aberffraw and lord of Snowdon.",
-         "Pam yr oedd Aberffraw mor bwysig?",
-         "Hon oedd prif sedd Gwynedd, llys llinach Rhodri Mawr, a rhoddai ei dal urddas na allai’r un teitl arall ei roi. Dywed cyfreithiau Gwynedd na thelid aur yn sarhad i neb ond brenin Aberffraw, ac o 1230 galwodd Llywelyn ab Iorwerth ei hun yn dywysog Aberffraw ac arglwydd Eryri."),
-        ("What is the Cadfan Stone?",
-         "It is a carved stone of the seventh century in the church of Llangadwaladr, near Aberffraw, which long served as the lintel of the south door. Its Latin names King Cadfan ap Iago of Gwynedd as most wise and renowned of all kings.",
-         "Beth yw Carreg Cadfan?",
-         "Carreg gerfiedig o’r seithfed ganrif yw hi yn eglwys Llangadwaladr, ger Aberffraw, a fu’n gapan drws y de am amser hir. Mae ei Lladin yn enwi’r Brenin Cadfan ap Iago o Wynedd yn ddoethaf ac enwocaf o’r holl frenhinoedd."),
-        ("Can you see the royal court today?",
-         "Nothing of the court can be seen above ground. It was partly taken apart in 1317, but digs in 1973–74, 1979 and 1987–88 found part of a large enclosure that is now thought the probable site of the llys. The Llys Llywelyn heritage centre in the village keeps the name of the prince’s court.",
-         "A ellir gweld y llys brenhinol heddiw?",
-         "Ni ellir gweld dim o’r llys uwchben y ddaear. Fe’i datgymalwyd yn rhannol yn 1317, ond daeth cloddio yn 1973–74, 1979 a 1987–88 o hyd i ran o glostir mawr y credir bellach mai safle tebygol y llys ydyw. Mae canolfan dreftadaeth Llys Llywelyn yn y pentref yn cadw enw llys y tywysog."),
     ],
     "place-llysrhosyr.html": [
         ("What was Llys Rhosyr?",
