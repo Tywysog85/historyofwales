@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-02", "The Villagers of Penrhosllugwy Who Took On the King", "Pentrefwyr Penrhosllugwy a Heriodd y Brenin",
+     "A new long read on the bondmen of an Anglesey village who were charged twice over by the king’s surveyors in 1294, refused to pay, petitioned a prince and a king, and won in 1325. Their words and many of their names survive.",
+     "Erthygl hir newydd am daeogion pentref ym Môn y cododd syrfewyr y brenin arnynt ddwywaith drosodd yn 1294. Gwrthodasant dalu, deisebu tywysog a brenin, ac ennill yn 1325. Mae eu geiriau a llawer o’u henwau ar gael o hyd.",
+     "story-penrhosllugwy-villagers.html"),
     ("2027-01-02", 'Mwnt: the Sailors’ Chapel', 'Mwnt: Capel y Morwyr',
      'Mwnt: the Sailors’ Chapel – the thirteenth-century church of the Holy Cross above the cove at Mwnt, where the bodies of saints rested on the way to Bardsey and the parish kept Sul Coch, the Red Sunday of the Flemings’ defeat on the beach.',
      'Mwnt: Capel y Morwyr – Eglwys y Grog o’r drydedd ganrif ar ddeg uwchben y gilfach ym Mwnt, lle gorffwysai cyrff saint ar y ffordd i Enlli ac y cadwai’r plwyf Sul Coch, dydd trechu’r Fflemingiaid ar y traeth.',

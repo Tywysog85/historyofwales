@@ -6614,6 +6614,14 @@ T.update(TDSI); TC.update(TCDSI); D.update(DDSI); DC.update(DCDSI)
 # The Battle of Denbigh, 1294 (src/battle_long_denbigh1294.py, 1 January 2027): the Cymraeg title and description
 TC.update({"battle-denbigh-1294.html": "Brwydr Dinbych, 1294: y tenantiaid a drechodd iarll"})
 DC.update({"battle-denbigh-1294.html": "Ar 11 Tachwedd 1294 cyfarfu Cymry Dinbych â’u harglwydd, Iarll Lincoln, ger ei gastell a’i yrru ar ffo. Hanes y frwydr a’i phobl."})
+# The villagers of Penrhosllugwy (src/lr_penrhosllugwy.py, 2 January 2027)
+TPEN = {"story-penrhosllugwy-villagers.html": "Penrhosllugwy: The Anglesey Villagers Who Beat the King"}
+TCPEN = {"story-penrhosllugwy-villagers.html": "Penrhosllugwy: pentrefwyr Môn a drechodd y brenin"}
+DPEN = {"story-penrhosllugwy-villagers.html": "Charged twice by Edward I’s surveyors in 1294, the bondmen of an Anglesey village petitioned Parliament, named the error and won in 1325. Who they were."}
+DCPEN = {"story-penrhosllugwy-villagers.html": "Cododd syrfewyr Edward I ddwywaith ar daeogion Penrhosllugwy, Môn, yn 1294. Deisebasant y Senedd, dangos y gwall ac ennill yn 1325. Dyma eu hanes."}
+assert all(len(v) <= 65 for v in list(TPEN.values()) + list(TCPEN.values()))
+assert all(len(v) <= 160 for v in list(DPEN.values()) + list(DCPEN.values()))
+T.update(TPEN); TC.update(TCPEN); D.update(DPEN); DC.update(DCPEN)
 # Glynneath and Pencoed, new town pages (every-town phase 2, batch t1229b, 29 December 2026; src/town_glynneath.py, src/town_pencoed.py)
 TT1229B = {"town-glynneath.html": "Glynneath (Glyn-nedd): History and Name, Aberpergwm and the Canal",
            "town-pencoed.html": "Pencoed (Pen-coed): History and Name, Salem and Tregroes"}
