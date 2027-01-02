@@ -113,7 +113,7 @@ cy/brwydrau/cuneddas-sons-drive-out-the-irish	6364	28	0	0	3	253	10	1	40	25
 cy/brwydrau/cymer-castle-burned	3536	20	0	0	3	144	7	1	24	13
 cy/brwydrau/cymryd-dial-rhodri	4965	23	1	0	3	179	9	1	23	21
 cy/brwydrau/cynfael-castle	3132	22	3	0	3	119	8	1	20	11
-cy/brwydrau/degannwy	3547	22	1	0	3	183	7	1	26	20
+cy/brwydrau/degannwy	5662	28	2	0	3	287	9	1	47	28
 cy/brwydrau/degannwy-and-diserth-taken	6319	33	1	0	3	259	8	1	46	21
 cy/brwydrau/denbigh-1294	5585	24	1	0	0	252	10	1	33	29
 cy/brwydrau/denbigh-green	5680	26	0	0	2	286	6	1	58	21
@@ -245,7 +245,7 @@ cy/brwydrau/pentraeth	3827	21	1	0	3	146	9	1	19	17
 cy/brwydrau/penweddig-won-for-deheubarth	6153	34	1	0	3	260	9	1	38	27
 cy/brwydrau/pilckem-ridge	3233	20	1	0	0	153	9	1	22	16
 cy/brwydrau/poitiers	5232	22	1	0	3	235	7	1	29	27
-cy/brwydrau/pwll-melyn	3513	26	1	0	3	161	9	1	24	16
+cy/brwydrau/pwll-melyn	5350	29	1	0	3	248	11	1	44	21
 cy/brwydrau/pwlldyfach	4424	20	1	0	3	154	6	1	21	17
 cy/brwydrau/pwllgwdig	4054	24	1	0	3	170	8	1	21	20
 cy/brwydrau/radnor	6394	31	1	0	3	287	9	1	37	35
@@ -364,7 +364,7 @@ cy/digwyddiadau/a-fort-at-cardiff	7395	33	0	0	6	439	11	1	62	50
 cy/digwyddiadau/a-fortress-at-usk	4028	23	0	0	3	173	10	1	21	20
 cy/digwyddiadau/a-million-welsh-speakers	3406	24	0	0	2	177	11	1	32	14
 cy/digwyddiadau/a-prince-called-arthur	7104	29	0	0	2	415	13	1	65	42
-cy/digwyddiadau/a-society-for-welsh-in-the-schools	3319	28	0	0	3	147	12	1	25	13
+cy/digwyddiadau/a-society-for-welsh-in-the-schools	5492	28	0	0	3	219	13	1	42	17
 cy/digwyddiadau/a-university-for-wales	6269	28	0	0	4	338	13	1	45	39
 cy/digwyddiadau/a-welsh-grammar-in-milan	2740	28	0	0	3	114	11	1	27	6
 cy/digwyddiadau/a-welsh-king	6474	29	0	0	4	289	12	1	40	34
@@ -435,7 +435,7 @@ cy/digwyddiadau/dafydd-ap-gwilym	9554	39	0	0	12	522	20	1	53	71
 cy/digwyddiadau/dafydd-fights-on	8006	40	1	0	6	381	14	1	31	58
 cy/digwyddiadau/dafydd-prince-of-wales	6983	29	0	0	3	388	11	1	55	44
 cy/digwyddiadau/death-at-cilmeri	6782	43	1	0	3	244	14	1	41	22
-cy/digwyddiadau/death-of-saint-david	4239	34	1	0	5	209	13	1	25	26
+cy/digwyddiadau/death-of-saint-david	5831	33	1	0	5	271	13	1	39	30
 cy/digwyddiadau/deiniol-at-bangor	4708	26	0	0	4	225	11	1	26	28
 cy/digwyddiadau/devolution-rejected	5340	28	0	0	4	253	12	1	41	25
 cy/digwyddiadau/dinorwig-quarry-closes	3639	29	0	0	2	174	12	1	16	25
@@ -468,7 +468,7 @@ cy/digwyddiadau/gruffudd-ap-rhys-comes-home	3981	31	0	0	3	200	12	1	24	24
 cy/digwyddiadau/gwenfrewis-well	4333	28	0	0	4	225	11	1	23	30
 cy/digwyddiadau/gwenllian-and-the-great-revolt	8416	37	0	0	7	467	11	1	59	57
 cy/digwyddiadau/gwynfor-and-s4c	5941	31	0	0	4	309	14	1	42	36
-cy/digwyddiadau/gwynfor-evans-elected	4270	32	0	0	4	271	14	1	31	34
+cy/digwyddiadau/gwynfor-evans-elected	6359	29	0	0	4	436	15	1	54	54
 cy/digwyddiadau/hafod	2863	26	0	0	3	136	13	1	22	14
 cy/digwyddiadau/half-and-half	4226	29	0	0	2	194	11	1	19	26
 cy/digwyddiadau/harlech-and-aberystwyth	7860	35	0	0	3	357	13	1	41	45
@@ -738,7 +738,7 @@ cy/digwyddiadau/the-peak-of-coal	5615	28	0	0	4	281	14	1	34	34
 cy/digwyddiadau/the-pennal-letter	6163	31	0	0	3	307	14	1	42	34
 cy/digwyddiadau/the-penrhyn-lockout	6533	36	0	0	4	382	16	1	50	43
 cy/digwyddiadau/the-peoples-of-wales	5997	28	0	0	5	281	13	1	43	29
-cy/digwyddiadau/the-pillar-of-eliseg	4105	31	1	0	4	195	14	1	23	24
+cy/digwyddiadau/the-pillar-of-eliseg	6271	32	1	0	4	336	16	1	46	38
 cy/digwyddiadau/the-propagation-act	4454	30	0	0	4	183	15	1	23	20
 cy/digwyddiadau/the-psalms-in-song	3350	28	0	0	3	173	12	1	24	19
 cy/digwyddiadau/the-quarrymens-union-is-founded	3554	30	0	0	4	184	12	1	21	23
@@ -756,7 +756,7 @@ cy/digwyddiadau/the-siege-of-caerphilly	7776	40	0	0	5	359	11	1	68	30
 cy/digwyddiadau/the-siege-of-chepstow	7177	38	0	0	4	350	10	1	52	37
 cy/digwyddiadau/the-siege-of-harlech	6232	33	0	0	4	332	12	1	55	31
 cy/digwyddiadau/the-silures-defeat-a-legion	6298	37	1	0	3	242	15	1	38	23
-cy/digwyddiadau/the-slate-landscape-world-heritage	4550	29	0	0	2	262	13	1	31	29
+cy/digwyddiadau/the-slate-landscape-world-heritage	7527	32	0	0	2	415	14	1	50	47
 cy/digwyddiadau/the-slate-museum-opens-at-llanberis	3632	30	0	0	2	178	12	1	23	20
 cy/digwyddiadau/the-slate-tax-abolished	3989	30	0	0	2	192	13	1	25	21
 cy/digwyddiadau/the-songs-of-heledd	4750	29	1	0	3	205	10	1	38	17
@@ -786,8 +786,8 @@ cy/digwyddiadau/the-welsh-tract	6950	37	1	0	6	291	12	1	49	25
 cy/digwyddiadau/the-white-book-of-rhydderch	6030	28	0	0	4	344	13	1	49	37
 cy/digwyddiadau/the-wisest-of-kings	4844	27	0	0	4	209	11	1	20	28
 cy/digwyddiadau/the-womens-peace-petition	5394	31	0	0	4	265	15	1	56	17
-cy/digwyddiadau/thomas-button-in-hudson-bay	2784	27	0	0	2	159	11	1	25	17
-cy/digwyddiadau/thomas-charless-schools	2997	32	0	0	3	112	15	1	24	7
+cy/digwyddiadau/thomas-button-in-hudson-bay	6001	28	0	0	2	351	12	1	47	43
+cy/digwyddiadau/thomas-charless-schools	5602	33	0	0	3	280	16	1	42	30
 cy/digwyddiadau/tinkinswood	5206	28	0	0	4	217	11	1	48	13
 cy/digwyddiadau/tinopolis	6820	30	0	0	4	377	14	1	48	42
 cy/digwyddiadau/tinplate-at-pontypool	3850	27	0	0	4	203	12	1	23	25
@@ -3169,7 +3169,7 @@ cy/pobl/hugh-myddelton	2937	23	0	0	4	109	17	1	16	12
 cy/pobl/hugh-owen	3076	26	0	0	3	83	20	1	16	6
 cy/pobl/hugh-owen-thomas	6681	25	0	0	1	301	19	1	47	31
 cy/pobl/humphrey-llwyd	8052	46	0	0	4	369	47	1	67	31
-cy/pobl/huw-morys	6101	26	0	0	4	229	18	1	37	21
+cy/pobl/huw-morys	8860	30	0	0	4	375	20	1	53	40
 cy/pobl/huw-t-edwards	8219	37	0	0	6	358	19	1	78	22
 cy/pobl/hywel-ab-owain	7308	34	0	0	4	306	29	1	45	33
 cy/pobl/hywel-ap-goronwy	8480	34	1	0	9	402	21	1	53	48
@@ -3189,7 +3189,7 @@ cy/pobl/iestyn-ap-gwrgant	8241	49	0	0	4	216	67	1	30	24
 cy/pobl/ieuan-ap-sulien	4322	30	0	0	2	170	38	1	21	21
 cy/pobl/ieuan-evans	7045	30	1	0	1	554	19	1	48	85
 cy/pobl/ieuan-fardd	5344	31	2	0	5	161	20	1	28	14
-cy/pobl/ieuan-glan-geirionydd	5948	25	1	0	3	285	15	1	57	20
+cy/pobl/ieuan-glan-geirionydd	8014	22	1	0	3	371	18	1	67	30
 cy/pobl/ieuan-gwas-padrig	6625	30	2	0	1	227	12	1	31	25
 cy/pobl/ieuan-gwyllt	6497	28	0	0	3	371	18	1	73	27
 cy/pobl/ieuan-gwynedd	3148	20	0	0	5	154	17	1	24	16
@@ -3271,7 +3271,7 @@ cy/pobl/jonathan-thomas-rugby	6370	26	3	0	5	540	17	1	80	61
 cy/pobl/joseph-harris-gomer	4743	25	0	0	3	266	17	1	53	20
 cy/pobl/joseph-parry	3884	26	0	0	1	218	23	1	21	31
 cy/pobl/jpr-williams	7248	35	0	0	1	363	25	1	43	48
-cy/pobl/julia-gillard	4952	20	0	0	1	256	16	1	25	36
+cy/pobl/julia-gillard	7506	21	0	0	1	505	18	1	57	69
 cy/pobl/julien-macdonald	3364	20	0	0	1	185	15	1	24	21
 cy/pobl/julius-and-aaron	4104	32	1	0	6	144	16	1	13	21
 cy/pobl/karl-jenkins	5763	24	0	0	1	363	19	1	42	48
@@ -3319,7 +3319,7 @@ cy/pobl/llwyddog	3157	19	3	0	1	135	9	1	17	17
 cy/pobl/llygad-gwr	3781	23	0	0	4	183	15	1	29	18
 cy/pobl/llygadrudd-emys	7375	37	0	0	8	240	74	1	27	31
 cy/pobl/llyr-merini	3578	17	3	0	1	204	7	1	17	31
-cy/pobl/llywarch-hen	5661	35	0	0	4	158	62	1	17	21
+cy/pobl/llywarch-hen	7100	38	0	0	4	227	64	1	29	27
 cy/pobl/llywel	3618	18	1	0	1	163	15	1	19	20
 cy/pobl/llywelyn-ap-gruffudd	17359	72	3	0	8	640	154	1	70	81
 cy/pobl/llywelyn-ap-gruffudd-fychan	10262	31	0	0	5	523	21	1	62	66
@@ -3370,7 +3370,7 @@ cy/pobl/marina-diamandis	7422	29	2	0	5	505	19	1	59	66
 cy/pobl/mark-drakeford	6721	26	1	0	1	423	20	1	46	56
 cy/pobl/mark-hughes	6453	24	0	0	1	341	25	1	37	44
 cy/pobl/mark-williams-snooker	8185	24	0	0	1	612	18	1	76	77
-cy/pobl/martin-evans	3654	19	0	0	1	192	26	1	22	25
+cy/pobl/martin-evans	5602	21	0	0	1	303	28	1	40	37
 cy/pobl/martyn-lloyd-jones	4637	23	2	0	1	149	17	1	34	9
 cy/pobl/martyn-williams-rugby	8115	27	1	0	5	435	18	1	27	76
 cy/pobl/mary-dillwyn	5838	23	0	0	1	309	18	1	55	29
@@ -3604,7 +3604,7 @@ cy/pobl/talhaiarn	4975	25	0	0	3	263	15	1	44	23
 cy/pobl/taliesin	8669	71	1	0	5	136	206	1	7	23
 cy/pobl/taliesin-ab-iolo	6383	25	0	0	4	269	18	1	46	22
 cy/pobl/tangwn	3111	16	2	0	1	97	10	1	17	8
-cy/pobl/tanni-grey-thompson	4215	23	0	0	1	224	37	1	26	29
+cy/pobl/tanni-grey-thompson	6547	23	0	0	1	465	37	1	64	55
 cy/pobl/tanwg	3555	16	0	0	1	118	13	1	20	11
 cy/pobl/taron-egerton	7112	22	0	0	1	420	28	1	51	51
 cy/pobl/tasker-watkins	5263	26	1	0	1	201	20	1	32	21
@@ -4611,7 +4611,7 @@ en/battles/cuneddas-sons-drive-out-the-irish	6917	28	0	0	3	253	10	1	40	25
 en/battles/cymer-castle-burned	3858	20	0	0	3	144	7	1	24	13
 en/battles/cymryd-dial-rhodri	5476	23	1	0	3	179	9	1	23	21
 en/battles/cynfael-castle	3602	22	3	0	3	119	8	1	20	11
-en/battles/degannwy	3747	22	1	0	3	183	7	1	26	20
+en/battles/degannwy	6248	28	2	0	3	287	9	1	47	28
 en/battles/degannwy-and-diserth-taken	6814	33	1	0	3	259	8	1	46	21
 en/battles/denbigh-1294	5759	24	1	0	0	252	10	1	33	29
 en/battles/denbigh-green	6276	26	0	0	2	286	6	1	58	21
@@ -4743,7 +4743,7 @@ en/battles/pentraeth	4140	21	1	0	3	146	9	1	19	17
 en/battles/penweddig-won-for-deheubarth	6916	34	1	0	3	260	9	1	38	27
 en/battles/pilckem-ridge	3792	20	1	0	0	153	9	1	22	16
 en/battles/poitiers	5544	22	1	0	3	235	7	1	29	27
-en/battles/pwll-melyn	3863	26	1	0	3	161	9	1	24	16
+en/battles/pwll-melyn	5798	29	1	0	3	248	11	1	44	21
 en/battles/pwlldyfach	4805	20	1	0	3	154	6	1	21	17
 en/battles/pwllgwdig	4442	24	1	0	3	170	8	1	21	20
 en/battles/radnor	6809	31	1	0	3	287	9	1	37	35
@@ -4884,7 +4884,7 @@ en/events/a-fort-at-cardiff	7602	33	0	0	6	439	11	1	62	50
 en/events/a-fortress-at-usk	4322	23	0	0	3	173	10	1	21	20
 en/events/a-million-welsh-speakers	3490	24	0	0	2	177	11	1	32	14
 en/events/a-prince-called-arthur	7474	29	0	0	2	415	13	1	65	42
-en/events/a-society-for-welsh-in-the-schools	3533	28	0	0	3	147	12	1	25	13
+en/events/a-society-for-welsh-in-the-schools	5868	28	0	0	3	219	13	1	42	17
 en/events/a-university-for-wales	6621	28	0	0	4	338	13	1	45	39
 en/events/a-welsh-grammar-in-milan	2958	28	0	0	3	114	11	1	27	6
 en/events/a-welsh-king	6824	29	0	0	4	289	12	1	40	34
@@ -4955,7 +4955,7 @@ en/events/dafydd-ap-gwilym	10217	39	0	0	12	522	20	1	53	71
 en/events/dafydd-fights-on	8508	40	1	0	6	381	14	1	31	58
 en/events/dafydd-prince-of-wales	8279	29	0	0	3	388	11	1	55	44
 en/events/death-at-cilmeri	7368	43	1	0	3	244	14	1	41	22
-en/events/death-of-saint-david	4692	34	1	0	5	209	13	1	25	26
+en/events/death-of-saint-david	6426	33	1	0	5	271	13	1	39	30
 en/events/deiniol-at-bangor	5014	26	0	0	4	225	11	1	26	28
 en/events/devolution-rejected	5413	28	0	0	4	253	12	1	41	25
 en/events/dinorwig-quarry-closes	3727	29	0	0	2	174	12	1	16	25
@@ -4988,7 +4988,7 @@ en/events/gruffudd-ap-rhys-comes-home	4333	31	0	0	3	200	12	1	24	24
 en/events/gwenfrewis-well	4460	28	0	0	4	225	11	1	23	30
 en/events/gwenllian-and-the-great-revolt	8964	37	0	0	7	467	11	1	59	57
 en/events/gwynfor-and-s4c	6149	31	0	0	4	309	14	1	42	36
-en/events/gwynfor-evans-elected	4371	32	0	0	4	271	14	1	31	34
+en/events/gwynfor-evans-elected	6514	29	0	0	4	436	15	1	54	54
 en/events/hafod	2999	26	0	0	3	136	13	1	22	14
 en/events/half-and-half	4286	29	0	0	2	194	11	1	19	26
 en/events/harlech-and-aberystwyth	8297	35	0	0	3	357	13	1	41	45
@@ -5258,7 +5258,7 @@ en/events/the-peak-of-coal	6028	28	0	0	4	281	14	1	34	34
 en/events/the-pennal-letter	6756	31	0	0	3	307	14	1	42	34
 en/events/the-penrhyn-lockout	6986	36	0	0	4	382	16	1	50	43
 en/events/the-peoples-of-wales	6360	28	0	0	5	281	13	1	43	29
-en/events/the-pillar-of-eliseg	4389	31	1	0	4	195	14	1	23	24
+en/events/the-pillar-of-eliseg	6793	32	1	0	4	336	16	1	46	38
 en/events/the-propagation-act	4764	30	0	0	4	183	15	1	23	20
 en/events/the-psalms-in-song	3616	28	0	0	3	173	12	1	24	19
 en/events/the-quarrymens-union-is-founded	3765	30	0	0	4	184	12	1	21	23
@@ -5276,7 +5276,7 @@ en/events/the-siege-of-caerphilly	8090	40	0	0	5	359	11	1	68	30
 en/events/the-siege-of-chepstow	7680	38	0	0	4	350	10	1	52	37
 en/events/the-siege-of-harlech	6800	33	0	0	4	332	12	1	55	31
 en/events/the-silures-defeat-a-legion	6641	37	1	0	3	242	15	1	38	23
-en/events/the-slate-landscape-world-heritage	4654	29	0	0	2	262	13	1	31	29
+en/events/the-slate-landscape-world-heritage	7803	32	0	0	2	415	14	1	50	47
 en/events/the-slate-museum-opens-at-llanberis	3905	30	0	0	2	183	12	1	23	21
 en/events/the-slate-tax-abolished	4100	30	0	0	2	192	13	1	25	21
 en/events/the-songs-of-heledd	5398	29	1	0	3	205	10	1	38	17
@@ -5306,8 +5306,8 @@ en/events/the-welsh-tract	7093	37	1	0	6	291	12	1	49	25
 en/events/the-white-book-of-rhydderch	6724	28	0	0	4	344	13	1	49	37
 en/events/the-wisest-of-kings	5223	27	0	0	4	209	11	1	20	28
 en/events/the-womens-peace-petition	5793	31	0	0	4	265	15	1	56	17
-en/events/thomas-button-in-hudson-bay	2971	27	0	0	2	159	11	1	25	17
-en/events/thomas-charless-schools	3139	32	0	0	3	112	15	1	24	7
+en/events/thomas-button-in-hudson-bay	6379	28	0	0	2	351	12	1	47	43
+en/events/thomas-charless-schools	5871	33	0	0	3	280	16	1	42	30
 en/events/tinkinswood	5223	28	0	0	4	217	11	1	48	13
 en/events/tinopolis	6713	30	0	0	4	377	14	1	48	42
 en/events/tinplate-at-pontypool	3980	27	0	0	4	203	12	1	23	25
@@ -6922,7 +6922,7 @@ en/people/hugh-myddelton	3044	23	0	0	4	109	17	1	16	12
 en/people/hugh-owen	3263	26	0	0	3	83	20	1	16	6
 en/people/hugh-owen-thomas	6997	25	0	0	1	301	19	1	47	31
 en/people/humphrey-llwyd	8783	46	0	0	4	369	47	1	67	31
-en/people/huw-morys	6616	26	0	0	4	229	18	1	37	21
+en/people/huw-morys	9612	30	0	0	4	375	20	1	53	40
 en/people/huw-t-edwards	8778	37	0	0	6	358	19	1	78	22
 en/people/hywel-ab-owain	8017	34	0	0	4	306	29	1	45	33
 en/people/hywel-ap-goronwy	9198	34	1	0	9	402	21	1	53	48
@@ -6942,7 +6942,7 @@ en/people/iestyn-ap-gwrgant	8910	49	0	0	4	216	67	1	30	24
 en/people/ieuan-ap-sulien	4578	30	0	0	2	170	38	1	21	21
 en/people/ieuan-evans	7087	30	1	0	1	554	19	1	48	85
 en/people/ieuan-fardd	5927	31	2	0	5	161	20	1	28	14
-en/people/ieuan-glan-geirionydd	6553	25	1	0	3	285	15	1	57	20
+en/people/ieuan-glan-geirionydd	8735	22	1	0	3	371	18	1	67	30
 en/people/ieuan-gwas-padrig	7038	30	2	0	1	227	12	1	31	25
 en/people/ieuan-gwyllt	7584	28	0	0	3	371	18	1	73	27
 en/people/ieuan-gwynedd	3359	20	0	0	5	154	17	1	24	16
@@ -7024,7 +7024,7 @@ en/people/jonathan-thomas-rugby	6209	26	3	0	5	540	17	1	80	61
 en/people/joseph-harris-gomer	5089	25	0	0	3	266	17	1	53	20
 en/people/joseph-parry	4200	26	0	0	1	218	23	1	21	31
 en/people/jpr-williams	7228	35	0	0	1	363	25	1	43	48
-en/people/julia-gillard	5124	20	0	0	1	256	16	1	25	36
+en/people/julia-gillard	7790	21	0	0	1	505	18	1	57	69
 en/people/julien-macdonald	3428	20	0	0	1	185	15	1	24	21
 en/people/julius-and-aaron	4333	32	1	0	6	144	16	1	13	21
 en/people/karl-jenkins	6020	24	0	0	1	363	19	1	42	48
@@ -7072,7 +7072,7 @@ en/people/llwyddog	3345	19	3	0	1	135	9	1	17	17
 en/people/llygad-gwr	4335	23	0	0	4	183	15	1	29	18
 en/people/llygadrudd-emys	8140	37	0	0	8	240	74	1	27	31
 en/people/llyr-merini	3881	17	3	0	1	204	7	1	17	31
-en/people/llywarch-hen	6214	35	0	0	4	158	62	1	17	21
+en/people/llywarch-hen	7819	38	0	0	4	227	64	1	29	27
 en/people/llywel	3805	18	1	0	1	163	15	1	19	20
 en/people/llywelyn-ap-gruffudd	18831	72	3	0	8	640	154	1	70	81
 en/people/llywelyn-ap-gruffudd-fychan	10734	31	0	0	5	523	21	1	62	66
@@ -7123,7 +7123,7 @@ en/people/marina-diamandis	7450	29	2	0	5	505	19	1	59	66
 en/people/mark-drakeford	6906	26	1	0	1	423	20	1	46	56
 en/people/mark-hughes	6407	24	0	0	1	341	25	1	37	44
 en/people/mark-williams-snooker	8045	24	0	0	1	612	18	1	76	77
-en/people/martin-evans	3789	19	0	0	1	192	26	1	22	25
+en/people/martin-evans	5816	21	0	0	1	303	28	1	40	37
 en/people/martyn-lloyd-jones	4987	23	2	0	1	149	17	1	34	9
 en/people/martyn-williams-rugby	7822	27	1	0	5	435	18	1	27	76
 en/people/mary-dillwyn	6098	23	0	0	1	309	18	1	55	29
@@ -7357,7 +7357,7 @@ en/people/talhaiarn	5475	25	0	0	3	263	15	1	44	23
 en/people/taliesin	9589	71	1	0	5	136	206	1	7	23
 en/people/taliesin-ab-iolo	7274	25	0	0	4	269	18	1	46	22
 en/people/tangwn	3379	16	2	0	1	97	10	1	17	8
-en/people/tanni-grey-thompson	4262	23	0	0	1	224	37	1	26	29
+en/people/tanni-grey-thompson	6651	23	0	0	1	465	37	1	64	55
 en/people/tanwg	3809	16	0	0	1	118	13	1	20	11
 en/people/taron-egerton	7176	22	0	0	1	420	28	1	51	51
 en/people/tasker-watkins	5541	26	1	0	1	201	20	1	32	21
