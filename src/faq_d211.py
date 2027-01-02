@@ -468,7 +468,7 @@ FAQ = {
         ("How did the Lord Rhys stand against Henry II?",
          "In 1158 Henry II forced Rhys to give up most of his lands. In 1164 Rhys rose again, and in 1165 he joined Owain Gwynedd and the other princes at Corwen. Henry’s huge army was trapped by storms in the Berwyn and turned back without a battle. Rhys then took Cardigan and Cilgerran, which he held for the rest of his life.",
          "Sut y safodd yr Arglwydd Rhys yn erbyn Harri II?",
-         "Yn 1158 gorfododd Harri II Rhys i ildio’r rhan fwyaf o’i diroedd. Yn 1164 cododd Rhys eto, ac yn 1165 ymunodd ag Owain Gwynedd a’r tywysogion eraill yng Nghorwen. Cafodd byddin enfawr Harri ei dal gan stormydd yn y Berwyn a throi’n ôl heb frwydr. Yna cipiodd Rhys Aberteifi a Chilgerran, a’u dal am weddill ei oes."),
+         "Yn 1158 gorfododd Harri II Rys i ildio’r rhan fwyaf o’i diroedd. Yn 1164 cododd Rhys eto, ac yn 1165 ymunodd ag Owain Gwynedd a’r tywysogion eraill yng Nghorwen. Cafodd byddin enfawr Harri ei dal gan stormydd yn y Berwyn a throi’n ôl heb frwydr. Yna cipiodd Rhys Aberteifi a Chilgerran, a’u dal am weddill ei oes."),
         ("Who was the Lord Rhys’s mother?",
          "His mother was Gwenllian, daughter of Gruffudd ap Cynan of Gwynedd. In 1136, when Rhys was four, she led an army against the Norman castle at Kidwelly while his father was seeking help in Gwynedd, and fell in the battle by the field still called Maes Gwenllian.",
          "Pwy oedd mam yr Arglwydd Rhys?",
@@ -476,7 +476,7 @@ FAQ = {
         ("Where is the Lord Rhys buried?",
          "He died on 28 April 1197 and was buried in St Davids Cathedral, where his medieval stone effigy lies. He protected Whitland Abbey, Strata Florida was virtually his creation and Talley his own foundation, and he ruled from Dinefwr above the Tywi.",
          "Ble mae’r Arglwydd Rhys wedi ei gladdu?",
-         "Bu farw ar 28 Ebrill 1197 a’i gladdu yn Eglwys Gadeiriol Tyddewi, lle mae ei ddelw garreg ganoloesol. Bu’n nawdd i Abaty Hendy-gwyn, roedd Ystrad Fflur bron yn greadigaeth iddo a Thal-y-llychau yn sefydliad iddo ef ei hun, a rheolai o Ddinefwr uwchben y Tywi."),
+         "Bu farw ar 28 Ebrill 1197 a’i gladdu yn Eglwys Gadeiriol Tyddewi, lle mae ei ddelw garreg ganoloesol. Bu’n noddwr i Abaty Hendy-gwyn, roedd Ystrad Fflur bron yn greadigaeth iddo a Thal-y-llychau yn sefydliad iddo ef ei hun, a rheolai o Ddinefwr uwchben y Tywi."),
     ],
     "story-richard-deacon-madoc.html": [
         ("Who was Richard Deacon?",

@@ -164,7 +164,7 @@ CITES = {
         short=("Karakuş and Eyüpoğlu, 2026", "Karakuş ac Eyüpoğlu, 2026"),
         t="Terrain signatures in Welsh settlement names", by=("Oktay Karakuş and Can Eyüpoğlu, arXiv preprint 2608.26978, 27 August 2026", "Oktay Karakuş a Can Eyüpoğlu, rhagargraffiad arXiv 2608.26978, 27 Awst 2026"),
         note=("3,757 Welsh settlements; 101 with bryn or mynydd against 139 with cwm or pant; the high-terrain names 24.4 m higher than the land within a mile and a quarter of them, 24.1 m with an independent elevation source; river names weaker, woodland not estimable; the names carry measurable information about present-day terrain, without establishing individual etymology or how names were given.",
-              "3,757 o aneddiadau; 101 â ‘bryn’ neu ‘mynydd’ yn erbyn 139 â ‘cwm’ neu ‘pant’; yr enwau tir uchel 24.4 m yn uwch na’r tir o fewn 1 filltir, 24.1 m gyda ffynhonnell uchder annibynnol; enwau afonydd yn wannach, coed heb eu profi; mae’r enwau’n cario gwybodaeth am y tir heddiw, heb esbonio enwau unigol na sut y’u rhoddwyd."),
+              "3,757 o aneddiadau; 101 â ‘bryn’ neu ‘mynydd’ yn erbyn 139 â ‘cwm’ neu ‘pant’; yr enwau tir uchel 24.4 m yn uwch na’r tir o fewn milltir a chwarter iddynt, 24.1 m gyda ffynhonnell uchder annibynnol; enwau afonydd yn wannach, coed heb eu profi; mae’r enwau’n cario gwybodaeth am y tir heddiw, heb esbonio enwau unigol na sut y’u rhoddwyd."),
         url="https://arxiv.org/abs/2608.26978", lang="en"),
     "pn-templar": dict(
         short=("TEMPLAR Wales, 2026", "TEMPLAR Wales, 2026"),
