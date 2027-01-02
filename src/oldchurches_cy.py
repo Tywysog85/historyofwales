@@ -4,7 +4,7 @@ P = [
     "Ymhell cyn y capeli, addolai pobl Cymru mewn eglwysi bach o garreg. Mae llawer yn edrych yn blaen heddiw, ond ar ddiwedd yr Oesoedd Canol gallai eu muriau fod yn llawn lluniau lliwgar, rhedai croglen gerfiedig ar draws yr eglwys, ac uwch ei phen roedd croglofft yn dal y grog, y groes fawr.[[cite:oc-teilo-museum,oc-teilo-article]]",
     "Cadwodd ambell eglwys ei thrysorau, wedi’u cuddio dan wyngalch, ynghudd mewn cymoedd unig neu wedi’u gadael yn llonydd. Dyma saith ohonynt, o eglwys liwgar a ailgodwyd yn Sain Ffagan i greirfa Melangell dan fynyddoedd y Berwyn.[[cite:oc-teilo-article,oc-mel-cadw]]",
     "|| Geiriau | eglwys; croglen, y sgrin rhwng y corff a’r gangell; croglofft, y llofft uwch ei phen; murlun, llun ar wal; creirfa, cysegrfa sant",
-    "|| Pump i’w cofio | Sant Teilo (a ailgodwyd yn Sain Ffagan), Partrisio, Llangar, Capel y Rug, Pennant Melangell",
+    "|| Saith i’w cofio | Sant Teilo (a ailgodwyd yn Sain Ffagan), Partrisio, Llangar, Capel y Rug, Pennant Melangell, Llanrhychwyn, Llaneilian",
     "|| Yr hynaf | bedyddfaen Partrisio, tua 1055; creirfa Melangell, tua 1160–70",
     "|| Eu gweld heddiw | Sant Teilo yn Sain Ffagan; Partrisio a Phennant Melangell, ar agor i weddïo; Llangar a’r Rug ar deithiau haf Cadw",
     "## Sant Teilo: eglwys liwgar a gafodd fywyd newydd",
