@@ -1915,6 +1915,7 @@ LONG["town-llanelli"] = dict(rich=True, en=[
     "-> story-gipsy-daniels-boxer.html | Gipsy Daniels of Llanelli",
     "-> story-john-graham-chambers.html | John Graham Chambers, who wrote the Queensberry Rules",
     "-> story-llandow-air-disaster-1950.html | The Llandow air disaster of 1950",
+    "-> story-steel-strike-1980-wales.html | The steel strike of 1980",
 ], cy=[
     "Tref arfordirol a enwyd ar ôl Sant Elli yw Llanelli, lle siaredir y Gymraeg yn eang, tref a fu’n gysylltiedig erioed â thunplat, dur a glo, a chartref y Sgarlets.[[cite:g03-dwb-elli,g03-llanellitc]]",
     "|| Plas Llanelli | 1714[[cite:g03-cadw-llanellyhouse]]",
@@ -1934,6 +1935,7 @@ LONG["town-llanelli"] = dict(rich=True, en=[
     "-> story-gipsy-daniels-boxer.html | Gipsy Daniels o Lanelli",
     "-> story-john-graham-chambers.html | John Graham Chambers, awdur Rheolau Queensberry",
     "-> story-llandow-air-disaster-1950.html | Trychineb awyr Llandŵ, 1950",
+    "-> story-steel-strike-1980-wales.html | Streic ddur 1980",
 ])
 LONG["town-laugharne"] = dict(rich=True, en=[
     "Laugharne, Talacharn, on the estuary of the Taf, keeps the towers of its medieval castle, and was the last home of Dylan Thomas.[[cite:g03-cadw-laugharne-castle,g03-cadw-boathouse]]",

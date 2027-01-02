@@ -28,6 +28,7 @@ COUNTIES = [("powys", "Powys", "Powys"), ("anglesey", "Anglesey", "Ynys Môn"), 
 
 # (long read id, county key): the order within a county is the order of the cards
 STORIES = [
+    ("cardiff-blitz-1941", "cardiff"), ("nicholas-owen-antiquary-anglesey", "anglesey"), ("linton-vc-hms-turbulent", "newport"), ("johnny-morris-newport-animal-magic", "newport"),
     ("allan-bateman-maesteg", "bridgend"), ("flintshire-bridge-dee", "flintshire"), ("harold-lloyd-welsh-descent", "torfaen"), ("timothy-evans-merthyr-vale", "merthyr"), ("llandow-air-disaster-1950", "vale"),
     ("george-latham-newtown", "powys"), ("charlotte-mason-bangor", "gwynedd"), ("kilvert-diary-clyro", "powys"), ("saint-maelrhys-llanfaelrhys", "gwynedd"), ("towyn-floods-1990", "conwy"), ("joseph-jenkins-welsh-swagman", "ceredigion"), ("nimrod-wreck-st-davids-head-1860", "pembrokeshire"), ("flag-of-st-david", "pembrokeshire"), ("doris-hare-bargoed", "caerphilly"), ("parry-thomas-babs-pendine", "carmarthenshire"),
     ("horace-lyne-newport", "newport"), ("gop-cairn-trelawnyd", "flintshire"), ("lower-duffryn-colliery-explosion-1858", "rhondda"), ("welsh-mormons-1849", "merthyr"),

@@ -226,7 +226,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="jonathan-rogers-gc", era="modern", art="ship", mins=11, figs=FIGS, people=[], places=[],
-  links=[("place-pontcysyllte.html", "Pontcysyllte", "Pontcysyllte"), ("town-llangollen.html", "Llangollen", "Llangollen"), ("town-ruabon.html", "Ruabon", "Rhiwabon")],
+  links=[("story-linton-vc-hms-turbulent.html", "Commander Linton VC and HMS Turbulent", "Y Comander Linton VC a HMS Turbulent"),
+         ("place-pontcysyllte.html", "Pontcysyllte", "Pontcysyllte"), ("town-llangollen.html", "Llangollen", "Llangollen"), ("town-ruabon.html", "Ruabon", "Rhiwabon")],
   en=TITLE, cy=TITLE_CY,
   sumEn="Jonathan Rogers of Froncysyllte left a brickyard for the sea. On a February night in 1964 his ship was cut in two off Australia, and in ten minutes in the dark he got as many of his young sailors out as he could, and stayed with the rest. He was awarded the George Cross.",
   sumCy="Gadawodd Jonathan Rogers o Froncysyllte iard frics am y môr. Un noson o Chwefror yn 1964 torrwyd ei long yn ddwy oddi ar Awstralia, ac mewn deng munud yn y tywyllwch cafodd gynifer o’i forwyr ifanc allan ag y gallai, ac aros gyda’r lleill. Dyfarnwyd Croes Siôr iddo.",
