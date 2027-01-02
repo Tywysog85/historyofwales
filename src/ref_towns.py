@@ -225,7 +225,7 @@ TOWNS = {
     "Cartref Llyfrgell Genedlaethol Cymru a choleg prifysgol cyntaf Cymru, a agorwyd yn 1872 ac a dalwyd gan geiniogau’r bobl. Agorodd yr ysgol Gymraeg gyntaf yma yn 1939.", ["place-library.html", "story-silver-and-lead.html", "place-aberystwyth-castle.html", "story-learning.html", "story-hafod-uchtryd.html", "story-ynyslas-borth-sunken-forest.html"]),
   T("Cardigan", "Aberteifi", "Welsh: mouth of the river Teifi; English from Ceredigion", "aber afon Teifi; daw Cardigan o Geredigion",
     "The Lord Rhys held the first recorded eisteddfod at his castle here at Christmas 1176.",
-    "Cynhaliodd yr Arglwydd Rhys yr eisteddfod gyntaf a gofnodwyd yn ei gastell yma Nadolig 1176.", ["place-cardigan.html", "person-yr-arglwydd-rhys.html"]),
+    "Cynhaliodd yr Arglwydd Rhys yr eisteddfod gyntaf a gofnodwyd yn ei gastell yma Nadolig 1176.", ["place-cardigan.html", "person-yr-arglwydd-rhys.html", "story-mwnt-sailors-chapel.html"]),
   T("Lampeter", "Llanbedr Pont Steffan", "Peter’s church at Stephen’s bridge", "llan Bedr wrth bont Steffan",
     "St David’s College, opened in 1827, was the first university college in Wales.",
     "Coleg Dewi Sant, a agorwyd yn 1827, oedd y coleg prifysgol cyntaf yng Nghymru.", ["story-learning.html"]),
