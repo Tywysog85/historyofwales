@@ -4374,7 +4374,7 @@ cy/trefi/loughor	6826	27	0	0	4	343	18	1	53	33
 cy/trefi/machynlleth	5901	31	0	0	4	272	18	1	40	27
 cy/trefi/maesteg	5980	27	0	0	4	318	14	1	51	31
 cy/trefi/manorbier	5880	28	0	0	4	309	14	1	35	41
-cy/trefi/map-enwau-lleoedd	11568	280	0	0	6	278	9	1	41	26
+cy/trefi/map-enwau-lleoedd	11725	284	0	0	6	278	9	1	41	26
 cy/trefi/margam	6222	27	0	0	4	334	18	1	36	46
 cy/trefi/meifod	6866	29	0	0	4	318	16	1	50	30
 cy/trefi/menai-bridge	6566	30	0	0	4	372	19	1	40	50
@@ -4419,9 +4419,11 @@ cy/trefi/penrhyndeudraeth	6068	30	0	0	4	315	20	1	47	31
 cy/trefi/penygroes	6097	27	0	0	4	306	19	1	37	36
 cy/trefi/pontardawe	6469	28	0	0	4	379	19	1	47	46
 cy/trefi/pontarddulais	5210	28	0	0	4	232	18	1	33	25
+cy/trefi/pontllanfraith	7332	33	0	0	4	335	21	1	29	50
 cy/trefi/pontrhydfendigaid	6304	33	0	0	4	338	22	1	43	41
 cy/trefi/pontrhydyfen	5915	27	0	0	4	293	17	1	47	28
 cy/trefi/pontyberem	5276	25	0	0	4	217	17	1	29	24
+cy/trefi/pontycymer	6973	29	0	0	4	308	19	1	26	48
 cy/trefi/pontypool	5942	37	0	0	4	275	17	1	50	22
 cy/trefi/pontypridd	8930	44	0	0	4	417	24	1	52	49
 cy/trefi/port-eynon	7027	32	0	0	4	340	15	1	42	39
@@ -4454,6 +4456,7 @@ cy/trefi/st-dogmaels	6297	29	0	0	4	307	17	1	44	32
 cy/trefi/st-donats	6096	25	0	0	4	231	14	1	44	17
 cy/trefi/st-fagans	6745	38	0	0	4	315	16	1	42	34
 cy/trefi/swansea	6880	50	0	0	4	283	39	1	36	33
+cy/trefi/talbot-green	5835	29	0	0	4	222	18	1	28	28
 cy/trefi/talgarth	5754	36	0	0	4	201	15	1	33	19
 cy/trefi/talley	5978	36	0	0	4	370	14	1	49	43
 cy/trefi/talysarn	5790	28	0	0	4	294	15	1	31	39
@@ -4479,6 +4482,7 @@ cy/trefi/whitland	6468	39	0	0	4	237	20	1	40	21
 cy/trefi/wrexham	5854	34	0	0	4	254	20	1	42	24
 cy/trefi/y-felinheli	5896	28	0	0	4	322	18	1	46	34
 cy/trefi/ysbyty-ifan	5729	25	1	0	4	292	17	1	52	24
+cy/trefi/ystrad-mynach	7988	31	0	0	4	386	19	1	30	61
 cy/trefi/ystradgynlais	5810	35	0	0	4	232	14	1	37	22
 cy/ymweld/brecon	1874	29	0	0	0	0	26	1	0	0
 cy/ymweld/cardiff	1623	28	0	0	0	0	25	1	0	0
@@ -8896,12 +8900,14 @@ en/towns/penmynydd	7223	33	0	0	4	362	21	1	39	48
 en/towns/pennal	6825	28	0	0	4	295	17	1	39	34
 en/towns/penrhyndeudraeth	6853	30	0	0	4	315	20	1	47	31
 en/towns/penygroes	6642	27	0	0	4	306	19	1	37	36
-en/towns/place-name-map	13145	280	0	0	6	278	9	1	41	26
+en/towns/place-name-map	13316	284	0	0	6	278	9	1	41	26
 en/towns/pontardawe	7185	28	0	0	4	379	19	1	47	46
 en/towns/pontarddulais	5605	28	0	0	4	232	18	1	33	25
+en/towns/pontllanfraith	7621	33	0	0	4	335	21	1	29	50
 en/towns/pontrhydfendigaid	6784	33	0	0	4	338	22	1	43	41
 en/towns/pontrhydyfen	6311	27	0	0	4	293	17	1	47	28
 en/towns/pontyberem	5403	25	0	0	4	217	17	1	29	24
+en/towns/pontycymer	7676	29	0	0	4	308	19	1	26	48
 en/towns/pontypool	6193	37	0	0	4	275	17	1	50	22
 en/towns/pontypridd	9242	44	0	0	4	417	24	1	52	49
 en/towns/port-eynon	7361	32	0	0	4	340	15	1	42	39
@@ -8934,6 +8940,7 @@ en/towns/st-dogmaels	6759	29	0	0	4	307	17	1	44	32
 en/towns/st-donats	6441	25	0	0	4	231	14	1	44	17
 en/towns/st-fagans	7280	38	0	0	4	315	16	1	42	34
 en/towns/swansea	7071	50	0	0	4	283	39	1	36	33
+en/towns/talbot-green	6615	29	0	0	4	222	18	1	28	28
 en/towns/talgarth	6172	36	0	0	4	201	15	1	33	19
 en/towns/talley	6441	36	0	0	4	370	14	1	49	43
 en/towns/talysarn	6606	28	0	0	4	294	15	1	31	39
@@ -8959,6 +8966,7 @@ en/towns/whitland	6914	39	0	0	4	237	20	1	40	21
 en/towns/wrexham	6152	34	0	0	4	254	20	1	42	24
 en/towns/y-felinheli	6362	28	0	0	4	322	18	1	46	34
 en/towns/ysbyty-ifan	6492	25	1	0	4	292	17	1	52	24
+en/towns/ystrad-mynach	8330	31	0	0	4	386	19	1	30	61
 en/towns/ystradgynlais	6045	35	0	0	4	232	14	1	37	22
 en/trails/arthur	3241	21	0	0	0	120	16	1	17	12
 en/trails/castles	6412	28	0	0	0	259	15	1	33	27
