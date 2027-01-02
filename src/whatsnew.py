@@ -11,6 +11,22 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-02", "Ystrad Mynach, the Monk’s Vale of the Rhymney", "Ystrad Mynach, Ystrad y Mynach yng Nghwm Rhymni",
+     "A new ten-minute page on Ystrad Mynach: the name and the monk’s vale, the Thomas family of Llanbradach Fawr, the mill of 1729 and the forge, Holy Trinity church of 1855–7, the Rhymney Railway and the Hengoed Viaduct, Penallta Colliery and its European record of 1935, and Lauren Price.",
+     "Tudalen deg munud newydd am Ystrad Mynach: yr enw ac ystrad y mynach, teulu Thomas Llanbradach Fawr, melin 1729 a’r efail, eglwys y Drindod Sanctaidd o 1855–7, Rheilffordd Rhymni a Thraphont Hengoed, Glofa Penallta a’i record Ewropeaidd yn 1935, a Lauren Price.",
+     "town-ystrad-mynach.html"),
+    ("2027-01-02", "Pontllanfraith, the Bridge Town of the Sirhowy", "Pontllan-fraith, Tref y Bont yng Nghwm Sirhywi",
+     "A new ten-minute page on Pontllanfraith: the name and the bridge, Penllwyn manor and the Morgans who fought at Bosworth, New Bethel on the mountain road, Siloh and the poets Aneurin Fardd and Islwyn, Gelli-groes Mill where the Titanic’s call was heard in 1912, Hall’s tramroad and Margaret Price.",
+     "Tudalen deg munud newydd am Bontllan-fraith: yr enw a’r bont, maenordy Penllwyn a’r Morganiaid a ymladdodd ym Mosworth, Bethel Newydd ar ffordd y mynydd, Siloh a’r beirdd Aneurin Fardd ac Islwyn, Melin Gelli-groes lle clywyd galwad y Titanic yn 1912, tramffordd Hall a Margaret Price.",
+     "town-pontllanfraith.html"),
+    ("2027-01-02", "Talbot Green, the Village Below Llantrisant", "Tonysguboriau, y Pentref islaw Llantrisant",
+     "A new ten-minute page on Talbot Green, Tonysguboriau: the Talbot Arms of 1859 and the Earls Talbot of Hensol, the barns that gave the Cymraeg name, the iron ore of Mwyndy, the Ely Valley Railway, the Cornish miners, the tinplate works of 1872 and the Ely Valley Road.",
+     "Tudalen deg munud newydd am Donysguboriau, Talbot Green: y Talbot Arms o 1859 ac Ieirll Talbot o’r Hensol, yr ysguboriau a roddodd yr enw Cymraeg, mwyn haearn Mwyndy, Rheilffordd Cwm Elái, y mwynwyr o Gernyw, gwaith tunplat 1872 a Ffordd Cwm Elái.",
+     "town-talbot-green.html"),
+    ("2027-01-02", "Pontycymer, the Bridge at the Confluence", "Pontycymer, y Bont wrth y Cymer",
+     "A new ten-minute page on Pontycymer in the Garw valley: the name, the Ffaldau pit of 1876, Tabernacl chapel and its English daughter church, the Workmen’s Institute, the co-operative bakery, the Medical Aid Society of 1908, Ted Williams and the last pit in the valley.",
+     "Tudalen deg munud newydd am Bontycymer yng Nghwm Garw: yr enw, pwll y Ffaldau o 1876, capel Tabernacl a’i ferch-eglwys Saesneg, Sefydliad y Gweithwyr, y becws cydweithredol, y Gymdeithas Cymorth Meddygol o 1908, Ted Williams a’r pwll olaf yn y cwm.",
+     "town-pontycymer.html"),
     ("2027-01-02", "Maen Cilan, St Paul’s Marble and the Stones of the Black Mountain", "Maen Cilan, Carreg Sant Pawl a Meini’r Mynydd Du",
      "More Monuments of Wales from Coflein’s list, all in Carmarthenshire: Maen Cilan at the gate of Abermarlais, St Paul’s Marble at Cilgwyn, Garreg Garn Fawr and the quartz boulder of Pencerrigdiddos; the leaning stone of Pen-y-Coed, the fallen stone of Banc Wernwgan, the Ynys Wen stone in Llanddeusant and St Dyfan’s Well at Llandyfan, on the western edge of the Black Mountain; and the Pentre Ynys and Bancycapel stones around Carmarthen, with the Neolithic henge at Vaynor Farm near Llanddowror.",
      "Rhagor o Henebion Cymru o restr Coflein, i gyd yn Sir Gaerfyrddin: Maen Cilan wrth borth Abermarlais, Carreg Sant Pawl yng Nghilgwyn, Garreg Garn Fawr a maen cwarts Pencerrigdiddos; maen gogwyddol Pen-y-coed, maen syrthiedig Banc Wernwgan, maen Ynys Wen yn Llanddeusant a Ffynnon Llandyfan, ar ymyl orllewinol y Mynydd Du; a meini Pentre Ynys a Banc-y-capel o gwmpas Caerfyrddin, gyda’r hengor Neolithig ar Fferm Vaynor ger Llanddowror.",
