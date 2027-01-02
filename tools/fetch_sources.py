@@ -11,7 +11,7 @@ and event pages and on the cards (SOURCES in build.py sets the order and the nam
 Wikidata is blocked from Claude's cloud computer, so this runs on GitHub: .github/workflows/fetch-sources.yml (start it
 from the Actions tab; it also runs by itself when this file changes on a claude/ branch, and on the 1st of each month).
 """
-import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
@@ -178,7 +178,8 @@ def main():
             rec = {}
             cy = ent.get("sitelinks", {}).get("cywiki", {}).get("title")
             if cy:
-                rec["cy"] = cy
+                # Laws in Wales Acts are 1535 and 1542 (Ifan, 7 Dec 2026; src/acts_date_rule.py stops the build otherwise).
+                rec["cy"] = re.sub(r"\b1536 a 1542\b", "1535 a 1542", cy)
             for k, (pid, fmt) in props.items():
                 if not pid or not fmt:
                     continue
