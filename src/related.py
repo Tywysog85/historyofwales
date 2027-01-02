@@ -227,6 +227,7 @@ STORY_SUBJECTS = {
     "lost-railway-stations": ["industry", "modern", "buildings"],
     "window-tax": ["buildings", "industry"],
     "tithe-war": ["faith", "modern"],
+    "welsh-land-commission": ["modern", "language"],
     "scotch-cattle": ["industry"],
     "shipwrecks-wreckers-smugglers": ["industry"],
     "lifeboat-rescues": ["modern", "industry"],

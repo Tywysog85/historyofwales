@@ -338,3 +338,5 @@ en/people/peithian | quotes 2->1 | 2027-01-01 | Caw's saying kept word for word 
 cy/pobl/peithian | quotes 2->1 | 2027-01-01 | dywediad Caw yn cael ei gadw air am air yn y paragraff (tudalennau fel llyfr)
 en/people/thomas-bushell | source sv-remonstrance | 2027-01-01 | Commons scan link replaced by the Internet Archive scan of the same 1641 book (v33h8-ia-remonstrance), night run v33 second check
 cy/pobl/thomas-bushell | source sv-remonstrance | 2027-01-01 | Commons scan link replaced by the Internet Archive scan of the same 1641 book (v33h8-ia-remonstrance), night run v33 second check
+en/battles/aberafan-castle-stormed | quotes 2->1 | 2027-01-02 | Brut's Tenby quote kept word for word, woven into the paragraph instead of set apart (pages read like a book)
+cy/brwydrau/aberafan-castle-stormed | quotes 2->1 | 2027-01-02 | Brut's Tenby quote kept, woven into the paragraph instead of set apart (pages read like a book)

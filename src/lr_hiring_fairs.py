@@ -178,7 +178,7 @@ CITES = {
 
 WIRE = {
  "hiring-fairs": dict(cy_slug="ffeiriau-cyflogi", picture="c:Old Market Hall, Llanidloes, Powys.jpg",
-   related=["welsh-longhouse", "wool-and-the-looms", "brecknock-agricultural-society"], subjects=["modern", "industry"], dwb=[],
+   related=["welsh-longhouse", "wool-and-the-looms", "brecknock-agricultural-society", "welsh-land-commission"], subjects=["modern", "industry"], dwb=[],
    refs=[
    (_W, "Ywain Meirion", "Dyddan-gerdd o glod i weision a morwynion ffarmwyr Cymru", "Ballad printed at Llanidloes by J. M. Jones (Internet Archive)",
     "The ballad of the farm servants’ year and the hiring fair, in Cymraeg.",

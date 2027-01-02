@@ -71,6 +71,7 @@ STORY = {
     # Sir William Morgan of Pencoed, of the Tredegar family: the castle near Llanmartin and the house by Newport, not the towns (29 Dec 2026, W29-159)
     "story-the-van-and-the-lewises.html": {"town-pencoed.html": "place-pencoed-castle.html", "town-tredegar.html": "place-tredegar-house.html"},
     "story-manor-of-roath-keynsham.html": {"town-pencoed.html": "place-pencoed-castle.html", "town-tredegar.html": "place-tredegar-house.html"},
+    "story-welsh-land-commission.html": {"person-thomas-jones-khasi.html": None, "person-thomas-jones-ch.html": None},   # the preacher Thomas Jones (1819–1882), Brynmor Jones's father (2 Jan 2027)
     "story-royal-graves-of-glamorgan.html": {"town-pencoed.html": None},   # the manor house of Pencoed at Llaniltern (W29-167)
     "story-elizabethan-pembrokeshire.html": {"person-john-penry.html": None},   # a Haverfordwest juror of 1559, not the preacher
     "story-rhosnesni-hoard.html": {"town-bangor.html": None},   # Bangor-on-Dee
@@ -115,6 +116,8 @@ STORY = {
     "story-celts.html": {"person-william-jones.html": None},   # Edward Lhuyd's helper, not the mathematician
     "story-black-ox-bank.html": {"person-david-jones-artist.html": "person-david-jones-llandovery.html"},
     "story-vairdre-book-george-owen.html": {"place-newport-castle-gwent.html": "place-newport-castle-pembrokeshire.html"},   # Newport in Cemais
+    "story-gilfach-colliery-bargoed.html": {"person-david-jones-artist.html": None, "person-william-edwards.html": None,   # Darran men of 1909, not the artist or the bridge builder
+                                            "person-john-evans-waunfawr.html": None, "person-thomas-williams-llanidan.html": None},
 }
 # other names the stories use for a page (its title there is longer, or it is a bardic name)
 ALSO = {"Coetan Arthur": "place-coetan-arthur-st-davids-head.html", "Eos Ceiriog": "person-huw-morys.html",

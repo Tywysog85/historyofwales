@@ -205,6 +205,9 @@ def grow(short):
     LONG["morgan-john-rhys"]["figs"] = dict(LONG["morgan-john-rhys"].get("figs") or {}, **_wv33i.FIGS)
     import woven_v33j as _wv33j  # Tommy Cooper: Caerphilly Castle from the air in the text (night run v33)
     LONG["tommy-cooper"]["figs"] = dict(LONG["tommy-cooper"].get("figs") or {}, **_wv33j.FIGS)
+    import woven_v34a as _wv34a  # Ivor Novello, Neil Kinnock: pictures in the text (night run v34)
+    for _k, _ids in _wv34a.FIGS_BY_PAGE.items():
+        LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **{i: _wv34a.FIGS[i] for i in _ids})
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people

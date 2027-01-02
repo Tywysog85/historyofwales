@@ -1,0 +1,25 @@
+"""FAQ for the Gilfach pit and Gilfach Level long read (src/lr_gilfach_colliery_bargoed.py), 2 January 2027, from the page's own text."""
+FAQ = {
+    "story-gilfach-colliery-bargoed.html": [
+        ("Where was the Gilfach pit?",
+         "At Gilfach, between Bargoed and Pengam on the west bank of the Rhymney. The Rhymney Iron Company sank it between 1887 and 1891 to the Brithdir seam, fighting springs and floodwater, and the first coal came up in July 1893. It worked house coal and employed 428 men at its height, in 1910.",
+         "Ble roedd pwll y Gilfach?",
+         "Yn y Gilfach, rhwng Bargod a Phengam ar lan orllewinol afon Rhymni. Suddodd Cwmni Haearn Rhymni ef rhwng 1887 ac 1891 i wythïen y Brithdir, gan ymladd â ffynhonnau a llifddwr, a daeth y glo cyntaf i fyny ym mis Gorffennaf 1893. Glo tai a weithiai, a chyflogai 428 o ddynion ar ei anterth, yn 1910."),
+        ("What was the Gilfach Level?",
+         "An older colliery at Gilfach, also called Gilfach Fargoed or Vargoed: a level driven into the hillside that worked the Mynyddislwyn seam. In 1842 children worked there, among them Ellis Lloyd, a collier of seven, and the twins John and Joseph Neath, aged eleven. It was still working in 1918, with 235 men underground and 50 on the surface.",
+         "Beth oedd Lefel y Gilfach?",
+         "Glofa hŷn yn y Gilfach, a elwid hefyd yn Gilfach Fargoed neu Vargoed: lefel a yrrwyd i mewn i ochr y bryn i weithio wythïen Mynyddislwyn. Yn 1842 gweithiai plant yno, yn eu plith Ellis Lloyd, glöwr saith oed, a’r efeilliaid John a Joseph Neath, un ar ddeg oed. Roedd yn gweithio o hyd yn 1918, gyda 235 o ddynion o dan y ddaear a 50 ar yr wyneb."),
+        ("What happened at the Gilfach pit in 1909?",
+         "On 29 October 1909 an explosion wrecked the Darran Colliery at Deri, which was joined underground to Gilfach. Twenty-four men escaped by walking through to the Gilfach shaft. Rescuers went in from Gilfach, and the manager W. T. Bowen, the overman Gomer Griffiths and the fireman David Morgan died in the afterdamp. Twenty-seven men died in all.",
+         "Beth ddigwyddodd ym mhwll y Gilfach yn 1909?",
+         "Ar 29 Hydref 1909 drylliwyd Glofa’r Darran yn Neri, a gysylltid â’r Gilfach o dan y ddaear, gan ffrwydrad. Dihangodd pedwar ar hugain o ddynion drwy gerdded drwodd i siafft y Gilfach. Aeth achubwyr i mewn o’r Gilfach, a bu farw’r rheolwr W. T. Bowen, y goruchwyliwr Gomer Griffiths a’r taniwr David Morgan yn y nwy wedi tanchwa. Bu farw saith ar hugain o ddynion i gyd."),
+        ("When did the Gilfach Colliery close?",
+         "In 1931, when the company went into voluntary liquidation. The shaft was kept for its pumps: in 1938 six men worked them, and at nationalisation in 1947 two men were still there, keeping the water away from the Brithdir pit at Bargoed.",
+         "Pryd y caeodd Glofa’r Gilfach?",
+         "Yn 1931, pan aeth y cwmni i ddiddymiad gwirfoddol. Cadwyd y siafft er mwyn ei phympiau: yn 1938 roedd chwe dyn yn eu gweithio, ac adeg gwladoli yn 1947 roedd dau ddyn yno o hyd, yn cadw’r dŵr draw o bwll y Brithdir ym Margod."),
+        ("What does the name Gilfach mean?",
+         "A cilfach is a nook, a corner or a sheltered spot, and Gilfach is the same Cymraeg word in its soft form. The old name Gilfach Fargoed ties the place to Bargoed. In 1715 Edward Lewis of Gilfach Fargoed left lands for a school of twenty boys, and from that gift grew Lewis School at Pengam.",
+         "Beth yw ystyr yr enw Gilfach?",
+         "Cornel, encilfa neu lecyn cysgodol yw cilfach, a Gilfach yw’r un gair wedi’i dreiglo’n feddal. Mae’r hen enw Gilfach Fargoed yn clymu’r lle wrth Fargod. Yn 1715 gadawodd Edward Lewis o Gilfach Fargoed diroedd i sefydlu ysgol i ugain o fechgyn, ac o’r rhodd honno y tyfodd Ysgol Lewis ym Mhengam."),
+    ],
+}
