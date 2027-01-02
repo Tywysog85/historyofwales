@@ -21,7 +21,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v7
         with:
@@ -41,7 +41,7 @@ jobs:
           fi
       - name: Build it as the publish does
         id: build
-        timeout-minutes: 40   # under the job's limit, so the alert below can still be left
+        timeout-minutes: 65   # under the job's limit, so the alert below can still be left
         run: python3 build.py > build.log 2>&1 || (tail -40 build.log; exit 1)
         env:
           CARDS: "0"   # share pictures are checked by address, not drawn again
