@@ -11,6 +11,8 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2027-01-02", "New Page: Mike Phillips", "Tudalen Newydd: Mike Phillips", "Mike Phillips, the scrum-half from Carmarthenshire who scored the only try of the 2011 World Cup semi-final and won 94 caps, two Grand Slams and a Lions series.", "Mike Phillips, y mewnwr o Sir Gaerfyrddin a sgoriodd unig gais rownd gynderfynol Cwpan y Byd 2011 ac a enillodd 94 cap, dwy Gamp Lawn a chyfres gyda’r Llewod.", "person-mike-phillips-rugby.html"),
+    ("2027-01-02", "New Page: Trevor Foster", "Tudalen Newydd: Trevor Foster", "The Newport forward who won the Challenge Cup twice with Bradford Northern, captained Wales, won the Ashes in 1948 and led the rebirth of the Bradford club in 1964.", "Y blaenwr o Gasnewydd a enillodd y Cwpan Her ddwywaith gyda Bradford Northern, a fu’n gapten ar Gymru, a enillodd y Lludw yn 1948 ac a arweiniodd aileni clwb Bradford yn 1964.", "person-trevor-foster.html"),
     ("2027-01-02", "Ystrad Mynach, the Monk’s Vale of the Rhymney", "Ystrad Mynach, Ystrad y Mynach yng Nghwm Rhymni",
      "A new ten-minute page on Ystrad Mynach: the name and the monk’s vale, the Thomas family of Llanbradach Fawr, the mill of 1729 and the forge, Holy Trinity church of 1855–7, the Rhymney Railway and the Hengoed Viaduct, Penallta Colliery and its European record of 1935, and Lauren Price.",
      "Tudalen deg munud newydd am Ystrad Mynach: yr enw ac ystrad y mynach, teulu Thomas Llanbradach Fawr, melin 1729 a’r efail, eglwys y Drindod Sanctaidd o 1855–7, Rheilffordd Rhymni a Thraphont Hengoed, Glofa Penallta a’i record Ewropeaidd yn 1935, a Lauren Price.",

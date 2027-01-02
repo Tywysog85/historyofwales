@@ -2689,11 +2689,11 @@ cy/oesoedd/glyndwr	17527	113	0	0	9	565	122	1	46	79
 cy/oesoedd/industrial	14977	220	0	0	6	132	265	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
 cy/oesoedd/medieval	11048	118	0	0	10	9	331	1	1	1
-cy/oesoedd/modern	15341	260	0	0	7	9	300	1	1	1
+cy/oesoedd/modern	15414	261	0	0	7	9	301	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	27429	392	0	0	7	0	429	1	0	0
-cy/oesoedd/today	8647	140	0	0	5	28	131	1	3	3
+cy/oesoedd/today	8770	141	0	0	5	28	132	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
 cy/pobl/abraham-matthews	6538	23	0	0	3	383	15	1	74	30
@@ -2930,7 +2930,7 @@ cy/pobl/deiniol	8334	40	0	0	6	336	68	1	46	39
 cy/pobl/deiniol-the-younger	8775	22	1	0	1	431	11	1	55	49
 cy/pobl/dennis-coslett	5662	26	1	0	7	292	17	1	37	38
 cy/pobl/derfel	5430	32	1	0	1	170	17	1	31	14
-cy/pobl/desmond-llewelyn	5944	35	0	0	1	333	18	1	54	34
+cy/pobl/desmond-llewelyn	5973	35	0	0	1	333	19	1	54	34
 cy/pobl/dewi-sant	9038	64	1	0	13	102	135	1	18	8
 cy/pobl/dewi-wyn-o-eifion	9704	22	0	0	3	386	18	1	67	33
 cy/pobl/dic-aberdaron	5689	22	0	0	3	260	19	1	36	30
@@ -3393,6 +3393,7 @@ cy/pobl/michael-d-jones	8359	31	1	0	8	495	27	1	59	62
 cy/pobl/michael-moritz	3927	19	0	0	1	239	16	1	20	36
 cy/pobl/michael-sheen	7532	26	0	0	1	406	26	1	38	58
 cy/pobl/mike-peters	7333	22	0	0	1	512	19	1	58	69
+cy/pobl/mike-phillips-rugby	8790	27	1	0	5	506	19	1	27	91
 cy/pobl/mor	2967	17	0	0	1	96	5	1	17	8
 cy/pobl/mordaf-hael	8737	31	0	0	7	330	52	1	38	41
 cy/pobl/mordeyrn	3115	17	2	0	1	108	6	1	19	9
@@ -3636,6 +3637,7 @@ cy/pobl/tom-parry-jones	6200	32	0	0	1	289	27	1	50	26
 cy/pobl/tommy-cooper	5690	21	0	0	1	369	18	1	53	42
 cy/pobl/tommy-farr	5867	29	2	0	3	523	17	1	72	64
 cy/pobl/tori-james	4034	24	0	0	1	250	26	1	22	36
+cy/pobl/trevor-foster	6783	26	0	0	1	362	19	1	23	63
 cy/pobl/trillo	6698	30	3	0	1	245	13	1	33	26
 cy/pobl/tudclyd	7619	22	2	0	1	306	16	1	25	45
 cy/pobl/tudful	4356	22	0	0	3	201	13	1	37	17
@@ -4402,7 +4404,7 @@ cy/trefi/new-quay	5561	26	0	0	4	312	16	1	44	34
 cy/trefi/newborough	7546	28	0	0	4	428	14	1	53	51
 cy/trefi/newbridge	8564	35	0	0	4	375	22	1	34	54
 cy/trefi/newcastle-emlyn	6289	31	0	0	4	312	20	1	43	32
-cy/trefi/newport	6445	40	0	0	4	299	28	1	44	31
+cy/trefi/newport	6507	41	0	0	4	299	29	1	44	31
 cy/trefi/newport-pembrokeshire	6987	40	0	0	4	319	19	1	47	33
 cy/trefi/newtown	6087	35	0	0	4	310	23	1	46	32
 cy/trefi/neyland	5014	24	0	0	4	250	16	1	46	20
@@ -4481,7 +4483,7 @@ cy/trefi/tywyn	6803	28	0	0	4	341	17	1	45	37
 cy/trefi/usk	5924	28	0	0	4	281	18	1	36	32
 cy/trefi/valley	6277	28	0	0	4	321	18	1	44	34
 cy/trefi/welshpool	7008	26	0	0	4	399	13	1	47	49
-cy/trefi/whitland	6468	39	0	0	4	237	20	1	40	21
+cy/trefi/whitland	6577	40	0	0	4	237	21	1	40	21
 cy/trefi/wrexham	5854	34	0	0	4	254	20	1	42	24
 cy/trefi/y-felinheli	5896	28	0	0	4	322	18	1	46	34
 cy/trefi/ysbyty-ifan	5729	25	1	0	4	292	17	1	52	24
@@ -4524,11 +4526,11 @@ en/ages/glyndwr	18822	113	0	0	9	574	122	1	47	80
 en/ages/industrial	15210	220	0	0	6	132	265	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
 en/ages/medieval	11603	118	0	0	10	9	331	1	1	1
-en/ages/modern	15249	260	0	0	7	9	300	1	1	1
+en/ages/modern	15320	261	0	0	7	9	301	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29654	392	0	0	7	0	429	1	0	0
-en/ages/today	8281	140	0	0	5	28	131	1	3	3
+en/ages/today	8401	141	0	0	5	28	132	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
 en/battles/aberafan-castle-stormed	3960	24	2	0	3	129	8	1	23	10
@@ -6672,7 +6674,7 @@ en/people/deiniol	8865	40	0	0	6	336	68	1	46	39
 en/people/deiniol-the-younger	9506	22	1	0	1	431	11	1	55	49
 en/people/dennis-coslett	5799	26	1	0	7	292	17	1	37	38
 en/people/derfel	5819	32	1	0	1	170	17	1	31	14
-en/people/desmond-llewelyn	6073	35	0	0	1	333	18	1	54	34
+en/people/desmond-llewelyn	6100	35	0	0	1	333	19	1	54	34
 en/people/dewi-sant	9655	64	1	0	13	102	135	1	18	8
 en/people/dewi-wyn-o-eifion	10527	22	0	0	3	386	18	1	67	33
 en/people/dic-aberdaron	6089	22	0	0	3	260	19	1	36	30
@@ -7135,6 +7137,7 @@ en/people/michael-d-jones	8784	31	1	0	8	495	27	1	59	62
 en/people/michael-moritz	3906	19	0	0	1	239	16	1	20	36
 en/people/michael-sheen	7798	26	0	0	1	406	26	1	38	58
 en/people/mike-peters	7605	22	0	0	1	512	19	1	58	69
+en/people/mike-phillips-rugby	8620	27	1	0	5	506	19	1	27	91
 en/people/mor	3157	17	0	0	1	96	5	1	17	8
 en/people/mordaf-hael	9672	31	0	0	7	330	52	1	38	41
 en/people/mordeyrn	3279	17	2	0	1	108	6	1	19	9
@@ -7378,6 +7381,7 @@ en/people/tom-parry-jones	6514	32	0	0	1	289	27	1	50	26
 en/people/tommy-cooper	5705	21	0	0	1	369	18	1	53	42
 en/people/tommy-farr	5859	29	2	0	3	523	17	1	72	64
 en/people/tori-james	4159	24	0	0	1	250	26	1	22	36
+en/people/trevor-foster	6896	26	0	0	1	362	19	1	23	63
 en/people/trillo	7071	30	3	0	1	245	13	1	33	26
 en/people/tudclyd	8205	22	2	0	1	306	16	1	25	45
 en/people/tudful	4561	22	0	0	3	201	13	1	37	17
@@ -8888,7 +8892,7 @@ en/towns/new-quay	5901	26	0	0	4	312	16	1	44	34
 en/towns/newborough	8050	28	0	0	4	428	14	1	53	51
 en/towns/newbridge	8969	35	0	0	4	375	22	1	34	54
 en/towns/newcastle-emlyn	7062	31	0	0	4	312	20	1	43	32
-en/towns/newport	6967	40	0	0	4	299	28	1	44	31
+en/towns/newport	7025	41	0	0	4	299	29	1	44	31
 en/towns/newport-pembrokeshire	7180	40	0	0	4	319	19	1	47	33
 en/towns/newtown	6483	35	0	0	4	310	23	1	46	32
 en/towns/neyland	5369	24	0	0	4	250	16	1	46	20
@@ -8968,7 +8972,7 @@ en/towns/tywyn	7286	28	0	0	4	341	17	1	45	37
 en/towns/usk	6553	28	0	0	4	281	18	1	36	32
 en/towns/valley	6781	28	0	0	4	321	18	1	44	34
 en/towns/welshpool	7580	26	0	0	4	399	13	1	47	49
-en/towns/whitland	6914	39	0	0	4	237	20	1	40	21
+en/towns/whitland	7020	40	0	0	4	237	21	1	40	21
 en/towns/wrexham	6152	34	0	0	4	254	20	1	42	24
 en/towns/y-felinheli	6362	28	0	0	4	322	18	1	46	34
 en/towns/ysbyty-ifan	6492	25	1	0	4	292	17	1	52	24
