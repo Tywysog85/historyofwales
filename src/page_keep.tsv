@@ -1065,7 +1065,7 @@ cy/erthyglau/glyndwr-michael-y-dyn-na-fu-erioed	5354	24	0	0	0	440	6	1	70	45
 cy/erthyglau/gorsafoedd-coll-cymru	6463	25	0	0	0	361	5	1	45	43
 cy/erthyglau/graham-sutton-tywydd	4523	21	0	0	0	282	4	1	54	21
 cy/erthyglau/griffith-park-griffith-j-griffith	5120	23	0	0	0	526	8	1	78	59
-cy/erthyglau/grindell-matthews-tor-clawdd	5182	22	0	0	0	470	7	1	68	52
+cy/erthyglau/grindell-matthews-tor-clawdd	5286	23	0	0	0	470	8	1	68	52
 cy/erthyglau/gwaith-brics-porth-wen	6223	27	0	0	0	457	6	1	75	47
 cy/erthyglau/gwaith-gwifrau-tyndyrn	8236	27	0	0	0	617	6	1	98	65
 cy/erthyglau/gwaith-haearn-clydach	6050	24	0	0	0	173	7	1	26	18
@@ -1446,11 +1446,8 @@ cy/lleoedd/beddgelert-priory	6786	34	0	0	10	386	9	1	60	40
 cy/lleoedd/benton-castle	5796	27	0	0	10	276	12	1	52	22
 cy/lleoedd/bersham-ironworks	7134	30	0	0	4	451	13	1	74	44
 cy/lleoedd/bethlehem	5848	28	0	0	7	301	12	1	45	32
-cy/lleoedd/bigpit	3597	28	0	0	6	211	9	1	22	29
-cy/lleoedd/blaenavon	6983	36	0	0	6	403	23	1	52	47
-cy/lleoedd/blaenllyfni-castle	6272	26	0	0	10	264	10	1	37	29
 cy/lleoedd/bigpit	6259	29	0	0	6	372	11	1	45	46
-cy/lleoedd/blaenavon	4896	36	0	0	6	260	22	1	24	36
+cy/lleoedd/blaenavon	6983	36	0	0	6	403	23	1	52	47
 cy/lleoedd/blaenllyfni-castle	8546	30	0	0	10	367	12	1	55	39
 cy/lleoedd/bleddfa-castle	7244	27	0	0	10	268	13	1	43	27
 cy/lleoedd/bodelwyddan-castle	5143	29	0	0	6	295	9	1	56	24
@@ -6090,7 +6087,7 @@ en/long-reads/great-church-rebuilding	6353	22	0	0	0	162	9	1	20	17
 en/long-reads/great-forest-of-brecknock	6138	23	0	0	0	171	8	1	25	16
 en/long-reads/great-stone-tombs-of-wales	6845	24	0	0	0	335	12	1	30	48
 en/long-reads/griffith-park-griffith-j-griffith	5310	23	0	0	0	526	8	1	78	59
-en/long-reads/grindell-matthews-tor-clawdd	5285	22	0	0	0	470	7	1	68	52
+en/long-reads/grindell-matthews-tor-clawdd	5393	23	0	0	0	470	8	1	68	52
 en/long-reads/gweirydd	5508	25	0	0	0	150	8	1	34	8
 en/long-reads/gwenllian-morgan	6333	25	0	0	0	262	9	1	48	22
 en/long-reads/gwrgant-and-morydd	6305	25	0	0	0	240	8	1	57	12
@@ -7504,11 +7501,8 @@ en/places/beddgelert-priory	7107	34	0	0	10	386	9	1	60	40
 en/places/benton-castle	6352	27	0	0	10	276	12	1	52	22
 en/places/bersham-ironworks	7500	30	0	0	4	451	13	1	74	44
 en/places/bethlehem	5965	28	0	0	7	301	12	1	45	32
-en/places/bigpit	3616	28	0	0	6	211	9	1	22	29
-en/places/blaenavon	7229	36	0	0	6	403	23	1	52	47
-en/places/blaenllyfni-castle	6679	26	0	0	10	264	10	1	37	29
 en/places/bigpit	6657	29	0	0	6	372	11	1	45	46
-en/places/blaenavon	5128	36	0	0	6	260	22	1	24	36
+en/places/blaenavon	7229	36	0	0	6	403	23	1	52	47
 en/places/blaenllyfni-castle	9341	30	0	0	10	367	12	1	55	39
 en/places/bleddfa-castle	7817	27	0	0	10	268	13	1	43	27
 en/places/bodelwyddan-castle	5487	29	0	0	6	295	9	1	56	24
