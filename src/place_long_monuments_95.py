@@ -205,6 +205,8 @@ LONG["saith-maen-and-the-dorwen-stone-of-the-upper-tawe"] = _page([
      "-> person-cadog.html | Sant Cadog"),
     ("-> story-stones.html | The Standing Stones of Wales",
      "-> story-stones.html | Meini Hirion Cymru"),
+    ("-> place-stones-of-pen-y-coed-banc-wernwgan-and-st-dyfans-well.html | Standing Stones of Pen-y-Coed, Banc Wernwgan and St Dyfan’s Well",
+     "-> place-stones-of-pen-y-coed-banc-wernwgan-and-st-dyfans-well.html | Meini Hirion Pen-y-coed, Banc Wernwgan a Ffynnon Sant Dyfan"),
 ])
 
 PLACES = [

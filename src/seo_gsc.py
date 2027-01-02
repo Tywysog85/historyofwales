@@ -1477,14 +1477,22 @@ T34 = {"place-harlech.html": "Harlech Castle History: Owain Glyndŵr’s Court a
        "town-newbridge.html": "Newbridge (Trecelyn): History and Name of the Celynen Town",
        "town-abersychan.html": "Abersychan: History and Name of the British Ironworks Town",
        "town-nantyglo.html": "Nantyglo (Nant-y-glo): History and Name of the Iron Village",
-       "town-blaina.html": "Blaina (Blaenau): History and Name of the Upper Ebbw Fach Town"}
+       "town-blaina.html": "Blaina (Blaenau): History and Name of the Upper Ebbw Fach Town",
+       "town-ystrad-mynach.html": "Ystrad Mynach: History and Name of the Penallta Town",
+       "town-pontllanfraith.html": "Pontllanfraith: History and Name of the Gelligroes Mill Town",
+       "town-talbot-green.html": "Talbot Green (Tonysguboriau): History and Name of the Village",
+       "town-pontycymer.html": "Pontycymer: History and Name of the Garw Valley Village"}
 T.update(T34)
 D.update({"town-risca.html": "Risca in the Ebbw valley: Twmbarlwm, the church on a Roman site, the canal of 1797, the Chartists of 1839, the Black Vein explosion of 1860 and Welsh chapels.",
           "town-abertillery.html": "Abertillery, where the Tyleri meets the Ebbw Fach: the name, Edmund Jones and Blaenau Gwent chapel, tinplate in 1846, Cwmtillery coal and the war memorial.",
           "town-newbridge.html": "Newbridge (Trecelyn) in the Ebbw valley: the new bridge and the holly, Beulah chapel, Hall’s tramroad, the Chartists of 1839, the Celynen pits and the Memo.",
           "town-abersychan.html": "Abersychan on the Afon Lwyd: the dry stream that named it, Forge Row, the British Ironworks of 1827, Noddfa chapel, Llanerch 1890 and Roy Jenkins.",
           "town-nantyglo.html": "Nantyglo, the coal brook: the Bailey ironworks, the Round Towers, Hermon and Salem chapels, Zephaniah Williams and the Chartists of 1839, and Coalbrook Vale.",
-          "town-blaina.html": "Blaina, the uplands: Ty Gronw, St Peter’s, the Blaina and Cwm Celyn ironworks, Salem and Nefydd, Berea and Mostyn Thomas, and the Griffin pits."})
+          "town-blaina.html": "Blaina, the uplands: Ty Gronw, St Peter’s, the Blaina and Cwm Celyn ironworks, Salem and Nefydd, Berea and Mostyn Thomas, and the Griffin pits.",
+          "town-ystrad-mynach.html": "Ystrad Mynach, the monk’s vale: Llanbradach Fawr, the old mill and forge, Holy Trinity, the Rhymney Railway, Hengoed Viaduct, Penallta Colliery and Lauren Price.",
+          "town-pontllanfraith.html": "Pontllanfraith on the Sirhowy: Penllwyn manor, New Bethel and Siloh, Aneurin Fardd and Islwyn, Gelligroes Mill and the Titanic, Hall’s tramroad and Margaret Price.",
+          "town-talbot-green.html": "Talbot Green below Llantrisant: the Talbot Arms of 1859 and the barns of Tonysguboriau, Mwyndy iron ore, the Ely Valley Railway and Cornish miners.",
+          "town-pontycymer.html": "Pontycymer in the Garw valley: the bridge at the confluence, the Ffaldau pit, Tabernacl chapel, the Workmen’s Institute and the Medical Aid Society."})
 
 # 14 Dec (Ifan 12 Dec: "all the searched pages get good titles"): visited/searched pages 9–12 Dec with plain titles
 T35 = {"event-aberfans-money-returned.html": "Aberfan’s Money Returned, 1997: The £150,000 Paid Back",
@@ -6154,6 +6162,10 @@ TCSWR = {"battle-aber-tywi.html": "Aber Tywi, 1044: Gruffudd ap Llywelyn yn enni
         "town-abersychan.html": "Hanes Abersychan: Gwaith Haearn y British, Noddfa a Llanerch",
         "town-nantyglo.html": "Hanes Nant-y-glo: haearn y Baileys, y Tyrau Crwn a’r Siartwyr",
         "town-blaina.html": "Hanes Blaenau: Tŷ Gronw, gwaith haearn Cwm Celyn, Salem a Nefydd",
+        "town-ystrad-mynach.html": "Hanes Ystrad Mynach: Llanbradach, y Drindod Sanctaidd a Phenallta",
+        "town-pontllanfraith.html": "Hanes Pontllan-fraith: Penllwyn, Siloh a Melin Gelli-groes",
+        "town-talbot-green.html": "Hanes Tonysguboriau: y Talbot Arms a mwyn haearn Mwyndy",
+        "town-pontycymer.html": "Hanes Pontycymer: pwll y Ffaldau a Sefydliad y Gweithwyr",
         "town-abercynon.html": "Hanes Abercynon: taith reilffordd ager gyntaf y byd",
         "town-aberdulais.html": "Hanes Aberdulais: y rhaeadr a yrrodd waith copr a thunplat",
         "town-aberdyfi.html": "Hanes Aberdyfi: senedd Llywelyn Fawr yn 1216",
