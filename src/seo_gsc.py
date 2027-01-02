@@ -6670,3 +6670,15 @@ DCSHMW = {"person-sioned-harries.html": "Sioned Harries o Bennant, ger Aberaeron
 assert all(len(v) <= 65 for v in list(TSHMW.values()) + list(TCSHMW.values()))
 assert all(len(v) <= 160 for v in list(DSHMW.values()) + list(DCSHMW.values()))
 T.update(TSHMW); TC.update(TCSHMW); D.update(DSHMW); DC.update(DCSHMW)
+# Mike Phillips and Trevor Foster, new sport pages (2 January 2027)
+TMPTF = {"person-mike-phillips-rugby.html": "Mike Phillips: Wales Scrum-Half, Two Grand Slams and the Lions",
+         "person-trevor-foster.html": "Trevor Foster of Newport: Bradford’s Gentle Giant, Wales Captain"}
+TCMPTF = {"person-mike-phillips-rugby.html": "Mike Phillips: Mewnwr Cymru, Dwy Gamp Lawn a’r Llewod",
+          "person-trevor-foster.html": "Trevor Foster o Gasnewydd: Cawr Addfwyn Bradford a Chapten Cymru"}
+DMPTF = {"person-mike-phillips-rugby.html": "Mike Phillips of Carmarthenshire: 94 Wales caps, Grand Slams in 2008 and 2012, the only try of the 2011 World Cup semi-final, and five Lions Tests.",
+         "person-trevor-foster.html": "Newport-born forward who won the Challenge Cup with Bradford Northern, captained Wales, won the Ashes in 1948 and saved the Bradford club in 1964."}
+DCMPTF = {"person-mike-phillips-rugby.html": "Mike Phillips o Sir Gaerfyrddin: 94 cap i Gymru, Campau Llawn 2008 a 2012, unig gais rownd gynderfynol Cwpan y Byd 2011 a phum gêm brawf i’r Llewod.",
+          "person-trevor-foster.html": "Blaenwr o Gasnewydd a enillodd y Cwpan Her gyda Bradford Northern, a fu’n gapten ar Gymru, a enillodd y Lludw yn 1948 ac a achubodd glwb Bradford yn 1964."}
+assert all(len(v) <= 65 for v in list(TMPTF.values()) + list(TCMPTF.values()))
+assert all(len(v) <= 160 for v in list(DMPTF.values()) + list(DCMPTF.values()))
+T.update(TMPTF); TC.update(TCMPTF); D.update(DMPTF); DC.update(DCMPTF)
