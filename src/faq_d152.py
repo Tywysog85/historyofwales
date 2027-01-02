@@ -248,7 +248,7 @@ FAQ = {
         ("What is a moated site?",
          "A moated site is a house, hall or lodge set on an island of dry ground inside a water-filled ditch, usually square or oblong. The banks held water, not armies: Cliff Travers stresses that these were not castles. The water kept out thieves and stray animals, but above all it marked the owner as a person of standing, as a gatehouse or a coat of arms did.",
          "Beth yw safle â ffos?",
-         "Tŷ, neuadd neu borthordy ar ynys o dir sych y tu mewn i ffos llawn dŵr, sgwâr neu hirsgwar fel arfer, yw safle â ffos. Dal dŵr oedd gwaith y cloddiau, nid dal byddinoedd: mae Cliff Travers yn pwysleisio nad cestyll oedd y rhain. Cadwai’r dŵr ladron ac anifeiliaid crwydr allan, ond yn bennaf dangosai fod y perchennog yn berson o statws, fel y gwnâi porthdy neu arfbais."),
+         "Tŷ, neuadd neu borthordy ar ynys o dir sych y tu mewn i ffos lawn dŵr, sgwâr neu hirsgwar fel arfer, yw safle â ffos. Dal dŵr oedd gwaith y cloddiau, nid dal byddinoedd: mae Cliff Travers yn pwysleisio nad cestyll oedd y rhain. Cadwai’r dŵr ladron ac anifeiliaid crwydr allan, ond yn bennaf dangosai fod y perchennog yn berson o statws, fel y gwnâi porthdy neu arfbais."),
         ("How many moated sites are there in Breconshire, Radnorshire and Monmouthshire?",
          "There are nearly sixty across the three old counties. Breconshire has twelve in eight parishes, nine of them strung along the road from Brecon to Hay; Radnorshire has twelve in nine parishes. Cliff Travers’s survey of 2004 found eleven round moats, the only round moats known anywhere in Wales, every one inside these three counties.",
          "Faint o safleoedd â ffosydd sydd yn sir Frycheiniog, sir Faesyfed a sir Fynwy?",
