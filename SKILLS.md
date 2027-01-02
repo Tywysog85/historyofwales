@@ -7,6 +7,7 @@ How things are done on History of Wales (start with `CLAUDE.md`). Each line is t
 
 - 2 Jan 2027, keep-info "source gone" on a woven page: two cites with the same web address inside one `[[cite:a,b]]` are shown as one, so the second counts as lost; put the guarded key first. Battle WOVEN ids differ from their page slugs (`src/ref_battles.py`).
 **Adding (Ifan, 10 and 24 Nov 2026, every thread):** each new skill or fix gets an entry under "New skills": a dated heading, then 1–3 short lines (what, where, the key command or gotcha). If it replaces an older note, change that note. Over about 20 KB, the daily tidy moves the oldest entries word for word to the archive and index.
+- 2 Jan 2027, daily Live site check "COULD NOT RUN": its build step hit its 40-minute limit (builds now 27–40+ min on GitHub). Limits raised to 65 min build, 100 min job in `.github/workflows/live-check.yml`; if it times out again, raise them, the live site is not at fault.
 - 2 Jan 2027, keep-info "source gone" on a woven page: two cites with the same web address inside one `[[cite:a,b]]` are shown as one, so the second counts as lost; put the guarded key first. Battle WOVEN ids differ from their page slugs (`src/ref_battles.py`).
 
 - 2 Jan 2027, keep-info "source gone" on a woven page: two cites with the same web address inside one `[[cite:a,b]]` are shown as one, so the second counts as lost; put the guarded key first. Battle WOVEN ids differ from their page slugs (`src/ref_battles.py`).
