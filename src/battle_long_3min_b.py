@@ -1060,10 +1060,16 @@ CITES["b3b-wcd-nobis"] = wcd(
     "Nobis is named in the Book of Llandaf as a bishop, and as witness in three charters in the Book of St Chad, where he is called ‘Bishop of Teilo’; he is doubtless the Nobis of the Annales Cambriae, bishop of Mynyw, who ‘reigned’ in 840 and died in 873 (recte 874); Asser called ‘archbishop’ Novis his relation; Giraldus Cambrensis lists him among the archbishops of Menevia.",
     "Enwir Nobis yn Llyfr Llandaf fel esgob, ac fel tyst mewn tair siarter yn Llyfr Sant Chad, lle’i gelwir yn ‘Esgob Teilo’; ef yn ddiau yw Nobis Annales Cambriae, esgob Mynyw, a ‘deyrnasodd’ yn 840 ac a fu farw yn 873 (874 mewn gwirionedd); galwodd Asser yr ‘archesgob’ Novis yn berthynas iddo; mae Gerallt Gymro’n ei restru ymysg archesgobion Mynyw.")
 
+CITES["b3b-wynne-873"] = dict(
+    short=("Wynne, History of Wales", "Wynne, History of Wales"), t="The History of Wales (1697), the year 873", by="William Wynne",
+    note=("The Danes landed an army in Anglesey, and ‘Prince Roderic opposing them, gave them two Battels, one at a place called Bengole, and the other at Menegid in Anglesey’.",
+          "Glaniodd y Daniaid fyddin ym Môn, a rhoddodd Rhodri ddwy frwydr iddynt, un mewn lle o’r enw Bengole a’r llall ym Menegid ym Môn."),
+    url="https://historyofwales.cymru/en/library/wynne-history-wales-cadwaladr-to-rhodri-mawr",
+    url_cy="https://historyofwales.cymru/cy/llyfrgell/wynne-history-wales-cadwaladr-to-rhodri-mawr", lang="en")
 LONG["bannguolou873"] = dict(
     refs=REFS,
     en=[
-        "Under the year 873 the Welsh Annals record a battle at a place called Bannguolou. They give it one short line and no more, after the deaths of a bishop and a king: ‘Nobis the bishop and Meurig die. The battle of Bannguolou.’[[cite:b3b-ac-bann]] No historian I have read has identified the place or the enemy. This page sets out what the two chronicles say and what was happening in Wales that year.[[cite:b3b-ac-bann,b3b-brut-bann]]",
+        "Under the year 873 the Welsh Annals record a battle at a place called Bannguolou. They give it one short line and no more, after the deaths of a bishop and a king: ‘Nobis the bishop and Meurig die. The battle of Bannguolou.’[[cite:b3b-ac-bann]] No historian I have read has identified the place, and the chronicles do not name the enemy, though William Wynne’s History of Wales of 1697 says that Rhodri Mawr fought the Danes there.[[cite:b3b-wynne-873]] This page sets out what the two chronicles say and what was happening in Wales that year.[[cite:b3b-ac-bann,b3b-brut-bann]]",
         "## What the chronicles say",
         "Brut y Tywysogion, the Welsh chronicle of the princes, tells a little more. In John Williams ab Ithel’s translation: ‘the action of Bangoleu took place, and there Cynan was slain: and the action of Menegyd in Mona.’[[cite:b3b-brut-bann]]",
         "> And, two years after that the action of Bangoleu took place, and there Cynan was slain: and the action of Menegyd in Mona. | Brut y Tywysogion, the year 873, translated by John Williams ab Ithel",
@@ -1079,7 +1085,7 @@ LONG["bannguolou873"] = dict(
         "Danger was close. In England the great Danish army wintered at Torksey in 873, and in 874 it went to Repton and drove Burhred, king of Mercia, over the sea.[[cite:b3b-asc-860s]] In 876 the Welsh Annals record ‘the battle of Sunday in Mona’, which J. E. Lloyd believed was Rhodri’s fight against a heathen foe, and Môn, which had seen ‘the action of Menegyd’ in 873, was again the field.[[cite:b3b-ac-bann,b3b-lloyd-sea]]",
     ],
     cy=[
-        "Dan y flwyddyn 873 mae Annales Cambriae yn cofnodi brwydr mewn lle o’r enw Bannguolou. Rhoddant ychydig eiriau iddi a dim mwy, ar ôl marw esgob a brenin: ‘Bu farw Nobis yr esgob a Meurig. Brwydr Bannguolou.’[[cite:b3b-ac-bann]] Nid oes yr un hanesydd a ddarllenais wedi adnabod y lle na’r gelyn. Mae’r dudalen hon yn gosod allan yr hyn a ddywed y ddau gronicl a’r hyn a ddigwyddai yng Nghymru y flwyddyn honno.[[cite:b3b-ac-bann,b3b-brut-bann]]",
+        "Dan y flwyddyn 873 mae Annales Cambriae yn cofnodi brwydr mewn lle o’r enw Bannguolou. Rhoddant ychydig eiriau iddi a dim mwy, ar ôl marw esgob a brenin: ‘Bu farw Nobis yr esgob a Meurig. Brwydr Bannguolou.’[[cite:b3b-ac-bann]] Nid oes yr un hanesydd a ddarllenais wedi adnabod y lle, ac nid yw’r croniclau’n enwi’r gelyn, er bod History of Wales William Wynne (1697) yn dweud i Rodri Mawr ymladd yn erbyn y Daniaid yno.[[cite:b3b-wynne-873]] Mae’r dudalen hon yn gosod allan yr hyn a ddywed y ddau gronicl a’r hyn a ddigwyddai yng Nghymru y flwyddyn honno.[[cite:b3b-ac-bann,b3b-brut-bann]]",
         "## Yr hyn a ddywed y croniclau",
         "Mae Brut y Tywysogion yn dweud ychydig mwy. Yn y Gymraeg: ‘y bu weith Bangolen, ac yno y lias Kynan, a gweith Meneovd ym Mon.’ Hynny yw, bu gwaith Bangolen, a lladdwyd Cynan yno, a gwaith Meneovd ym Môn.[[cite:b3b-brut-bann]]",
         "> Ac dwy vlyned wedy hynny y bu weith Bangolen, ac yno y lias Kynan, a gweith Meneovd ym Mon. | Brut y Tywysogion, y flwyddyn 873, Llyfr Coch Hergest",

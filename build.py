@@ -1413,7 +1413,7 @@ AGE_LIST_ALL = [
     ("kings.html", "Every King and Prince", "Pob Brenin a Thywysog", "In order, from the first kings", "Yn eu trefn, o’r brenhinoedd cyntaf"),
     ("kings.html#princes", "The Princes of Wales", "Tywysogion Cymru", "Every prince who led the Cymry", "Pob tywysog a arweiniodd y Cymry"),
     ("saints.html", "Every Saint", "Pob Sant", "Region by region, with their llannau", "Fesul rhanbarth, gyda’u llannau"),
-    ("battles.html", "Every Battle", "Pob Brwydr", "On the map, each with its own page", "Ar y map, pob un â’i thudalen"),
+    ("battles.html", "Every Battle", "Pob Brwydr", "On the map and in one full list", "Ar y map ac mewn un rhestr lawn"),
     ("castles.html", "Every Castle", "Pob Castell", "All the castle sites on one map", "Pob safle castell ar un map"),
     ("people.html", "Every Person", "Pawb", "All the famous Welsh people", "Holl enwogion Cymru"),
     ("towns.html", "Every Town and Village", "Pob Tref a Phentref", "Their stories, from the records", "Eu hanes, o’r cofnodion"),

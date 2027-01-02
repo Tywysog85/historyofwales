@@ -244,12 +244,6 @@ en/towns/newport-pembrokeshire | citations 319->311, claims 47->46, sources 33->
 cy/trefi/newport-pembrokeshire | citations 319->311, claims 47->46, sources 33->32 | 2026-12-24 | recheck r1-01 read-through: repeated lines cut and the closing paragraph moved to the end; the kiln line and its BBC source put back, so every source stays on the page
 en/long-reads/welsh-names-return | pictures 10->9 | 2026-12-25 | related card now Llygad Gŵr, whose photo is being fetched
 cy/erthyglau/yr-enwau-cymraeg-adref | pictures 10->9 | 2026-12-25 | related card now Llygad Gŵr, whose photo is being fetched
-en/people/dominic-dale | quotes 11->0, citations 782->400, claims 97->26, sources 103->92 | 2026-12-29 | Ifan: page too broken up; short paragraphs joined, quotes woven into the text, sources grouped at paragraph ends (no fact or source lost)
-cy/pobl/dominic-dale | quotes 11->0, citations 782->400, claims 97->26, sources 103->92 | 2026-12-29 | Ifan: page too broken up; short paragraphs joined, quotes woven into the text, sources grouped at paragraph ends (no fact or source lost)
-en/places/hafod | citations 403->387, claims 51->50, sources 50->47 | 2026-12-29 | audit W29-131: the leftover note "[Delete this paragraph.]" taken out; its three sources now stand by the grant sentence
-cy/lleoedd/hafod | citations 403->387, claims 51->50, sources 50->47 | 2026-12-29 | audit W29-131: the leftover note "[Dileer y paragraff hwn.]" taken out; its three sources now stand by the grant sentence
-en/people/harry-secombe | citations 597->594, claims 50->49 | 2026-12-29 | audit W29-131: the leftover note "[Delete this paragraph.]" taken out; its source still stands by the paragraph before
-cy/pobl/harry-secombe | citations 597->594, claims 50->49 | 2026-12-29 | audit W29-131: the leftover note "[Dileer y paragraff hwn.]" taken out; its source still stands by the paragraph before
 # 30 Dec 2026: thin sections joined under fewer headings (src/joined.py); no text, source, picture or link taken out
 en/people/morgan-hen | headings 39->33 | 2026-12-30 | thin sections joined (src/joined.py)
 cy/pobl/morgan-hen | headings 39->33 | 2026-12-30 | thin sections joined (src/joined.py)
