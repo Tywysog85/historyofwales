@@ -337,7 +337,7 @@ TOWNS = {
  "Bridgend": [
   T("Bridgend", "Pen-y-bont ar Ogwr", "the end of the bridge on the river Ogwr", "pen y bont ar afon Ogwr",
     "A market town that grew where roads crossed the Ogwr, between the castles of Newcastle and Coity.",
-    "Tref farchnad a dyfodd lle croesai ffyrdd afon Ogwr, rhwng cestyll y Castellnewydd a Choety.", ["story-kenfig-under-the-sand.html", "story-dunraven-castle-on-the-cliff.html", "town-pencoed.html"]),
+    "Tref farchnad a dyfodd lle croesai ffyrdd afon Ogwr, rhwng cestyll y Castellnewydd a Choety.", ["story-kenfig-under-the-sand.html", "story-dunraven-castle-on-the-cliff.html", "town-pencoed.html", "town-pontycymer.html"]),
   T("Maesteg", "Maesteg", "fair field", "maes teg",
     "A town of coal and iron at the head of the Llynfi valley, known for its choirs and chapels.",
     "Tref glo a haearn ym mhen uchaf Cwm Llynfi, sy’n adnabyddus am ei chorau a’i chapeli.", []),
@@ -388,7 +388,7 @@ TOWNS = {
     "Tref y Rhondda sy’n enwog am ei chôr meibion, a sefydlwyd yn 1883.", ["trail-song.html"]),
   T("Llantrisant", "Llantrisant", "church of the three saints", "llan y tri sant",
     "A hilltop town where Dr William Price tried to cremate his infant son in 1884. He was tried and found not guilty, and the case confirmed that cremation could be lawful in Britain.",
-    "Tref ar ben bryn lle ceisiodd Dr William Price losgi corff ei fab bach yn 1884. Fe’i rhoddwyd ar brawf a’i gael yn ddieuog, a chadarnhaodd yr achos y gallai amlosgi fod yn gyfreithlon ym Mhrydain.", ["person-william-price.html"]),
+    "Tref ar ben bryn lle ceisiodd Dr William Price losgi corff ei fab bach yn 1884. Fe’i rhoddwyd ar brawf a’i gael yn ddieuog, a chadarnhaodd yr achos y gallai amlosgi fod yn gyfreithlon ym Mhrydain.", ["person-william-price.html", "town-talbot-green.html"]),
  ],
  "Merthyr Tydfil": [
   T("Merthyr Tydfil", "Merthyr Tudful", "the martyrium (holy place) of Saint Tudful", "merthyr Tudful, ei lle sanctaidd",
@@ -401,7 +401,7 @@ TOWNS = {
  "Caerphilly": [
   T("Caerphilly", "Caerffili", "Ffili’s fort", "caer Ffili",
     "Its castle, begun by Gilbert de Clare in 1268 against Llywelyn ap Gruffudd, is the largest in Wales.",
-    "Ei gastell, a ddechreuwyd gan Gilbert de Clare yn 1268 yn erbyn Llywelyn ap Gruffudd, yw’r mwyaf yng Nghymru.", ["place-caerffili.html", "story-nine-mile-point-stay-down.html", "story-sir-william-james-thomas.html"]),
+    "Ei gastell, a ddechreuwyd gan Gilbert de Clare yn 1268 yn erbyn Llywelyn ap Gruffudd, yw’r mwyaf yng Nghymru.", ["place-caerffili.html", "story-nine-mile-point-stay-down.html", "story-sir-william-james-thomas.html", "town-ystrad-mynach.html"]),
   T("Senghenydd", "Senghennydd", "named after the old commote of Senghennydd", "ar ôl hen gwmwd Senghennydd",
     "On 14 October 1913, 439 men and boys died in the Universal colliery, the worst mining disaster in British history.",
     "Ar 14 Hydref 1913 bu farw 439 o ddynion a bechgyn yng nglofa’r Universal, y drychineb lofaol waethaf yn hanes Prydain.", ["place-senghennydd.html"], (51.6110, -3.2810)),
@@ -410,7 +410,7 @@ TOWNS = {
     "Tref lo yng Nghwm Rhymni.", []),
   T("Blackwood", "Coed-duon", "the black wood", "coed duon",
     "The Chartists met at the Coach and Horses here to plan the march on Newport in 1839.",
-    "Cyfarfu’r Siartwyr yn y Coach and Horses yma i gynllunio’r orymdaith ar Gasnewydd yn 1839.", ["a-z.html#az-chartists", "story-nine-mile-point-stay-down.html", "town-risca.html", "town-newbridge.html"]),
+    "Cyfarfu’r Siartwyr yn y Coach and Horses yma i gynllunio’r orymdaith ar Gasnewydd yn 1839.", ["a-z.html#az-chartists", "story-nine-mile-point-stay-down.html", "town-risca.html", "town-newbridge.html", "town-pontllanfraith.html"]),
  ],
  "Blaenau Gwent": [
   T("Tredegar", "Tredegar", "named after the Morgans of Tredegar House, from Tref Degar", "ar ôl teulu Morgan Tŷ Tredegar",

@@ -276,6 +276,8 @@ LONG["monuments-of-llandovery-and-llangadog"] = _page([
      "-> place-pentreifan.html | Pentre Ifan"),
     ("-> story-great-stone-tombs-of-wales.html | The Great Stone Tombs of Wales",
      "-> story-great-stone-tombs-of-wales.html | Beddau Mawr Carreg Cymru"),
+    ("-> place-stones-of-abermarlais-cilgwyn-and-garn-fawr.html | Standing Stones of Abermarlais, Cilgwyn and Garn Fawr",
+     "-> place-stones-of-abermarlais-cilgwyn-and-garn-fawr.html | Meini Hirion Abermarlais, Cilgwyn a Garn Fawr"),
 ])
 
 
