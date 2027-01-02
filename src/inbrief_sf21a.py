@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""In Brief boxes for four pages grown to ten minutes, batch sf21a (22 December 2026): Daniel James (Gwyrosydd),
-Aberffraw, Llys Rhosyr and the Fed."""
+"""In Brief boxes for pages grown to ten minutes, batch sf21a (22 December 2026): Daniel James (Gwyrosydd),
+Llys Rhosyr and the Fed (Aberffraw moved to src/inbrief_n02d.py, 2 January 2027)."""
 
 BRIEF = {
     "person-daniel-james-gwyrosydd.html": dict(
@@ -8,11 +8,6 @@ BRIEF = {
         cy="Ganed Daniel James, y bardd Gwyrosydd, yn Nhreboeth uwchben Abertawe ar 13 Ionawr 1847 ac aeth i weithio’n dair ar ddeg oed, gan ddod yn bwdler yn Nhreforys a Glandŵr. Dysgodd y mesurau caeth o werslyfr Dafydd Morgannwg, a Dafydd Morgannwg a awgrymodd ei enw barddol. Ysgrifennodd eiriau Calon Lân ym Mlaengarw yn 1891; ymddangosasant yn Caniadau Gwyrosydd yn 1892 a dod yn enwog ar dôn John Hughes. Bu farw yn Nhreforys ar 11 Mawrth 1920 ac fe’i claddwyd ym Mynydd-bach, a chenir Calon Lân cyn bron pob gêm brawf rygbi gan Gymru.",
         about=dict(jobTitle="Poet and tinplate worker", events=[("Writes the words of Calon Lân", "1891", "Blaengarw"), ("Caniadau Gwyrosydd published", "1892", "Cwmafan")],
                    alternateName=["Gwyrosydd"], homeLocation=["Treboeth", "Swansea"])),
-    "place-aberffraw.html": dict(
-        en="Aberffraw, at the mouth of the Ffraw on the west coast of Ynys Môn, was the chief royal court of Gwynedd and gave its name to the House of Aberffraw, the line of Rhodri Mawr. It was already the royal seat when Merfyn Frych took the throne in 825, and from 1230 Llywelyn ab Iorwerth styled himself prince of Aberffraw and lord of Snowdon. Nearby Llangadwaladr keeps the seventh-century stone of King Cadfan. The court was partly taken apart in 1317, and in 1773 the people of neighbouring Trefdraeth and Llangwyfan took their stand for Cymraeg in the Court of Arches.",
-        cy="Aberffraw, wrth aber afon Ffraw ar arfordir gorllewinol Ynys Môn, oedd prif lys brenhinol Gwynedd, a rhoes ei enw i Linach Aberffraw, llinach Rhodri Mawr. Roedd eisoes yn sedd frenhinol pan ddaeth Merfyn Frych i’r orsedd yn 825, ac o 1230 galwodd Llywelyn ab Iorwerth ei hun yn dywysog Aberffraw ac arglwydd Eryri. Mae Llangadwaladr gerllaw yn cadw carreg y Brenin Cadfan o’r seithfed ganrif. Datgymalwyd y llys yn rhannol yn 1317, ac yn 1773 safodd pobl Trefdraeth a Llangwyfan gerllaw dros y Gymraeg yn Llys y Bwâu.",
-        about=dict(jobTitle=None, events=[("Merfyn Frych takes the throne of Gwynedd", "825", "Aberffraw"), ("Llywelyn styles himself prince of Aberffraw", "1230", "Aberffraw"), ("The court partly taken apart", "1317", "Aberffraw")],
-                   alternateName=None, homeLocation=None)),
     "place-llysrhosyr.html": dict(
         en="Llys Rhosyr, near Newborough in south-west Môn, was the court of the princes of Gwynedd for the commote of Menai and gave its name to one of the island’s three cantrefs. Llywelyn the Great witnessed a charter there on 10 April 1237. After the conquest the people of Llanfaes were moved here to found the new borough, chartered in 1303, and around 1330 a sandstorm buried the court. Found in 1992, it is the only court of the Welsh princes with remains open to the public, and its hall and chamber were rebuilt at St Fagans as Llys Llywelyn in 2018.",
         cy="Llys Rhosyr, ger Niwbwrch yn ne-orllewin Môn, oedd llys tywysogion Gwynedd i gwmwd Menai, a rhoes ei enw i un o dri chantref yr ynys. Tystiodd Llywelyn Fawr i siarter yno ar 10 Ebrill 1237. Wedi’r goncwest symudwyd pobl Llan-faes yma i sefydlu’r fwrdeistref newydd, a gafodd siarter yn 1303, a thua 1330 claddodd storm dywod y llys. Fe’i darganfuwyd yn 1992; dyma’r unig lys gan dywysogion Cymru â’i olion ar agor i’r cyhoedd, ac ailgodwyd ei neuadd a’i siambr yn Sain Ffagan fel Llys Llywelyn yn 2018.",
