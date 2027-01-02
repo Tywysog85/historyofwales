@@ -6601,6 +6601,22 @@ DC34A = {"person-ivor-novello.html": "Ivor Novello o Gaerdydd (1893–1951): Kee
          "event-offerings-at-llyn-cerrig-bach.html": "Cleddyfau, offer cerbydau a chadwyni caethion a roddwyd mewn llyn ym Môn o 300 CC hyd 100 OC, a gafwyd yn RAF y Fali yn 1942, a rhagor yn 2024."}
 assert all(len(v) <= 65 for v in list(T34A.values()) + list(TC34A.values()))
 T.update(T34A); TC.update(TC34A); D.update(D34A); DC.update(DC34A)
+# T02D: daytime batch d02 (2 Jan 2027): sharp titles for weak ones
+T02D = {"event-the-slate-landscape-world-heritage.html": "The Slate Landscape of Northwest Wales: World Heritage Site, 2021",
+        "event-a-society-for-welsh-in-the-schools.html": "Cymraeg in the Schools: The Society of 1885 and Dan Isaac Davies",
+        "person-tanni-grey-thompson.html": "Tanni Grey-Thompson: 11 Paralympic Golds and Chair of Sport Wales"}
+TC02D = {"event-the-slate-landscape-world-heritage.html": "Tirwedd Llechi’r Gogledd-orllewin: Safle Treftadaeth y Byd, 2021",
+         "event-a-society-for-welsh-in-the-schools.html": "Y Gymraeg yn yr Ysgolion: Cymdeithas 1885 a Dan Isaac Davies",
+         "person-tanni-grey-thompson.html": "Tanni Grey-Thompson: Un Aur ar Ddeg a Chadeirydd Chwaraeon Cymru"}
+D02D = {"event-the-slate-landscape-world-heritage.html": "How Gwynedd’s slate quarries, railways, ports and chapel villages, from Penrhyn to Bryneglwys, became a World Heritage Site on 28 July 2021.",
+        "event-a-society-for-welsh-in-the-schools.html": "How Dan Isaac Davies and the society founded at Aberdare in 1885 won Cymraeg a place in the schools of Wales, up to the Welsh Department of 1907.",
+        "person-tanni-grey-thompson.html": "The Cardiff wheelchair racer who won 16 Paralympic medals, 11 of them gold, then joined the House of Lords and now chairs Sport Wales."}
+DC02D = {"event-the-slate-landscape-world-heritage.html": "Sut y daeth chwareli, rheilffyrdd, porthladdoedd a phentrefi llechi Gwynedd yn Safle Treftadaeth y Byd ar 28 Gorffennaf 2021.",
+         "event-a-society-for-welsh-in-the-schools.html": "Sut yr enillodd Dan Isaac Davies a’r gymdeithas a sefydlwyd yn Aberdâr yn 1885 le i’r Gymraeg yn ysgolion Cymru, hyd at Adran Gymreig 1907.",
+         "person-tanni-grey-thompson.html": "Y rasiwr cadair olwyn o Gaerdydd a enillodd 16 medal Paralympaidd, 11 yn aur, cyn ymuno â Thŷ’r Arglwyddi a chadeirio Chwaraeon Cymru."}
+assert all(len(v) <= 65 for v in list(T02D.values()) + list(TC02D.values()))
+assert all(len(v) <= 160 for v in list(D02D.values()) + list(DC02D.values()))
+T.update(T02D); TC.update(TC02D); D.update(D02D); DC.update(DC02D)
 
 # Mared ferch Gruffudd, sister of Llywelyn ap Gruffudd (new page, 28 December 2026; src/people2md.py)
 TMD = {"person-mared-ferch-gruffudd.html": "Mared, Sister of Llywelyn the Last and Lady of Bromfield"}
