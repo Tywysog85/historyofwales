@@ -210,6 +210,7 @@ LONG["lewis-morris"] = dict(
         "Following John Davies of Mallwyd and Edward Lhuyd, he gathered old manuscripts to study the Welsh language scientifically, planned a greater Welsh dictionary, and in 1757 finished a dictionary of the place-names of Wales. By the middle of the century he was the highest authority on the language, and his own small press printed Tlysau o’r Hen Oesoedd, treasures of the old ages, in 1753.[[cite:pt-lmorris-dwb]]",
         "## The Cymmrodorion",
         "In 1751 his brother Richard founded the Cymmrodorion Society in London. Lewis saw it as a Welsh academy, like the French Academy or the Royal Society, and drew up a long list of subjects for it to study. He died on 11 April 1765 and lies in the church of Llanbadarn Fawr. Richard hurried to Penbryn to save his manuscripts from being scattered, and many volumes of them are now in the British Library and the National Library.[[cite:pt-lmorris-dwb,g12-dwb-rmorris]]",
+    "-> story-nicholas-owen-antiquary-anglesey.html | Nicholas Owen of Llandyfrydog",
     ],
     cy=[
         "Roedd Lewis Morris o Fôn, Llywelyn Ddu o Fôn, yn fardd, yn ysgolhaig ac yn fapiwr, yr hynaf o’r Morrisiaid enwog. Arolygodd borthladdoedd Cymru, adfywiodd ef a’i ysgol hen farddoniaeth y gynghanedd, ac erbyn canol y ddeunawfed ganrif ef oedd yr awdurdod uchaf ar yr iaith Gymraeg, a chydnabod hynny yng Nghymru a thu hwnt.[[cite:pt-lmorris-dwb]]",
@@ -231,6 +232,7 @@ LONG["lewis-morris"] = dict(
         "Gan ddilyn John Davies o Fallwyd ac Edward Lhuyd, casglodd hen lawysgrifau i astudio’r iaith Gymraeg yn wyddonol, cynlluniodd eiriadur Cymraeg mwy, ac yn 1757 gorffennodd eiriadur o enwau lleoedd Cymru. Erbyn canol y ganrif ef oedd yr awdurdod uchaf ar yr iaith, ac argraffodd ei wasg fach ei hun Dlysau o’r Hen Oesoedd yn 1753.[[cite:pt-lmorris-dwb]]",
         "## Y Cymmrodorion",
         "Yn 1751 sefydlodd ei frawd Richard Gymdeithas y Cymmrodorion yn Llundain. Gwelai Lewis hi fel academi Gymreig, debyg i Academi Ffrainc neu’r Gymdeithas Frenhinol, a lluniodd restr hir o bynciau iddi eu hastudio. Bu farw ar 11 Ebrill 1765 ac mae’n gorwedd yn eglwys Llanbadarn Fawr. Brysiodd Richard i Benbryn i achub ei lawysgrifau rhag eu gwasgaru, ac mae llawer cyfrol ohonynt bellach yn y Llyfrgell Brydeinig ac yn y Llyfrgell Genedlaethol.[[cite:pt-lmorris-dwb,g12-dwb-rmorris]]",
+    "-> story-nicholas-owen-antiquary-anglesey.html | Nicholas Owen o Landyfrydog",
     ],
     refs=[JOHN_DAVIES, ENCYC, GLANMOR],
 )
