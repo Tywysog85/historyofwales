@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Questions and answers for Talbot Green and Pontycymer, in English and Cymraeg (batch t0102b, 2 Jan 2027)."""
+
+FAQ = {
+    "town-talbot-green.html": [
+        ("Why is the village called Talbot Green, and what does Tonysguboriau mean?",
+         "The English name comes from the Talbot Arms, the first building in the village, raised in 1859 and named for Charles Chetwynd Talbot, second Earl Talbot of Hensol, who owned the land; the houses beside it became Talbot’s Row and the street Talbot Road. The Cymraeg name Tonysguboriau, found in the census of 1861, means ‘barns in an unploughed field’: T. Morgan explained in 1887 that ton was unploughed land, in Glamorgan a green sward.",
+         "Pam y gelwir y pentref yn Talbot Green, a beth yw ystyr Tonysguboriau?",
+         "Daw’r enw Saesneg o’r Talbot Arms, adeilad cyntaf y pentref, a godwyd yn 1859 ac a enwyd ar ôl Charles Chetwynd Talbot, ail Iarll Talbot o’r Hensol, a oedd piau’r tir; daeth y tai wrth ei ymyl yn Talbot’s Row a’r stryd yn Talbot Road. Ystyr yr enw Cymraeg Tonysguboriau, a geir yng nghyfrifiad 1861, yw ‘ysguboriau mewn cae heb ei aredig’: esboniodd T. Morgan yn 1887 mai tir heb ei aredig oedd ton, ym Morgannwg tywarchen las."),
+        ("What made Talbot Green grow?",
+         "Iron ore and the railways. The Bute iron ore mine reopened in 1852 and the Mwyndy mine followed; by 1874 Mwyndy employed about 280 men and had sold more than 620,000 tons of haematite. The Ely Valley Railway opened its main line on 2 August 1860, Cornish miners came after their own copper mines failed, and the Llantrisant Tin Plate works opened in 1872. The village had about three hundred people in 1881 and about six hundred by 1900.",
+         "Beth a wnaeth i Donysguboriau dyfu?",
+         "Mwyn haearn a’r rheilffyrdd. Ailagorodd mwynglawdd haearn Bute yn 1852 a dilynodd Mwyndy; erbyn 1874 roedd tua 280 o ddynion ym Mwyndy ac roedd wedi gwerthu dros 620,000 tunnell o hematit. Agorodd Rheilffordd Cwm Elái ei phrif lein ar 2 Awst 1860, daeth mwynwyr o Gernyw wedi i’w mwyngloddiau copr eu hunain fethu, ac agorodd gwaith tunplat Llantrisant yn 1872. Roedd tua thri chant o bobl yn y pentref yn 1881 a thua chwe chant erbyn 1900."),
+        ("Who were the Talbots of Hensol?",
+         "Charles Talbot, Lord Chancellor from 1733, married Cecil Mathew in 1708, granddaughter and heiress of the judge David Jenkins of Hensol, and was made Baron Talbot of Hensol on 5 December 1733; he built a castle in the Tudor style at Hensol. The title later passed to the Earls Talbot of Hensol, and the second earl, Charles Chetwynd Talbot, owned the fields where Talbot Green began.",
+         "Pwy oedd teulu Talbot o’r Hensol?",
+         "Priododd Charles Talbot, Arglwydd Ganghellor o 1733, â Cecil Mathew yn 1708, wyres ac aeres y barnwr David Jenkins o’r Hensol, ac fe’i gwnaed yn Farwn Talbot o’r Hensol ar 5 Rhagfyr 1733; cododd gastell ar ddull y Tuduriaid yn yr Hensol. Aeth y teitl wedyn i Ieirll Talbot o’r Hensol, a’r ail iarll, Charles Chetwynd Talbot, oedd piau’r caeau lle dechreuodd Tonysguboriau."),
+        ("How did Talbot Green become a shopping centre?",
+         "The Ely Valley Road was built to Tonyrefail in 1922–23 and made a new junction at the village, and by 1939 the Rhondda Transport Company had a bus station there. The Penygraig Co-operative Society opened a store on Talbot Road in 1932. After the Second World War came housing estates, the magistrates’ court, Y Pant school in 1956, and from the late 1960s industrial estates and retail parks round the village.",
+         "Sut y daeth Tonysguboriau yn ganolfan siopa?",
+         "Codwyd Ffordd Cwm Elái i Donyrefail yn 1922–23 a gwnaeth gyffordd newydd yn y pentref, ac erbyn 1939 roedd gan y Rhondda Transport Company orsaf fysiau yno. Agorodd Cymdeithas Gydweithredol Pen-y-graig siop ar Talbot Road yn 1932. Wedi’r Ail Ryfel Byd daeth ystadau tai, llys yr ynadon, ysgol Y Pant yn 1956, ac o ddiwedd yr 1960au ystadau diwydiannol a pharciau manwerthu o amgylch y pentref."),
+    ],
+    "town-pontycymer.html": [
+        ("What does the name Pontycymer mean?",
+         "The bridge at the confluence: pont, ‘bridge’, y, ‘the’, and cymer, the meeting of waters. T. Morgan, writing on the place-names of Wales in 1887, gave Pontycymer as an example of places named cymer because they stand where rivers meet, and explained the river name Garw as ‘rough’. The older spelling is Pontycymmer.",
+         "Beth yw ystyr yr enw Pontycymer?",
+         "Y bont wrth y cymer: pont, y, a cymer, cyfarfod dyfroedd. Rhoddodd T. Morgan, wrth ysgrifennu am enwau lleoedd Cymru yn 1887, Bontycymer yn enghraifft o leoedd a enwyd yn gymer am eu bod lle mae afonydd yn cwrdd, ac esboniodd enw’r afon Garw fel ‘rough’. Pontycymmer yw’r hen sillafiad."),
+        ("When was the Ffaldau colliery sunk and when did the last pit close?",
+         "Ffaldau, named after a hillside farm, was sunk on the Earl of Dunraven’s land in 1876 and opened by the Ffaldau Steam Coal Company in 1878. It was rebuilt after a storm in 1945 and joined underground to the Garw colliery in 1975. In December 1985 the men of the Garw colliery, the last of the twelve productive pits the valley once had, agreed to its closure.",
+         "Pryd y suddwyd glofa’r Ffaldau a phryd y caeodd y pwll olaf?",
+         "Suddwyd y Ffaldau, a enwyd ar ôl fferm ar y llethr, ar dir Iarll Dunraven yn 1876 a’i hagor gan Gwmni Glo Stêm y Ffaldau yn 1878. Fe’i hailgodwyd wedi storm yn 1945 a’i huno dan ddaear â Glofa’r Garw yn 1975. Ym mis Rhagfyr 1985 cytunodd dynion Glofa’r Garw, yr olaf o’r deuddeg pwll cynhyrchiol a fu gan y cwm, iddi gau."),
+        ("What was the Pontycymer Medical Aid Society?",
+         "A society set up in 1908, with Llewellyn Jones as secretary, which Cadw calls a forerunner of the National Health Service. Its surgeries were held in the basement of the Ffaldau Workmen’s Institute of 1901. It was open to everyone in the town who paid the standard contribution, and in time it had a car and an ambulance to take members to the Cardiff Royal Infirmary, where there was a Garw ward.",
+         "Beth oedd Cymdeithas Cymorth Meddygol Pontycymer?",
+         "Cymdeithas a sefydlwyd yn 1908, a Llewellyn Jones yn ysgrifennydd, y mae Cadw yn ei galw’n rhagflaenydd y Gwasanaeth Iechyd Gwladol. Cynhelid ei meddygfeydd yn islawr Sefydliad Gweithwyr y Ffaldau o 1901. Roedd ar agor i bawb yn y dref a dalai’r cyfraniad arferol, a chyda’r amser cafodd gar ac ambiwlans i gludo aelodau i Ysbyty Brenhinol Caerdydd, lle roedd ward Garw."),
+        ("Which historic buildings stand in Pontycymer?",
+         "Cadw lists a group on Meadow Street, the old main road of the valley: Tabernacl, the Welsh Independent chapel of 1889 with its vestry of 1884; the English Congregational church of 1904–6, now United Reformed; the co-operative bakery of about 1890; and the Ffaldau Workmen’s Institute of 1901 with its billiard hall of 1906. On the hillside are the cemetery of 1888, its mortuary chapel and the monument of Benjamin Noyle.",
+         "Pa adeiladau hanesyddol sy’n sefyll ym Mhontycymer?",
+         "Mae Cadw yn rhestru grŵp ar Meadow Street, hen brif ffordd y cwm: Tabernacl, capel yr Annibynwyr o 1889 a’i festri o 1884; yr eglwys Gynulleidfaol Saesneg o 1904–6, yn Ddiwygiedig Unedig bellach; y becws cydweithredol o tua 1890; a Sefydliad Gweithwyr y Ffaldau o 1901 a’i neuadd filiards o 1906. Ar y llethr mae mynwent 1888, ei chapel meirw a chofeb Benjamin Noyle."),
+    ],
+}
