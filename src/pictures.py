@@ -429,6 +429,7 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Lligwy Bay - geograph.org.uk - 3178386.jpg": ("Christine Courtney", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "Lligwy Bay on the north-east coast of Anglesey, below the old royal village of Penrhosllugwy", "Traeth Lligwy ar arfordir gogledd-ddwyrain Môn, islaw hen bentref brenhinol Penrhosllugwy"),
     "Mwnt Church from Foel-y-Mwnt - geograph.org.uk - 7381863.jpg": ("Colin Park", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The Church of the Holy Cross, Eglwys y Grog, at Mwnt, seen from Foel y Mwnt above the Ceredigion coast north of Cardigan", "Eglwys y Grog ym Mwnt, o Foel y Mwnt uwchben arfordir Ceredigion i’r gogledd o Aberteifi"),
     "Coedwig betraidd Borth ger Aberystwyth - The Borth petrified, submerged forest 01.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "Stumps of the sunken forest at low tide on the beach at Borth, with the village beyond", "Bonion y goedwig foddedig ar drai ar draeth y Borth, a’r pentref y tu hwnt"),
     "Brinore Tramroad - geograph.org.uk - 7209674.jpg": ("Derek Harper", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The trackbed of the Brinore Tramroad near Talybont-on-Usk, the horse railway of 1814–15 from Trefil to the canal, now a track through the woods of Bannau Brycheiniog", "Gwely Tramffordd Brinore ger Tal-y-bont ar Wysg, rheilffordd geffylau 1814–15 o Drefil i’r gamlas, sydd bellach yn llwybr drwy goed Bannau Brycheiniog"),
@@ -647,6 +648,16 @@ EXTRA = {
            "A simnel cake of today, with its marzipan, the cake of Mothering Sunday", "Teisen simnel heddiw, a’i marsipán, teisen Sul y Mamau"),
     "De Amerikaanse komiek Harold Lloyd (1893-1971) in een beroemde scène uit zijn film Safety Last, SFA002014420.jpg": ("Spaarnestad Photo", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "Harold Lloyd on the hands of the clock in Safety Last!, 1923", "Harold Lloyd ar fysedd y cloc yn Safety Last!, 1923"),
+    "HMS Turbulent.jpg": ("Royal Navy official photographer, Imperial War Museums", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "HMS Turbulent, the submarine on the outside, moored up during the war", "HMS Turbulent, y llong danfor ar yr ochr allan, wrth ei hangorfa adeg y rhyfel"),
+    "Cardiff Blitz memorial, Cathays Cemetery, May 2020.jpg": ("No Swan So Fine", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "The Cardiff Blitz memorial in Cathays Cemetery, a white marble book of names", "Cofeb Blitz Caerdydd ym Mynwent Cathays, llyfr o enwau mewn marmor gwyn"),
+    "Port Talbot Steelworks, Luftbild.jpg": ("Clint Budd", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/",
+           "The steelworks at Port Talbot from the air, in a later year", "Gwaith dur Port Talbot o’r awyr, mewn blwyddyn ddiweddarach"),
+    "St Tyfrydog Church in Llandyfrydog - geograph.org.uk - 193473.jpg": ("Nigel Williams", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "St Tyfrydog’s Church at Llandyfrydog, Anglesey", "Eglwys Sant Tyfrydog yn Llandyfrydog, Ynys Môn"),
+    "Ring-Tailed Lemur eating.jpg": ("Chris_huh", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+           "A ring-tailed lemur at Bristol Zoo in 2006. Dotty, the ring-tailed lemur of Animal Magic, was Johnny Morris’s companion on the programme", "Lemwr cynffon-gylchog yn Sw Bryste yn 2006. Dotty, lemwr cynffon-gylchog Animal Magic, oedd cydymaith Johnny Morris ar y rhaglen"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",

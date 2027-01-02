@@ -197,7 +197,8 @@ P_EN = _own([a for a, _ in _T])
 P_CY = _own([b for _, b in _T])
 
 STORY = dict(id="resurgam-submarine-rhyl", era="industrial", art="ship", mins=11, figs=FIGS, people=[], places=[],
-  links=[("town-rhyl.html", "Rhyl", "Y Rhyl"), ("story-rhyl-lifeboat-disaster-1853.html", "The Rhyl lifeboat disaster, 1853", "Trychineb bad achub y Rhyl, 1853"),
+  links=[("story-linton-vc-hms-turbulent.html", "Commander Linton VC and HMS Turbulent", "Y Comander Linton VC a HMS Turbulent"),
+         ("town-rhyl.html", "Rhyl", "Y Rhyl"), ("story-rhyl-lifeboat-disaster-1853.html", "The Rhyl lifeboat disaster, 1853", "Trychineb bad achub y Rhyl, 1853"),
          ("story-point-of-ayr-talacre.html", "Point of Ayr and Talacre", "Y Parlwr Du a Thalacre")],
   en=TITLE, cy=TITLE_CY,
   sumEn="In December 1879 a steam submarine designed by a curate put in at Rhyl with a broken propeller. She stayed for ten weeks, went out into a gale on 24 February 1880, and was lost the next day. How the Resurgam was built, how a fisherman’s nets found her in 1995, and how she is guarded today, five miles off the coast.",

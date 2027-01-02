@@ -113,6 +113,8 @@ STORY = {
     "story-llandow-air-disaster-1950.html": {"person-william-jones.html": None},   # one of the brothers of Abertillery
     "story-timothy-evans-merthyr-vale.html": {"person-john-evans-waunfawr.html": None},   # Timothy John Evans himself
     "story-harold-lloyd-welsh-descent.html": {"person-david-jones-artist.html": None},   # David Jones, the chapel historian of 1934
+    "story-cardiff-blitz-1941.html": {"person-john-williams-archbishop.html": None, "person-john-williams-ab-ithel.html": None},   # the delivery boy at Hollyman's
+    "story-nicholas-owen-antiquary-anglesey.html": {"person-john-thomas-pencerdd-gwalia.html": None, "person-john-jones-seryddwr.html": None, "person-thomas-jones-ch.html": None, "person-thomas-jones-khasi.html": None, "person-thomas-jones-pencerrig.html": None},   # other men of those names
     "story-celts.html": {"person-william-jones.html": None},   # Edward Lhuyd's helper, not the mathematician
     "story-black-ox-bank.html": {"person-david-jones-artist.html": "person-david-jones-llandovery.html"},
     "story-vairdre-book-george-owen.html": {"place-newport-castle-gwent.html": "place-newport-castle-pembrokeshire.html"},   # Newport in Cemais

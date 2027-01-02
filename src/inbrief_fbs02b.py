@@ -1,0 +1,13 @@
+"""In Brief boxes for Nicholas Owen of Llandyfrydog and Commander Linton VC of Malpas: src/lr_nicholas_owen.py, src/lr_linton_vc.py."""
+BRIEF = {
+    "story-nicholas-owen-antiquary-anglesey.html": dict(
+        en="Nicholas Owen was a clergyman and antiquary from Llandyfrydog in Anglesey. He was born there on 2 January 1752 and studied at Jesus College, Oxford. In 1777 he published British Remains, which put into print the lords of the March, the life of Edward Lhuyd and three old papers on Prince Madog’s voyage to America in 1170. In 1792 he published a guide to Caernarvonshire. He held the parishes of Llanfihangel Ysgeifiog, Llanffinan and Mellteyrn, died on 30 May 1811, and was buried at Llandyfrydog.",
+        cy="Offeiriad a hynafiaethydd o Landyfrydog ym Môn oedd Nicholas Owen. Ganwyd ef yno ar 2 Ionawr 1752, a bu’n astudio yng Ngholeg Iesu, Rhydychen. Yn 1777 cyhoeddodd British Remains, a roes mewn print arglwyddi’r Mers, bywyd Edward Lhuyd a thri hen bapur am fordaith y Tywysog Madog i America yn 1170. Yn 1792 cyhoeddodd arweinlyfr i sir Gaernarfon. Bu’n gofalu am blwyfi Llanfihangel Ysgeifiog, Llanffinan a Mellteyrn. Bu farw ar 30 Mai 1811 a’i gladdu yn Llandyfrydog.",
+        about=dict(jobTitle="Clergyman, antiquary and author of British Remains", alternateName=["Nicholas Owen of Llandyfrydog", "Rev. Nicholas Owen", "Nicholas Owen, antiquary"],
+                   homeLocation=["Llandyfrydog", "Bangor"])),
+    "story-linton-vc-hms-turbulent.html": dict(
+        en="Commander John Wallace Linton VC, known as Tubby, was born at Claremont House, Malpas, Newport, on 15 October 1905. He commanded the submarines Pandora and Turbulent in the Second World War and made 21 war patrols. On 29 May 1942 he sank the destroyer Emanuele Pessagno and a supply ship off Libya. HMS Turbulent left Algiers on 24 February 1943 and did not return. She was most likely lost on 6 March, south of Naples, with all 67 of her crew. His Victoria Cross was announced on 25 May 1943.",
+        cy="Ganwyd y Comander John Wallace Linton VC, neu Tubby i’w gyfeillion, yn Claremont House, Malpas, Casnewydd, ar 15 Hydref 1905. Bu’n gapten ar y llongau tanfor Pandora a Turbulent yn yr Ail Ryfel Byd, a gwnaeth 21 o gyrchoedd rhyfel. Ar 29 Mai 1942 suddodd y llong ddistryw Emanuele Pessagno a llong gyflenwi oddi ar Libya. Gadawodd HMS Turbulent Algiers ar 24 Chwefror 1943 ac ni ddychwelodd. Y tebyg yw iddi gael ei cholli ar 6 Mawrth, i’r de o Napoli, gyda’i chriw cyfan o 67. Cyhoeddwyd ei Groes Fictoria ar 25 Mai 1943.",
+        about=dict(jobTitle="Submarine commander; captain of HMS Turbulent", alternateName=["Commander J. W. Linton VC", "Tubby Linton", "John Wallace Linton"],
+                   homeLocation=["Malpas, Newport"])),
+}

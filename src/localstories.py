@@ -28,11 +28,12 @@ COUNTIES = [("powys", "Powys", "Powys"), ("anglesey", "Anglesey", "Ynys Môn"), 
 
 # (long read id, county key): the order within a county is the order of the cards
 STORIES = [
+    ("cardiff-blitz-1941", "cardiff"), ("nicholas-owen-antiquary-anglesey", "anglesey"), ("linton-vc-hms-turbulent", "newport"), ("johnny-morris-newport-animal-magic", "newport"),
     ("allan-bateman-maesteg", "bridgend"), ("flintshire-bridge-dee", "flintshire"), ("harold-lloyd-welsh-descent", "torfaen"), ("timothy-evans-merthyr-vale", "merthyr"), ("llandow-air-disaster-1950", "vale"),
     ("george-latham-newtown", "powys"), ("charlotte-mason-bangor", "gwynedd"), ("kilvert-diary-clyro", "powys"), ("saint-maelrhys-llanfaelrhys", "gwynedd"), ("towyn-floods-1990", "conwy"), ("joseph-jenkins-welsh-swagman", "ceredigion"), ("nimrod-wreck-st-davids-head-1860", "pembrokeshire"), ("flag-of-st-david", "pembrokeshire"), ("doris-hare-bargoed", "caerphilly"), ("parry-thomas-babs-pendine", "carmarthenshire"),
     ("horace-lyne-newport", "newport"), ("gop-cairn-trelawnyd", "flintshire"), ("lower-duffryn-colliery-explosion-1858", "rhondda"), ("welsh-mormons-1849", "merthyr"),
     ("john-houghton-dyserth", "denbighshire"), ("resurgam-submarine-rhyl", "denbighshire"), ("kenneth-williams-welsh-roots", "torfaen"), ("enid-charles-denbigh", "denbighshire"), ("joan-curran-swansea", "swansea"),
-    ("cecil-griffiths-neath", "neath-port-talbot"), ("first-post-bus-llanidloes", "powys"), ("pentre-colliery-explosion-1871", "rhondda"), ("richard-tecwyn-williams", "blaenau-gwent"), ("sir-william-james-thomas", "rhondda"),
+    ("cecil-griffiths-neath", "neath-port-talbot"), ("first-post-bus-llanidloes", "powys"), ("pentre-colliery-explosion-1871", "rhondda"), ("richard-tecwyn-williams", "blaenau-gwent"), ("sir-william-james-thomas", "rhondda"), ("crwys", "swansea"),
     ("andy-powell-rugby", "powys"), ("leslie-hardman-belsen", "neath-port-talbot"), ("morfa-colliery-explosion-1870", "neath-port-talbot"), ("sea-empress-oil-spill-1996", "pembrokeshire"), ("operation-julie", "ceredigion"),
     ("megan-watts-hughes", "merthyr"), ("john-graham-chambers", "carmarthenshire"), ("elizabeth-mortimer-usk", "monmouthshire"), ("benbow-phillips-brazil", "ceredigion"),
     ("gipsy-daniels-boxer", "carmarthenshire"), ("joe-erskine-boxer", "cardiff"), ("rachel-thomas-actress", "neath-port-talbot"), ("chaz-davies-racer", "powys"),
@@ -73,6 +74,7 @@ STORIES = [
     ("pontypool-folly", "torfaen"),
     ("point-of-ayr-talacre", "flintshire"),
     ("nine-mile-point-stay-down", "caerphilly"),
+    ("penrhosllugwy-villagers", "anglesey"),
     ("mwnt-sailors-chapel", "ceredigion"),
     ("ynyslas-borth-sunken-forest", "ceredigion"),
     ("brinore-tramroad", "powys"),

@@ -1962,6 +1962,7 @@ LONG["town-shotton"] = dict(rich=True, en=[
     "## The steelworks",
     "On the won land across the river, John Summers & Sons of Stalybridge opened the Hawarden Bridge works in 1896, and from 1902 it made its own steel. It grew into Shotton Steelworks, spreading over some 980 acres, and by 1908 it was the company’s headquarters. Here in the 1930s came the first Sendzimir mill in Britain and Britain’s first continuous hot-dip galvanising line, and in 1967 the works employed 13,000 people. Steelmaking at Shotton ended in 1980.[[cite:g24-coflein-shottonsteel,g24-graces-summers]] The site continues to galvanise and coat steel for use in construction and other industries.[[cite:rv7-tata-ops]]",
     "-> story-flintshire-bridge-dee.html | The Flintshire Bridge and the sands of Dee",
+    "-> story-steel-strike-1980-wales.html | The steel strike of 1980",
 ], cy=[
     "Gorwedd Shotton ar y Ddyfrdwy wrth ymyl Cei Connah, lle mae’r afon yn llifo yn y sianel newydd a dorrwyd iddi o Gaer yn 1737. Yma, yn 1889, croesodd y rheilffordd yr afon ar Bont Penarlâg, y bont droi fwyaf yn y Deyrnas Unedig ar y pryd.[[cite:g24-lewis-hawarden-works,g24-railengineer-hawarden]]",
     "|| Sianel newydd y Ddyfrdwy | 1737[[cite:g24-lewis-hawarden-works]]",
@@ -1977,6 +1978,7 @@ LONG["town-shotton"] = dict(rich=True, en=[
     "## Y gwaith dur",
     "Ar y tir a enillwyd dros yr afon, agorodd John Summers & Sons o Stalybridge waith Pont Penarlâg yn 1896, ac o 1902 gwnâi ei ddur ei hun. Tyfodd yn Waith Dur Shotton, dros ryw 980 erw, ac erbyn 1908 dyma bencadlys y cwmni. Yma yn y 1930au y daeth y felin Sendzimir gyntaf ym Mhrydain a llinell galfaneiddio dip-poeth ddi-dor gyntaf Prydain, ac yn 1967 roedd 13,000 o bobl yn gweithio yno. Daeth gwneud dur yn Shotton i ben yn 1980.[[cite:g24-coflein-shottonsteel,g24-graces-summers]] Mae’r safle’n dal i galfaneiddio a gorchuddio dur at waith adeiladu a diwydiannau eraill.[[cite:rv7-tata-ops]]",
     "-> story-flintshire-bridge-dee.html | Pont Sir y Fflint a thywod Dyfrdwy",
+    "-> story-steel-strike-1980-wales.html | Streic ddur 1980",
 ])
 LONG["town-rhosllannerchrugog"] = dict(rich=True, en=[
     "Rhosllannerchrugog, known to all as Rhos, is a village of colliers and chapels above Wrexham. Its miners built their own great hall, the Stiwt, and the National Eisteddfod has come here twice.[[cite:g24-coflein-stiwt,g24-coflein-rhos-chapels,g24-eisteddfod-places]]",

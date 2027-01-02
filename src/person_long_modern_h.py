@@ -236,6 +236,7 @@ LONG["geraint-evans"] = dict(
         "He gave a farewell concert at the National Eisteddfod in Swansea in 1982. At his last performance at Covent Garden, on 4 June 1984, the chorus, the soloists and the whole audience joined in singing Hen Wlad fy Nhadau to close the evening, and he was deeply moved. He was knighted in 1969 and received the white robe of the Gorsedd.[[cite:pm-gev-dwb]]",
         "## Aberaeron",
         "He had a summer home at Aberaeron from 1966 and retired there, very much at home among the people of the town. Sir Geraint Evans died in Aberystwyth on 19 September 1992, and his ashes lie at Llanddewi Aber-arth near Aberaeron. More than 1,700 family, friends and admirers came to his memorial service in Westminster Abbey on 27 November that year.[[cite:pm-gev-dwb,g56-cambrian-gevans]]",
+    "-> story-johnny-morris-newport-animal-magic.html | Johnny Morris of Newport",
     ],
     cy=[
         "Daeth Syr Geraint Evans o Gilfynydd, mab i löwr a adawodd yr ysgol yn bedair ar ddeg, yn arloeswr dros Gymru yn nhai opera’r byd. Cyfrifir ei Figaro a’i Falstaff yn glasuron, ef oedd y canwr Prydeinig cyntaf ers pymtheg mlynedd ar hugain i ymddangos yn La Scala, a pharatôdd y ffordd i’r cantorion o Gymru a ddaeth ar ei ôl.[[cite:pm-gev-dwb,g56-cambrian-gevans,g56-seattletimes-gevans]]",
@@ -263,6 +264,7 @@ LONG["geraint-evans"] = dict(
         "Rhoddodd gyngerdd ffarwel yn Eisteddfod Genedlaethol Abertawe yn 1982. Yn ei berfformiad olaf yn Covent Garden, ar 4 Mehefin 1984, ymunodd y corws, yr unawdwyr a’r gynulleidfa gyfan i ganu Hen Wlad fy Nhadau i gloi’r noson, a chyffyrddwyd ef yn fawr. Urddwyd ef yn farchog yn 1969 a derbyniodd wisg wen yr Orsedd.[[cite:pm-gev-dwb]]",
         "## Aberaeron",
         "Roedd ganddo gartref haf yn Aberaeron o 1966 ac yno yr ymddeolodd, yn gartrefol iawn ymhlith pobl y dref. Bu farw Syr Geraint Evans yn Aberystwyth ar 19 Medi 1992, a gorwedd ei lwch yn Llanddewi Aber-arth ger Aberaeron. Daeth dros 1,700 o deulu, ffrindiau ac edmygwyr i’w wasanaeth coffa yn Abaty Westminster ar 27 Tachwedd y flwyddyn honno.[[cite:pm-gev-dwb,g56-cambrian-gevans]]",
+    "-> story-johnny-morris-newport-animal-magic.html | Johnny Morris o Gasnewydd",
     ],
     refs=[ENCYC],
 )
