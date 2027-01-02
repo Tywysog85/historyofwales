@@ -370,9 +370,9 @@ FAQ = {
     ],
     "story-pen-gwyn.html": [
         ("Where does the word penguin come from?",
-         "It most likely comes from Cymraeg pen gwyn, ‘white head’. The word first appears in the 1570s and 1580s in the accounts of British sailors, and was first given to the great auk, which had large white patches on its head. Merriam-Webster names pen gwyn as the word’s likely source, with its first known use in 1577.",
+         "It most likely comes from Cymraeg pen gwyn, ‘white head’. The word first appears in writing in the 1570s and 1580s, in the accounts of British sailors, and was first given to the great auk, which had large white patches on its head. Merriam-Webster names pen gwyn as the word’s likely source, with its first known use in 1577.",
          "O ble daw’r gair penguin?",
-         "Daw yn fwyaf tebyg o’r Gymraeg pen gwyn. Mae’r gair yn ymddangos gyntaf yn y 1570au a’r 1580au yn adroddiadau morwyr Prydain, ac fe’i rhoddwyd yn gyntaf i’r carfil mawr, a oedd â chlytiau gwyn mawr ar ei ben. Mae geiriadur Merriam-Webster yn enwi pen gwyn fel ffynhonnell debygol y gair, a’i ddefnydd cyntaf hysbys yn 1577."),
+         "Daw yn fwyaf tebyg o’r Gymraeg pen gwyn. Mae’r gair yn ymddangos gyntaf mewn ysgrifen yn y 1570au a’r 1580au, yn adroddiadau morwyr Prydain, ac fe’i rhoddwyd yn gyntaf i’r carfil mawr, a oedd â chlytiau gwyn mawr ar ei ben. Mae geiriadur Merriam-Webster yn enwi pen gwyn fel ffynhonnell debygol y gair, a’i ddefnydd cyntaf hysbys yn 1577."),
         ("What was the first bird called a penguin?",
          "The first was the great auk, a large black and white bird of the North Atlantic that could not fly, nesting in tens of thousands on rocky islands off Newfoundland. In 1536 Master Hore’s voyage came to ‘the Island of Penguin’, full of great white and grey birds as big as geese. The northern bird was later hunted from its islands and is no longer seen.",
          "Pa aderyn a alwyd yn penguin gyntaf?",

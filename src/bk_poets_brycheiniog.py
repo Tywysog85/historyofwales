@@ -154,7 +154,7 @@ P_CY = [
     "|| Gwlad | Brycheiniog, o amgylch Aberhonddu, Wysg a Gwy",
     "|| Y gerdd hynaf | Mawl Hywel ap Goronwy, efallai o 1101, a gedwir yn Llyfr Du Caerfyrddin",
     "|| Beirdd | Gwynfardd Brycheiniog, Hywel Dafi, Huw Cae Llwyd, Dafydd Epynt, Bedo Brwynllys, Hywel Swrdwal a’i feibion",
-    "|| Eu llyfrau | Peniarth 54 a Peniarth 67, yn llaw’r beirdd eu hunain, bellach yn Llyfrgell Genedlaethol Cymru",
+    "|| Eu llyfrau | Peniarth 54 a Pheniarth 67, yn llaw’r beirdd eu hunain, bellach yn Llyfrgell Genedlaethol Cymru",
     "|| Darllen rhagor | Frank Olding a Chynfael Lake yn Brycheiniog 46 (2015); Eurig Salisbury yn Brycheiniog 47 (2016)",
     "Gwlad fach yw Brycheiniog: tri chantref o fynydd ac afon o amgylch Aberhonddu. Eto am bedwar can mlynedd roedd yn llawn barddoniaeth. Mae’n cadw cerdd fawl a ganwyd i frenin Brycheiniog tua 1101, y gerdd lys gynharaf sydd gennym gan Feirdd y Tywysogion yn ôl Frank Olding. Erbyn y bymthegfed ganrif roedd gan Frycheiniog ysgol o feirdd a ganai yn neuaddau’r uchelwyr, ac mae’r llawysgrifau sy’n cynnwys eu cerddi wedi goroesi.",
     "Mae’r dudalen hon yn dilyn tri ohonynt, gyda chymorth tri ysgolhaig a ysgrifennodd amdanynt yng nghylchgrawn Cymdeithas Brycheiniog, Brycheiniog: Frank Olding ar fawl Hywel ap Goronwy, Cynfael Lake ar Hywel Dafi, ac Eurig Salisbury ar Huw Cae Llwyd. Lle rhoddaf linell o’r cerddi, fel yr argraffodd yr ysgolheigion hynny hi y mae; yn fy ngeiriau fy hun yr adroddir yr ystyr o’i chwmpas.",

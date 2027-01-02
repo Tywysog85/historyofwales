@@ -5,7 +5,7 @@ P = [
     "Long before the chapels, the people of Wales worshipped in small stone churches. Many look plain today, but at the end of the Middle Ages their walls could be covered in bright paintings, a carved screen ran across the church, and a loft above it held the rood, the great cross.[[cite:oc-teilo-museum,oc-teilo-article]]",
     "A few churches kept their treasures, hidden under limewash, tucked away in lonely valleys or simply left alone. Here are seven of them, from a painted church rebuilt at St Fagans to the shrine of Melangell under the Berwyn mountains.[[cite:oc-teilo-article,oc-mel-cadw]]",
     "|| Welsh words | eglwys, a church; croglen, the rood screen; croglofft, the rood loft; murlun, a wall painting; creirfa, a shrine",
-    "|| Five to know | St Teilo’s (rebuilt at St Fagans), Partrishow, Llangar, Rug Chapel, Pennant Melangell",
+    "|| Seven to know | St Teilo’s (rebuilt at St Fagans), Partrishow, Llangar, Rug Chapel, Pennant Melangell, Llanrhychwyn, Llaneilian",
     "|| Oldest | the font at Partrishow, about 1055; the shrine of Melangell, about 1160–70",
     "|| See them today | St Teilo’s at St Fagans; Partrishow and Pennant Melangell, open for prayer; Llangar and Rug on Cadw’s summer tours",
     "## St Teilo’s: a painted church brought back to life",

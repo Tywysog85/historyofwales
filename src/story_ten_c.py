@@ -371,7 +371,7 @@ ADD["patrick"] = dict(
         "Patrick wrote his Confession in Latin in the 400s, but no page in his own hand survives. His words have come down to us because, generation after generation, scribes copied them. "
         "The oldest copy known is in a small, precious book made in Ireland: the Book of Armagh.[[cite:stenc-patrick-b]]",
         "It was written about the year 807 by a scribe named Ferdomnach at Armagh, the church that held itself to be Patrick’s own, most likely in the old Abbey of St Peter and St Paul that stood near the top of Abbey Street in the city.[[cite:stenc-patrick-a]] "
-        "Its first part is all about Patrick. Beside the Confession, on leaves 22 to 24, it gives the two Lives of him written in Ireland in the 600s by Muirchú and by Tírechán. "
+        "Its first part is all about Patrick. Beside the Confession, which fills leaves 22 to 24, it gives the two Lives of him written in Ireland in the 600s by Muirchú and by Tírechán. "
         "The Armagh scribe left some passages of the Confession out, and the Letter to Coroticus is not in the book at all; those come to us in other old copies.[[cite:stenc-patrick-b]]",
         "The book was treasured as a relic of the saint. In 1004 a later hand wrote into it a note in which Brian Bóruma, the great high king of Ireland, confirmed the rights of the church of Armagh.[[cite:stenc-patrick-b]] "
         "For centuries the MacMoyer family were its keepers. In 1707 it passed to the Brownlow family, who held it for six generations.[[cite:stenc-patrick-a]]",
@@ -385,7 +385,7 @@ ADD["patrick"] = dict(
         "Ysgrifennodd Padrig ei Gyffes yn Lladin yn y 400au, ond nid oes yr un dudalen yn ei law ei hun wedi goroesi. Daeth ei eiriau atom am i gopïwyr, genhedlaeth ar ôl cenhedlaeth, eu copïo. "
         "Mae’r copi hynaf a wyddys amdano mewn llyfr bach gwerthfawr a wnaed yn Iwerddon: Llyfr Armagh.[[cite:stenc-patrick-b]]",
         "Fe’i hysgrifennwyd tua’r flwyddyn 807 gan gopïwr o’r enw Ferdomnach yn Armagh, yr eglwys a gyfrifai ei hun yn eglwys Padrig ei hun, yn hen abaty Sant Pedr a Sant Paul ger pen uchaf Abbey Street yn y ddinas yn ôl pob tebyg.[[cite:stenc-patrick-a]] "
-        "Mae ei ran gyntaf i gyd am Badrig. Wrth ochr y Gyffes, ar ddail 22 i 24, mae’n rhoi’r ddwy Fuchedd ohono a ysgrifennwyd yn Iwerddon yn y 600au gan Muirchú a chan Tírechán. "
+        "Mae ei ran gyntaf i gyd am Badrig. Wrth ochr y Gyffes, sydd ar ddail 22 i 24, mae’n rhoi’r ddwy Fuchedd ohono a ysgrifennwyd yn Iwerddon yn y 600au gan Muirchú a chan Tírechán. "
         "Gadawodd copïwr Armagh rai darnau o’r Gyffes allan, ac nid yw’r Llythyr at Coroticus yn y llyfr o gwbl; daw’r rheini atom mewn hen gopïau eraill.[[cite:stenc-patrick-b]]",
         "Trysorid y llyfr fel crair y sant. Yn 1004 ysgrifennodd llaw ddiweddarach nodyn ynddo lle cadarnhaodd Brian Bóruma, uchel frenin mawr Iwerddon, hawliau eglwys Armagh.[[cite:stenc-patrick-b]] "
         "Am ganrifoedd teulu MacMoyer oedd ei geidwaid. Yn 1707 aeth i deulu Brownlow, a’i daliodd am chwe chenhedlaeth.[[cite:stenc-patrick-a]]",
